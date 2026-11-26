@@ -10,7 +10,7 @@ This Git working tree contains the extracted XTLBB test runtime archives for ter
 | Scene2.axp | 2958 | `af8b8255330d1f9a4391679d41eb84117fdee048f9295501a3848338d056f255` |
 | Sound.axp | 2085 | `9afb4b6cc7b4b7dd0004a72b6e81954613340d699d39394564fce6975fae6980` |
 
-The bases were read from `Client-VM-Test/Data`. Verify the exact SHA-256 before repacking; the tool applies edits to the matching base archive and does not reconstruct an AXP solely from this folder. The extraction wrote 18,351 records (3,891,315,242 bytes), with zero reported extraction errors, skipped records or decode failures. Twelve records lack recovered names and may be metadata or resources; inspect generated names before treating the extracted tree as a complete representation. See `extraction-report.json` for per-archive details.
+The verified bases are centralized in `Client-VM-Test/Baselines`. Verify the exact SHA-256 before repacking; the tool applies edits to the matching base archive and does not reconstruct an AXP solely from this folder. The extraction wrote 18,351 records (3,891,315,242 bytes), with zero reported extraction errors, skipped records or decode failures. Twelve records lack recovered names and may be metadata or resources; inspect generated names before treating the extracted tree as a complete representation. See `extraction-report.json` for per-archive details.
 
 ## Edit and repack
 
