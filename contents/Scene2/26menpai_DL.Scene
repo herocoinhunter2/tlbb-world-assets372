@@ -1,0 +1,3662 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="26menpai_DL">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="26menpai_DL.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.109804 0.286275 0.384314"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.439216 0.486275 0.619608"/>
+    <Property name="fog.linear start" value="4000"/>
+    <Property name="fog.linear end" value="35000"/>
+    <Property name="weather.particle system name" value="cj_huahuolan"/>
+    <Property name="uuid" value="82c30c69-02fe-4f6b-8f46-a3f34865049a"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.247059 0.321569 0.619608"/>
+    <Property name="specular" value="0.27451 0.309804 0.458824"/>
+    <Property name="direction" value="0.2 -0.2 -0.1"/>
+    <Property name="cast shadows" value="true"/>
+    <Property name="uuid" value="dea9646a-2d04-491e-b61c-2be2fcbbf034"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.258824 0.329412 0.447059"/>
+    <Property name="specular" value="0.164706 0.156863 0.239216"/>
+    <Property name="direction" value="-0.4 -0.3 0"/>
+    <Property name="intensity" value="0.8"/>
+    <Property name="uuid" value="b8203e0c-1e8e-4686-b56c-9af154f2a164"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+    <Property name="uuid" value="d8c3b3a9-0177-49f8-98ec-8a70c9613ff0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_huahuolan"/>
+    <Property name="position" value="-900 200.774 -9400"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="538da8a3-598e-4393-9d66-163656a49ea2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_huahuolan"/>
+    <Property name="position" value="-9900 161.603 -8000"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4382304e-9edb-49c8-9f8f-41e02289e260"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_huahuolan"/>
+    <Property name="position" value="-1587.9 0 -10341.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="76de8c7f-0328-4ddd-a877-d513239987f2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_huahuolan"/>
+    <Property name="position" value="600 108.527 -4700"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2a039d73-0ac8-4368-b60f-9ef92545d884"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_石长桥02.mesh"/>
+    <Property name="position" value="-6325.92 -88.8427 -11654.9"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.950014 0.7 0.7"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="14c9f918-1c34-4be1-a706-2b86a72c3865"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_huahuolan"/>
+    <Property name="position" value="-5600 -931.625 -5300"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ecb1d31d-f862-4b56-8b96-c5388cfffeb2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块01.mesh"/>
+    <Property name="position" value="-948.306 -1088.43 -13518.8"/>
+    <Property name="orientation" value="0.981498 0 0.191474 0"/>
+    <Property name="scale" value="0.999998 1 0.999998"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="705db39f-8d3d-450a-acd0-afbf25eff249"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块01.mesh"/>
+    <Property name="position" value="-3147.77 -1090.05 -13340.4"/>
+    <Property name="orientation" value="0.968525 0 0.248917 0"/>
+    <Property name="scale" value="0.999995 1 0.999995"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6fecf39d-de30-450f-bddf-ed65fc0bf53b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块06.mesh"/>
+    <Property name="position" value="-4215.67 -1072.74 -11437.3"/>
+    <Property name="orientation" value="0.988743 0 0.149625 0"/>
+    <Property name="scale" value="0.999999 1 0.999999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3d8c058b-78cf-404a-81d2-64a9ed526b5b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块07.mesh"/>
+    <Property name="position" value="-2418.74 -1111.03 -11582.3"/>
+    <Property name="orientation" value="0.994163 0 -0.107893 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ee59eb57-7884-40cf-be08-00beef30abb3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块08.mesh"/>
+    <Property name="position" value="-4744.82 -1079.8 -10899.7"/>
+    <Property name="orientation" value="-0.0577808 0 0.998329 0"/>
+    <Property name="scale" value="1.19999 1.2 1.19999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="876dce33-8a17-4bfc-80a5-de9b7a33f2fd"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-6263.2 77.0823 -4989.25"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c12e40da-7649-49b5-8f86-8ccf83004528"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-4707.5 -44.7123 -2958.7"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="673cfe5b-9d72-4306-ac99-06d88642a1cb"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-6276.06 73.2749 -7581.25"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b1f6e531-1b90-4171-bc8d-0c8bb0b50a83"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-3053.61 -9.05981 -9267.45"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="059df82f-4ccc-439c-a7ac-098d2fd1448e"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰古城_火水晶01_2024"/>
+    <Property name="position" value="-8862.07 2987.83 -2621.45"/>
+    <Property name="scale" value="3.72727 3.72727 3.72727"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="07d49764-addd-4447-978f-0be8503c2675"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰古城_火水晶01_2024"/>
+    <Property name="position" value="-9370.94 3223.39 -10821.4"/>
+    <Property name="scale" value="3.72727 3.72727 3.72727"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="642a9eff-8363-42c7-b864-21c725f8ae78"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6426.59 -95.5319 -7614.99"/>
+    <Property name="scale" value="7.14 9.282 7.14"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="d787b21b-81a8-44c4-b7b7-88810536a09a"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6372.44 -1062.04 -6298.41"/>
+    <Property name="scale" value="18.084 1.14167 20.4952"/>
+    <Property name="diffuse" value="0.1312 0.62484 0.82 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="746c9a59-d4a0-4b1e-b286-0d5f0bdd95f0"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6366.22 -101.289 -5010.29"/>
+    <Property name="scale" value="7.14 9.282 7.14"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="4925ee99-bb73-424f-9593-ad606645fedb"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-4841.25 -88.3296 -2963.93"/>
+    <Property name="scale" value="7.14 9.282 7.14"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="ad1091e2-959b-4635-b15b-932316861d97"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-3074.75 -85.8163 -9271.07"/>
+    <Property name="scale" value="7.14 9.282 7.14"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="afbaff53-d88b-4d4c-923f-dc2aeca96134"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-8999.88 2843.78 -3173.77"/>
+    <Property name="orientation" value="0.717614 0.0191364 0.695878 -0.0204499"/>
+    <Property name="scale" value="19.0512 36.8839 20.7831"/>
+    <Property name="diffuse" value="0.894118 0.521569 0.266667 1"/>
+    <Property name="intensity" value="1.5"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="777ca8e9-359e-4056-a5fc-d72b50bc950b"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-9443.31 3237.98 -10301.6"/>
+    <Property name="orientation" value="0.697263 -0.0108623 0.716099 -0.0301522"/>
+    <Property name="scale" value="19.0509 36.8838 20.7829"/>
+    <Property name="diffuse" value="0.9 0.522 0.27 1"/>
+    <Property name="intensity" value="1.5"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="ed45a28a-a6ee-404d-a5f1-d2e313998623"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_明王秘境_雪花特效"/>
+    <Property name="position" value="-14911.5 2077.26 -10137.6"/>
+    <Property name="orientation" value="0.203077 0 0.979162 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="77dcc97b-84ef-4584-ad09-0514d1cd9dce"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪.mesh"/>
+    <Property name="position" value="-2827.75 -1449.23 469.734"/>
+    <Property name="orientation" value="0.988043 0.0581615 -0.141365 -0.0201266"/>
+    <Property name="scale" value="0.769235 0.769231 0.416253"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a8d398de-1dd6-4d61-bb7f-d7c5dddd8dd3"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water_mirror"/>
+    <Property name="replaceMaterial" value="xinbingwater"/>
+    <Property name="showMirrorReflectWaterEnabled" value="true"/>
+    <Property name="position" value="-3400 -1025.73 -4900"/>
+    <Property name="texture rotate" value="0.5"/>
+    <Property name="texture scale" value="0.07"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.08"/>
+    <Property name="depth texture layer.height adjust" value="3"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.141176 0.196078 0.415686 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="2000"/>
+    <Property name="ShaderParams.uvScale" value="0.2 0.2"/>
+    <Property name="ShaderParams.Wave Speed" value="0"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.05"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.05"/>
+    <Property name="ShaderParams.Big Waves Scale" value="1"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.5"/>
+    <Property name="uuid" value="cfcb58e5-f2b8-40f2-abc7-09e5e5b2ec9c"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="type" value="spotlight"/>
+    <Property name="diffuse" value="0.956863 0.603922 0.258824"/>
+    <Property name="specular" value="0.1976 0.240587 0.52"/>
+    <Property name="position" value="-9436.72 3237.65 -3225.44"/>
+    <Property name="direction" value="0.5 -0.5 -1"/>
+    <Property name="range" value="6500"/>
+    <Property name="intensity" value="3"/>
+    <Property name="attenuation" value="0.4"/>
+    <Property name="spotlight.outer" value="50"/>
+    <Property name="cullingMask.defaultLayer" value="false"/>
+    <Property name="uuid" value="62acb3b1-cb72-4193-8231-c60287957cfc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-2914.45 -1206.13 -1495.96"/>
+    <Property name="orientation" value="0.384315 0 0.923202 0"/>
+    <Property name="scale" value="4.65378 4.65385 4.65378"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9bc7c71f-3e70-4047-b5ab-2ae89d503ba5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯01.mesh"/>
+    <Property name="position" value="-1700 -614.41 -9400"/>
+    <Property name="orientation" value="0.982601 0 0.185731 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1d220304-9959-4226-a9e5-fa39972f773d"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-1700 -457.463 -9400"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7c44cb44-7a4b-4bd4-a1dc-ccc70c68d9e6"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1700 -490.124 -9400"/>
+    <Property name="orientation" value="0.987862 0 0.155334 0"/>
+    <Property name="scale" value="1.88889 2.45556 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="e7dcde3b-d639-40c3-aa81-ce62fdbf2bd0"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1701.21 -605.174 -9400"/>
+    <Property name="orientation" value="0.895938 0 0.444179 0"/>
+    <Property name="scale" value="6.04446 0.792116 6.04446"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="31c33d7e-b993-44e2-9550-670d4607653c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰瀑03.mesh"/>
+    <Property name="position" value="-9038.14 -1194.34 -1590.21"/>
+    <Property name="orientation" value="0.779387 -0.0041992 0.626517 -0.0038142"/>
+    <Property name="scale" value="1.64448 4 1.49498"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="45e92285-07fb-4c05-aa03-4a518e520ee2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-9056.91 -1327.72 -1211.09"/>
+    <Property name="orientation" value="-0.10814 0.0233426 0.993186 -0.0366292"/>
+    <Property name="scale" value="4.65341 6.98077 4.65341"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ee9f67a7-978e-4894-953f-e6266bafd5dc"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-9380.25 -1414.1 -2254.41"/>
+    <Property name="orientation" value="0.891193 0.0334745 -0.451345 0.0306982"/>
+    <Property name="scale" value="7.25969 9.075 6.04975"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4b06ee97-6d5e-4836-a7c1-9e7acca24b16"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-8903.26 -1306.13 -2919.85"/>
+    <Property name="orientation" value="0.906485 0.061729 0.417512 -0.0125661"/>
+    <Property name="scale" value="6.14267 6.14308 6.14266"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="03c72ee7-a1ad-4d37-8901-8f004f52530a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路03_少雪.mesh"/>
+    <Property name="position" value="-6317.4 -1740.93 -8628.82"/>
+    <Property name="orientation" value="0.678071 -0.0114263 0.734885 -0.00579316"/>
+    <Property name="scale" value="1.19998 1.2 1.19998"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="78d214e5-f01f-4a39-88a4-effedba20139"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌02.mesh"/>
+    <Property name="position" value="-4493.35 797.273 -799.72"/>
+    <Property name="orientation" value="0.997427 0 0.0716939 0"/>
+    <Property name="scale" value="2.7 4.05 2.7"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2697007c-829a-47a9-acd7-bfa82a692798"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪_PBR.mesh"/>
+    <Property name="position" value="-8797.02 -1541.84 -16335.2"/>
+    <Property name="orientation" value="-0.150365 -0.00517174 0.988617 0.000159857"/>
+    <Property name="scale" value="0.61729 0.802551 0.61729"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a31583dd-1639-45ae-bf04-0d8a714cb5cd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪_PBR.mesh"/>
+    <Property name="position" value="-5721.41 -574.398 -17398.5"/>
+    <Property name="orientation" value="0.978724 0.196852 -0.0555299 -0.0163099"/>
+    <Property name="scale" value="0.617328 0.802548 0.617325"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1377326c-c79a-4e30-a93c-5b01e5f737ce"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山01雪_PBR.mesh"/>
+    <Property name="position" value="-11182.9 -235.058 -16949.9"/>
+    <Property name="orientation" value="0.697496 0.0757844 0.677454 0.220934"/>
+    <Property name="scale" value="0.72713 0.951634 0.666565"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f1b8f9c7-9365-4806-8a6d-e063c3e58112"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山01雪.mesh"/>
+    <Property name="position" value="-2571.52 -563.677 -17661.5"/>
+    <Property name="orientation" value="0.329304 0.0491786 0.907822 0.25495"/>
+    <Property name="scale" value="0.844949 0.844997 0.768139"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d4d953b4-8c23-4031-b6d2-3d8519522df2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山01雪.mesh"/>
+    <Property name="position" value="-956.155 -426.381 -18329.3"/>
+    <Property name="orientation" value="0.639957 0.265692 0.664405 0.280052"/>
+    <Property name="scale" value="0.844927 0.844978 0.768122"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bc8aceec-b7a6-436a-b3ed-34b0dce3f5d7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-1915.42 -841.093 -10925.7"/>
+    <Property name="orientation" value="0.749592 0 -0.6619 0"/>
+    <Property name="scale" value="5.11915 5.11924 5.11915"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7cee8a86-3f8c-41f7-9825-a4e0aa0efd91"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-1429.5 -1085.58 -11630.6"/>
+    <Property name="orientation" value="0.0299892 0 0.99955 0"/>
+    <Property name="scale" value="4.65351 4.65385 4.65351"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f14525ac-a27c-46be-9e1e-1839b9d04c18"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-6806.67 -2767.44 -10728.8"/>
+    <Property name="orientation" value="0.818617 0.0514857 -0.571187 0.030993"/>
+    <Property name="scale" value="7.16671 7.16694 7.16671"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="916e650a-dea5-4df3-bfc0-0854418ff589"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-6058.91 -2787.59 -11155.6"/>
+    <Property name="orientation" value="0.485733 0.0789734 0.870475 0.00999975"/>
+    <Property name="scale" value="7.16604 7.16693 7.16603"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bb0b3897-78f1-4b78-af99-b77ee1dc7b52"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/26门派_诡异枯树02_覆雪.mesh"/>
+    <Property name="position" value="-11077.2 -436.031 -11474.8"/>
+    <Property name="orientation" value="0.591964 0.148351 -0.78893 -0.0718364"/>
+    <Property name="scale" value="1.13135 1.13143 1.13135"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cd8c720d-0cba-4390-98de-f7237dfe5c63"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/26门派_诡异枯树01_覆雪.mesh"/>
+    <Property name="position" value="-5238.87 -55.9089 -12844.2"/>
+    <Property name="orientation" value="0.8898 -0.0316045 0.455055 0.0134887"/>
+    <Property name="scale" value="0.833316 0.833333 0.833316"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8651673e-46e3-4730-a758-0d4a47a1ce34"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-6373.51 -2195.57 -9206.3"/>
+    <Property name="orientation" value="0.711449 0 -0.702738 0"/>
+    <Property name="scale" value="1.49993 1.5 1.49993"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9438c8b0-faa5-4031-a3f6-5ed9524fe0c8"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-7232.35 -1221.69 -7925.86"/>
+    <Property name="orientation" value="0.856469 0 0.516199 0"/>
+    <Property name="scale" value="1.53999 1.54 1.53999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6f6829e3-70c7-46ea-8d4a-b60ab41c4a15"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路03_少雪.mesh"/>
+    <Property name="position" value="-7683.84 -1623.89 -8811.29"/>
+    <Property name="orientation" value="0.783468 0.00941753 -0.621345 -0.00446855"/>
+    <Property name="scale" value="1.43994 1.44 1.43994"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="88249a1d-4164-4b9b-9c78-26fcd567a586"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-8848.99 -623.477 -7492.67"/>
+    <Property name="orientation" value="0.997797 -0.00219346 -0.044649 -0.0490177"/>
+    <Property name="scale" value="5.11916 3.91053 5.11916"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1b73bc68-f1e4-44f6-a687-f5bc6629e4d6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-8940.04 -617.33 -8507.05"/>
+    <Property name="orientation" value="0.0399693 0.012246 0.991452 0.123593"/>
+    <Property name="scale" value="3.65623 2.79324 3.65623"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8aa01912-16e7-43f6-9191-ead87221395a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-8712.88 -1748.24 -8244.94"/>
+    <Property name="orientation" value="0.528421 0 0.848983 0"/>
+    <Property name="scale" value="1.54 1.39615 1.53546"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="51c20ee1-2718-4fcc-967b-1b9f1c4ddf04"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪.mesh"/>
+    <Property name="position" value="-10698.8 -2371.57 -1574.72"/>
+    <Property name="orientation" value="0.704745 -0.0716651 0.705431 0.0237729"/>
+    <Property name="scale" value="0.635726 0.529773 0.591715"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="76e3d3fc-ef7a-42c9-8f21-4e20e794db4f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-6483.04 -2194.08 -3620.93"/>
+    <Property name="orientation" value="0.777266 0 -0.629172 0"/>
+    <Property name="scale" value="1.49993 1.5 1.49993"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="417b4649-ec6c-4760-814e-daded9f2a5a7"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-7464.12 -1220.2 -3281.1"/>
+    <Property name="orientation" value="0.973395 0 0.229134 0"/>
+    <Property name="scale" value="1.53998 1.54 1.53998"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="fe43e273-24bc-464b-b2fc-d082bbb6718c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路03_少雪.mesh"/>
+    <Property name="position" value="-7334.98 -1626.4 -4235.46"/>
+    <Property name="orientation" value="0.649601 0.00797423 -0.7602 -0.00708393"/>
+    <Property name="scale" value="1.43994 1.44 1.43994"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a28c1c08-f2f7-4428-938a-a7ba338ccbd2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-8562.92 -1733.75 -4462.33"/>
+    <Property name="orientation" value="0.713711 0 0.70044 0"/>
+    <Property name="scale" value="1.39587 1.39615 1.39587"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1a4342ec-4b5a-4480-af9d-591afba9ccb2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路03_少雪.mesh"/>
+    <Property name="position" value="-6314.71 -1739.44 -3065.68"/>
+    <Property name="orientation" value="0.602314 -0.0119417 0.798156 -0.00463847"/>
+    <Property name="scale" value="1.19998 1.2 1.19998"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="853c7f89-0534-472e-ac14-e12a2fbc0194"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-7058.46 -1568.79 -2454.43"/>
+    <Property name="orientation" value="0.804917 0 0.593387 0"/>
+    <Property name="scale" value="1.53997 1.54 1.53997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4e2d9223-e822-4fcb-82bc-3d930a92acbd"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-7678.88 -1874.92 -1284.56"/>
+    <Property name="orientation" value="0.56015 0 0.828391 0"/>
+    <Property name="scale" value="1.31999 1.2 1.0909"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="67b30dc1-89a3-49d2-8381-8d40b28f443b"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/26门派_诡异枯树03_覆雪.mesh"/>
+    <Property name="position" value="-2590.1 -989.392 -1632.77"/>
+    <Property name="orientation" value="0.946682 -0.0678368 -0.314262 0.020775"/>
+    <Property name="scale" value="0.699298 0.6993 0.699298"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3426738a-be39-4088-a841-c03d4196ac79"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯柱.mesh"/>
+    <Property name="position" value="-5919.01 -16.8285 -12344"/>
+    <Property name="scale" value="0.90909 0.909091 0.90909"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d5e58157-c8ee-4039-a9d6-a392ac0b8bbf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路03_少雪.mesh"/>
+    <Property name="position" value="-901.864 -1796.15 -8337.57"/>
+    <Property name="orientation" value="0.440908 -0.0126026 0.897461 -0.00230217"/>
+    <Property name="scale" value="1.20002 1.2 1.20002"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2b258aac-14df-4d8a-8086-4ee1c0ac795c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-1311.24 -1920.18 -9473.48"/>
+    <Property name="orientation" value="0.453042 0 0.891489 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4d7b6e7e-cc97-453a-b20a-f21f299240c2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-3080.23 -1645.56 -3144.8"/>
+    <Property name="orientation" value="0.904888 0.00140631 -0.425627 -0.00418903"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0af9256d-0253-4caa-ba44-6b6f7c82414f"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山03雪.mesh"/>
+    <Property name="position" value="-1627.81 -3389.03 -5942.7"/>
+    <Property name="orientation" value="-0.130074 0.00538998 0.989654 -0.0603043"/>
+    <Property name="scale" value="0.344348 0.413223 0.317859"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7f2fa678-c471-487f-ac40-926cb1924e71"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山03雪.mesh"/>
+    <Property name="position" value="-1016.51 -3733.92 -5489.03"/>
+    <Property name="orientation" value="0.978536 0.0553199 -0.19698 0.024603"/>
+    <Property name="scale" value="0.5 0.454545 0.34965"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="47e647c9-f6b8-4715-9ddd-8be92f3bb4f5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯柱.mesh"/>
+    <Property name="position" value="-1650.95 -529.002 -5247.16"/>
+    <Property name="orientation" value="0.985697 0 -0.168526 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="33d7524d-fa30-4441-b155-846d4a2c65c2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯柱.mesh"/>
+    <Property name="position" value="-1352.53 -529.002 -6137.07"/>
+    <Property name="orientation" value="0.978867 0 -0.2045 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d2e59193-1ae8-4e7b-a98b-227b757af4f3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雪山石阶.mesh"/>
+    <Property name="position" value="-740.314 -396.188 -5370.54"/>
+    <Property name="orientation" value="0.542194 0 -0.840253 0"/>
+    <Property name="scale" value="0.999947 1.2 0.999947"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e600a086-7557-461f-be5d-0e3337296609"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雪山石阶.mesh"/>
+    <Property name="position" value="-2081.34 -916.485 -5793.76"/>
+    <Property name="orientation" value="0.626641 0 -0.779308 0"/>
+    <Property name="scale" value="1 1.2 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3f0cf7c4-c1c6-4798-8e3b-26bd5041675b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-9001.5 -732.395 -4466.34"/>
+    <Property name="orientation" value="-0.0929094 0.0314609 0.973318 0.207438"/>
+    <Property name="scale" value="4.75321 3.63121 4.75321"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3680956b-65d0-478e-a20a-e1bb0c813cf1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯01.mesh"/>
+    <Property name="position" value="-1692.98 -881.984 -3252.1"/>
+    <Property name="orientation" value="0.660847 0 0.750521 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6bc2ca67-0abf-47f6-8c52-dfe8ba3297bb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯01.mesh"/>
+    <Property name="position" value="-7002.47 -583.348 -3103.74"/>
+    <Property name="orientation" value="0.9627 0 0.27057 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3c37aea2-1e73-4ec3-98c4-c33b2548b43a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/26门派_诡异枯树02_覆雪.mesh"/>
+    <Property name="position" value="-10313.3 -404.847 -3975.74"/>
+    <Property name="orientation" value="0.729729 -0.0137248 -0.673607 0.116448"/>
+    <Property name="scale" value="1.13133 1.13143 1.13133"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="60b3f2bf-1d97-44ab-878e-7667d1ae6031"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-2730.67 -1415.79 -10424.5"/>
+    <Property name="orientation" value="0.866727 -0.066853 -0.494278 0.00192564"/>
+    <Property name="scale" value="4.75312 3.63121 4.75312"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="261ba81f-78db-4c1a-82c4-1fbf582a6624"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-2046.08 -1374.28 -8716.31"/>
+    <Property name="orientation" value="0.95523 0.0121567 0.29491 0.020385"/>
+    <Property name="scale" value="1 1.1 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3a32c007-d9a8-4a6f-9805-454cd29e7fa7"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-2886.66 -1505.07 -8332.39"/>
+    <Property name="orientation" value="-0.460285 -0.0912109 0.88306 0.00491195"/>
+    <Property name="scale" value="1.2 1.1 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d54bc6ae-d7f6-4adf-a31d-c8511cc089a2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-3638.34 -1664.36 -7740.36"/>
+    <Property name="orientation" value="0.988163 -0.000301213 0.143284 0.0547974"/>
+    <Property name="scale" value="1.2 1.1 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="aa2c0570-bfa8-42cf-9326-6e357a570705"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-4118.05 -1727.87 -4298"/>
+    <Property name="orientation" value="0.995629 -0.0038808 -0.0875827 0.0321926"/>
+    <Property name="scale" value="1.09091 1.1 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="34f6d1b7-cf69-410b-a48a-b8a67e946150"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-3320.33 -1641.69 -4113.9"/>
+    <Property name="orientation" value="0.254978 -0.0682297 0.964404 -0.0160075"/>
+    <Property name="scale" value="1 1.1 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="69fbb747-e7d4-4f8c-8603-0a7f1f846451"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-7000.53 -430.537 -3101.33"/>
+    <Property name="orientation" value="0.962814 0 0.270166 0"/>
+    <Property name="scale" value="1.88889 2.45556 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="d713d139-dd37-4810-bfad-3f561e46fd65"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-7001.57 -545.588 -3100.7"/>
+    <Property name="orientation" value="0.74262 0 0.669713 0"/>
+    <Property name="scale" value="6.04447 0.792116 6.04447"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="0ee5a6b2-7723-448d-829c-614636e424f0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-7000.53 -430.537 -3101.33"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="44d17ffc-ceb1-484a-a752-58b46fde232d"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1687.2 -739.776 -3246.06"/>
+    <Property name="orientation" value="0.997982 0 0.0634951 0"/>
+    <Property name="scale" value="1.88889 2.45556 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="06444666-b654-4c2d-b252-4afb13cee2bd"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1688.4 -854.827 -3245.91"/>
+    <Property name="orientation" value="0.865927 0 0.500171 0"/>
+    <Property name="scale" value="6.04446 0.792116 6.04446"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="322d685f-7567-459a-b65e-39f14c9901d1"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-1687.2 -730.091 -3246.06"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4bc074cb-70e6-4723-a9fc-1b5800ab2c60"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-1650.95 -138.261 -5247.16"/>
+    <Property name="scale" value="0.761907 0.761907 0.761907"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="de4c8f7a-d796-4528-9f71-c87237613ab3"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1650.95 -133.892 -5247.16"/>
+    <Property name="orientation" value="0.994944 0 -0.100432 0"/>
+    <Property name="scale" value="1.88889 1.63704 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="2e29069d-0bc5-4675-a5e2-32e8d5e11a8b"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1352.53 -143.025 -6137.07"/>
+    <Property name="orientation" value="0.978025 0 -0.208487 0"/>
+    <Property name="scale" value="1.88889 1.63704 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="2212d72d-fe89-4fbb-bbe1-106509d6849f"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-1352.53 -143.025 -6137.07"/>
+    <Property name="scale" value="0.761907 0.761907 0.761907"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="948cc362-0930-44b5-b954-88e86ddefacb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌02.mesh"/>
+    <Property name="position" value="-6992.49 2001.17 -14395"/>
+    <Property name="orientation" value="0.03194 0 0.99949 0"/>
+    <Property name="scale" value="3.50996 4.78636 3.50996"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e870531c-fbd2-4087-96ca-743dfc260c46"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌02.mesh"/>
+    <Property name="position" value="-4296.29 1839.08 -14733"/>
+    <Property name="orientation" value="0.909555 0 0.415584 0"/>
+    <Property name="scale" value="3.50997 3.95567 3.50997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d311c17c-904e-4bab-857f-a6aff07d2a5c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌02.mesh"/>
+    <Property name="position" value="-6557.33 1735.05 501.381"/>
+    <Property name="orientation" value="0.310547 0 0.950558 0"/>
+    <Property name="scale" value="4.72502 4.19378 4.72502"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="59d0bb59-c3ba-4ceb-a2e7-2d8fc52cd4e4"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌02.mesh"/>
+    <Property name="position" value="-5735.84 557.209 -1030.03"/>
+    <Property name="orientation" value="-0.427857 0 0.903846 0"/>
+    <Property name="scale" value="5.06964 5.07 5.06964"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d80030bd-923c-469e-b44f-abb9237b5310"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-9040.55 -1347.35 -468.708"/>
+    <Property name="orientation" value="0.994504 0.0237917 0.0841808 0.0575337"/>
+    <Property name="scale" value="4.65371 6.98077 4.6537"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4519eb3d-6fa1-4123-af5f-87f68462d9c5"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenC"/>
+    <Property name="position" value="-8500 -962.87 -9748.01"/>
+    <Property name="orientation" value="0.968043 0 0.250784 0"/>
+    <Property name="scale" value="1.98333 1.98333 1.98333"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cdbb22da-f167-4bc2-833c-c5c13ca1978a"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenC"/>
+    <Property name="position" value="-12093.7 -1328.27 -7500"/>
+    <Property name="orientation" value="0.694752 0 0.719248 0"/>
+    <Property name="scale" value="2.9502 2.9502 2.9502"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a5cdf42f-49f1-4731-9ca1-90e90a532be3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenA"/>
+    <Property name="position" value="-16302.8 -1128.7 -3923.97"/>
+    <Property name="orientation" value="0.541349 0 0.840793 0"/>
+    <Property name="scale" value="2.52 2.52 2.52"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f6acd42f-c03c-461c-b406-78178e58b04e"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenA"/>
+    <Property name="position" value="-3816.86 -982.11 -11606.4"/>
+    <Property name="orientation" value="-0.99597 0 -0.0892676 0"/>
+    <Property name="scale" value="1.46853 2.1 2.1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="026e120c-7c93-4ed5-a3ed-171477646808"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenB"/>
+    <Property name="position" value="-8453.69 171.709 -4845.74"/>
+    <Property name="orientation" value="0.611721 0 0.791074 0"/>
+    <Property name="scale" value="1.03528 1.03529 1.03528"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="66c9b69d-cd89-472c-b2d1-aa3eb9132724"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑01覆雪.mesh"/>
+    <Property name="position" value="-9420.37 2027.12 -654.167"/>
+    <Property name="orientation" value="5.28995e-007 0 1 0"/>
+    <Property name="scale" value="0.99999 1 0.99999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="fc5dd887-6c67-491d-b651-e999f83645c8"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑03覆雪.mesh"/>
+    <Property name="position" value="-9208.04 1929.1 281.692"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.631312 0.694444 0.631312"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="43737e87-af9c-4f4b-b300-4b881e526ccc"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑03.mesh"/>
+    <Property name="position" value="-3127.75 -268.977 -1379.31"/>
+    <Property name="orientation" value="0.995838 0 -0.0911447 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8eceef23-713f-449c-99ca-05d1ca5c869b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑01.mesh"/>
+    <Property name="position" value="-4850.29 -985.864 -1509.99"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4af9acd3-f99b-4dc3-843b-0f3382365a10"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑03.mesh"/>
+    <Property name="position" value="-4854.37 -856.805 -1459.7"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8b7ee787-0a47-472c-a49c-bb47fe4da4ef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑02镜像_PBR.mesh"/>
+    <Property name="position" value="-6323 -427.488 -10641"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.826446 0.826446 0.826446"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="695cb11b-2bf7-4496-8752-e972a33cdf9e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯柱.mesh"/>
+    <Property name="position" value="-8456.41 -220.072 -4823.76"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0bc67682-531a-4c45-9c59-23585ad56c5e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯柱.mesh"/>
+    <Property name="position" value="-8896.43 -254.298 -8981.19"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="74392f39-04fb-4019-9a5e-f3c3745a0936"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块01.mesh"/>
+    <Property name="position" value="-10978 -1055.89 -9145.61"/>
+    <Property name="orientation" value="0.541358 0 0.840792 0"/>
+    <Property name="scale" value="0.833263 0.833333 0.757512"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="754cb1b5-efb9-46bd-87c4-b837d5733897"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块01.mesh"/>
+    <Property name="position" value="-10335.7 -1066.78 -4085.55"/>
+    <Property name="orientation" value="-0.162727 0 0.986671 0"/>
+    <Property name="scale" value="0.833156 0.833333 0.757415"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7adc8564-0077-476b-b1d3-bb1bdab4af82"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块05.mesh"/>
+    <Property name="position" value="-11203.6 -1105.95 -6270.63"/>
+    <Property name="orientation" value="0.706472 0 0.707741 0"/>
+    <Property name="scale" value="1.31081 1.31083 1.31081"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d9af1076-8411-4770-a550-bc790feb3c3f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块09.mesh"/>
+    <Property name="position" value="-9032.09 -1025.43 -9519.63"/>
+    <Property name="orientation" value="0.832325 0 0.554287 0"/>
+    <Property name="scale" value="0.99999 1 0.99999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b3efab7c-c66c-4f5a-ba04-c403c2475377"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块08.mesh"/>
+    <Property name="position" value="-7442.97 -1072.17 -10158.3"/>
+    <Property name="orientation" value="0.986566 0 0.163363 0"/>
+    <Property name="scale" value="0.999939 1 0.999939"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7d788aca-1169-496d-b2a4-592f2afd1184"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块03.mesh"/>
+    <Property name="position" value="-8240.13 -1092.76 -10292.3"/>
+    <Property name="orientation" value="-0.339259 0 0.940693 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="262a844f-ef23-4720-bbf0-d3a26152b4ad"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块05.mesh"/>
+    <Property name="position" value="-9440.65 -1059.35 -9730.35"/>
+    <Property name="orientation" value="0.567041 0 -0.82369 0"/>
+    <Property name="scale" value="0.649368 0.649351 0.649368"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d0b44b59-4600-4c77-b7c3-12b9acbaa6c1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块06.mesh"/>
+    <Property name="position" value="-10514.6 -1045.38 -5554.78"/>
+    <Property name="orientation" value="0.834864 0 0.550456 0"/>
+    <Property name="scale" value="0.999988 1 0.999988"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4d9d70e8-2f4b-41a9-89d1-4ecf7e7e3a5a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块08.mesh"/>
+    <Property name="position" value="-10152.2 -1054.25 -6703.45"/>
+    <Property name="orientation" value="0.0997142 0 0.995016 0"/>
+    <Property name="scale" value="0.999942 1 0.999942"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d19254ee-b2ea-434a-87a7-e213e236b8f3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块07.mesh"/>
+    <Property name="position" value="-10254.3 -1052.21 -7328.26"/>
+    <Property name="orientation" value="0.999629 0 0.0272359 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3b04c2cd-0dd1-42b7-be51-0ebde3cd86b2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块04.mesh"/>
+    <Property name="position" value="-5996.52 -1064.92 -11861"/>
+    <Property name="orientation" value="0.385627 0 0.922655 0"/>
+    <Property name="scale" value="0.999997 1 0.999997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="04c779ee-be3e-4962-81f3-701fff6d8f8b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块07.mesh"/>
+    <Property name="position" value="-5382.3 -1059.14 -11133.4"/>
+    <Property name="orientation" value="0.877007 0 0.480478 0"/>
+    <Property name="scale" value="0.999997 1 0.999997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8cd91655-097a-4da1-a821-e7e79a711215"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块06.mesh"/>
+    <Property name="position" value="-7330.22 -1054.5 -10748.3"/>
+    <Property name="orientation" value="-0.165763 0 -0.986164 0"/>
+    <Property name="scale" value="0.999993 1 0.999993"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="38d26443-0e23-4323-bda1-912fd80868a3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰片.mesh"/>
+    <Property name="position" value="-3967.24 -1030.25 -8487.97"/>
+    <Property name="orientation" value="0.999736 0 0.0229651 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e58d6e3c-fb52-4c5d-8998-89adf1aefe5f"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块03.mesh"/>
+    <Property name="position" value="-4037.46 -1095.87 -15080.8"/>
+    <Property name="orientation" value="0.140861 0 0.990029 0"/>
+    <Property name="scale" value="0.999881 1 0.999881"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4fd50616-dc30-4159-9ed7-2776df1299dc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块07.mesh"/>
+    <Property name="position" value="-4456.56 -1013.42 -13546.4"/>
+    <Property name="orientation" value="0.825273 0 0.564734 0"/>
+    <Property name="scale" value="1.43 1.43 1.43"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4633460f-cc2f-48b8-876d-c6687c0af34a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/夙阳镇_瀑布_02.mesh"/>
+    <Property name="position" value="-4301.35 481.892 -14775.9"/>
+    <Property name="orientation" value="0.998935 0.033447 0.0309009 -0.00745207"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8bbd34d4-07f7-4ff0-ae8e-39c0b23953b8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/夙阳镇_瀑布_02.mesh"/>
+    <Property name="position" value="-7080.5 -51.0507 -14143.8"/>
+    <Property name="orientation" value="0.99586 0 -0.0908951 0"/>
+    <Property name="scale" value="1 1.3 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a961d979-39cc-43a4-b8b8-e83d8a81f903"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/夙阳镇_瀑布_02.mesh"/>
+    <Property name="position" value="-4426.02 -182.078 -892.503"/>
+    <Property name="orientation" value="0.370139 0 0.928976 0"/>
+    <Property name="scale" value="0.757514 0.895318 0.909024"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cad359c5-9a04-487e-8d89-ed2db8a3c7c9"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-8418.67 174.532 -4808.54"/>
+    <Property name="scale" value="0.761907 0.761907 0.761907"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b741d47a-1271-47d9-81c0-023cc0f8144f"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-8441.67 174.532 -4819.89"/>
+    <Property name="orientation" value="0.99977 0 -0.0214288 0"/>
+    <Property name="scale" value="1.88889 1.63704 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="c238f7e3-f469-4e5e-9037-4105b8dfc714"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-8851.55 135.455 -8976.63"/>
+    <Property name="scale" value="0.761907 0.761907 0.761907"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e1cf68cf-c447-4088-abad-a51e4317acae"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-8889.29 138.365 -8976.63"/>
+    <Property name="orientation" value="0.99977 0 -0.0214288 0"/>
+    <Property name="scale" value="1.88889 1.63704 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="c2e9f555-293d-42e7-8429-de8647d0042e"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大火蓝_无烟"/>
+    <Property name="position" value="-6395.54 11.582 -4998.98"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3d3c7e92-c155-45df-8a36-805e673fce46"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大火蓝_无烟"/>
+    <Property name="position" value="-4790.26 -110.741 -2951.54"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bf26f04e-0c86-45bd-b030-aaf0f9cddf83"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大火蓝_无烟"/>
+    <Property name="position" value="-6386.48 23.6609 -7596.94"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b30e609a-5ce3-42bd-8165-e7617240a449"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大火蓝_无烟"/>
+    <Property name="position" value="-3098.13 -97.2087 -9280.32"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="86219d1e-fccb-44d0-8b39-9cdec43439ec"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenB"/>
+    <Property name="position" value="-15428.4 -324.559 3868.8"/>
+    <Property name="orientation" value="0.884304 0 0.466936 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1382a799-1b63-4689-bd12-4db09dab1e3b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌01.mesh"/>
+    <Property name="position" value="-9128.23 -322.65 -2555.03"/>
+    <Property name="orientation" value="0.987731 0 -0.156168 0"/>
+    <Property name="scale" value="2.97522 2.25395 2.97522"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="564e1149-d1b0-473d-b645-5f46de80d4d7"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雕纹石柱.mesh"/>
+    <Property name="position" value="-9524.94 -141.236 -10665.7"/>
+    <Property name="orientation" value="0.999481 -0.032067 -9.795e-005 -0.00305296"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="10c23136-b29e-49b8-83cd-684e96745aa8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雕纹石柱.mesh"/>
+    <Property name="position" value="-9001 -383.551 -2700"/>
+    <Property name="orientation" value="0.999883 0.0152661 0.000866558 -1.738e-005"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dd9a7a6e-ddf9-49a5-a461-28264192f178"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雕纹石柱.mesh"/>
+    <Property name="position" value="-6400 -1028.94 -5000"/>
+    <Property name="orientation" value="1 -4.93778e-006 -7.15254e-007 0.000132196"/>
+    <Property name="scale" value="0.583784 0.583784 0.583784"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5dcb72dc-dae1-4882-a5cb-ef3182af825b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雕纹石柱.mesh"/>
+    <Property name="position" value="-6400 -1082.63 -7600"/>
+    <Property name="orientation" value="0.99986 -2.7269e-006 0.0167182 0.00013226"/>
+    <Property name="scale" value="0.583784 0.583784 0.583784"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4156586d-18eb-410d-b9bb-a68a31647e9c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雕纹石柱.mesh"/>
+    <Property name="position" value="-4806.28 -1031.77 -2956.68"/>
+    <Property name="orientation" value="1 -4.93778e-006 -7.15254e-007 0.000132196"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="72d64d12-1f16-4ee2-ada0-a9ea415dd633"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雕纹石柱.mesh"/>
+    <Property name="position" value="-3112.51 -1031.77 -9280.23"/>
+    <Property name="orientation" value="1 -4.93778e-006 -7.15254e-007 0.000132196"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bd590aa0-6ec5-4a86-9be8-4d715a6c7a9f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪_PBR.mesh"/>
+    <Property name="position" value="-9942.68 2601.93 -17104"/>
+    <Property name="orientation" value="-0.39508 -0.294517 0.858287 0.143232"/>
+    <Property name="scale" value="0.519951 0.571995 0.519947"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0dcc2ad6-1273-423e-8840-83f3760827d0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪.mesh"/>
+    <Property name="position" value="-11690.4 -30.3162 -1269.18"/>
+    <Property name="orientation" value="0.874671 0.152378 0.286882 0.359764"/>
+    <Property name="scale" value="0.472675 0.5 0.472688"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="623e452b-1546-4c0d-9abe-d7a81ad18437"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="type" value="spotlight"/>
+    <Property name="diffuse" value="0.956863 0.631112 0.258824"/>
+    <Property name="specular" value="0.1976 0.240587 0.52"/>
+    <Property name="position" value="-11908.9 4877.57 -6846.34"/>
+    <Property name="direction" value="0.7 -0.3 -1"/>
+    <Property name="range" value="9000"/>
+    <Property name="intensity" value="3"/>
+    <Property name="attenuation" value="0.8"/>
+    <Property name="spotlight.outer" value="70"/>
+    <Property name="spotlight.inner" value="50"/>
+    <Property name="cullingMask.defaultLayer" value="false"/>
+    <Property name="uuid" value="d725656e-965a-454a-a215-b90d8cc8ed9c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑02覆雪_PBR.mesh"/>
+    <Property name="position" value="-9678.95 1436.69 -14567.9"/>
+    <Property name="orientation" value="1.47525e-006 0 1 0"/>
+    <Property name="scale" value="1.27996 1.28 1.27996"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9424061f-e3f3-4773-b84b-75510b7e04f4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑05_PBR.mesh"/>
+    <Property name="position" value="-6323 -346.7 -10641"/>
+    <Property name="scale" value="1 1.4 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="04f2d83c-79fd-4a2f-b134-62ac67a042e7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山01雪.mesh"/>
+    <Property name="position" value="-9937.59 85.6761 -453.333"/>
+    <Property name="orientation" value="0.846507 0.214228 0.450815 -0.185195"/>
+    <Property name="scale" value="0.29883 0.336735 0.266425"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="64f5c134-310b-41e2-934f-eb3668006949"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链03.mesh"/>
+    <Property name="position" value="-8597.12 1459.59 -5265.83"/>
+    <Property name="orientation" value="0.637462 -0.138321 -0.733446 0.191224"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="fded2c83-ecf0-4f70-88d6-f5c45beb0f92"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链03.mesh"/>
+    <Property name="position" value="-8666.93 1002.9 -8557.07"/>
+    <Property name="orientation" value="0.511546 0.297333 0.785063 0.183274"/>
+    <Property name="scale" value="1.04999 1.05 1.04999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="582becab-4d15-4895-90ee-5fd67ad2fa64"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链03.mesh"/>
+    <Property name="position" value="-9378.55 458.098 -12309.2"/>
+    <Property name="orientation" value="-0.498474 0.487522 0.661576 -0.275978"/>
+    <Property name="scale" value="0.899998 0.899999 0.89997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="717faefd-8369-453a-b44e-7e64bd775f79"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链03.mesh"/>
+    <Property name="position" value="-10773.5 579.849 -12871"/>
+    <Property name="orientation" value="0.805807 -0.150693 -0.412894 0.396844"/>
+    <Property name="scale" value="1.05 1.05 1.05"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="fb0c42bf-6a51-4d19-8fea-f006a1a06e28"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链03.mesh"/>
+    <Property name="position" value="-10731.7 655.259 -691"/>
+    <Property name="orientation" value="0.847446 0.194989 0.388125 0.305243"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="05111fb1-a3dc-4d64-8267-06e6c6a560f6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_圆形地台.mesh"/>
+    <Property name="position" value="-7663.68 -219.326 -3969.83"/>
+    <Property name="orientation" value="-0.356254 0 0.934389 0"/>
+    <Property name="scale" value="0.699992 0.7 0.699992"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="95f05c83-9bbf-4453-82ec-31bdb2e6f20c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_圆形地台.mesh"/>
+    <Property name="position" value="-7663.68 -215.326 -8369.83"/>
+    <Property name="orientation" value="0.993447 0 -0.114295 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8e7789aa-8a27-4ac0-b4bb-a1ac32b22e13"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-8043.22 828.994 -6906.37"/>
+    <Property name="orientation" value="0.998719 0 0 0.0505947"/>
+    <Property name="scale" value="15 27 15"/>
+    <Property name="diffuse" value="0.184 0.5536 0.8 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="c8e38287-bf29-424d-a2fa-dbf2d529a809"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-7133.91 121.889 -5216.36"/>
+    <Property name="orientation" value="0.999795 0 0.0202449 0"/>
+    <Property name="scale" value="15 25.5789 15"/>
+    <Property name="diffuse" value="0.184 0.5536 0.8 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="34145c5e-313c-4e32-9e2c-19e97f1fb6d0"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-8321.83 1745.39 -7602.78"/>
+    <Property name="orientation" value="0.931058 0.241209 0.171492 -0.213399"/>
+    <Property name="scale" value="7.49998 13.5 7.49998"/>
+    <Property name="diffuse" value="0.184 0.5536 0.8 1"/>
+    <Property name="intensity" value="0.8"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="58dcd768-78a7-4626-a569-8ac3f5852b91"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenB"/>
+    <Property name="position" value="-4403.13 -648.387 -2200"/>
+    <Property name="orientation" value="-0.120349 0 0.992701 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a988f271-df8d-45f6-9ba4-037bbdada48d"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenB"/>
+    <Property name="position" value="-8331.15 -786.669 -1262.87"/>
+    <Property name="orientation" value="0.747572 0 0.664124 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dad01db5-c9ed-49f5-8e77-d7ece80276b3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenB"/>
+    <Property name="position" value="-6509.38 -802.485 -6263.78"/>
+    <Property name="orientation" value="0.699877 0 0.714206 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3f22a0cd-f3b5-4a02-bff7-8a0825c259e3"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-8252.59 2014.65 -5826.95"/>
+    <Property name="orientation" value="0.966412 -0.185626 -0.0134696 -0.177228"/>
+    <Property name="scale" value="27.3 26.9999 22.5"/>
+    <Property name="diffuse" value="0.76 0.263973 0.0836 1"/>
+    <Property name="intensity" value="1.5"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="16f4983f-4cae-4b23-9f99-ea0ae79440db"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-7300.31 506.419 -8683.1"/>
+    <Property name="orientation" value="0.854894 -0.507897 0.0874273 -0.0596121"/>
+    <Property name="scale" value="15 17.0525 11.5384"/>
+    <Property name="diffuse" value="0.184 0.5536 0.8 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.33"/>
+    <Property name="uuid" value="44a0e282-aa22-4586-b61e-ed63d6a80133"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌01.mesh"/>
+    <Property name="position" value="-5025.77 1003.12 814.602"/>
+    <Property name="orientation" value="-0.374845 0.00567043 0.926923 -0.0165022"/>
+    <Property name="scale" value="3.34299 2.76269 3.34299"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="aa65e250-5c5c-4a60-96a2-3ee5b5a384af"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌01.mesh"/>
+    <Property name="position" value="-9023.48 443.247 744.609"/>
+    <Property name="orientation" value="0.999847 0.0131554 -0.00152518 0.0114642"/>
+    <Property name="scale" value="2.38776 1.97335 2.38776"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5d7f2aff-e0e8-4ed1-be86-19507e540f40"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_冰凌01.mesh"/>
+    <Property name="position" value="-9383.01 718.641 -1575.58"/>
+    <Property name="orientation" value="0.979234 0.187399 -0.0707224 0.0313117"/>
+    <Property name="scale" value="2.17069 1.35906 2.1707"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="28f5ea74-58b3-40f2-a261-e39e49cb1349"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_琉璃石灯01.mesh"/>
+    <Property name="position" value="-6535.31 -573.251 -9115.27"/>
+    <Property name="orientation" value="0.995532 0 0.0944231 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2d3a9a14-5c4b-4274-867f-4f9f78e6a118"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6535.31 -426.94 -9115.27"/>
+    <Property name="orientation" value="0.997176 0 0.0750964 0"/>
+    <Property name="scale" value="1.88889 2.45556 1.88889"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="05a9fe38-e126-4bf8-ae5f-2af04fb4ce9a"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-6535.31 -426.94 -9115.27"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4133081f-a7ac-4d8e-af24-e4ac49025695"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6535.31 -573.251 -9115.27"/>
+    <Property name="orientation" value="0.631457 0 0.775411 0"/>
+    <Property name="scale" value="6.04447 0.792116 6.04447"/>
+    <Property name="diffuse" value="0.0736 0.778933 0.92 1"/>
+    <Property name="size" value="1.6"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="9a01b087-521b-4abf-b01b-3676d25f89f2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-5590.07 -1034.85 -9717.02"/>
+    <Property name="orientation" value="0.785371 -0.0780524 -0.605688 -0.101207"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1092ebad-3725-48a6-811f-46ab9e52d437"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-4742.41 -1036.59 -9076.6"/>
+    <Property name="orientation" value="0.984557 0 0.175064 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="376822c1-dfab-4c2c-a7ab-989774fa6c94"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-5676.9 -1034.67 -9973.12"/>
+    <Property name="orientation" value="0.495796 0 0.868439 0"/>
+    <Property name="scale" value="0.999999 1 0.999999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bd642ea6-0164-4b52-9eba-c13834d8b399"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-2600 -1034.67 -9800"/>
+    <Property name="orientation" value="0.9693 0 0.245882 0"/>
+    <Property name="scale" value="1.21 1.21 1.21"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c79254ab-9eb3-4c40-b53d-b2bd5442c9da"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenB"/>
+    <Property name="position" value="-19868.1 -872.069 -12482.3"/>
+    <Property name="orientation" value="0.836753 0 0.547502 0"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="25663427-929d-42e7-b2ea-9224265337a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-2740.85 340.049 -1651.18"/>
+    <Property name="orientation" value="0.992176 0 -0.124845 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="de2f8a0a-7bab-47ef-9589-891e68b8061e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-3400.71 340.049 -1785.27"/>
+    <Property name="orientation" value="0.995802 0 -0.0915372 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="201244d8-970b-408a-b340-be6848db5a6a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-3528.7 340.049 -1097.6"/>
+    <Property name="orientation" value="0.964521 0 -0.264005 0"/>
+    <Property name="scale" value="0.499999 0.5 0.499999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7c022774-2b66-481e-a38f-d9006aa415e2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-2853.06 340.049 -971.656"/>
+    <Property name="orientation" value="0.991359 0 -0.131175 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7d262197-86d6-4b48-8a63-e1cab2c906b4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-4341.1 -854.864 -1838.54"/>
+    <Property name="orientation" value="0.992266 0 0.12413 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cd8615d4-8f2b-4c5c-ba47-ba6572997aed"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-5359 -852.249 -1838.13"/>
+    <Property name="orientation" value="0.972621 0 -0.232398 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="87060ad2-f83e-4f75-b27e-0d6b70cfa6a7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-4341.5 -855.991 -1181.86"/>
+    <Property name="orientation" value="0.514209 0 -0.857665 0"/>
+    <Property name="scale" value="0.500001 0.5 0.500001"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3e4a74d8-c22c-484b-bd47-5c58f4c3eed4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-5359 -851.249 -1183.02"/>
+    <Property name="orientation" value="0.872467 0 0.488674 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f51f8647-31e6-45a0-b764-cea81d2a9888"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-5183.69 -272.985 -1795.55"/>
+    <Property name="orientation" value="0.701106 0 0.713057 0"/>
+    <Property name="scale" value="0.499997 0.5 0.499997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="990ff69e-db54-4bc2-8d42-00d593c7f46b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-4524.18 -272.985 -1123.58"/>
+    <Property name="orientation" value="0.728982 0 0.684533 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0bd3267a-293f-419b-934f-9017f67a1aa3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-5184.33 -272.985 -1123.19"/>
+    <Property name="orientation" value="0.814841 0 0.579685 0"/>
+    <Property name="scale" value="0.499999 0.5 0.499999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0959fd37-1761-4a01-9291-a39cc6ffe3ec"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-4526.75 -272.985 -1793.3"/>
+    <Property name="orientation" value="0.724601 0 0.689169 0"/>
+    <Property name="scale" value="0.499997 0.5 0.499997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="23ce9cd3-e512-4e77-b69b-ea86188f8184"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-6632.32 518.741 -10974.2"/>
+    <Property name="orientation" value="0.99026 0 0.139232 0"/>
+    <Property name="scale" value="0.4 0.4 0.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f6747b9a-fb81-4351-99aa-e27f89695b18"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-6012.68 518.741 -10306.5"/>
+    <Property name="orientation" value="0.810187 0 0.586172 0"/>
+    <Property name="scale" value="0.400003 0.4 0.400003"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9d3be258-046a-4601-89a2-23dff58700da"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-6633.32 518.741 -10306.5"/>
+    <Property name="orientation" value="0.987936 0 -0.154862 0"/>
+    <Property name="scale" value="0.4 0.4 0.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0353884c-ded5-43bd-a9f0-2a8385308fbf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-6014.1 516.434 -10974.2"/>
+    <Property name="orientation" value="0.722502 0 -0.691369 0"/>
+    <Property name="scale" value="0.399999 0.4 0.399999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dfdd7b83-1a95-4604-8986-603d8666b822"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-5962.52 163.89 -10287"/>
+    <Property name="orientation" value="0.578321 0 0.815809 0"/>
+    <Property name="scale" value="0.500005 0.5 0.500005"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3ae83182-fbd1-46d3-b645-27d9bbd1d30d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-5962.52 163.89 -10994.2"/>
+    <Property name="orientation" value="-0.212952 0 0.977063 0"/>
+    <Property name="scale" value="0.500029 0.5 0.500029"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8f09418b-b5be-43ab-967a-87dbaeaf9f08"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-6679.17 163.89 -10291"/>
+    <Property name="orientation" value="0.356554 0 0.934275 0"/>
+    <Property name="scale" value="0.500006 0.5 0.500006"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="97af0907-39ea-4710-93cc-7776480f9d4d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼01.mesh"/>
+    <Property name="position" value="-6682.37 163.89 -10994.2"/>
+    <Property name="orientation" value="-0.222297 0 0.974979 0"/>
+    <Property name="scale" value="0.500006 0.5 0.500006"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="79a334ea-c4f1-437a-817a-29213e4211f3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-607.989 -357.43 -10011.2"/>
+    <Property name="orientation" value="0.999042 0 -0.0437715 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="43952104-2ffe-449c-ba94-33199368be41"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-1477.38 -357.43 -9865.88"/>
+    <Property name="orientation" value="0.996477 0 0.0838618 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="46891e14-e546-45b0-b4d9-2fd1605880b1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼02.mesh"/>
+    <Property name="position" value="-747.679 -357.43 -10876.5"/>
+    <Property name="orientation" value="0.768768 0 0.639528 0"/>
+    <Property name="scale" value="0.499997 0.5 0.499997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e7dbd9f0-8806-42c1-9741-39f2f0761db7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪02.mesh"/>
+    <Property name="position" value="-9133.85 2333.77 -14011.8"/>
+    <Property name="orientation" value="0.99991 0 0.013418 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ba61611e-2fa1-476e-a78d-3fb2030f8f92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪02.mesh"/>
+    <Property name="position" value="-10222.5 2333.77 -14013"/>
+    <Property name="orientation" value="0.998872 0 0.0474798 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1e0c2d03-f721-409d-9c93-90abaacfff81"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪02.mesh"/>
+    <Property name="position" value="-9220.42 2847.83 -14131.4"/>
+    <Property name="orientation" value="0.99992 0 0.0126176 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d742272c-ccae-4878-9c7b-cac168658ed8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪02.mesh"/>
+    <Property name="position" value="-10138.2 2847.83 -14132"/>
+    <Property name="orientation" value="0.999836 0 0.0180858 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="43a7264e-29bb-4b8e-a298-0c199e5e519c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪01.mesh"/>
+    <Property name="position" value="-8921.75 2156.23 -975.761"/>
+    <Property name="orientation" value="0.537355 0 -0.843356 0"/>
+    <Property name="scale" value="0.499999 0.5 0.499999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e975765d-39d2-4551-865c-a7f127447755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪01.mesh"/>
+    <Property name="position" value="-9923.72 2156.23 -978.761"/>
+    <Property name="orientation" value="0.99646 0 0.0840702 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="69626fb5-928b-46f9-bef0-d438540a2e70"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-1808.24 -1034.67 -8421.84"/>
+    <Property name="orientation" value="0.984557 0 0.175064 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8a2ac43a-4407-494a-b954-f4b7772e80d0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-3071.94 -1031.71 -4150.22"/>
+    <Property name="orientation" value="0.95649 0 -0.291764 0"/>
+    <Property name="scale" value="0.999999 1 0.999999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2172623f-5ebc-4988-8766-670a1880fb96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-3673.53 -1034.76 -1990.8"/>
+    <Property name="orientation" value="0.498023 0 0.867164 0"/>
+    <Property name="scale" value="0.833334 0.833333 0.833334"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="802483b7-bc3a-47cb-b8b0-3f4684e637b2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-4123.47 -1033.96 -1726.23"/>
+    <Property name="orientation" value="0.174724 0 0.984618 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d1962468-2a7c-4bda-9c90-454a34b880c5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-4039.91 -1032.21 -1596.25"/>
+    <Property name="orientation" value="0.914894 0 0.403694 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dd79f288-4de8-4d03-847a-eaa5751cfe76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-6761.63 -1032.21 -1072.82"/>
+    <Property name="orientation" value="0.918932 0 0.394417 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b0fc17b4-72fe-410a-8012-a36b2b113bc6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-6339.94 -1034.76 -2211.55"/>
+    <Property name="orientation" value="0.958263 0 0.285889 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="05ebd124-fe6f-456a-b422-e63717786609"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-6945.83 -1033.96 -1241.58"/>
+    <Property name="orientation" value="-0.0587395 0 0.998273 0"/>
+    <Property name="scale" value="0.999967 1 0.999967"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7a92e4b1-4c3e-4f03-b97c-10ad401bec25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-6705.06 -1190.67 -6825.97"/>
+    <Property name="orientation" value="0.889348 -0.0735934 0.44689 -0.0627166"/>
+    <Property name="scale" value="1.02632 1.02632 1.02632"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d8bff9cc-a485-459b-9da2-4e37c8d9cdb5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-6671.63 -1395.54 -6010.37"/>
+    <Property name="orientation" value="0.661362 -0.0248294 0.740407 0.117392"/>
+    <Property name="scale" value="1.65 1.65 1.65"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="086fce42-ad3f-4ca1-afb4-b0b7b4c8aef3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-6116.31 -1189.47 -6702.73"/>
+    <Property name="orientation" value="0.661362 -0.0248294 0.740407 0.117392"/>
+    <Property name="scale" value="0.916669 0.916667 0.916669"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f665ca97-3f04-4f80-a1a3-997e793a8e72"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-6105.06 -1137.78 -5525.97"/>
+    <Property name="orientation" value="0.338389 0.0206318 0.933325 0.118202"/>
+    <Property name="scale" value="0.916672 0.916667 0.916672"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="145c7b1a-eaa5-465b-a404-a2df298873b9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-6205.06 -1176.38 -7125.97"/>
+    <Property name="orientation" value="0.424074 0.086439 0.893518 -0.119647"/>
+    <Property name="scale" value="0.916674 0.916667 0.916674"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="61b6c570-c809-42a4-93be-4a379a1e37a5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-6405.06 -1089.67 -6025.97"/>
+    <Property name="orientation" value="0.918486 -0.00197401 0.392466 -0.048468"/>
+    <Property name="scale" value="0.64145 0.64145 0.64145"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2f8a7732-d436-4f6d-a7dd-4916f692db2f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-5905.06 -1090.66 -5925.97"/>
+    <Property name="orientation" value="0.871183 0.282077 0.394433 -0.0767822"/>
+    <Property name="scale" value="0.64145 0.64145 0.641451"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5d13c99a-54e9-44e9-a579-aef1387ebd6c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="精绝宝库/精绝宝库_铸熔剑.mesh"/>
+    <Property name="position" value="-5863.39 -1092.78 -6684.48"/>
+    <Property name="orientation" value="0.916732 0.0291343 0.32723 -0.227321"/>
+    <Property name="scale" value="0.64145 0.64145 0.64145"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="df366ec7-d4b9-4af9-9294-1a8a7db1dcb0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_图腾石02覆雪.mesh"/>
+    <Property name="position" value="-5453.79 -1224.08 -8268.36"/>
+    <Property name="orientation" value="0.843087 -0.300329 0.362778 0.259614"/>
+    <Property name="scale" value="0.811783 0.811764 0.811783"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="76aa4806-1ad6-417b-98ea-667debbb3199"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_图腾石01覆雪.mesh"/>
+    <Property name="position" value="-7148.42 -1456.84 -5197.53"/>
+    <Property name="orientation" value="0.701973 -0.0883858 0.696597 0.119054"/>
+    <Property name="scale" value="1.27273 1.27273 1.27273"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="041001b3-fe6c-4316-be55-7d7166131640"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_亭子.mesh"/>
+    <Property name="position" value="-1112.24 -614.556 -10371.9"/>
+    <Property name="orientation" value="0.996734 0 0.0807557 0"/>
+    <Property name="scale" value="0.85 0.85 0.85"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="004bea34-aec8-4bad-91cc-eb31dd67c7a1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_石雕魔像.mesh"/>
+    <Property name="position" value="-8500 -1414.15 -6242.45"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a096a879-5b7a-4631-a780-789668479689"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊02.mesh"/>
+    <Property name="position" value="-4005.61 343.59 -14385.9"/>
+    <Property name="orientation" value="0.0725361 0 0.997366 0"/>
+    <Property name="scale" value="0.800019 0.8 0.800019"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="af4d76a2-3dd9-4d61-bca7-15c97c3f04a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊01.mesh"/>
+    <Property name="position" value="-5594.77 1143.59 -14561.4"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ac5d51a8-9a5b-448c-8dc0-4ad08b12b752"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊03.mesh"/>
+    <Property name="position" value="-4797.19 823.591 -14501.7"/>
+    <Property name="orientation" value="0.0725361 0 0.997366 0"/>
+    <Property name="scale" value="0.800019 0.8 0.800019"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b7fb223d-0ce7-44dc-af43-33eb0780e23e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊01.mesh"/>
+    <Property name="position" value="-3214.04 343.59 -14270.2"/>
+    <Property name="orientation" value="0.0725361 0 0.997366 0"/>
+    <Property name="scale" value="0.800019 0.8 0.800019"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="aadc15c9-51ac-48d2-90a4-14c0061463ae"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊01.mesh"/>
+    <Property name="position" value="-6394.77 1143.59 -14561.4"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b00d01dc-422b-441d-937f-7b05c43457b4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊03.mesh"/>
+    <Property name="position" value="-7994.81 1463.29 -14553.8"/>
+    <Property name="orientation" value="-0.00915313 0 0.999958 0"/>
+    <Property name="scale" value="0.799987 0.8 0.799987"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1f78b476-592a-4017-8b32-6e751f0fb7b2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑05.mesh"/>
+    <Property name="position" value="-779.785 -983.264 -13716.2"/>
+    <Property name="orientation" value="0.0968602 0 0.995298 0"/>
+    <Property name="scale" value="1.67999 1.848 1.67999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dc81b88c-a12c-454f-ade6-dda0c04f6044"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊04.mesh"/>
+    <Property name="position" value="-9274.51 2103.29 -14530.3"/>
+    <Property name="orientation" value="-0.00915313 0 0.999958 0"/>
+    <Property name="scale" value="0.799987 0.8 0.799987"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c2918d2a-470a-4db7-a659-3b572a3951b8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊05.mesh"/>
+    <Property name="position" value="-7194.77 1143.59 -14561.4"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e148d8f8-6f0b-4e4d-8754-5d02e5ccd2f4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊05.mesh"/>
+    <Property name="position" value="-8794.63 1783.29 -14539.1"/>
+    <Property name="orientation" value="-0.00915313 0 0.999958 0"/>
+    <Property name="scale" value="0.799987 0.8 0.799987"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e2aa5b34-511e-45e5-879a-124acf9d58a5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_通用建筑04.mesh"/>
+    <Property name="position" value="-6454.91 610.963 -14426.7"/>
+    <Property name="orientation" value="1 0 -2.98023e-008 0"/>
+    <Property name="scale" value="1.2 1.2 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cf380459-3724-43e9-86c6-2aec2e003bf9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊04.mesh"/>
+    <Property name="position" value="-1157.25 23.7726 -13970.1"/>
+    <Property name="orientation" value="0.997366 0 -0.072536 0"/>
+    <Property name="scale" value="0.800002 0.8 0.800002"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="11c6f681-a816-49fd-8b46-f7666184700b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪_PBR.mesh"/>
+    <Property name="position" value="-9736.16 -1174.76 -12325.5"/>
+    <Property name="orientation" value="0.934102 -0.337417 -0.101992 0.0565805"/>
+    <Property name="scale" value="0.428563 0.428569 0.428562"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f59db238-5c3c-42c0-98b6-d97487534980"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山01雪_PBR.mesh"/>
+    <Property name="position" value="-8163.81 -2356.78 -12404.8"/>
+    <Property name="orientation" value="0.0336394 -0.00992385 0.958543 -0.282782"/>
+    <Property name="scale" value="0.600016 0.545455 0.600002"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a239b2a5-0229-40e6-a948-19a81bdc71ed"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山01雪.mesh"/>
+    <Property name="position" value="-1617.05 -1228.5 -208.372"/>
+    <Property name="orientation" value="-0.188453 0.0240071 0.981504 0.0236353"/>
+    <Property name="scale" value="0.499979 0.5 0.333319"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a9b14f0b-a74b-41b6-ad53-b22098aefabf"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1794.12 196.421 -1290.87"/>
+    <Property name="orientation" value="0.982905 0.0831291 0.164193 0.0018391"/>
+    <Property name="scale" value="13.7811 26.3725 4.18611"/>
+    <Property name="diffuse" value="0.516824 0.561477 0.74902 1"/>
+    <Property name="intensity" value="0.9"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="cd024955-b631-4272-935a-b827a7f27f89"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_xuanrenD"/>
+    <Property name="position" value="-7481.93 -304.687 -11610.1"/>
+    <Property name="orientation" value="0.90534 -0.370813 0.206717 0.0108059"/>
+    <Property name="scale" value="0.899408 2.508 2.508"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ebabcf68-92ea-4bb6-964e-3698a11129d1"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-850.411 349.257 -1446.32"/>
+    <Property name="orientation" value="0.995923 0.0785082 -0.0262234 -0.0355953"/>
+    <Property name="scale" value="7.9624 24.4887 4.18611"/>
+    <Property name="diffuse" value="0.513726 0.556863 0.74902 1"/>
+    <Property name="intensity" value="0.8"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="d772246d-d608-4ed0-b4d2-2cb379b6adf2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪01.mesh"/>
+    <Property name="position" value="-457.464 318.454 -13240.6"/>
+    <Property name="orientation" value="-0.400848 0 0.916145 0"/>
+    <Property name="scale" value="0.700023 0.7 0.700023"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="84fe12ce-88ec-425a-8e1c-34c0611a26cd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪01.mesh"/>
+    <Property name="position" value="-1259.94 318.454 -13396.5"/>
+    <Property name="orientation" value="0.364777 0 0.931095 0"/>
+    <Property name="scale" value="0.700007 0.7 0.700007"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f140255e-56d7-42c4-8d29-812d8c08b51d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="城战PVP/城战PVP_中原石柱火盆雪.mesh"/>
+    <Property name="position" value="-2364.82 -1034.67 -8377.94"/>
+    <Property name="orientation" value="0.534058 0 0.845448 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c296b085-ad0f-46a4-8eae-d4bb0d1b9e22"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="城战PVP/城战PVP_中原石柱火盆雪.mesh"/>
+    <Property name="position" value="-3446.48 -1207.74 -8150.12"/>
+    <Property name="orientation" value="0.973904 0 0.22696 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="250b335a-0dfb-432a-b283-2d7e5d55b10f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="城战PVP/城战PVP_中原石柱火盆雪.mesh"/>
+    <Property name="position" value="-2928.29 -1157.36 -3987.58"/>
+    <Property name="orientation" value="0.740108 0 0.672488 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dc0dd29d-2ebe-4d50-813d-7cbc89096d67"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火01蓝"/>
+    <Property name="position" value="-2367.41 -654.235 -8375.41"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2e4c4cfa-853c-461f-afb3-abea00b9f833"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火02蓝"/>
+    <Property name="position" value="-2365.32 -654.24 -8377.6"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8ec1a02b-2b17-4115-bb2e-8f6256b3fe38"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火星蓝"/>
+    <Property name="position" value="-2365.33 -654.235 -8377.6"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0741be78-254f-45c7-827f-58c0acc67bb1"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-2365.33 -594.887 -8377.6"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="65fe465d-88ff-4258-8e10-c9abb78046e0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火01蓝"/>
+    <Property name="position" value="-3447.82 -824.957 -8149.03"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4a0afbcd-1346-4092-a2ec-5a470a603c56"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火星蓝"/>
+    <Property name="position" value="-3445.74 -824.957 -8151.22"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7979977e-643f-44ba-a915-42b0c9a866b0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火02蓝"/>
+    <Property name="position" value="-3445.73 -824.962 -8151.22"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="563d0168-b767-432d-a0b7-e5d942090748"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-3445.74 -765.609 -8151.22"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8da73742-f222-4d8e-9c23-74e95537681b"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火01蓝"/>
+    <Property name="position" value="-2929.42 -781.611 -3988.38"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="444ec13c-6a62-4b8e-b46a-ade6beff97a4"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火星蓝"/>
+    <Property name="position" value="-2927.34 -781.611 -3990.57"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e308b5c0-858d-42da-8e80-a1656f5ced81"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_大火02蓝"/>
+    <Property name="position" value="-2927.33 -781.616 -3990.57"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9d591f71-786e-4649-83cb-da4898162551"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-2927.34 -722.262 -3990.57"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d01e1cbf-1178-4e2f-9c1a-0762e597cddd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊05.mesh"/>
+    <Property name="position" value="-2422.66 23.7723 -14154.1"/>
+    <Property name="orientation" value="0.0725361 0 0.997366 0"/>
+    <Property name="scale" value="0.800004 0.8 0.800004"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="376ff650-211a-43d3-9081-4bc206c7ce18"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_回廊01.mesh"/>
+    <Property name="position" value="-1631.68 23.7722 -14038.7"/>
+    <Property name="orientation" value="0.0725361 0 0.997366 0"/>
+    <Property name="scale" value="0.80002 0.8 0.80002"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6047757d-2255-4c31-bb9d-100faa0fc952"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-1262.76 -1407.79 -14153.9"/>
+    <Property name="orientation" value="0.644427 -0.326579 0.611357 0.322959"/>
+    <Property name="scale" value="4.7532 4.35748 4.7532"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e713d229-e9a8-481a-bc2b-527c4126a846"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石01.mesh"/>
+    <Property name="position" value="-2746.5 -1854.55 -14394.5"/>
+    <Property name="orientation" value="0.642422 -0.14478 0.741519 0.128385"/>
+    <Property name="scale" value="6.14303 6.14309 6.14303"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="15466ca8-9165-4413-9d31-515d22abbd40"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块08.mesh"/>
+    <Property name="position" value="-3438.27 -1021.19 -13512.9"/>
+    <Property name="orientation" value="0.580506 0 0.814256 0"/>
+    <Property name="scale" value="1.19999 1.2 1.19999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="73ada7e9-745d-45ce-9732-a84769d86d3d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链03.mesh"/>
+    <Property name="position" value="-7581 -1334.04 -3613"/>
+    <Property name="orientation" value="0.5723 0.338798 0.673617 0.32238"/>
+    <Property name="scale" value="0.909101 0.909096 0.909101"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d8855495-6e0c-44cf-b950-5dd282ffbda4"/>
+    <Property name="transparency" value="0.3"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昆仑秘境_冰刺簇03.mesh"/>
+    <Property name="position" value="-7633 -212.86 -3993"/>
+    <Property name="orientation" value="0.808591 -0.220091 0.545649 -0.00271887"/>
+    <Property name="scale" value="0.54945 0.549449 0.54945"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b012285c-4e55-4c6b-b1d2-2a677ad3e658"/>
+    <Property name="transparency" value="0.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链01.mesh"/>
+    <Property name="position" value="-8500 -46.14 -7202"/>
+    <Property name="orientation" value="0.878855 -0.0909857 0.456194 -0.10594"/>
+    <Property name="scale" value="0.909096 0.909091 0.909096"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="969f8543-1d01-4abb-9b68-9ed51143aad0"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昆仑秘境_冰刺簇03.mesh"/>
+    <Property name="position" value="-7717 -202.513 -8364"/>
+    <Property name="orientation" value="0.781914 -0.219974 0.583235 0.00768059"/>
+    <Property name="scale" value="0.54945 0.549449 0.54945"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="540375c7-ec90-42bf-8e55-73fa6f8fbb39"/>
+    <Property name="transparency" value="0.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昆仑秘境_冰刺簇01.mesh"/>
+    <Property name="position" value="-7621 -322.95 -4015"/>
+    <Property name="orientation" value="0.614207 0.122983 -0.755584 -0.19162"/>
+    <Property name="scale" value="0.548989 0.785041 0.713682"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a8b59575-4233-45cd-8917-2b913e4f3bb5"/>
+    <Property name="transparency" value="0.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂01.mesh"/>
+    <Property name="position" value="-5013.27 -340.112 -1780.62"/>
+    <Property name="orientation" value="0.163637 0 0.986521 0"/>
+    <Property name="scale" value="0.909103 0.909091 0.909103"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="adab48ae-4e8a-4c80-beb7-6d725aa1e597"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-4736.92 -920.881 -1842.67"/>
+    <Property name="orientation" value="-0.00882025 0 0.999961 0"/>
+    <Property name="scale" value="0.999996 1 0.999996"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="01daef48-3a0f-484f-a593-5ea0796efbad"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂03.mesh"/>
+    <Property name="position" value="-4343.45 -826.305 -1635.19"/>
+    <Property name="orientation" value="0.769468 0 -0.638685 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4cd381fc-f157-4bd7-9cef-67732160512f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂01.mesh"/>
+    <Property name="position" value="-5896.88 -879.708 -4219.16"/>
+    <Property name="orientation" value="0.413026 0 0.910719 0"/>
+    <Property name="scale" value="0.909083 0.909091 0.909083"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c16f1743-5e9f-44bd-91eb-5455ce9d1a50"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-6827.31 -654.581 -4760.89"/>
+    <Property name="orientation" value="0.38509 0 0.922879 0"/>
+    <Property name="scale" value="0.999996 1 0.999996"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="27715764-8c50-47ce-becf-bc3c4e959dfd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-2797.71 309.173 -1264.24"/>
+    <Property name="orientation" value="0.703412 0 -0.710782 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="012ab36c-d101-45e5-b66f-9ce66347d6d4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂01.mesh"/>
+    <Property name="position" value="-8911.04 2129.46 -587.378"/>
+    <Property name="orientation" value="0.619362 0 -0.785106 0"/>
+    <Property name="scale" value="0.909103 0.909091 0.909103"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cc8967b4-7b95-4db0-ac01-66e113239d6d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂03.mesh"/>
+    <Property name="position" value="-9223.21 2188.26 -988.54"/>
+    <Property name="orientation" value="0.943826 0 -0.330443 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bb5fdec8-0a5c-48d8-bf76-1b29a170aa20"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂03.mesh"/>
+    <Property name="position" value="-3139.29 634.844 -1671.95"/>
+    <Property name="orientation" value="0.1501 0 0.988671 0"/>
+    <Property name="scale" value="0.99997 0.641026 0.99997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7c9cb2c6-f777-4ef1-b777-ac9782e92088"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂03.mesh"/>
+    <Property name="position" value="-1477.89 -418.783 -10112.2"/>
+    <Property name="orientation" value="0.686112 0 -0.727496 0"/>
+    <Property name="scale" value="0.999999 1 0.999999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="09fab18f-9f50-466e-95e3-530a038c9f31"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂01.mesh"/>
+    <Property name="position" value="-1510.4 -474.823 -10348.7"/>
+    <Property name="orientation" value="0.558482 0 0.829517 0"/>
+    <Property name="scale" value="0.909106 0.909091 0.909106"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="68d00aef-b93b-4bdd-8a10-449f06da461e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-749.313 -510.669 -10571.4"/>
+    <Property name="orientation" value="0.731336 0 -0.682017 0"/>
+    <Property name="scale" value="0.999997 1 0.999997"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0898c022-c0c0-4020-82f6-ed376d3f7e60"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂01.mesh"/>
+    <Property name="position" value="-7150.89 -664.303 -7672.1"/>
+    <Property name="orientation" value="0.865458 0 0.500981 0"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f1e03a86-f21e-4d1b-9268-28481a744dfc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-5664.58 -848.42 -9318.95"/>
+    <Property name="orientation" value="0.841152 0 0.540799 0"/>
+    <Property name="scale" value="0.833334 0.833333 0.833334"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="682af3b1-678f-4f68-b89d-f0654c99f603"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂01.mesh"/>
+    <Property name="position" value="-6014.35 19.8148 -10717.1"/>
+    <Property name="orientation" value="0.93137 0 0.364074 0"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="617e08ce-370b-4a9e-a79d-f99f265af6cc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂03.mesh"/>
+    <Property name="position" value="-6238.42 -151.991 -10109"/>
+    <Property name="orientation" value="0.986242 0 -0.165308 0"/>
+    <Property name="scale" value="0.999999 1 0.999999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f535d319-9289-49d4-b638-b9e9203ef6d5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-7181.71 -661.523 -9248.01"/>
+    <Property name="orientation" value="0.910716 0 -0.413033 0"/>
+    <Property name="scale" value="0.999999 1 0.999999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4042f559-a4fb-4391-b92d-3691ecb724f5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-4445.31 -576.151 -12347.2"/>
+    <Property name="orientation" value="-0.448629 0 0.893718 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="293b0e3a-132d-4a71-b991-cff905ac5482"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-559.669 -28.9651 -13733"/>
+    <Property name="orientation" value="-0.366496 0 0.93042 0"/>
+    <Property name="scale" value="1.09999 1.4 1.09999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1077ddc0-1d81-4e76-8096-0499ca62a0fd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂01.mesh"/>
+    <Property name="position" value="-970.866 367.886 -13353.3"/>
+    <Property name="orientation" value="0.999913 0 -0.0131676 0"/>
+    <Property name="scale" value="1.09091 1.09091 1.09091"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8590f6cb-6986-4f76-9f7f-2b5707975267"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-607.989 -250.869 -10011.2"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="14ab0b3a-c31f-4994-96e7-6f4ddedd8b93"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-1477.38 -250.869 -9865.88"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bda1a18e-d909-4464-98bb-31f41957d5f7"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-747.679 -250.869 -10876.5"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3641c1dd-87cd-419b-b53f-b02979f4c824"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-5962.52 295.408 -10287"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="af341b04-0cf7-43da-bae2-58acee93bf3c"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-5962.52 295.408 -10994.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="18bfb76e-7a05-43ad-b99d-66615bdab2f2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6682.37 295.408 -10994.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="773066fd-3648-4fa9-8527-41651aaf44b4"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6679.17 295.408 -10291"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="484d858e-fe93-4592-b446-919e9c98534b"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6012.68 614.123 -10306.5"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4043f241-010f-4a9b-b63d-159e8228bedb"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6014.1 611.816 -10974.2"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="af08f2b8-631a-4f11-8a0b-0bdf76bd03c3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6633.32 614.123 -10306.5"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4dfc11fd-c2f8-493b-acce-0c155a75367c"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6632.32 614.123 -10974.2"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b6f2f8e3-85b9-4c19-a933-7831f8b74242"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4526.75 -164.482 -1793.3"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d8ab7a4c-86aa-4bdc-8d6b-37d5a9b9652e"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4341.1 -726.094 -1838.54"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cf1671f8-e293-4392-bed8-e6822a207bf7"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4323.21 -711.915 -1224.46"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="38f3ceca-dacc-4334-a0c5-d3121a26d9a4"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-5359 -723.478 -1838.13"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4c2a1bee-a141-405f-b551-6a575ad6177c"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-5359 -722.478 -1183.02"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="eef1576c-1336-45ee-b580-32c4e55e267c"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-5183.69 -164.482 -1795.55"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0241397e-cfe8-4a8b-9f8a-b8cb02e24a82"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-5184.33 -164.482 -1123.19"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="da922616-5802-4d1f-a777-4131ae4d3fb5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4524.18 -164.482 -1123.58"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2833baf6-04f1-4709-9fa7-25047f8a321a"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-3400.71 447.357 -1785.27"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="975e5c04-8b8c-4609-a211-773316355946"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-2740.85 447.357 -1651.18"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cd4785c3-b829-4d5f-aad4-2a08496a60ee"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-2853.06 447.357 -971.656"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1dce0809-4f83-43de-91b4-04e934b61986"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-3528.7 447.357 -1097.6"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3cc0dd49-fceb-4a5a-aa69-3eae0b6cccaf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_雪山石02.mesh"/>
+    <Property name="position" value="-6827.45 -728.594 -9437.45"/>
+    <Property name="orientation" value="0.65198 0 -0.758236 0"/>
+    <Property name="scale" value="3.47646 2.63358 3.16042"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2e19e1d2-7113-41d2-8912-a8774cbf6399"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="冰雪世界/冰雪世界_雪片04.mesh"/>
+    <Property name="position" value="-8443.57 -232.259 -7886.02"/>
+    <Property name="orientation" value="0.599426 0 -0.80043 0"/>
+    <Property name="scale" value="1.00001 1 1.00001"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a9c75c38-23fa-4b30-83c6-3eb6af43d21b"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="冰雪世界/冰雪世界_雪片04.mesh"/>
+    <Property name="position" value="-6517.18 -575.208 -3868.01"/>
+    <Property name="orientation" value="0.607383 0 -0.794409 0"/>
+    <Property name="scale" value="1.00001 1 1.00001"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c4e42e50-a20b-468f-a8ef-5b755463e825"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_图腾石03覆雪.mesh"/>
+    <Property name="position" value="-6355.62 -623.487 -3890.2"/>
+    <Property name="orientation" value="0.478251 -0.537434 0.694544 0.00703254"/>
+    <Property name="scale" value="1.05884 1.05883 1.05884"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b7289878-8795-4acf-973c-cee3cda05a71"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="冰雪世界/冰雪世界_雪片04.mesh"/>
+    <Property name="position" value="-8629.88 -221.974 -4239.69"/>
+    <Property name="orientation" value="0.539283 0 -0.842125 0"/>
+    <Property name="scale" value="1.00001 1 1.00001"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="058c0316-2687-4459-b3bf-1f23ac0958e2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_魔像冰链02.mesh"/>
+    <Property name="position" value="-8500 -1414.15 -6242.45"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="48878079-b8ff-4370-ab59-8de6222edf0a"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪_PBR.mesh"/>
+    <Property name="position" value="-9759.71 -1252.11 -10830.3"/>
+    <Property name="orientation" value="0.699487 -0.0131222 -0.713873 0.0305019"/>
+    <Property name="scale" value="0.299023 0.328947 0.299023"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4dab2a42-1673-4dcd-aa29-06238cab0e24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪_PBR.mesh"/>
+    <Property name="position" value="-6959.81 -1484.63 -14145.2"/>
+    <Property name="orientation" value="0.00850926 0.015515 0.998698 -0.047853"/>
+    <Property name="scale" value="0.328928 0.299043 0.299025"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="50b2c34e-82d1-4ca5-bfc3-c929cfe729a6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="白溪湖/白溪湖_冰块07.mesh"/>
+    <Property name="position" value="-11636.6 -1551.48 -13271.9"/>
+    <Property name="orientation" value="0.990659 0 -0.13627 0"/>
+    <Property name="scale" value="5.32998 7.1157 5.21817"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="991aef10-0ed9-4da5-9f83-0b2bbab2a875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-5366.45 537.265 -107.387"/>
+    <Property name="orientation" value="0.998765 0 0.0496758 0"/>
+    <Property name="scale" value="2.574 3.0888 2.574"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e859ad85-99f7-49d3-87fe-bf020419a29c"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-5371.71 356.467 -837.459"/>
+    <Property name="orientation" value="-0.0780179 0 0.996952 0"/>
+    <Property name="scale" value="1.64992 2.574 1.64992"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6aac775f-9404-4880-91a9-8883877111ba"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-5414.36 963.995 19.0794"/>
+    <Property name="orientation" value="-0.0561161 0.985587 -0.142365 -0.0721241"/>
+    <Property name="scale" value="1.49993 1.95001 1.49993"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="276fa766-348a-4c9a-9b6f-fd08f74da8a3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-5089.68 -76.814 -668.586"/>
+    <Property name="orientation" value="0.867993 0.193564 0.457137 -0.0121101"/>
+    <Property name="scale" value="1.23198 2.13263 1.23198"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ba0f267d-5f9a-468f-8045-03cd704427de"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-8888.34 330.999 318.277"/>
+    <Property name="orientation" value="0.957423 0 -0.288689 0"/>
+    <Property name="scale" value="1.17647 2 1.53846"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="086c97b1-1051-462a-9fb9-6d4ce09856a6"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-11072.8 -613.703 1097.58"/>
+    <Property name="orientation" value="0.898913 0 0.438128 0"/>
+    <Property name="scale" value="2.77196 2.772 2.77196"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7ee57c27-f39d-4f3a-b9bf-bef5c1a4979c"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-10075.4 -998.141 -297.194"/>
+    <Property name="orientation" value="0.951605 0 0.307324 0"/>
+    <Property name="scale" value="2.33999 2.808 2.33999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2b563115-3de7-4431-ac24-27ed52cfd7ab"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-5721.65 -1437.25 -12983.6"/>
+    <Property name="orientation" value="-0.092714 0 0.995693 0"/>
+    <Property name="scale" value="2.19993 2.2 2.19993"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="39b30401-93ba-4d96-9f8d-151369f17afc"/>
+    <Property name="receive decals" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-4538.73 -1787.23 -14326.6"/>
+    <Property name="orientation" value="0.939507 0 0.34253 0"/>
+    <Property name="scale" value="1.26623 1.77274 1.26623"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a8bf26bc-8119-4050-9975-94073a562fab"/>
+    <Property name="receive decals" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路02_少雪.mesh"/>
+    <Property name="position" value="-5967.18 -1081.09 -14234.4"/>
+    <Property name="orientation" value="0.550005 0.0848185 -0.81587 -0.157024"/>
+    <Property name="scale" value="2.19998 2.2 2.19998"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cac269ad-6a09-4aa4-b422-8f2ee98b91fd"/>
+    <Property name="receive decals" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路03_少雪.mesh"/>
+    <Property name="position" value="-4855.92 -1431.37 -12923.5"/>
+    <Property name="orientation" value="0.790871 -0.0103035 0.611849 -0.00761325"/>
+    <Property name="scale" value="1.44 1.44 1.44"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ba0290a9-aef6-4016-b672-b00857b999fb"/>
+    <Property name="receive decals" value="true"/>
+    <Property name="Buildcollision" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山01雪.mesh"/>
+    <Property name="position" value="-11481.1 -2101.1 -1631.25"/>
+    <Property name="orientation" value="-0.384561 -0.378717 0.812898 0.218824"/>
+    <Property name="scale" value="0.727141 0.9 0.60598"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bb656941-95b8-4919-8d42-4ff6e7f1e4ed"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_浮石路01_少雪.mesh"/>
+    <Property name="position" value="-2263.01 -2342.08 -3688.41"/>
+    <Property name="orientation" value="0.981579 0 -0.191057 0"/>
+    <Property name="scale" value="1.36363 1.36364 1.36363"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f3a90508-ac27-41e0-acee-9d60a0bcdbdb"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪02.mesh"/>
+    <Property name="position" value="-6190.06 1614.24 -14252.1"/>
+    <Property name="orientation" value="0.99991 0 0.013418 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f770afc5-eac8-4718-a5b5-d5451abfe474"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_灯笼覆雪02.mesh"/>
+    <Property name="position" value="-6722.26 1614.24 -14251.1"/>
+    <Property name="orientation" value="0.998768 0 0.0496169 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2a6b3387-1d38-4d0b-a47c-c1c921f24578"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/26门派_中景山02雪_PBR.mesh"/>
+    <Property name="position" value="-6145.37 1306.96 -18089.6"/>
+    <Property name="orientation" value="0.908547 0.169646 -0.127637 0.359822"/>
+    <Property name="scale" value="0.617291 0.802552 0.61729"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5b43b59d-6970-4978-9c9c-7addf8393c02"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂02.mesh"/>
+    <Property name="position" value="-7558.67 -799.937 -6508.63"/>
+    <Property name="orientation" value="0.862582 0 -0.505917 0"/>
+    <Property name="scale" value="1.63634 1.63636 1.63634"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6cb3213a-49ae-462f-a18e-b057059fbb6c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_冰挂03.mesh"/>
+    <Property name="position" value="-7557.87 -532.509 -6856.56"/>
+    <Property name="orientation" value="0.721301 0 0.692622 0"/>
+    <Property name="scale" value="1.29999 1.3 1.29999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="06734d45-56dc-4c15-ba48-82d195dead50"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-3277.73 -1031.68 -7112.96"/>
+    <Property name="orientation" value="-0.220393 -0.00419513 0.967001 0.127739"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3d7a8a42-7b81-40f3-847a-95e818151387"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花01.mesh"/>
+    <Property name="position" value="-3208.65 -1032.22 -5867.4"/>
+    <Property name="orientation" value="0.967232 0 -0.253894 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e1e9ad04-544d-4c71-b7e3-7bb22a7c60c5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-5976.87 -1024.37 -4374.18"/>
+    <Property name="orientation" value="0.888211 -0.125151 0.441302 0.0259181"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7a20c5f8-b800-40aa-829c-67ace791ffcd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/26门派_水晶莲花02.mesh"/>
+    <Property name="position" value="-6331.41 -1031.66 -7797.44"/>
+    <Property name="orientation" value="0.661725 -0.0582839 -0.738773 -0.113745"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="705bd705-65a8-42ac-9eab-09d6ca94cf51"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-5962.52 306.279 -10287"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="1.21053 1.21053 1.21053"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="1d1ef1c4-e9f9-4b8c-951a-434ab880e40d"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6679.17 306.279 -10291"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="1.21053 1.21053 1.21053"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="1b524e39-3fb2-4741-9e22-4b40fb613b63"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6682.37 306.279 -10994.2"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="1.21053 1.21053 1.21053"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="30f6c067-dd17-461a-897f-c905c672727e"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-5962.52 306.279 -10994.2"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="1.21053 1.21053 1.21053"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="4bd4f92c-7daa-4fb7-b773-1c86b038664b"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6014.1 609.05 -10974.2"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.80702 0.80702 0.80702"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="20b5bd61-bdb6-40af-9592-ac280dbc7332"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6012.68 610.898 -10306.5"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.80702 0.80702 0.80702"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="f8dd43e4-4043-44e6-9ba6-ba2729e93673"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6633.32 611.357 -10306.5"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.80702 0.80702 0.80702"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="8045ccf3-3310-4d7b-8ac2-30163be88fd8"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6632.32 611.357 -10974.2"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.80702 0.80702 0.80702"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="c93b8c5a-ee25-4b9d-8dee-6292e4981810"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6185 1766.33 -14248.9"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.80702 0.80702 0.80702"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="5440e8c7-2981-40b1-b675-393c5de7ffba"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-6727.23 1766.33 -14247.9"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.80702 0.80702 0.80702"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="e92a2788-c619-4062-abc3-1b93d5633681"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-9133.85 2558.87 -14011.8"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="1.8158 1.8158 1.8158"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="51352f9b-4f20-4883-8b32-57903baeab6f"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-10222.5 2558.87 -14013"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="1.8158 1.8158 1.8158"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="bcc12632-e07e-4bc0-bda0-85e269395c34"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-9220.42 2987.85 -14131.4"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.968424 0.968424 0.968424"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="ce3837f4-a819-4a39-bf46-26694d87dc5a"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-10138.2 2987.85 -14132"/>
+    <Property name="orientation" value="0.693515 0 0.720442 0"/>
+    <Property name="scale" value="0.968424 0.968424 0.968424"/>
+    <Property name="diffuse" value="0.9 0.6348 0.288 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="81750b41-6153-4b7e-8a37-99b052757063"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="26menpai_DL.EnScene"/>
+    <Property name="enabled" value="true"/>
+    <Property name="uuid" value="25055ccf-4dff-4195-ba12-bef095246160"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_26门派_青铜巨剑雪专用"/>
+    <Property name="position" value="-6381.37 -1032.14 -6248.15"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e3ea360d-e93b-44d0-9b76-0036fc6c2660"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_26门派_青铜巨剑雪_字符"/>
+    <Property name="position" value="-6379.26 -1612.96 -6315.34"/>
+    <Property name="orientation" value="0.753797 0.0136888 0.656473 0.0254082"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="140ce049-06fd-4a02-8600-b6721812be09"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_青铜巨剑雪.mesh"/>
+    <Property name="position" value="-6379.26 -1612.96 -6315.34"/>
+    <Property name="orientation" value="0.753798 0.0136888 0.656472 0.0254082"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3e89c00f-c8c1-4439-b2ab-e039223fd84f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_图腾石02覆雪.mesh"/>
+    <Property name="position" value="-7669.85 -2155.56 -7087.94"/>
+    <Property name="orientation" value="0.633208 -0.0386693 -0.765723 0.105924"/>
+    <Property name="scale" value="2.98593 2.71451 2.71449"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ab5daf05-08d5-4d57-bcc6-6293f04051cf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_图腾石02覆雪.mesh"/>
+    <Property name="position" value="-7246.23 -1328.78 -7202.99"/>
+    <Property name="orientation" value="0.899017 -0.175477 0.386851 0.106408"/>
+    <Property name="scale" value="1.41385 1.41382 1.41385"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ba25b426-289c-4200-85df-0fbbdea27573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_图腾石01覆雪.mesh"/>
+    <Property name="position" value="-7756.26 -2384.3 -6739.57"/>
+    <Property name="orientation" value="0.27988 -0.00736639 0.955395 -0.0939857"/>
+    <Property name="scale" value="2.2399 1.85125 2.44352"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6aaa7012-9c44-439e-b9ce-41bf246f35a3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_图腾石03覆雪.mesh"/>
+    <Property name="position" value="-7582.57 -1207.55 -6646.17"/>
+    <Property name="orientation" value="0.641915 -0.13561 -0.743263 -0.130813"/>
+    <Property name="scale" value="1.95662 1.23529 1.95662"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6490c83a-e801-46e8-8cf1-e4be5981c705"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_雪山石阶.mesh"/>
+    <Property name="position" value="-7762.39 -596.679 32.8041"/>
+    <Property name="orientation" value="-1.49012e-007 0 1 0"/>
+    <Property name="scale" value="0.800022 0.833333 0.999999"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="78fcf94e-3f45-4880-b4c1-c8a5e47c5341"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_山石台阶01.mesh"/>
+    <Property name="position" value="-5487.46 -1061.47 -8868.24"/>
+    <Property name="orientation" value="0.79471 0.00169301 0.606984 0.00177697"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ec672f10-18fe-4744-a445-882e7cc65d5f"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_山石台阶01.mesh"/>
+    <Property name="position" value="-6551.8 -686.314 -3541.74"/>
+    <Property name="orientation" value="0.820397 0 0.571794 0"/>
+    <Property name="scale" value="1.1 1 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5a21d595-6dcb-4af0-a3f9-a13f14e1887a"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_山石台阶01.mesh"/>
+    <Property name="position" value="-5553.49 -1059.98 -3491.31"/>
+    <Property name="orientation" value="0.675113 0.00198003 0.73771 0.00145029"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="730e029b-ac6a-41ea-a54c-cd6c902d41e1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="26门派/26门派_山石台阶01.mesh"/>
+    <Property name="position" value="-6643.08 -687.801 -8669.52"/>
+    <Property name="orientation" value="0.605892 0 0.795547 0"/>
+    <Property name="scale" value="1.1 1 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2b303d2f-40a8-4499-8f30-972c3b19b367"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_2026门派_魔像冰链01寒光"/>
+    <Property name="position" value="-8599.75 1940.5 -8471.99"/>
+    <Property name="orientation" value="-0.832769 -0.102665 0.542675 -0.0381609"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9e9d201c-395d-4c49-8efc-e41498606e17"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_2026门派_魔像冰链01寒光"/>
+    <Property name="position" value="-8720.3 2207.18 -4823.04"/>
+    <Property name="orientation" value="-0.686041 -0.0911705 0.719271 -0.0606987"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ba06bc34-d26b-402d-9da5-cfbc248d0475"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_2026门派_魔像冰链01寒光"/>
+    <Property name="position" value="-7793.3 323.798 -4633.44"/>
+    <Property name="orientation" value="-0.682216 -0.3717 0.619677 0.111451"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="80bc4ff1-428c-44c0-9536-a087803f57ef"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_2026门派_魔像冰链01寒光"/>
+    <Property name="position" value="-8047.24 257.18 -7881.04"/>
+    <Property name="orientation" value="-0.859665 -0.0257403 -0.319854 0.397504"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="981eaa38-6093-441a-93ca-7e6488121c8d"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_2026门派_魔像冰链02寒光_环"/>
+    <Property name="position" value="-8500 -1414.15 -6242.45"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b03caa5e-64c3-4f67-9739-08c898d1dcb0"/>
+  </Object>
+
+  <Object name="Enviroment" type="HierarchyNode">
+    <Property name="uuid" value="cdf7033d-d122-4b41-a88b-b5104228e926"/>
+    <Property name="attached objects" value="82c30c69-02fe-4f6b-8f46-a3f34865049a;25055ccf-4dff-4195-ba12-bef095246160"/>
+  </Object>
+
+  <Object name="Light" type="HierarchyNode">
+    <Property name="uuid" value="e6e5705f-b82f-4163-b17d-64d0344eb880"/>
+    <Property name="attached objects" value="dea9646a-2d04-491e-b61c-2be2fcbbf034;b8203e0c-1e8e-4686-b56c-9af154f2a164;62acb3b1-cb72-4193-8231-c60287957cfc;d725656e-965a-454a-a215-b90d8cc8ed9c"/>
+  </Object>
+
+  <Object name="SceneConfig" type="HierarchyNode">
+    <Property name="uuid" value="faf9dd87-1685-47d1-953e-4c1d59d4b1a4"/>
+    <Property name="attached objects" value="d8c3b3a9-0177-49f8-98ec-8a70c9613ff0"/>
+  </Object>
+
+  <Object name="EffectObject" type="HierarchyNode">
+    <Property name="uuid" value="f582df4b-7009-4805-80dd-246f43d5b48a"/>
+    <Property name="attached objects" value="4382304e-9edb-49c8-9f8f-41e02289e260;76de8c7f-0328-4ddd-a877-d513239987f2;2a039d73-0ac8-4368-b60f-9ef92545d884;538da8a3-598e-4393-9d66-163656a49ea2;ecb1d31d-f862-4b56-8b96-c5388cfffeb2;673cfe5b-9d72-4306-ac99-06d88642a1cb;07d49764-addd-4447-978f-0be8503c2675;642a9eff-8363-42c7-b864-21c725f8ae78;77dcc97b-84ef-4584-ad09-0514d1cd9dce;7c44cb44-7a4b-4bd4-a1dc-ccc70c68d9e6;44d17ffc-ceb1-484a-a752-58b46fde232d;4bc074cb-70e6-4723-a9fc-1b5800ab2c60;de4c8f7a-d796-4528-9f71-c87237613ab3;948cc362-0930-44b5-b954-88e86ddefacb;cdbb22da-f167-4bc2-833c-c5c13ca1978a;a5cdf42f-49f1-4731-9ca1-90e90a532be3;f6acd42f-c03c-461c-b406-78178e58b04e;026e120c-7c93-4ed5-a3ed-171477646808;e1cf68cf-c447-4088-abad-a51e4317acae;bf26f04e-0c86-45bd-b030-aaf0f9cddf83;1382a799-1b63-4689-bd12-4db09dab1e3b;a988f271-df8d-45f6-9ba4-037bbdada48d;dad01db5-c9ed-49f5-8e77-d7ece80276b3;3f22a0cd-f3b5-4a02-bff7-8a0825c259e3;4133081f-a7ac-4d8e-af24-e4ac49025695;25663427-929d-42e7-b2ea-9224265337a4;ebabcf68-92ea-4bb6-964e-3698a11129d1;2e4c4cfa-853c-461f-afb3-abea00b9f833;8ec1a02b-2b17-4115-bb2e-8f6256b3fe38;0741be78-254f-45c7-827f-58c0acc67bb1;65fe465d-88ff-4258-8e10-c9abb78046e0;4a0afbcd-1346-4092-a2ec-5a470a603c56;7979977e-643f-44ba-a915-42b0c9a866b0;563d0168-b767-432d-a0b7-e5d942090748;8da73742-f222-4d8e-9c23-74e95537681b;444ec13c-6a62-4b8e-b46a-ade6beff97a4;e308b5c0-858d-42da-8e80-a1656f5ced81;9d591f71-786e-4649-83cb-da4898162551;d01e1cbf-1178-4e2f-9c1a-0762e597cddd;14ab0b3a-c31f-4994-96e7-6f4ddedd8b93;bda1a18e-d909-4464-98bb-31f41957d5f7;3641c1dd-87cd-419b-b53f-b02979f4c824;d8ab7a4c-86aa-4bdc-8d6b-37d5a9b9652e;cf1671f8-e293-4392-bed8-e6822a207bf7;38f3ceca-dacc-4334-a0c5-d3121a26d9a4;4c2a1bee-a141-405f-b551-6a575ad6177c;eef1576c-1336-45ee-b580-32c4e55e267c;0241397e-cfe8-4a8b-9f8a-b8cb02e24a82;da922616-5802-4d1f-a777-4131ae4d3fb5;2833baf6-04f1-4709-9fa7-25047f8a321a;975e5c04-8b8c-4609-a211-773316355946;cd4785c3-b829-4d5f-aad4-2a08496a60ee;1dce0809-4f83-43de-91b4-04e934b61986;3cc0dd49-fceb-4a5a-aa69-3eae0b6cccaf;e3ea360d-e93b-44d0-9b76-0036fc6c2660;140ce049-06fd-4a02-8600-b6721812be09;9e9d201c-395d-4c49-8efc-e41498606e17;ba06bc34-d26b-402d-9da5-cfbc248d0475;80bc4ff1-428c-44c0-9536-a087803f57ef;981eaa38-6093-441a-93ca-7e6488121c8d;b03caa5e-64c3-4f67-9739-08c898d1dcb0"/>
+  </Object>
+
+  <Object name="StaticObject" type="HierarchyNode">
+    <Property name="uuid" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="child hierarchy nodes" value="c7ec0bb6-0986-4efb-8cbb-5d2bb083cec7;bb049883-a63f-4a87-925b-70ca7e5418d7;84e7a289-8319-42af-bd2d-05dbdd1a87ad;5e25b884-4815-469b-9f7a-0fdcc643e238;d5d046b4-2e12-4402-8a3f-62dd6f762fac;b714c8b7-3149-4487-88b4-11baf2b00ea9;872074a2-34e6-4bea-8fde-66bf3c2c1163;a5376107-7d0d-4469-8a46-659033ed5666;a453c794-9c2e-4271-b7aa-4d36bcc81550;7fb3145b-f747-4347-bb71-0402e5f2b044;e0bb9902-f3ae-4a1c-80e9-cfa68800839d;c47401d8-4387-4be9-911c-a7387d96c6e1;aa3aef13-d4ae-4a01-b42e-f2bb779e1fbe"/>
+    <Property name="attached objects" value="e58d6e3c-fb52-4c5d-8998-89adf1aefe5f;cfcb58e5-f2b8-40f2-abc7-09e5e5b2ec9c"/>
+  </Object>
+
+  <Object name="植被" type="HierarchyNode">
+    <Property name="uuid" value="872074a2-34e6-4bea-8fde-66bf3c2c1163"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="cd8c720d-0cba-4390-98de-f7237dfe5c63;8651673e-46e3-4730-a758-0d4a47a1ce34;3426738a-be39-4088-a841-c03d4196ac79;60b3f2bf-1d97-44ab-878e-7667d1ae6031;1092ebad-3725-48a6-811f-46ab9e52d437;376822c1-dfab-4c2c-a7ab-989774fa6c94;bd642ea6-0164-4b52-9eba-c13834d8b399;c79254ab-9eb3-4c40-b53d-b2bd5442c9da;8a2ac43a-4407-494a-b954-f4b7772e80d0;2172623f-5ebc-4988-8766-670a1880fb96;802483b7-bc3a-47cb-b8b0-3f4684e637b2;d1962468-2a7c-4bda-9c90-454a34b880c5;dd79f288-4de8-4d03-847a-eaa5751cfe76;b0fc17b4-72fe-410a-8012-a36b2b113bc6;05ebd124-fe6f-456a-b422-e63717786609;7a92e4b1-4c3e-4f03-b97c-10ad401bec25;3d7a8a42-7b81-40f3-847a-95e818151387;e1e9ad04-544d-4c71-b7e3-7bb22a7c60c5;7a20c5f8-b800-40aa-829c-67ace791ffcd;705bd705-65a8-42ac-9eab-09d6ca94cf51"/>
+  </Object>
+
+  <Object name="石台阶" type="HierarchyNode">
+    <Property name="uuid" value="aa3aef13-d4ae-4a01-b42e-f2bb779e1fbe"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="705db39f-8d3d-450a-acd0-afbf25eff249;6fecf39d-de30-450f-bddf-ed65fc0bf53b;3d8c058b-78cf-404a-81d2-64a9ed526b5b;ee59eb57-7884-40cf-be08-00beef30abb3;876dce33-8a17-4bfc-80a5-de9b7a33f2fd;78d214e5-f01f-4a39-88a4-effedba20139;9438c8b0-faa5-4031-a3f6-5ed9524fe0c8;6f6829e3-70c7-46ea-8d4a-b60ab41c4a15;88249a1d-4164-4b9b-9c78-26fcd567a586;51c20ee1-2718-4fcc-967b-1b9f1c4ddf04;4e2d9223-e822-4fcb-82bc-3d930a92acbd;67b30dc1-89a3-49d2-8381-8d40b28f443b;2b258aac-14df-4d8a-8086-4ee1c0ac795c;4d7b6e7e-cc97-453a-b20a-f21f299240c2;0af9256d-0253-4caa-ba44-6b6f7c82414f;417b4649-ec6c-4760-814e-daded9f2a5a7;853c7f89-0534-472e-ac14-e12a2fbc0194;fe43e273-24bc-464b-b2fc-d082bbb6718c;a28c1c08-f2f7-4428-938a-a7ba338ccbd2;1a4342ec-4b5a-4480-af9d-591afba9ccb2;e600a086-7557-461f-be5d-0e3337296609;3f0cf7c4-c1c6-4798-8e3b-26bd5041675b;3a32c007-d9a8-4a6f-9805-454cd29e7fa7;d54bc6ae-d7f6-4adf-a31d-c8511cc089a2;aa2c0570-bfa8-42cf-9326-6e357a570705;34f6d1b7-cf69-410b-a48a-b8a67e946150;69fbb747-e7d4-4f8c-8603-0a7f1f846451;754cb1b5-efb9-46bd-87c4-b837d5733897;7adc8564-0077-476b-b1d3-bb1bdab4af82;d9af1076-8411-4770-a550-bc790feb3c3f;b3efab7c-c66c-4f5a-ba04-c403c2475377;7d788aca-1169-496d-b2a4-592f2afd1184;262a844f-ef23-4720-bbf0-d3a26152b4ad;d0b44b59-4600-4c77-b7c3-12b9acbaa6c1;4d9d70e8-2f4b-41a9-89d1-4ecf7e7e3a5a;d19254ee-b2ea-434a-87a7-e213e236b8f3;3b04c2cd-0dd1-42b7-be51-0ebde3cd86b2;04c779ee-be3e-4962-81f3-701fff6d8f8b;8cd91655-097a-4da1-a821-e7e79a711215;38d26443-0e23-4323-bda1-912fd80868a3;4fd50616-dc30-4159-9ed7-2776df1299dc;4633460f-cc2f-48b8-876d-c6687c0af34a;73ada7e9-745d-45ce-9732-a84769d86d3d;991aef10-0ed9-4da5-9f83-0b2bbab2a875;f3a90508-ac27-41e0-acee-9d60a0bcdbdb;78fcf94e-3f45-4880-b4c1-c8a5e47c5341;ec672f10-18fe-4744-a445-882e7cc65d5f;5a21d595-6dcb-4af0-a3f9-a13f14e1887a;730e029b-ac6a-41ea-a54c-cd6c902d41e1;2b303d2f-40a8-4499-8f30-972c3b19b367"/>
+  </Object>
+
+  <Object name="大山石" type="HierarchyNode">
+    <Property name="uuid" value="a453c794-9c2e-4271-b7aa-4d36bcc81550"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="a8d398de-1dd6-4d61-bb7f-d7c5dddd8dd3;a31583dd-1639-45ae-bf04-0d8a714cb5cd;1377326c-c79a-4e30-a93c-5b01e5f737ce;f1b8f9c7-9365-4806-8a6d-e063c3e58112;d4d953b4-8c23-4031-b6d2-3d8519522df2;bc8aceec-b7a6-436a-b3ed-34b0dce3f5d7;76e3d3fc-ef7a-42c9-8f21-4e20e794db4f;7f2fa678-c471-487f-ac40-926cb1924e71;47e647c9-f6b8-4715-9ddd-8be92f3bb4f5;0dcc2ad6-1273-423e-8840-83f3760827d0;623e452b-1546-4c0d-9abe-d7a81ad18437;64f5c134-310b-41e2-934f-eb3668006949;f59db238-5c3c-42c0-98b6-d97487534980;a239b2a5-0229-40e6-a948-19a81bdc71ed;a9b14f0b-a74b-41b6-ad53-b22098aefabf;4dab2a42-1673-4dcd-aa29-06238cab0e24;50b2c34e-82d1-4ca5-bfc3-c929cfe729a6;bb656941-95b8-4919-8d42-4ff6e7f1e4ed;5b43b59d-6970-4978-9c9c-7addf8393c02"/>
+  </Object>
+
+  <Object name="大建筑" type="HierarchyNode">
+    <Property name="uuid" value="a5376107-7d0d-4469-8a46-659033ed5666"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="child hierarchy nodes" value="4c5c5861-4300-474c-a5d5-a965833f4f73"/>
+    <Property name="attached objects" value="fc5dd887-6c67-491d-b651-e999f83645c8;43737e87-af9c-4f4b-b300-4b881e526ccc;8eceef23-713f-449c-99ca-05d1ca5c869b;4af9acd3-f99b-4dc3-843b-0f3382365a10;8b7ee787-0a47-472c-a49c-bb47fe4da4ef;004bea34-aec8-4bad-91cc-eb31dd67c7a1"/>
+  </Object>
+
+  <Object name="装饰大" type="HierarchyNode">
+    <Property name="uuid" value="bb049883-a63f-4a87-925b-70ca7e5418d7"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="14c9f918-1c34-4be1-a706-2b86a72c3865;10c23136-b29e-49b8-83cd-684e96745aa8;dd9a7a6e-ddf9-49a5-a461-28264192f178;a096a879-5b7a-4631-a780-789668479689"/>
+  </Object>
+
+  <Object name="装饰小" type="HierarchyNode">
+    <Property name="uuid" value="c47401d8-4387-4be9-911c-a7387d96c6e1"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="1d220304-9959-4226-a9e5-fa39972f773d;d5e58157-c8ee-4039-a9d6-a392ac0b8bbf;33d7524d-fa30-4441-b155-846d4a2c65c2;d2e59193-1ae8-4e7b-a98b-227b757af4f3;6bc2ca67-0abf-47f6-8c52-dfe8ba3297bb;3c37aea2-1e73-4ec3-98c4-c33b2548b43a;74392f39-04fb-4019-9a5e-f3c3745a0936;72d64d12-1f16-4ee2-ada0-a9ea415dd633;2d3a9a14-5c4b-4274-867f-4f9f78e6a118;de2f8a0a-7bab-47ef-9589-891e68b8061e;201244d8-970b-408a-b340-be6848db5a6a;7c022774-2b66-481e-a38f-d9006aa415e2;7d262197-86d6-4b48-8a63-e1cab2c906b4;cd8615d4-8f2b-4c5c-ba47-ba6572997aed;87060ad2-f83e-4f75-b27e-0d6b70cfa6a7;3e4a74d8-c22c-484b-bd47-5c58f4c3eed4;f51f8647-31e6-45a0-b764-cea81d2a9888;990ff69e-db54-4bc2-8d42-00d593c7f46b;0bd3267a-293f-419b-934f-9017f67a1aa3;0959fd37-1761-4a01-9291-a39cc6ffe3ec;23ce9cd3-e512-4e77-b69b-ea86188f8184;43952104-2ffe-449c-ba94-33199368be41;46891e14-e546-45b0-b4d9-2fd1605880b1;e7dbd9f0-8806-42c1-9741-39f2f0761db7;ba61611e-2fa1-476e-a78d-3fb2030f8f92;1e0c2d03-f721-409d-9c93-90abaacfff81;d742272c-ccae-4878-9c7b-cac168658ed8;43a7264e-29bb-4b8e-a298-0c199e5e519c;e975765d-39d2-4551-865c-a7f127447755;69626fb5-928b-46f9-bef0-d438540a2e70;d8bff9cc-a485-459b-9da2-4e37c8d9cdb5;086fce42-ad3f-4ca1-afb4-b0b7b4c8aef3;f665ca97-3f04-4f80-a1a3-997e793a8e72;145c7b1a-eaa5-465b-a404-a2df298873b9;61b6c570-c809-42a4-93be-4a379a1e37a5;2f8a7732-d436-4f6d-a7dd-4916f692db2f;5d13c99a-54e9-44e9-a579-aef1387ebd6c;df366ec7-d4b9-4af9-9294-1a8a7db1dcb0;76aa4806-1ad6-417b-98ea-667debbb3199;041001b3-fe6c-4316-be55-7d7166131640;84fe12ce-88ec-425a-8e1c-34c0611a26cd;f140255e-56d7-42c4-8d29-812d8c08b51d;c296b085-ad0f-46a4-8eae-d4bb0d1b9e22;250b335a-0dfb-432a-b283-2d7e5d55b10f;dc0dd29d-2ebe-4d50-813d-7cbc89096d67;a9c75c38-23fa-4b30-83c6-3eb6af43d21b;c4e42e50-a20b-468f-a8ef-5b755463e825;b7289878-8795-4acf-973c-cee3cda05a71;058c0316-2687-4459-b3bf-1f23ac0958e2;f770afc5-eac8-4718-a5b5-d5451abfe474;2a6b3387-1d38-4d0b-a47c-c1c921f24578;3e89c00f-c8c1-4439-b2ab-e039223fd84f;ab5daf05-08d5-4d57-bcc6-6293f04051cf;ba25b426-289c-4200-85df-0fbbdea27573;6aaa7012-9c44-439e-b9ce-41bf246f35a3;6490c83a-e801-46e8-8cf1-e4be5981c705"/>
+  </Object>
+
+  <Object name="小山石" type="HierarchyNode">
+    <Property name="uuid" value="5e25b884-4815-469b-9f7a-0fdcc643e238"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="ee9f67a7-978e-4894-953f-e6266bafd5dc;4b06ee97-6d5e-4836-a7c1-9e7acca24b16;9bc7c71f-3e70-4047-b5ab-2ae89d503ba5;03c72ee7-a1ad-4d37-8901-8f004f52530a;7cee8a86-3f8c-41f7-9825-a4e0aa0efd91;f14525ac-a27c-46be-9e1e-1839b9d04c18;916e650a-dea5-4df3-bfc0-0854418ff589;bb0b3897-78f1-4b78-af99-b77ee1dc7b52;1b73bc68-f1e4-44f6-a687-f5bc6629e4d6;8aa01912-16e7-43f6-9191-ead87221395a;3680956b-65d0-478e-a20a-e1bb0c813cf1;261ba81f-78db-4c1a-82c4-1fbf582a6624;4519eb3d-6fa1-4123-af5f-87f68462d9c5;e713d229-e9a8-481a-bc2b-527c4126a846;15466ca8-9165-4413-9d31-515d22abbd40;2e19e1d2-7113-41d2-8912-a8774cbf6399"/>
+  </Object>
+
+  <Object name="锁链" type="HierarchyNode">
+    <Property name="uuid" value="b714c8b7-3149-4487-88b4-11baf2b00ea9"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="fded2c83-ecf0-4f70-88d6-f5c45beb0f92;582becab-4d15-4895-90ee-5fd67ad2fa64;717faefd-8369-453a-b44e-7e64bd775f79;fb0c42bf-6a51-4d19-8fea-f006a1a06e28;05111fb1-a3dc-4d64-8267-06e6c6a560f6;d8855495-6e0c-44cf-b950-5dd282ffbda4;969f8543-1d01-4abb-9b68-9ed51143aad0;48878079-b8ff-4370-ab59-8de6222edf0a"/>
+  </Object>
+
+  <Object name="冰流" type="HierarchyNode">
+    <Property name="uuid" value="d5d046b4-2e12-4402-8a3f-62dd6f762fac"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="45e92285-07fb-4c05-aa03-4a518e520ee2;2697007c-829a-47a9-acd7-bfa82a692798;e870531c-fbd2-4087-96ca-743dfc260c46;d311c17c-904e-4bab-857f-a6aff07d2a5c;59d0bb59-c3ba-4ceb-a2e7-2d8fc52cd4e4;d80030bd-923c-469e-b44f-abb9237b5310;564e1149-d1b0-473d-b645-5f46de80d4d7;aa65e250-5c5c-4a60-96a2-3ee5b5a384af;5d7f2aff-e0e8-4ed1-be86-19507e540f40;28f5ea74-58b3-40f2-a261-e39e49cb1349;b012285c-4e55-4c6b-b1d2-2a677ad3e658;540375c7-ec90-42bf-8e55-73fa6f8fbb39;a8b59575-4233-45cd-8917-2b913e4f3bb5;adab48ae-4e8a-4c80-beb7-6d725aa1e597;01daef48-3a0f-484f-a593-5ea0796efbad;4cd381fc-f157-4bd7-9cef-67732160512f;c16f1743-5e9f-44bd-91eb-5455ce9d1a50;27715764-8c50-47ce-becf-bc3c4e959dfd;012ab36c-d101-45e5-b66f-9ce66347d6d4;cc8967b4-7b95-4db0-ac01-66e113239d6d;bb5fdec8-0a5c-48d8-bf76-1b29a170aa20;7c9cb2c6-f777-4ef1-b777-ac9782e92088;09fab18f-9f50-466e-95e3-530a038c9f31;68d00aef-b93b-4bdd-8a10-449f06da461e;0898c022-c0c0-4020-82f6-ed376d3f7e60;f1e03a86-f21e-4d1b-9268-28481a744dfc;682af3b1-678f-4f68-b89d-f0654c99f603;4042f559-a4fb-4391-b92d-3691ecb724f5;293b0e3a-132d-4a71-b991-cff905ac5482;1077ddc0-1d81-4e76-8096-0499ca62a0fd;8590f6cb-6986-4f76-9f7f-2b5707975267;6cb3213a-49ae-462f-a18e-b057059fbb6c;06734d45-56dc-4c15-ba48-82d195dead50"/>
+  </Object>
+
+  <Object name="地台" type="HierarchyNode">
+    <Property name="uuid" value="84e7a289-8319-42af-bd2d-05dbdd1a87ad"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="95f05c83-9bbf-4453-82ec-31bdb2e6f20c;8e7789aa-8a27-4ac0-b4bb-a1ac32b22e13"/>
+  </Object>
+
+  <Object name="FakeLight" type="HierarchyNode">
+    <Property name="uuid" value="df4636e3-100a-4582-b99e-9731f94ed108"/>
+    <Property name="attached objects" value="746c9a59-d4a0-4b1e-b286-0d5f0bdd95f0;ad1091e2-959b-4635-b15b-932316861d97;777ca8e9-359e-4056-a5fc-d72b50bc950b;ed45a28a-a6ee-404d-a5f1-d2e313998623;e7dcde3b-d639-40c3-aa81-ce62fdbf2bd0;31c33d7e-b993-44e2-9550-670d4607653c;d713d139-dd37-4810-bfad-3f561e46fd65;0ee5a6b2-7723-448d-829c-614636e424f0;06444666-b654-4c2d-b252-4afb13cee2bd;322d685f-7567-459a-b65e-39f14c9901d1;2e29069d-0bc5-4675-a5e2-32e8d5e11a8b;2212d72d-fe89-4fbb-bbe1-106509d6849f;c2e9f555-293d-42e7-8429-de8647d0042e;c8e38287-bf29-424d-a2fa-dbf2d529a809;34145c5e-313c-4e32-9e2c-19e97f1fb6d0;58dcd768-78a7-4626-a569-8ac3f5852b91;16f4983f-4cae-4b23-9f99-ea0ae79440db;44a0e282-aa22-4586-b61e-ed63d6a80133;05a9fe38-e126-4bf8-ae5f-2af04fb4ce9a;9a01b087-521b-4abf-b01b-3676d25f89f2;cd024955-b631-4272-935a-b827a7f27f89;d772246d-d608-4ed0-b4d2-2cb379b6adf2;1d1ef1c4-e9f9-4b8c-951a-434ab880e40d;1b524e39-3fb2-4741-9e22-4b40fb613b63;30f6c067-dd17-461a-897f-c905c672727e;4bd4f92c-7daa-4fb7-b773-1c86b038664b;20b5bd61-bdb6-40af-9592-ac280dbc7332;f8dd43e4-4043-44e6-9ba6-ba2729e93673;8045ccf3-3310-4d7b-8ac2-30163be88fd8;c93b8c5a-ee25-4b9d-8dee-6292e4981810;5440e8c7-2981-40b1-b675-393c5de7ffba;e92a2788-c619-4062-abc3-1b93d5633681;51352f9b-4f20-4883-8b32-57903baeab6f;bcc12632-e07e-4bc0-bda0-85e269395c34;ce3837f4-a819-4a39-bf46-26694d87dc5a;81750b41-6153-4b7e-8a37-99b052757063"/>
+  </Object>
+
+  <Object name="Actor" type="HierarchyNode">
+    <Property name="uuid" value="cf289858-88c6-4954-a625-473a3c420dd3"/>
+  </Object>
+
+  <Object name="水瀑布" type="HierarchyNode">
+    <Property name="uuid" value="c7ec0bb6-0986-4efb-8cbb-5d2bb083cec7"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="8bbd34d4-07f7-4ff0-ae8e-39c0b23953b8;a961d979-39cc-43a4-b8b8-e83d8a81f903;cad359c5-9a04-487e-8d89-ed2db8a3c7c9"/>
+  </Object>
+
+  <Object type="HierarchyNode">
+    <Property name="uuid" value="4c5c5861-4300-474c-a5d5-a965833f4f73"/>
+    <Property name="parent" value="a5376107-7d0d-4469-8a46-659033ed5666"/>
+    <Property name="position" value="-6718.66 875.4 -14691.9"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="attached objects" value="af4d76a2-3dd9-4d61-bca7-15c97c3f04a4;ac5d51a8-9a5b-448c-8dc0-4ad08b12b752;b7fb223d-0ce7-44dc-af43-33eb0780e23e;aadc15c9-51ac-48d2-90a4-14c0061463ae;b00d01dc-422b-441d-937f-7b05c43457b4;1f78b476-592a-4017-8b32-6e751f0fb7b2;c2918d2a-470a-4db7-a659-3b572a3951b8;e148d8f8-6f0b-4e4d-8754-5d02e5ccd2f4;e2aa5b34-511e-45e5-879a-124acf9d58a5;cf380459-3724-43e9-86c6-2aec2e003bf9;9424061f-e3f3-4773-b84b-75510b7e04f4;dc81b88c-a12c-454f-ade6-dda0c04f6044;376ff650-211a-43d3-9081-4bc206c7ce18;11c6f681-a816-49fd-8b46-f7666184700b;6047757d-2255-4c31-bb9d-100faa0fc952"/>
+  </Object>
+
+  <Object name="临时刷碰撞" type="HierarchyNode">
+    <Property name="uuid" value="7fb3145b-f747-4347-bb71-0402e5f2b044"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="attached objects" value="e859ad85-99f7-49d3-87fe-bf020419a29c;6aac775f-9404-4880-91a9-8883877111ba;276fa766-348a-4c9a-9b6f-fd08f74da8a3;ba0f267d-5f9a-468f-8045-03cd704427de;086c97b1-1051-462a-9fb9-6d4ce09856a6;7ee57c27-f39d-4f3a-b9bf-bef5c1a4979c;2b563115-3de7-4431-ac24-27ed52cfd7ab;39b30401-93ba-4d96-9f8d-151369f17afc;a8bf26bc-8119-4050-9975-94073a562fab;cac269ad-6a09-4aa4-b422-8f2ee98b91fd;ba0290a9-aef6-4016-b672-b00857b999fb"/>
+  </Object>
+
+  <Object name="CustomGroups" type="HierarchyNode">
+    <Property name="uuid" value="e0bb9902-f3ae-4a1c-80e9-cfa68800839d"/>
+    <Property name="parent" value="e3770eb0-0875-40e1-a968-0ab66b9863e8"/>
+    <Property name="child hierarchy nodes" value="43a8bebf-9c2b-4d90-aea4-33e369481ea8;bd748401-61f3-452d-821b-1680042043bb;ae792979-516c-466f-992c-ae1d8c434415;a1d10b90-597a-410d-8dfa-c49b859d8e47;40a1d851-9a0f-4325-9d6e-401f11856766"/>
+  </Object>
+
+  <Object type="HierarchyNode">
+    <Property name="uuid" value="43a8bebf-9c2b-4d90-aea4-33e369481ea8"/>
+    <Property name="parent" value="e0bb9902-f3ae-4a1c-80e9-cfa68800839d"/>
+    <Property name="position" value="-6322.45 84.115 -10551.6"/>
+    <Property name="attached objects" value="773066fd-3648-4fa9-8527-41651aaf44b4;b6f2f8e3-85b9-4c19-a933-7831f8b74242;af08f2b8-631a-4f11-8a0b-0bdf76bd03c3;4043f241-010f-4a9b-b63d-159e8228bedb;484d858e-fe93-4592-b446-919e9c98534b;4dfc11fd-c2f8-493b-acce-0c155a75367c;af341b04-0cf7-43da-bae2-58acee93bf3c;18bfb76e-7a05-43ad-b99d-66615bdab2f2;f535d319-9289-49d4-b638-b9e9203ef6d5;617e08ce-370b-4a9e-a79d-f99f265af6cc;dfdd7b83-1a95-4604-8986-603d8666b822;97af0907-39ea-4710-93cc-7776480f9d4d;8f09418b-b5be-43ab-967a-87dbaeaf9f08;3ae83182-fbd1-46d3-b645-27d9bbd1d30d;79a334ea-c4f1-437a-817a-29213e4211f3;0353884c-ded5-43bd-a9f0-2a8385308fbf;9d3be258-046a-4601-89a2-23dff58700da;04f2d83c-79fd-4a2f-b134-62ac67a042e7;f6747b9a-fb81-4351-99aa-e27f89695b18;695cb11b-2bf7-4496-8752-e972a33cdf9e"/>
+  </Object>
+
+  <Object type="HierarchyNode">
+    <Property name="uuid" value="bd748401-61f3-452d-821b-1680042043bb"/>
+    <Property name="parent" value="e0bb9902-f3ae-4a1c-80e9-cfa68800839d"/>
+    <Property name="position" value="-3083.06 -520.415 -9273.88"/>
+    <Property name="attached objects" value="059df82f-4ccc-439c-a7ac-098d2fd1448e;afbaff53-d88b-4d4c-923f-dc2aeca96134;bd590aa0-6ec5-4a86-9be8-4d715a6c7a9f;86219d1e-fccb-44d0-8b39-9cdec43439ec"/>
+  </Object>
+
+  <Object type="HierarchyNode">
+    <Property name="uuid" value="ae792979-516c-466f-992c-ae1d8c434415"/>
+    <Property name="parent" value="e0bb9902-f3ae-4a1c-80e9-cfa68800839d"/>
+    <Property name="position" value="-6351.32 -504.678 -7598.12"/>
+    <Property name="attached objects" value="b1f6e531-1b90-4171-bc8d-0c8bb0b50a83;4156586d-18eb-410d-b9bb-a68a31647e9c;d787b21b-81a8-44c4-b7b7-88810536a09a;b30e609a-5ce3-42bd-8165-e7617240a449"/>
+  </Object>
+
+  <Object type="HierarchyNode">
+    <Property name="uuid" value="a1d10b90-597a-410d-8dfa-c49b859d8e47"/>
+    <Property name="parent" value="e0bb9902-f3ae-4a1c-80e9-cfa68800839d"/>
+    <Property name="position" value="-6331.6 -475.929 -4999.77"/>
+    <Property name="attached objects" value="5dcb72dc-dae1-4882-a5cb-ef3182af825b;c12e40da-7649-49b5-8f86-8ccf83004528;4925ee99-bb73-424f-9593-ad606645fedb;3d3c7e92-c155-45df-8a36-805e673fce46"/>
+  </Object>
+
+  <Object type="HierarchyNode">
+    <Property name="uuid" value="40a1d851-9a0f-4325-9d6e-401f11856766"/>
+    <Property name="parent" value="e0bb9902-f3ae-4a1c-80e9-cfa68800839d"/>
+    <Property name="position" value="-8437.54 -22.77 -4827.14"/>
+    <Property name="attached objects" value="66c9b69d-cd89-472c-b2d1-aa3eb9132724;c238f7e3-f469-4e5e-9037-4105b8dfc714;b741d47a-1271-47d9-81c0-023cc0f8144f;0bc67682-531a-4c45-9c59-23585ad56c5e"/>
+  </Object>
+
+</Scene>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Terrain name="HJ_xianshoutan" tileSize="32" xsize="96" zsize="96">
+
+  <scale x="100" y="100" z="100"/>
+
+  <heightmap filename="HJ_xianshoutan.Heightmap" type="standard"/>
+
+  <gridInfo filename="HJ_xianshoutan.GridInfo" type="standard"/>
+
+  <textures>
+    <texture filename="新野外/JD_林海溪谷草地.jpg" type="image"/>
+    <texture filename="新野外/JD_罗浮新山体.jpg" type="image"/>
+  </textures>
+
+  <pixmaps>
+    <pixmap bottom="1" left="0" right="0.25" textureId="0" top="0.75"/>
+    <pixmap bottom="1" left="0.25" right="0.5" textureId="0" top="0.75"/>
+    <pixmap bottom="1" left="0.5" right="0.75" textureId="0" top="0.75"/>
+    <pixmap bottom="1" left="0.75" right="1" textureId="0" top="0.75"/>
+    <pixmap bottom="1" left="0" right="0.125" textureId="1" top="0.875"/>
+    <pixmap bottom="1" left="0.125" right="0.25" textureId="1" top="0.875"/>
+    <pixmap bottom="1" left="0.25" right="0.375" textureId="1" top="0.875"/>
+    <pixmap bottom="1" left="0.875" right="1" textureId="1" top="0.875"/>
+  </pixmaps>
+
+  <materials>
+    <template material="Terrain/OneLayer" name="OneLayer"/>
+    <template material="Terrain/OneLayerLightmap" name="OneLayerLightmap"/>
+    <template material="Terrain/TwoLayer" name="TwoLayer"/>
+    <template material="Terrain/TwoLayerLightmap" name="TwoLayerLightmap"/>
+    <fog_replacement exp="Terrain/OneLayer_ps%fog_exp" exp2="Terrain/OneLayer_ps%fog_exp2" linear="Terrain/OneLayer_ps%fog_linear" none="Terrain/OneLayer_ps"/>
+    <fog_replacement exp="Terrain/TwoLayer_ps%fog_exp" exp2="Terrain/TwoLayer_ps%fog_exp2" linear="Terrain/TwoLayer_ps%fog_linear" none="Terrain/TwoLayer_ps"/>
+    <fog_replacement exp="Terrain/OneLayerLightmap_ps%fog_exp" exp2="Terrain/OneLayerLightmap_ps%fog_exp2" linear="Terrain/OneLayerLightmap_ps%fog_linear" none="Terrain/OneLayerLightmap_ps"/>
+    <fog_replacement exp="Terrain/TwoLayerLightmap_ps%fog_exp" exp2="Terrain/TwoLayerLightmap_ps%fog_exp2" linear="Terrain/TwoLayerLightmap_ps%fog_linear" none="Terrain/TwoLayerLightmap_ps"/>
+  </materials>
+
+</Terrain>

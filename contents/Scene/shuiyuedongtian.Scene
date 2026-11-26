@@ -1,0 +1,3242 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="shuiyuedongtian">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="shuiyuedongtian.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.54902 0.776471 1"/>
+    <Property name="background" value="0.235294 0.219608 0.329412"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.72549 0.862745 1"/>
+    <Property name="fog.linear start" value="5000"/>
+    <Property name="fog.linear end" value="14000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.886275 0.933333 0.980392"/>
+    <Property name="specular" value="0.756863 0.921569 0.992157"/>
+    <Property name="direction" value="0 -0.2 -0.3"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.529412 0.482353 0.462745"/>
+    <Property name="specular" value="0.0627451 0.192157 0.705882"/>
+    <Property name="direction" value="0.2 -0.5 0.6"/>
+    <Property name="cast shadows" value="true"/>
+    <Property name="static light" value="true"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="EnableCamDisCull" value="true"/>
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="15"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="水母"/>
+    <Property name="position" value="-4800 -2560.04 5400"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterqing"/>
+    <Property name="showNewWaterEnabled" value="true"/>
+    <Property name="position" value="2357 -1855.54 3602"/>
+    <Property name="texture rotate" value="120"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.006"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.105882 0.580392 0.662745 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="50"/>
+    <Property name="ShaderParams.uvScale" value="0.2 0.3"/>
+    <Property name="ShaderParams.Wave Speed" value="3"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.4"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.2"/>
+    <Property name="ShaderParams.Big Waves Scale" value="1"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.2"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.1"/>
+    <Property name="ShaderParams.SunShine Pow" value="12"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.1"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.05"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4400 -2200.16 1500"/>
+    <Property name="scale" value="2.11111 2.11111 2.11111"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4547.46 -2103.21 1500"/>
+    <Property name="orientation" value="0.55557 0 -0.831469 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4114.76 -2086.43 2295.01"/>
+    <Property name="scale" value="1.54375 1.54375 1.54375"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="-2300 -2634.21 5000"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="-2000 -2503.02 4900"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="0 -2570.61 5000"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="-300 -2762.91 5100"/>
+    <Property name="scale" value="0.434783 0.434783 0.434783"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="500 -2540.54 4700"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="473.785 -2697.27 4920.25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="5800 -2869.65 4100"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="5500 -2759.24 4200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="5200 -2393.92 2900"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="6000 -2921.4 3300"/>
+    <Property name="orientation" value="0.686801 0 0.726845 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="4567.84 -2004.87 2800"/>
+    <Property name="orientation" value="0.819998 -0.0257423 -0.570588 -0.0369946"/>
+    <Property name="scale" value="0.505051 0.505051 0.505051"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚02.mesh"/>
+    <Property name="position" value="4219.27 -1980.16 3093.37"/>
+    <Property name="orientation" value="0.994807 0 0 -0.101774"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="-4100 -2887.85 5300"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="-1200 -2929.87 5900"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="-600 -2678.89 5800"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="-300 -2908.33 5700"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="1000 -2692.82 5360.74"/>
+    <Property name="scale" value="0.347222 0.347222 0.347222"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="1300 -2751.5 5300"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="1021.11 -2689.42 5072.95"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="3200 -2774.67 5800"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="2900 -2676.46 5900"/>
+    <Property name="orientation" value="0.999485 0 -0.0320902 0"/>
+    <Property name="scale" value="0.454545 0.454545 0.454545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="2900 -2391.37 5300"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="2600 -2989.7 5400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="2161 -2694.26 5857.29"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="5100 -2492.55 3600"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="5400 -2492.55 3500"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="5100 -2252.96 3500"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="4800 -2254.63 3600"/>
+    <Property name="orientation" value="0.297269 0 0.954794 0"/>
+    <Property name="scale" value="0.384616 0.384616 0.384616"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="-100 -2542.94 4900"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="-200 -1778.26 1400"/>
+    <Property name="orientation" value="0.996269 0.0807415 0.0305083 0.00133231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="5400 -2087.65 2400"/>
+    <Property name="orientation" value="0.906557 0 -0.422083 0"/>
+    <Property name="scale" value="0.265252 0.265252 0.265252"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="5200 -2069.52 2500"/>
+    <Property name="orientation" value="-0.0575643 0.00141904 0.972337 -0.226374"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳01.mesh"/>
+    <Property name="position" value="-788.846 -1865.65 2257.86"/>
+    <Property name="orientation" value="-0.0996768 0.036316 0.991742 0.0720592"/>
+    <Property name="scale" value="2.07143 2.07143 2.07143"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星02.mesh"/>
+    <Property name="position" value="-900 -1866.51 2300"/>
+    <Property name="orientation" value="0.987179 0.0544147 0.132847 0.0697686"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物02.mesh"/>
+    <Property name="position" value="3400 -1792.69 400"/>
+    <Property name="orientation" value="0.578886 -0.151385 -0.793586 -0.110428"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树06.mesh"/>
+    <Property name="position" value="-5100 -1836.25 -1391.89"/>
+    <Property name="orientation" value="0.871016 0 0.491254 0"/>
+    <Property name="scale" value="1.91667 1.91667 1.91667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物05.mesh"/>
+    <Property name="position" value="5500 -1876.29 1900"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳01.mesh"/>
+    <Property name="position" value="5084.35 -1937.01 700"/>
+    <Property name="orientation" value="0.773844 0.0352359 -0.63237 0.00536738"/>
+    <Property name="scale" value="8.07858 8.07858 8.07858"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物01.mesh"/>
+    <Property name="position" value="900 -2162.67 4200"/>
+    <Property name="orientation" value="0.976095 0.165148 0.00873842 0.141025"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚02.mesh"/>
+    <Property name="position" value="4859.3 -1897.61 5691.2"/>
+    <Property name="orientation" value="0.924194 0.0593063 -0.375444 0.0372322"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物02.mesh"/>
+    <Property name="position" value="-200 -2612.15 4590.84"/>
+    <Property name="orientation" value="0.977621 0.181811 0.0759801 0.0736523"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物04.mesh"/>
+    <Property name="position" value="5300 -1860.41 900"/>
+    <Property name="orientation" value="0.938973 0 0.343991 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物04.mesh"/>
+    <Property name="position" value="5100 -2030.34 1200"/>
+    <Property name="orientation" value="0.528602 0 0.84887 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="822.009 -1865.39 1826.13"/>
+    <Property name="orientation" value="0.963643 -0.180669 0.158001 -0.117412"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="900 -1850.45 1800"/>
+    <Property name="orientation" value="0.945001 0.310209 0.0323279 -0.0984818"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="3876.76 -2013.94 2108.08"/>
+    <Property name="orientation" value="0.916132 -0.0119781 0.36335 -0.168923"/>
+    <Property name="scale" value="4.9 4.9 4.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="3666.24 -1913.17 2034.85"/>
+    <Property name="orientation" value="0.11696 -0.154229 0.978591 -0.0699407"/>
+    <Property name="scale" value="2.13043 2.13043 2.13043"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="4696.2 -1881.92 5378.36"/>
+    <Property name="orientation" value="0.697236 -0.0678198 0.712403 0.0417041"/>
+    <Property name="scale" value="0.24975 0.24975 0.24975"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5380.87 -2121.69 4135.14"/>
+    <Property name="orientation" value="0.952887 -0.043987 -0.269945 0.131127"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物06.mesh"/>
+    <Property name="position" value="4200 -1972.81 1800"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物05.mesh"/>
+    <Property name="position" value="3758.64 -1910.81 2100"/>
+    <Property name="orientation" value="0.981866 0.128636 -0.0180897 0.138076"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-4500 -2417.99 4600"/>
+    <Property name="orientation" value="0.204558 0.0772456 0.969495 0.110745"/>
+    <Property name="scale" value="0.917833 0.917833 0.917833"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物01.mesh"/>
+    <Property name="position" value="4800 -1912.49 4400"/>
+    <Property name="scale" value="0.576923 0.576923 0.576923"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳01.mesh"/>
+    <Property name="position" value="5100 -1841.32 -100"/>
+    <Property name="orientation" value="0.490312 -0.160032 0.820469 0.246606"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳01.mesh"/>
+    <Property name="position" value="5200 -1866.85 300"/>
+    <Property name="orientation" value="0.490312 -0.160032 0.820469 0.246606"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物05.mesh"/>
+    <Property name="position" value="2886.18 -1834.03 2019.02"/>
+    <Property name="orientation" value="0.595796 0.149555 0.785209 -0.0781387"/>
+    <Property name="scale" value="0.968858 0.968858 0.968858"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物03.mesh"/>
+    <Property name="position" value="3400 -1828.05 1000"/>
+    <Property name="orientation" value="0.994543 0 0 -0.104325"/>
+    <Property name="scale" value="0.8125 0.8125 0.8125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物03.mesh"/>
+    <Property name="position" value="3376.72 -1820.7 1100"/>
+    <Property name="orientation" value="0.997573 0 0 -0.0696206"/>
+    <Property name="scale" value="1.16188 1.16188 1.16188"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳02.mesh"/>
+    <Property name="position" value="3600 -1817.95 400"/>
+    <Property name="orientation" value="0.80073 0.188717 0.551602 -0.13767"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳02.mesh"/>
+    <Property name="position" value="3600 -1838.89 600"/>
+    <Property name="orientation" value="0.907794 0.417765 0.0238905 -0.0284528"/>
+    <Property name="scale" value="1.68 1.68 1.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="3500 -1848.33 1200"/>
+    <Property name="orientation" value="0.945001 0.310209 0.0323279 -0.0984818"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="3400 -1843.99 1243.14"/>
+    <Property name="orientation" value="0.941299 -0.0559446 -0.144936 -0.299699"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="4100 -1853.23 -300"/>
+    <Property name="orientation" value="0.945001 0.310209 0.0323279 -0.0984818"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="4000 -1853.23 -256.86"/>
+    <Property name="orientation" value="0.941299 -0.0559446 -0.144936 -0.299699"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物03.mesh"/>
+    <Property name="position" value="4900 -1957.1 300"/>
+    <Property name="orientation" value="0.982662 0 0 0.185408"/>
+    <Property name="scale" value="1.69412 1.69412 1.69412"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="2900 -1854.1 2233.51"/>
+    <Property name="orientation" value="0.0180475 -0.058775 -0.98913 -0.133566"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树06.mesh"/>
+    <Property name="position" value="-5200 -1787.97 -1300"/>
+    <Property name="scale" value="2.3 2.3 2.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树06.mesh"/>
+    <Property name="position" value="5564.47 -1930.49 1300"/>
+    <Property name="orientation" value="0.188428 0 -0.982087 0"/>
+    <Property name="scale" value="2.3 2.3 2.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松果.mesh"/>
+    <Property name="position" value="-4900 -1728.61 -1400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松果.mesh"/>
+    <Property name="position" value="5500 -1764.05 -3200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳02.mesh"/>
+    <Property name="position" value="3500 -1843.86 1100"/>
+    <Property name="orientation" value="0.432797 0.324624 0.722237 -0.430901"/>
+    <Property name="scale" value="1.68 1.68 1.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树05.mesh"/>
+    <Property name="position" value="-2500 -1685.86 -5300"/>
+    <Property name="orientation" value="0.965817 0.0509235 0.254028 -0.00839822"/>
+    <Property name="scale" value="3.25001 3.25001 3.25001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物03.mesh"/>
+    <Property name="position" value="4000 -2053.91 2300"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="-200 -1789.03 1300"/>
+    <Property name="orientation" value="0.934935 -0.0463244 0.325673 0.132987"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松果.mesh"/>
+    <Property name="position" value="3600 -1580.88 -5300"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterqing"/>
+    <Property name="position" value="-3700 -1831.07 -5300"/>
+    <Property name="texture rotate" value="120"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.039216 0.462745 0.619608 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="50"/>
+    <Property name="ShaderParams.uvScale" value="0.2 0.2"/>
+    <Property name="ShaderParams.Wave Speed" value="-4"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.8"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.8"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.2"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.01"/>
+    <Property name="ShaderParams.SunShine Pow" value="12"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.1"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.05"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_4.mesh"/>
+    <Property name="position" value="-3476.84 -2003.92 -5849.26"/>
+    <Property name="orientation" value="1 -7.60701e-007 -8.27149e-007 3.48261e-007"/>
+    <Property name="scale" value="0.416667 1.22778 0.322581"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-3540.23 -1968.07 -5958.66"/>
+    <Property name="orientation" value="1 0 -3.30401e-009 0"/>
+    <Property name="scale" value="0.911242 1.22108 0.356483"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-5463.39 -1899.08 -3509.4"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.911242 0.93929 0.356483"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_4.mesh"/>
+    <Property name="position" value="-5400 -1899.4 -3400"/>
+    <Property name="orientation" value="0.707107 -2.91639e-007 0.707107 7.84155e-007"/>
+    <Property name="scale" value="0.416667 0.944444 0.322581"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-4163.39 -1879.49 -5709.4"/>
+    <Property name="orientation" value="0.937492 0 0.348006 0"/>
+    <Property name="scale" value="0.911242 0.814053 0.356483"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_4.mesh"/>
+    <Property name="position" value="-4100 -1964.92 -5600"/>
+    <Property name="orientation" value="0.937492 -5.91954e-007 0.348006 5.91221e-007"/>
+    <Property name="scale" value="0.416667 0.81852 0.322581"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_夙阳镇瀑布_02"/>
+    <Property name="position" value="-5207 -1794.95 -3501"/>
+    <Property name="orientation" value="0.664867 0.010149 0.746805 0.0112352"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_夙阳镇瀑布_02"/>
+    <Property name="position" value="-3500 -1934.84 -5700"/>
+    <Property name="orientation" value="0.99739 -0.00270091 -0.0705549 0.0148975"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树04.mesh"/>
+    <Property name="position" value="-2531.65 -1685.07 -5300"/>
+    <Property name="orientation" value="0.995724 0 0 0.0923789"/>
+    <Property name="scale" value="1.44444 1.44444 1.44444"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树05.mesh"/>
+    <Property name="position" value="3100 -1669.62 -4300"/>
+    <Property name="orientation" value="-0.603502 -0.125053 -0.783659 -0.0776224"/>
+    <Property name="scale" value="2.16667 2.16667 2.16667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="-1795.6 -1861.38 2201.82"/>
+    <Property name="orientation" value="0.935462 0.0221044 0.351969 0.0232534"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="1100 -1767.33 -1200"/>
+    <Property name="orientation" value="0.932799 0.0296539 0.348432 -0.0871739"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星02.mesh"/>
+    <Property name="position" value="-1700 -1730.41 -500"/>
+    <Property name="orientation" value="0.987211 0.100669 0.120799 -0.0262177"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="-1900 -1896.34 2259.55"/>
+    <Property name="orientation" value="0.93865 0.241567 0.217929 -0.114443"/>
+    <Property name="scale" value="1.24475 1.24475 1.24475"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星02.mesh"/>
+    <Property name="position" value="1100 -1765.4 -1100"/>
+    <Property name="orientation" value="0.987211 0.100669 0.120799 -0.0262177"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树06.mesh"/>
+    <Property name="position" value="5700 -2064.08 1647.99"/>
+    <Property name="orientation" value="0.489314 0 -0.872108 0"/>
+    <Property name="scale" value="2.99 2.99 2.99"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-2800 -2142.16 5181.86"/>
+    <Property name="orientation" value="-0.120712 0.0142175 0.99055 0.0634975"/>
+    <Property name="scale" value="0.917833 0.917833 0.917833"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="1400 -2523.75 4900"/>
+    <Property name="orientation" value="-0.138881 -0.130922 0.978317 0.0803677"/>
+    <Property name="scale" value="0.917833 0.917833 0.917833"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="3827.06 -2343.41 5650.65"/>
+    <Property name="orientation" value="-0.156557 0 0.987669 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="3000 -2335.18 4700"/>
+    <Property name="orientation" value="0.944885 0.266354 0.0489344 0.183981"/>
+    <Property name="scale" value="0.699301 0.699301 0.699301"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="-3500 -2577.06 4200"/>
+    <Property name="scale" value="1.95 1.95 1.95"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新紫葵01.mesh"/>
+    <Property name="position" value="-3300 -2595.17 4200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-1000 -2814.39 5100"/>
+    <Property name="orientation" value="-0.948534 -0.0445377 -0.284477 -0.1318"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚02.mesh"/>
+    <Property name="position" value="-2400 -2062 3900"/>
+    <Property name="orientation" value="0.979343 0.198651 -0.0075045 0.036997"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草02.mesh"/>
+    <Property name="position" value="-2000 -2150.58 4100"/>
+    <Property name="scale" value="1.66538 1.52671 1.38803"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物04.mesh"/>
+    <Property name="position" value="4700 -2020.22 3500"/>
+    <Property name="orientation" value="0.698693 0.230678 0.626433 -0.257287"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4775.12 -1997.09 4000"/>
+    <Property name="orientation" value="0.975554 -0.0139955 0.00314607 -0.219296"/>
+    <Property name="scale" value="1.26316 1.26316 1.26316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳01.mesh"/>
+    <Property name="position" value="-2900 -1788.01 1600"/>
+    <Property name="orientation" value="-0.900752 -0.0881875 -0.424103 0.0318475"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳01.mesh"/>
+    <Property name="position" value="-3000 -1792.8 1700"/>
+    <Property name="orientation" value="-0.803954 -0.105342 0.5805 -0.0748352"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星02.mesh"/>
+    <Property name="position" value="-4439.31 -1824.41 1661.88"/>
+    <Property name="orientation" value="0.977349 0.124153 -0.0113262 0.171029"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="-800 -1805.11 1600"/>
+    <Property name="orientation" value="0.155849 0.10258 0.956852 -0.222774"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="754.918 -1847.82 1800"/>
+    <Property name="orientation" value="0.931143 0.0745652 0.355209 0.0352833"/>
+    <Property name="scale" value="0.576923 0.576923 0.576923"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物05.mesh"/>
+    <Property name="position" value="3400 -1783.71 500"/>
+    <Property name="orientation" value="0.628734 0.184741 0.745736 0.120166"/>
+    <Property name="scale" value="0.933333 0.933333 0.933333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="2000 -1812.78 1600"/>
+    <Property name="orientation" value="0.945001 0.310209 0.0323279 -0.0984818"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="2000 -1818.34 1700"/>
+    <Property name="orientation" value="0.60989 0.0292128 -0.791803 0.0152446"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="2800 -1851.03 2300"/>
+    <Property name="orientation" value="0.750005 -0.0595282 0.650515 0.103835"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="4129.23 -1927.5 5100"/>
+    <Property name="orientation" value="0.670324 -0.0398463 -0.738594 0.0595934"/>
+    <Property name="scale" value="0.4995 0.4995 0.4995"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5350.29 -1907.32 4200"/>
+    <Property name="orientation" value="0.973769 -0.0887168 -0.201144 0.0586452"/>
+    <Property name="scale" value="0.691615 0.691615 0.691615"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4800 -1896.8 5500"/>
+    <Property name="orientation" value="0.997854 0.00579472 -0.0494626 0.042459"/>
+    <Property name="scale" value="0.74074 0.74074 0.74074"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="4200 -2039.91 5300"/>
+    <Property name="orientation" value="-0.475108 0.0537083 -0.877931 -0.0248882"/>
+    <Property name="scale" value="0.642214 0.642214 0.642214"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="4020.76 -1909.68 4245.67"/>
+    <Property name="orientation" value="0.954764 0.0327567 0.284921 0.0785095"/>
+    <Property name="scale" value="0.4995 0.4995 0.4995"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4432.65 -1918.38 5100"/>
+    <Property name="orientation" value="0.910812 -0.0832668 0.402774 -0.0354653"/>
+    <Property name="scale" value="1.11111 1.11111 1.11111"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4252.15 -1902.74 4532.15"/>
+    <Property name="orientation" value="0.752215 -0.0900126 0.65267 -0.00942728"/>
+    <Property name="scale" value="1.11111 1.11111 1.11111"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物01.mesh"/>
+    <Property name="position" value="4350.61 -1887.64 4500"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="4600 -1922.2 5500"/>
+    <Property name="orientation" value="0.963453 0.0269119 0.255936 -0.0743637"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物01.mesh"/>
+    <Property name="position" value="5266.95 -1895.33 5200"/>
+    <Property name="orientation" value="0.99731 -0.0353755 -0.0101334 -0.063388"/>
+    <Property name="scale" value="0.439561 0.439561 0.439561"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="5302.53 -1899.58 5064.96"/>
+    <Property name="orientation" value="0.910812 -0.0832668 0.402774 -0.0354653"/>
+    <Property name="scale" value="1.11111 1.11111 1.11111"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="2500 -2043.77 6353.08"/>
+    <Property name="orientation" value="-0.599395 0.062114 0.797403 -0.031838"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳01.mesh"/>
+    <Property name="position" value="-2900 -1807.07 1700"/>
+    <Property name="orientation" value="-0.237021 0.160971 0.957444 0.0347583"/>
+    <Property name="scale" value="1.72619 1.72619 1.72619"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树05.mesh"/>
+    <Property name="position" value="-3600 -1957.52 300"/>
+    <Property name="orientation" value="0.439363 -0.129795 -0.882078 -0.109777"/>
+    <Property name="scale" value="2.34375 2.34375 2.34375"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树04.mesh"/>
+    <Property name="position" value="-3590.35 -1914.57 437.71"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草03.mesh"/>
+    <Property name="position" value="-4000 -1989.88 3500"/>
+    <Property name="scale" value="0.833333 1.33333 1.83333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树06.mesh"/>
+    <Property name="position" value="-4800 -1845.89 -5100"/>
+    <Property name="scale" value="2.3 2.3 2.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树06.mesh"/>
+    <Property name="position" value="-4795.01 -1880.93 -5000"/>
+    <Property name="orientation" value="0.902891 0 -0.429871 0"/>
+    <Property name="scale" value="2.99 2.99 2.99"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_夙阳镇瀑布_02"/>
+    <Property name="position" value="-3967 -1857.43 -5558"/>
+    <Property name="orientation" value="0.98183 0.00123376 0.189139 0.01509"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物03.mesh"/>
+    <Property name="position" value="-4200 -2029.94 3496.02"/>
+    <Property name="orientation" value="0.989065 -0.142377 -0.0246301 0.0294848"/>
+    <Property name="scale" value="1.16188 1.16188 1.16188"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚02.mesh"/>
+    <Property name="position" value="-3500 -2137.17 3700"/>
+    <Property name="orientation" value="0.819424 0.429983 0.302993 0.227718"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳02.mesh"/>
+    <Property name="position" value="-2800 -1823.25 1800"/>
+    <Property name="orientation" value="-0.9895 -0.0753977 0.110388 -0.0549175"/>
+    <Property name="scale" value="2.21719 2.21719 2.21719"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="shuiyuedongtian.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="-1900 -1701.85 -500"/>
+    <Property name="orientation" value="0.937472 -0.0143748 0.346175 -0.0332151"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="600 -1693.79 -1000"/>
+    <Property name="orientation" value="0.935374 0.0733646 0.345183 0.0232824"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_浪花_01"/>
+    <Property name="position" value="-830.464 -1852.99 2360.22"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterqing"/>
+    <Property name="position" value="4500 -1779.03 -4200"/>
+    <Property name="texture rotate" value="120"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.039216 0.462745 0.619608 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="50"/>
+    <Property name="ShaderParams.uvScale" value="0.2 0.2"/>
+    <Property name="ShaderParams.Wave Speed" value="-4"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.8"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.8"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.2"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.01"/>
+    <Property name="ShaderParams.SunShine Pow" value="12"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.1"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.05"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-100 -1846.61 6400"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻02.mesh"/>
+    <Property name="position" value="-1700 -2737.86 5200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="3040.14 -1615.38 -4395.39"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="655.873 -1336.14 -5603.62"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="4400 -1631.17 -5000"/>
+    <Property name="orientation" value="0.976801 0 0 0.214148"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="5200 -1636.54 -2400"/>
+    <Property name="orientation" value="0.906685 0.081463 -0.392337 0.131741"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-2645.97 -1725.35 -5571.15"/>
+    <Property name="orientation" value="0.286075 0.00585321 0.958187 0.00174753"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="-900 -1854.03 2200"/>
+    <Property name="orientation" value="0.937472 -0.0143748 0.346175 -0.0332151"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="900 -1761.26 -900"/>
+    <Property name="orientation" value="0.86107 0.326798 0.14008 -0.363511"/>
+    <Property name="scale" value="1.76 1.76 1.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="-1000 -1661.17 -1187.51"/>
+    <Property name="orientation" value="0.957738 0.0315063 0.285271 0.0191597"/>
+    <Property name="scale" value="1.76 1.76 1.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="-1500 -1761.68 -800"/>
+    <Property name="orientation" value="0.513773 -0.0232266 0.705054 -0.48826"/>
+    <Property name="scale" value="1.76 1.76 1.76"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="萤火虫烟花"/>
+    <Property name="position" value="4506.73 -2136.6 -4250"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="萤火虫烟花"/>
+    <Property name="position" value="-4302.83 -2156.69 -3924.84"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_水底水纹"/>
+    <Property name="position" value="4853.85 -1659.41 -4383.66"/>
+    <Property name="orientation" value="0.549024 0.566362 0.0792708 0.609526"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_水底水纹"/>
+    <Property name="position" value="-5600 -1493.82 -4070"/>
+    <Property name="orientation" value="0.0211205 0.694786 0.519423 -0.497009"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海藻01.mesh"/>
+    <Property name="position" value="-3200 -2765.29 5700"/>
+    <Property name="orientation" value="0.665863 0.165222 0.710901 -0.154755"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物02.mesh"/>
+    <Property name="position" value="-200 -2566.84 4629.76"/>
+    <Property name="orientation" value="0.575446 0.057153 0.815378 0.0273775"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草03.mesh"/>
+    <Property name="position" value="-2052.32 -2061.67 4002.11"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草01.mesh"/>
+    <Property name="position" value="-1868.37 -2094.19 4064.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草06.mesh"/>
+    <Property name="position" value="-1721.35 -2081.15 4094.17"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草06.mesh"/>
+    <Property name="position" value="-1555.14 -2337.03 4709.21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草06.mesh"/>
+    <Property name="position" value="-1526.68 -2347.46 4702.65"/>
+    <Property name="orientation" value="0.845323 0 0.534256 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="-1070.01 -2632.01 4924.31"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物02.mesh"/>
+    <Property name="position" value="-2200 -2976.03 5400"/>
+    <Property name="orientation" value="0.977621 0.181811 0.0759801 0.0736523"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="-2000 -3203.01 5500"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="-4400 -2589.94 5400"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="500 -2548.64 5000"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="645.968 -2855.57 5351.58"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="-2300 -2928.98 5400"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="-400 -2944.87 5200"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="6100 -2852.09 4800"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="5000 -2202.97 3100"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="0.826087 0.826087 0.826087"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="5700 -2219.33 2800"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="0.826087 0.826087 0.826087"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海草09.mesh"/>
+    <Property name="position" value="5700 -2380.13 3000"/>
+    <Property name="orientation" value="0.985745 0.140312 -0.0130824 0.0919092"/>
+    <Property name="scale" value="0.826087 0.826087 0.826087"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物03.mesh"/>
+    <Property name="position" value="5100 -2032.32 1500"/>
+    <Property name="orientation" value="0.982662 0 0 0.185408"/>
+    <Property name="scale" value="1.44 1.44 1.44"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚02.mesh"/>
+    <Property name="position" value="4000 -1972.47 4700"/>
+    <Property name="orientation" value="0.991598 0.0155709 0.0813251 0.0993932"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海豚.mesh"/>
+    <Property name="position" value="-1743 -1789.27 5478.58"/>
+    <Property name="orientation" value="0.724246 0 0.689539 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="-390.482 -1607.87 -4005"/>
+    <Property name="orientation" value="0.857729 0 0.514103 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="4764.26 -2563.58 -6713.36"/>
+    <Property name="orientation" value="0.022191 -0.0113248 -0.999689 -0.000251386"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="3100 -1873.67 -8200"/>
+    <Property name="orientation" value="0.0182022 0 -0.999834 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="-6100 -1641.18 333.001"/>
+    <Property name="orientation" value="0.596044 0.139371 0.789246 0.0489418"/>
+    <Property name="scale" value="1.3 1.69 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5200 -1529.71 -900"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="chuansongdian"/>
+    <Property name="position" value="4700 -1851.91 4700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="-4800 -1145.01 -6600"/>
+    <Property name="orientation" value="-0.158316 0.133775 0.978042 0.0216541"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-4800 -1527.87 -5700"/>
+    <Property name="orientation" value="-0.226463 0 0.974019 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石02.mesh"/>
+    <Property name="position" value="-500 -1380.58 -5900"/>
+    <Property name="orientation" value="-0.0439789 0.104666 -0.989556 0.0888044"/>
+    <Property name="scale" value="1.32222 1.32222 1.32222"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="-3700 -1549.51 -6800"/>
+    <Property name="orientation" value="0.326905 0.0766076 0.941568 -0.0265976"/>
+    <Property name="scale" value="1.32 1.32 1.32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-2100 -1381.18 -5400"/>
+    <Property name="orientation" value="-0.114715 -0.0581063 0.991674 -0.00672164"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-3400 -1784.64 -6800"/>
+    <Property name="orientation" value="0.98673 0 0.162372 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="900 -1302.99 -6425.36"/>
+    <Property name="orientation" value="0.983027 -0.0248156 0.169761 0.0649464"/>
+    <Property name="scale" value="1.27273 1.27273 1.27273"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="200 -1248.69 -5900"/>
+    <Property name="orientation" value="0.834603 0 -0.550852 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-600 -2288.77 -7300"/>
+    <Property name="orientation" value="0.0182022 0 -0.999834 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-200 -1585.7 -4900"/>
+    <Property name="orientation" value="0.998795 0 -0.0490677 0"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="1600 -1582.38 -5108.19"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="200 -1471.45 -5300"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石01.mesh"/>
+    <Property name="position" value="-5200 -2077.46 -7500"/>
+    <Property name="orientation" value="0.910343 0 0.413853 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-4400 -1711.93 -2100"/>
+    <Property name="orientation" value="0.667351 0 0.744743 0"/>
+    <Property name="scale" value="0.333333 0.333333 0.333333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-6516 -1570.21 -6500"/>
+    <Property name="orientation" value="0.719246 0 0.694754 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-7100 -2003.59 -4800"/>
+    <Property name="orientation" value="0.76334 0 0.645996 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-4200 -1614.52 -5800"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-3300 -1620.49 -6000"/>
+    <Property name="orientation" value="0.999697 0 0.0245409 0"/>
+    <Property name="scale" value="0.608696 0.608696 0.608696"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-4100 -1222.07 -6200"/>
+    <Property name="orientation" value="0.999987 0 0 -0.00507364"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-6400 -1829.06 -3700"/>
+    <Property name="orientation" value="0.507609 0 0.861586 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5589.57 -1918.91 -4435.03"/>
+    <Property name="orientation" value="0.843651 0 0.536894 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-4900 -1681.07 -5100"/>
+    <Property name="orientation" value="0.864222 0.0269942 0.500634 -0.041896"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-6900 -1580.1 -2400"/>
+    <Property name="orientation" value="0.735857 0 0.677135 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="-5900 -1648.73 -2000"/>
+    <Property name="orientation" value="-0.610884 0.0409088 0.788457 -0.0589814"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="1096.23 -1420.86 -5500"/>
+    <Property name="orientation" value="0.924599 0 0.380938 0"/>
+    <Property name="scale" value="0.631579 0.631579 0.631579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-2800 -1632.79 -6200"/>
+    <Property name="orientation" value="0.730723 0 0.682672 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-1041.23 -1144 -5497.68"/>
+    <Property name="orientation" value="0.907516 0.16641 0.382246 0.0510755"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-4027.23 -1370.22 -5900"/>
+    <Property name="orientation" value="-0.06603 -0.00506257 0.997804 0.000335018"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="4500 -1511.8 -5700"/>
+    <Property name="orientation" value="-0.990264 0.00434873 -0.0317941 -0.135446"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石02.mesh"/>
+    <Property name="position" value="5300 -1577.39 -5000"/>
+    <Property name="orientation" value="0.90877 0.00777983 -0.403003 -0.107984"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="6200 -1634.42 -5600"/>
+    <Property name="orientation" value="0.926539 0 -0.376195 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="5932.4 -1670.5 -2400"/>
+    <Property name="orientation" value="-0.997087 0.0255469 0.0553679 -0.0457646"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="2100 -1557.88 -6800"/>
+    <Property name="orientation" value="0.89097 0 0.45406 0"/>
+    <Property name="scale" value="0.769231 0.769231 1.15385"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="2700 -1528.79 -5700"/>
+    <Property name="orientation" value="0.505968 -0.00651378 0.862518 0.00382113"/>
+    <Property name="scale" value="1.375 1.375 1.375"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="600 -1856.59 1800"/>
+    <Property name="scale" value="0.730769 0.730769 0.730769"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-6900 -1916.88 -1000"/>
+    <Property name="orientation" value="0.735857 0 0.677135 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石01.mesh"/>
+    <Property name="position" value="-6800 -2694.36 700"/>
+    <Property name="orientation" value="0.614536 0 0.78889 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5500 -1532.13 100"/>
+    <Property name="orientation" value="0.84787 0 -0.530204 0"/>
+    <Property name="scale" value="1.17647 1.17647 1.17647"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-5700 -1419.08 -800"/>
+    <Property name="orientation" value="0.997426 0 0.0716811 0"/>
+    <Property name="scale" value="1.03478 1.03478 1.03478"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-6100 -1538.1 1800"/>
+    <Property name="orientation" value="-0.394606 -0.036445 0.918113 0.00467063"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5600 -1558.52 1200"/>
+    <Property name="orientation" value="0.644741 0.0475277 0.761858 -0.0402214"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-5000 -1584.3 -200"/>
+    <Property name="orientation" value="0.897938 -0.0678474 -0.412762 -0.136851"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-5900 -1436.49 -1200"/>
+    <Property name="orientation" value="-0.740557 0.130162 0.6456 -0.133539"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-5700 -1480.2 -1300"/>
+    <Property name="orientation" value="0.584763 0.252101 0.770097 0.0380508"/>
+    <Property name="scale" value="1.04895 1.04895 1.04895"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海片/水月洞天海片128.mesh"/>
+    <Property name="position" value="-80 -1857.16 -112"/>
+    <Property name="orientation" value="0.707109 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5400 -1738.16 1700"/>
+    <Property name="orientation" value="0.644741 0.0475277 0.761858 -0.0402214"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石04.mesh"/>
+    <Property name="position" value="6304.92 -1892.44 -1148.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="6200 -1702.11 800"/>
+    <Property name="orientation" value="-0.635068 -0.0332798 0.770396 0.0454443"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-4800 -1618.36 200"/>
+    <Property name="orientation" value="0.879237 0 0.476384 0"/>
+    <Property name="scale" value="0.784313 0.784313 0.784313"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5163.44 -1670.36 1200"/>
+    <Property name="orientation" value="0.879237 0 0.476384 0"/>
+    <Property name="scale" value="0.435729 0.435729 0.435729"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-7400 -2293.94 1900"/>
+    <Property name="orientation" value="0.752104 0 -0.659044 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5700 -2044.98 5500"/>
+    <Property name="orientation" value="0.180441 0.0637273 -0.981436 -0.0128035"/>
+    <Property name="scale" value="0.913043 0.913043 0.913043"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="6100 -1444.42 -1900"/>
+    <Property name="scale" value="1.3125 1.3125 1.3125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="5900 -1834.33 0"/>
+    <Property name="orientation" value="0.675745 0 -0.737136 0"/>
+    <Property name="scale" value="1.3125 1.3125 1.3125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="5200 -1752.67 -2800"/>
+    <Property name="orientation" value="0.884576 0 0.466393 0"/>
+    <Property name="scale" value="0.631579 0.631579 0.631579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="5400 -1686.12 -1700"/>
+    <Property name="orientation" value="0.757208 0 0.653172 0"/>
+    <Property name="scale" value="0.631579 0.631579 0.631579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-4700 -1658.53 -2200"/>
+    <Property name="orientation" value="0.891519 0 -0.452981 0"/>
+    <Property name="scale" value="0.555555 0.555555 0.555555"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-3300 -1814.37 -4400"/>
+    <Property name="orientation" value="0.992479 0 0 -0.122411"/>
+    <Property name="scale" value="0.362319 0.362319 0.362319"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-3400 -1876.9 -3800"/>
+    <Property name="orientation" value="0.952446 0 0.304704 0"/>
+    <Property name="scale" value="0.333333 0.333333 0.333333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松果.mesh"/>
+    <Property name="position" value="-3800 -1737.73 -2400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松果.mesh"/>
+    <Property name="position" value="-3100 -1742.55 -3600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松果.mesh"/>
+    <Property name="position" value="-4600 -1728.68 -1700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="3400 -2740.29 -6600"/>
+    <Property name="orientation" value="0.89097 0 0.45406 0"/>
+    <Property name="scale" value="0.769231 0.769231 1.15385"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="2000 -1610.54 -5500"/>
+    <Property name="orientation" value="0.958029 0 0.286669 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-1200 -1403.06 -5100"/>
+    <Property name="orientation" value="0.478043 0 0.878336 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石02.mesh"/>
+    <Property name="position" value="-2800 -1283.49 -6300"/>
+    <Property name="orientation" value="0.9947 0.0333948 0.0448326 -0.0862832"/>
+    <Property name="scale" value="1.13333 1.13333 1.13333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-900 -950.25 -6500"/>
+    <Property name="orientation" value="-0.994588 -0.0283732 -0.0519405 0.0853389"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-800 -2764.21 -8500"/>
+    <Property name="orientation" value="0.997691 0 0.0679149 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-2800 -1382.9 -7200"/>
+    <Property name="orientation" value="0.00213457 0.0158266 -0.998649 -0.0493562"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石04.mesh"/>
+    <Property name="position" value="-1800 -2092.97 -6600"/>
+    <Property name="orientation" value="-0.23726 0 0.971446 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="-895.842 -1792 1636.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-5239.39 -1510.25 1292.38"/>
+    <Property name="orientation" value="0.652198 0.124798 0.739561 -0.110056"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-4658.83 -1566.28 322.621"/>
+    <Property name="orientation" value="0.838302 0.151306 0.519194 -0.0692347"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-5680.15 -1002.8 301.794"/>
+    <Property name="orientation" value="0.520048 0.104746 0.837773 -0.129287"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5700 -1903.29 2300"/>
+    <Property name="orientation" value="-0.364454 -0.0365779 0.930494 0.00347957"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-5423.35 -1719.76 2238.6"/>
+    <Property name="orientation" value="0.701656 0.132092 0.692814 -0.101185"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-5704.98 -1569.71 -2000"/>
+    <Property name="orientation" value="0.782344 0.143646 0.600209 -0.0839787"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-5731.18 -1546.24 -3400"/>
+    <Property name="orientation" value="0.616816 0.119502 0.769318 -0.115784"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-4700 -1544.17 -5700"/>
+    <Property name="orientation" value="0.916013 0.161062 0.365011 -0.0417808"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-5500 -1369.06 -5600"/>
+    <Property name="orientation" value="0.874314 0 0.485358 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-5715.57 -1547.62 -4828.19"/>
+    <Property name="orientation" value="0.952371 0 0.304943 0"/>
+    <Property name="scale" value="0.8 0.56 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="-2400 -1752.27 -4500"/>
+    <Property name="orientation" value="0.832921 -0.0197287 -0.553024 -0.00408368"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="-792.125 -1804.86 1757.73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="4420.56 -1856.34 -418.305"/>
+    <Property name="orientation" value="0.978034 0 0.208443 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-2200 -2097.03 -9700"/>
+    <Property name="orientation" value="0.997691 0 0.0679149 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="600 -746.18 -5937"/>
+    <Property name="orientation" value="0.98355 0.16615 0.0702998 0.00898488"/>
+    <Property name="scale" value="1.71429 1.71429 1.71429"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="200 -1410.88 -5130.01"/>
+    <Property name="orientation" value="0.985467 0.165709 0.0341682 0.0150745"/>
+    <Property name="scale" value="0.576923 0.576923 0.576923"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="900 -1202.78 -9400"/>
+    <Property name="orientation" value="0.0182022 0 -0.999834 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="6204.85 -1401.5 -530.014"/>
+    <Property name="orientation" value="0.954215 0.15451 -0.24857 0.0617512"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="5949.99 -1348.94 900"/>
+    <Property name="orientation" value="0.65671 0.0944253 -0.735558 0.137005"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="5300 -1611.45 -1700"/>
+    <Property name="orientation" value="0.718587 0.106058 -0.675238 0.128212"/>
+    <Property name="scale" value="0.888889 0.888889 0.888889"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="5523.16 -1651.45 0"/>
+    <Property name="orientation" value="0.707479 0.103953 -0.686868 0.129925"/>
+    <Property name="scale" value="1.09091 1.09091 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="-6500 -546.1 -1000"/>
+    <Property name="orientation" value="0.755939 0.139921 0.633142 -0.0900496"/>
+    <Property name="scale" value="3.12 3.12 3.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="-3100 -2476.66 -8300"/>
+    <Property name="orientation" value="0.790917 0 0.611924 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="-2143.93 -1545.13 -5049.5"/>
+    <Property name="orientation" value="-0.989738 -0.114922 -0.0504509 -0.068303"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石05.mesh"/>
+    <Property name="position" value="4900 -1770.94 -4600"/>
+    <Property name="orientation" value="0.369952 0 0.929049 0"/>
+    <Property name="scale" value="0.821053 0.821053 0.821053"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石01.mesh"/>
+    <Property name="position" value="2400 -1597.65 -4700"/>
+    <Property name="orientation" value="0.477123 0.035514 0.876077 0.0597713"/>
+    <Property name="scale" value="0.652682 0.652682 0.652682"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="900 -1033.38 -6138.53"/>
+    <Property name="orientation" value="0.969872 0.166132 0.177933 -0.00932359"/>
+    <Property name="scale" value="2.02106 2.02106 2.02106"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="2235.75 -1322.01 -4497.08"/>
+    <Property name="orientation" value="0.866558 0.135151 -0.470521 0.0970612"/>
+    <Property name="scale" value="1.38948 1.38948 1.38948"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="4800 -1661.24 -4500"/>
+    <Property name="orientation" value="0.956699 0.155132 -0.238831 0.0601735"/>
+    <Property name="scale" value="1.38948 1.38948 1.38948"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="4303.76 -1260.47 -5448.41"/>
+    <Property name="orientation" value="0.982273 0.166275 0.0863303 0.00627425"/>
+    <Property name="scale" value="1.66738 1.66738 1.66738"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="5329.33 -1394.6 -4751.66"/>
+    <Property name="orientation" value="0.950571 0.153614 -0.262162 0.0639502"/>
+    <Property name="scale" value="1.66738 1.66738 1.66738"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新贝壳05.mesh"/>
+    <Property name="position" value="5060.34 -1606.38 -2882.46"/>
+    <Property name="orientation" value="0.43571 0.0542813 -0.884574 0.157291"/>
+    <Property name="scale" value="0.926322 0.926322 0.926322"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="-1700 -1723.35 -1000"/>
+    <Property name="orientation" value="0.705091 -0.0533491 -0.705091 -0.0533491"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="-4100 -1722.58 -400"/>
+    <Property name="orientation" value="0.0752914 0.0465133 -0.995409 -0.0364389"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-4700 -1744.09 -1765.8"/>
+    <Property name="orientation" value="0.686953 -0.0225523 0.725197 -0.0409456"/>
+    <Property name="scale" value="0.678732 0.678732 0.678732"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="761.367 -1717.52 -4974.94"/>
+    <Property name="orientation" value="0.72431 0.0995957 0.663807 0.15753"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-4386.81 -1791.74 -2400"/>
+    <Property name="orientation" value="0.794546 0.0995554 -0.591354 -0.095316"/>
+    <Property name="scale" value="0.631579 0.631579 0.631579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="5600 -1952.72 -4600"/>
+    <Property name="orientation" value="0.960547 0.196553 0.155258 0.120852"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="3200 -1746.87 -4400"/>
+    <Property name="orientation" value="0.976771 0.00671549 0.181142 -0.114248"/>
+    <Property name="scale" value="0.636364 0.636364 0.636364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="4886.08 -1711.01 -2459.03"/>
+    <Property name="orientation" value="0.978487 0.132852 0.122063 0.100044"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="2400 -1573.6 -4150.64"/>
+    <Property name="orientation" value="0.973451 0.228337 -0.00779503 0.01395"/>
+    <Property name="scale" value="0.818518 0.818518 0.818518"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="4871.82 -1659.27 -2522.89"/>
+    <Property name="orientation" value="0.979446 -0.0305654 0.178671 0.0884389"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-600 -1541.11 -5500"/>
+    <Property name="orientation" value="0.530931 0.0410754 0.845287 0.0437316"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="3399.8 -1479.45 -5500"/>
+    <Property name="orientation" value="0.967779 0.250198 0.00708739 -0.0274144"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-5731.86 -1676.68 -3116.09"/>
+    <Property name="orientation" value="0.998973 0 0 -0.0452958"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-5800 -1727.38 -3100"/>
+    <Property name="orientation" value="0.682341 -0.158968 0.707918 0.0893951"/>
+    <Property name="scale" value="0.452488 0.452488 0.452488"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-900 -1243.9 -5500"/>
+    <Property name="orientation" value="0.726264 -0.0311013 0.685921 -0.0329305"/>
+    <Property name="scale" value="0.705882 0.705882 0.705882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="4400 -1655.91 -4900"/>
+    <Property name="orientation" value="0.935811 0.263286 -0.185257 0.143579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-3900 -1815.82 -2400"/>
+    <Property name="orientation" value="0.799478 -0.0452649 -0.598849 0.0128163"/>
+    <Property name="scale" value="0.746412 0.746412 0.746412"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-5200 -1667.98 -2000"/>
+    <Property name="orientation" value="0.650578 0.121956 0.749575 0.0034319"/>
+    <Property name="scale" value="1.18339 1.18339 1.18339"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-249.533 -1589.37 -5627.6"/>
+    <Property name="orientation" value="0.720771 0.0944196 0.681346 0.085671"/>
+    <Property name="scale" value="1.34118 1.34118 1.34118"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-5400 -1602.28 -2400"/>
+    <Property name="orientation" value="0.714389 0.0658033 0.683465 -0.134878"/>
+    <Property name="scale" value="1.34118 1.34118 1.34118"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-5300 -1493.82 -5300"/>
+    <Property name="orientation" value="0.343578 0.269449 0.897808 0.0573322"/>
+    <Property name="scale" value="1.41176 1.41176 1.41176"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="5500 -1731.68 -700"/>
+    <Property name="orientation" value="0.10941 0.228872 -0.965584 0.057352"/>
+    <Property name="scale" value="1.17647 1.17647 1.17647"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="5400 -1804.11 -600"/>
+    <Property name="orientation" value="0.446202 0.213098 -0.868234 -0.0407174"/>
+    <Property name="scale" value="0.823529 0.823529 0.823529"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="5700 -1592.9 700"/>
+    <Property name="orientation" value="0.446233 0.366111 -0.8156 0.0403797"/>
+    <Property name="scale" value="0.823529 0.823529 0.823529"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-3200 -1788.26 -3782.05"/>
+    <Property name="orientation" value="0.759322 -0.0537805 -0.644595 0.0709225"/>
+    <Property name="scale" value="0.421052 0.421052 0.421052"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-3224.48 -1774.55 -3612.21"/>
+    <Property name="orientation" value="0.221116 0.00576083 -0.974958 -0.0229419"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="900 -1613.13 -5000"/>
+    <Property name="orientation" value="0.726264 -0.0311013 0.685921 -0.0329305"/>
+    <Property name="scale" value="0.705882 0.705882 0.705882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="5100 -1729.41 -2000"/>
+    <Property name="orientation" value="0.848198 0.231766 -0.466053 0.0981581"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="1700 -1387.51 -5900"/>
+    <Property name="orientation" value="0.973451 0.228337 -0.00779503 0.01395"/>
+    <Property name="scale" value="1.14593 1.14593 1.14593"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-2100 -1247.7 -5900"/>
+    <Property name="orientation" value="0.709043 0.0904794 0.680638 -0.160628"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-2034.33 -1262.66 -5800"/>
+    <Property name="orientation" value="0.950516 0.103243 0.210368 0.203964"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-1140.56 -1211.41 -5500"/>
+    <Property name="orientation" value="0.907908 0.198969 -0.360353 0.0791023"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-1300 -1518.21 -4700"/>
+    <Property name="orientation" value="0.732651 0.056214 0.636142 0.235336"/>
+    <Property name="scale" value="0.705882 0.705882 0.705882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-3800 -1744.86 400"/>
+    <Property name="orientation" value="0.932072 0.104146 -0.319266 -0.135882"/>
+    <Property name="scale" value="0.746412 0.746412 0.746412"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-2800 -1754.31 -5200"/>
+    <Property name="orientation" value="0.720871 0.281269 -0.623927 0.109293"/>
+    <Property name="scale" value="0.631579 0.631579 0.631579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-2600 -1643.34 -5100"/>
+    <Property name="orientation" value="0.998973 0 0 -0.0452958"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-500 -1275.12 -5800"/>
+    <Property name="orientation" value="0.839951 0.182746 0.493385 0.132877"/>
+    <Property name="scale" value="1.34118 1.34118 1.34118"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="4100 -1755.15 -2900"/>
+    <Property name="orientation" value="0.870901 -0.240811 0.402969 -0.145444"/>
+    <Property name="scale" value="0.838234 0.838234 0.838234"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="6000 -2030.52 -3700"/>
+    <Property name="orientation" value="0.746862 -0.125043 0.640893 0.125733"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-5100 -1713.87 -1600"/>
+    <Property name="orientation" value="0.885704 -0.177616 -0.0270634 -0.428072"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-6190.69 -1565.74 -4899.15"/>
+    <Property name="orientation" value="0.343578 0.269449 0.897808 0.0573322"/>
+    <Property name="scale" value="1.41176 1.41176 1.41176"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-1300 -1002.41 -6300"/>
+    <Property name="orientation" value="0.950516 0.103243 0.210368 0.203964"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-2100 -1042.43 -6600"/>
+    <Property name="orientation" value="0.0810504 0.159572 0.983288 -0.0332837"/>
+    <Property name="scale" value="0.895925 0.895925 0.895925"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="100 -1600.15 -4800"/>
+    <Property name="orientation" value="0.72431 0.0995957 0.663807 0.15753"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树03.mesh"/>
+    <Property name="position" value="5374.84 -1774.54 -1103.23"/>
+    <Property name="orientation" value="0.938251 0.121093 -0.321661 -0.0394339"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树03.mesh"/>
+    <Property name="position" value="3486.49 -1475.65 -5535.37"/>
+    <Property name="orientation" value="0.839226 0.19066 0.405696 -0.307834"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树03.mesh"/>
+    <Property name="position" value="5186.69 -1675.42 -2035.37"/>
+    <Property name="orientation" value="0.839226 0.19066 0.405696 -0.307834"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树03.mesh"/>
+    <Property name="position" value="3295.04 -1749.2 -3485.66"/>
+    <Property name="orientation" value="0.877309 0.124198 0.430715 -0.171435"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="-5390.38 -1750.16 -2499.16"/>
+    <Property name="orientation" value="0.83153 -0.119397 0.514326 -0.17253"/>
+    <Property name="scale" value="0.8125 0.8125 0.8125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="3399.8 -1461.3 -5565.93"/>
+    <Property name="orientation" value="0.853117 0.128499 0.479053 -0.161811"/>
+    <Property name="scale" value="1.26 1.26 1.26"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="5719.16 -1717.11 -3100.22"/>
+    <Property name="orientation" value="0.993591 0 0 0.113036"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="-4800.2 -1715.27 -1265.93"/>
+    <Property name="orientation" value="0.838086 0.165082 0.467709 -0.22716"/>
+    <Property name="scale" value="0.700001 0.700001 0.700001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="-5800.2 -1737.05 -3065.93"/>
+    <Property name="orientation" value="0.868326 0.0364367 0.494648 0.000948487"/>
+    <Property name="scale" value="0.700001 0.700001 0.700001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="-2600 -1736.63 -4800"/>
+    <Property name="orientation" value="0.933368 0.0956341 0.294962 0.180752"/>
+    <Property name="scale" value="1.12 1.12 1.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="-5000 -1789.19 -4800"/>
+    <Property name="orientation" value="0.545044 0.361223 0.756595 0.000725608"/>
+    <Property name="scale" value="0.700001 0.700001 0.700001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="5100 -1693.33 -2065.93"/>
+    <Property name="orientation" value="0.853117 0.128499 0.479053 -0.161811"/>
+    <Property name="scale" value="1.26 1.26 1.26"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="3300 -1789.13 -3565.93"/>
+    <Property name="orientation" value="0.850655 -0.12363 0.505121 0.0771248"/>
+    <Property name="scale" value="0.7875 0.7875 0.7875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="6300 -702.783 -2400"/>
+    <Property name="orientation" value="0.86028 0.355363 -0.335603 0.144918"/>
+    <Property name="scale" value="1.26 1.26 1.26"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海豚.mesh"/>
+    <Property name="position" value="-1100 -1906.48 8300"/>
+    <Property name="orientation" value="0.724246 0 0.689539 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="6300 -1471.97 -2900"/>
+    <Property name="orientation" value="0.575014 0 -0.818144 0"/>
+    <Property name="scale" value="1.3125 1.3125 1.3125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石04.mesh"/>
+    <Property name="position" value="7600 -1944.42 -2400"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="6900 -1639.34 -100"/>
+    <Property name="orientation" value="0.87183 0 -0.489808 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="6200 -1588.76 1600"/>
+    <Property name="orientation" value="0.675745 0 -0.737136 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="6400 -1950.67 5200"/>
+    <Property name="orientation" value="0.973769 -0.0887168 -0.201144 0.0586452"/>
+    <Property name="scale" value="0.642214 0.642214 0.642214"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="500 -1624.08 -4200"/>
+    <Property name="orientation" value="1 2.38419e-007 -4.47035e-008 2.61848e-007"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="4600 -1843.88 6300"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="200 -2035.11 5600"/>
+    <Property name="orientation" value="0.995896 0 0 -0.0904988"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="6100 -1978.3 6800"/>
+    <Property name="orientation" value="-0.0773297 0 0.997005 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="6400 -1919.53 3400"/>
+    <Property name="orientation" value="0.743481 0 0.668756 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="6300 -1919.44 2600"/>
+    <Property name="orientation" value="-0.553999 0 0.832516 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="6400 -2052.74 4800"/>
+    <Property name="orientation" value="0.959638 0 0.281238 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="6400 -1890.94 5200"/>
+    <Property name="orientation" value="0.981811 -0.00214694 -0.18952 -0.0111223"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="6300 -1914.17 3700"/>
+    <Property name="orientation" value="-0.510243 0.0490671 0.858626 -0.000185265"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="6600 -1895.31 6200"/>
+    <Property name="orientation" value="-0.0283161 0 0.999598 0"/>
+    <Property name="scale" value="1.92 1.92 1.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="-6300 -1965.02 5800"/>
+    <Property name="orientation" value="0.631604 -0.0594243 0.76961 -0.0724086"/>
+    <Property name="scale" value="1.16112 1.16112 1.16112"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="4400 -2013.88 5800"/>
+    <Property name="orientation" value="0.986541 0 0 0.163516"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="4900 -1856.38 6400"/>
+    <Property name="orientation" value="0.986541 0 0 0.163516"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="5900 -1910.96 7100"/>
+    <Property name="orientation" value="0.00186254 0.163516 0.986539 0.000308723"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="3800 -1852.92 6200"/>
+    <Property name="orientation" value="0.99756 0 0 -0.0697987"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="500 -1919.07 9400"/>
+    <Property name="orientation" value="0.997561 0 -0.0697982 0"/>
+    <Property name="scale" value="1.74546 1.74546 1.74546"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="2000 -1935.69 6100"/>
+    <Property name="orientation" value="0.0127106 -0.0284479 0.998748 0.0390806"/>
+    <Property name="scale" value="1.09091 1.09091 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5100 -1892.97 6300"/>
+    <Property name="orientation" value="0.973769 -0.0887168 -0.201144 0.0586452"/>
+    <Property name="scale" value="0.642214 0.642214 0.642214"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5700 -1891.56 6100"/>
+    <Property name="orientation" value="0.617872 -0.0835553 0.781582 0.0193835"/>
+    <Property name="scale" value="0.491105 0.491105 0.491105"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5400 -1871.43 5400"/>
+    <Property name="orientation" value="0.973769 -0.0887168 -0.201144 0.0586452"/>
+    <Property name="scale" value="0.290595 0.290595 0.290595"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="3300 -2148.4 6300"/>
+    <Property name="orientation" value="0.942849 0.0337021 -0.310227 0.116861"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="3446.94 -1721.32 -1400"/>
+    <Property name="orientation" value="0.00376564 0.000270631 -0.997418 -0.0716816"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_夙阳镇瀑布_02"/>
+    <Property name="position" value="5587 -1697.4 -3943"/>
+    <Property name="orientation" value="0.633725 -0.0126832 -0.773405 0.00826847"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_4.mesh"/>
+    <Property name="position" value="5863.39 -1737.97 -3990.6"/>
+    <Property name="orientation" value="0.707106 -2.71673e-007 -0.707107 -3.30677e-007"/>
+    <Property name="scale" value="0.416667 0.81852 0.322581"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="5800 -1729.51 -3993.65"/>
+    <Property name="orientation" value="0.707106 5.32981e-008 -0.707107 -3.79216e-009"/>
+    <Property name="scale" value="0.911242 0.814053 0.356483"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="6771.9 -2084.39 -3946.21"/>
+    <Property name="orientation" value="0.80505 0 -0.593207 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石02.mesh"/>
+    <Property name="position" value="4900 -1447.93 -7400"/>
+    <Property name="orientation" value="0.946915 0 -0.321484 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石04.mesh"/>
+    <Property name="position" value="8200 -1564.97 -3200"/>
+    <Property name="orientation" value="0.769405 0 0.638761 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石04.mesh"/>
+    <Property name="position" value="7500 -1644.48 -1500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="551.128 -1693.24 -1300"/>
+    <Property name="orientation" value="-0.931657 0.0804996 0.352217 -0.0383845"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="-6600 -1952.74 4900"/>
+    <Property name="orientation" value="0.723162 0.0547159 0.688506 -0.000929853"/>
+    <Property name="scale" value="2.04 2.04 2.04"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="-2899 -2180.25 6400"/>
+    <Property name="orientation" value="0.998045 0.0413698 0.0301569 0.0358222"/>
+    <Property name="scale" value="1.02143 1.02143 1.02143"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-3900 -1800.64 6300"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="-7500 -1966.77 9400"/>
+    <Property name="orientation" value="0.170888 -0.0106931 0.984867 -0.0267305"/>
+    <Property name="scale" value="1.77692 1.77692 1.77692"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="-2000 -1945.42 6000"/>
+    <Property name="orientation" value="0.994998 0 0 -0.0998962"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石08.mesh"/>
+    <Property name="position" value="1800 -1902.62 9100"/>
+    <Property name="orientation" value="0.999856 0 0 -0.0169915"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="1100 -1961.4 6000"/>
+    <Property name="orientation" value="0.238334 0.087869 -0.966957 -0.0216578"/>
+    <Property name="scale" value="0.505051 0.505051 0.505051"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="-307.545 -1812.59 305.553"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="-300 -1780.55 220.931"/>
+    <Property name="orientation" value="0.932703 0.00240998 0.352654 0.0754691"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="-400 -1780.17 400"/>
+    <Property name="orientation" value="0.426935 0 -0.904282 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海豚.mesh"/>
+    <Property name="position" value="-6900 -1970.78 8800"/>
+    <Property name="orientation" value="0.724246 0 0.689539 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-6200 -1858.71 6400"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="1500 -1803.43 6200"/>
+    <Property name="scale" value="4.02628 4.38079 4.7353"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-1700 -1897.07 6300"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="-1100 -1991.57 6100"/>
+    <Property name="orientation" value="0.548275 -0.0338607 0.834541 0.0422151"/>
+    <Property name="scale" value="1.42418 1.42418 1.42418"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="-5700 -2049.56 3500"/>
+    <Property name="orientation" value="-0.953798 0.0657096 0.291299 0.0330754"/>
+    <Property name="scale" value="0.785124 0.785124 0.785124"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树01.mesh"/>
+    <Property name="position" value="-5440.19 -1802.47 -4871.41"/>
+    <Property name="orientation" value="0.789388 0.341763 0.50497 -0.0711707"/>
+    <Property name="scale" value="0.700001 0.700001 0.700001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="4100 -1949.41 4724.18"/>
+    <Property name="orientation" value="0.832655 0.0191449 -0.552355 -0.0349142"/>
+    <Property name="scale" value="0.79365 0.79365 0.79365"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="-7200 -1980.07 2900"/>
+    <Property name="orientation" value="0.668755 0 -0.743481 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="-6300 -1901.46 2600"/>
+    <Property name="orientation" value="0.81431 0 0.580429 0"/>
+    <Property name="scale" value="0.454545 0.454545 0.454545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新水月洞天岩石03.mesh"/>
+    <Property name="position" value="-6100 -1927.76 3700"/>
+    <Property name="orientation" value="0.465696 0.0515595 0.88325 -0.0183386"/>
+    <Property name="scale" value="1.12 1.12 1.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="-7100 -1883.54 3100"/>
+    <Property name="orientation" value="-0.670312 0.0806962 0.733987 0.0736955"/>
+    <Property name="scale" value="0.484848 0.484848 0.484848"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="5500 -1897.35 5200"/>
+    <Property name="orientation" value="0.979075 0 0 -0.2035"/>
+    <Property name="scale" value="0.692457 0.692457 0.692457"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚03.mesh"/>
+    <Property name="position" value="5200 -1963.33 4800"/>
+    <Property name="orientation" value="0.979474 -0.113883 -0.0166551 -0.165468"/>
+    <Property name="scale" value="1.11111 1.11111 1.11111"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物01.mesh"/>
+    <Property name="position" value="5200 -1912.33 5000"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海底植物01.mesh"/>
+    <Property name="position" value="4800 -1911.44 5900"/>
+    <Property name="orientation" value="0.999856 0 -0.016991 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="6400 -2282.64 6300"/>
+    <Property name="orientation" value="0.973769 -0.0887168 -0.201144 0.0586452"/>
+    <Property name="scale" value="0.290595 0.290595 0.290595"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5600 -1881.4 5600"/>
+    <Property name="orientation" value="0.584918 -0.105088 -0.804087 -0.0163238"/>
+    <Property name="scale" value="0.290595 0.290595 0.290595"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="6300 -1897.23 4300"/>
+    <Property name="orientation" value="0.973769 -0.0887168 -0.201144 0.0586452"/>
+    <Property name="scale" value="0.494011 0.494011 0.494011"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="3540.74 -1901.71 4600"/>
+    <Property name="orientation" value="0.138763 0.00657635 0.990295 0.00205097"/>
+    <Property name="scale" value="0.4995 0.4995 0.4995"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="5700 -1906.42 2600"/>
+    <Property name="orientation" value="0.80251 0.120004 -0.558419 0.172459"/>
+    <Property name="scale" value="0.909092 0.909092 0.909092"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="3400 -1776.58 -1100"/>
+    <Property name="orientation" value="0.511997 0.0644857 0.842231 0.15604"/>
+    <Property name="scale" value="2.112 2.112 2.112"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="3500 -1782.76 -1100"/>
+    <Property name="orientation" value="-0.0645575 -0.106771 0.99117 -0.0448723"/>
+    <Property name="scale" value="1.24235 1.24235 1.24235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-2700 -2005.42 5800"/>
+    <Property name="orientation" value="-0.156557 0 0.987669 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-5600 -1952.24 6400"/>
+    <Property name="orientation" value="-0.0471668 -0.0309411 -0.998287 0.0154567"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-7000 -1888.35 4100"/>
+    <Property name="orientation" value="-0.680827 -0.00189066 -0.73244 -0.00086079"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-6200 -1853.24 3200"/>
+    <Property name="orientation" value="0.224563 -0.0613931 -0.971888 0.0351322"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-6300 -1861.35 2800"/>
+    <Property name="orientation" value="0.834868 -0.0450517 -0.5419 -0.0854799"/>
+    <Property name="scale" value="0.309598 0.309598 0.309598"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星02.mesh"/>
+    <Property name="position" value="-4000 -1787.69 6200"/>
+    <Property name="orientation" value="0.987596 -0.00854735 0.0977593 -0.122572"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚02.mesh"/>
+    <Property name="position" value="-5100 -2075.25 4400"/>
+    <Property name="orientation" value="0.552315 0.316453 0.771235 -0.000418339"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="-6700 -2049.72 9500"/>
+    <Property name="orientation" value="0.157232 -0.0878323 0.983108 -0.0325537"/>
+    <Property name="scale" value="1.16112 1.16112 1.16112"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="chuansongdian"/>
+    <Property name="position" value="-5300 -1855.48 2800"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_海岸浪花"/>
+    <Property name="position" value="-4800 -1856.66 5800"/>
+    <Property name="orientation" value="0.565317 -0.0222818 0.824477 -0.0128549"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_海岸浪花"/>
+    <Property name="position" value="1500 -1854.99 5500"/>
+    <Property name="orientation" value="0.741155 -0.018692 0.670846 -0.0176731"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新珊瑚石01.mesh"/>
+    <Property name="position" value="-3700 -1941.5 6300"/>
+    <Property name="orientation" value="0.9257 -0.104553 0.363002 -0.0193298"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石07.mesh"/>
+    <Property name="position" value="-300 -2110.76 6500"/>
+    <Property name="orientation" value="0.637586 -0.069521 0.765045 -0.0579385"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-5900 -82.96 -3200"/>
+    <Property name="orientation" value="0.204851 0.491529 0.826239 -0.183728"/>
+    <Property name="scale" value="1.41176 1.41176 1.41176"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树06.mesh"/>
+    <Property name="position" value="-4500 -1929.8 -2400"/>
+    <Property name="orientation" value="0.75765 0 0.652662 0"/>
+    <Property name="scale" value="2.13571 2.13571 2.13571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-4600 -329.48 -6200"/>
+    <Property name="orientation" value="0.83836 0.223017 0.483006 0.11879"/>
+    <Property name="scale" value="1.41176 1.41176 1.41176"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="-4300 -281.67 -6100"/>
+    <Property name="orientation" value="0.420485 0.277512 0.861607 0.0616557"/>
+    <Property name="scale" value="1.08597 1.08597 1.08597"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="4398.85 -1770.11 -2900"/>
+    <Property name="scale" value="0.546875 0.546875 0.546875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新礁石06.mesh"/>
+    <Property name="position" value="4174.08 -1711.02 -2677.8"/>
+    <Property name="orientation" value="0.763754 -0.0687634 0.636509 0.0825098"/>
+    <Property name="scale" value="0.287829 0.287829 0.287829"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新棕榈树02.mesh"/>
+    <Property name="position" value="4300 -1714.82 -2662.9"/>
+    <Property name="orientation" value="0.888214 0.158053 0.42973 0.0377464"/>
+    <Property name="scale" value="0.441176 0.441176 0.441176"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_S攻城战_小溪_08"/>
+    <Property name="position" value="-3535.71 -1832.77 -5141.4"/>
+    <Property name="orientation" value="0.396593 0 0.917994 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_02"/>
+    <Property name="position" value="-3683.78 -1836.39 -5362.69"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_S攻城战_小溪_08"/>
+    <Property name="position" value="-5100 -1818.29 -3500"/>
+    <Property name="orientation" value="-0.446235 0 0.894915 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="-200 -1615.94 -4100"/>
+    <Property name="orientation" value="0.968928 0.012414 0.163604 0.185084"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="-2000 -1447.66 -4700"/>
+    <Property name="orientation" value="0.907516 0.16641 0.382246 0.0510755"/>
+    <Property name="scale" value="0.568183 0.568183 0.568183"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="-2100 -1701.64 -800"/>
+    <Property name="orientation" value="-0.112714 0.00852827 -0.990759 -0.0749635"/>
+    <Property name="scale" value="0.288462 0.288462 0.288462"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="-1600 -1769.35 -676.864"/>
+    <Property name="orientation" value="0.388539 -0.0293979 -0.918338 -0.0694839"/>
+    <Property name="scale" value="0.403847 0.403847 0.403847"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="400 -1699.92 -1112.98"/>
+    <Property name="orientation" value="0.113419 0.0569237 0.989534 0.0686531"/>
+    <Property name="scale" value="0.381333 0.381333 0.381333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="800 -1711.96 -1400"/>
+    <Property name="orientation" value="-0.996453 0.0530379 -0.0555991 0.0342075"/>
+    <Property name="scale" value="0.6864 0.6864 0.6864"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="700 -1690.01 -1000"/>
+    <Property name="orientation" value="-0.112714 0.00852827 -0.990759 -0.0749635"/>
+    <Property name="scale" value="0.403847 0.403847 0.403847"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="3200 -1763.65 -1300"/>
+    <Property name="orientation" value="-0.93932 -0.0620468 0.333515 0.050945"/>
+    <Property name="scale" value="0.269231 0.269231 0.269231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="480.471 -1654.1 -3800"/>
+    <Property name="orientation" value="0.0290415 0.062544 0.995589 0.0635751"/>
+    <Property name="scale" value="0.785714 0.785714 0.785714"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺03.mesh"/>
+    <Property name="position" value="3800 -1752.57 -1100"/>
+    <Property name="orientation" value="-0.885908 -0.011673 -0.458579 0.0688153"/>
+    <Property name="scale" value="0.517241 0.517241 0.517241"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="-1300 -1693.8 -2500"/>
+    <Property name="orientation" value="0.113419 0.0569237 0.989534 0.0686531"/>
+    <Property name="scale" value="0.381333 0.381333 0.381333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="-1100 -1709.75 -2500"/>
+    <Property name="orientation" value="-0.808394 -0.0522267 0.586187 -0.0122464"/>
+    <Property name="scale" value="0.907573 0.907573 0.907573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺01.mesh"/>
+    <Property name="position" value="3700 -1768.13 -1000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星02.mesh"/>
+    <Property name="position" value="-1200 -1707.73 -2300"/>
+    <Property name="orientation" value="0.987211 0.100669 0.120799 -0.0262177"/>
+    <Property name="scale" value="2.56 2.56 2.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="400 -1729.98 -1700"/>
+    <Property name="orientation" value="0.170286 0 -0.985394 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="-2100 -1688.86 -1100"/>
+    <Property name="orientation" value="-0.567075 0 -0.823666 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星02.mesh"/>
+    <Property name="position" value="-700 -1622.88 -3600"/>
+    <Property name="orientation" value="0.991442 -0.0169925 0.128947 -0.0111669"/>
+    <Property name="scale" value="2.56 2.56 2.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新巨型刺螺02.mesh"/>
+    <Property name="position" value="-1100 -1568.54 -4200"/>
+    <Property name="orientation" value="-0.393911 -0.138825 -0.907822 -0.0376059"/>
+    <Property name="scale" value="0.648266 0.648266 0.648266"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="3200 -1715.02 -1500"/>
+    <Property name="orientation" value="0.935162 -0.00710912 0.334725 0.115673"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海星01.mesh"/>
+    <Property name="position" value="4000 -1790.77 -1200"/>
+    <Property name="orientation" value="0.928551 0.0792867 0.3604 -0.040217"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="1300 -1770.36 -2800"/>
+    <Property name="orientation" value="0.942094 0.171682 0.286945 -0.0254413"/>
+    <Property name="scale" value="1.76 1.76 1.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海螺02.mesh"/>
+    <Property name="position" value="1400 -1774.67 -2764.19"/>
+    <Property name="orientation" value="0.0299778 0.762639 -0.592706 -0.257258"/>
+    <Property name="scale" value="2.464 2.464 2.464"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海底场景/新海蟹.mesh"/>
+    <Property name="position" value="1200 -1755.25 -2700"/>
+    <Property name="orientation" value="0.987933 0 -0.154874 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_海岸浪花"/>
+    <Property name="position" value="-3500 -1852.85 6400"/>
+    <Property name="orientation" value="0.76334 0 -0.645995 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="langhua"/>
+    <Property name="position" value="4100 -1779.22 -4747"/>
+    <Property name="orientation" value="-0.24847 0 -0.968639 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="0 -1615.93 -3700"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_S攻城战_小溪_08"/>
+    <Property name="position" value="-4000 -1828.85 -5300"/>
+    <Property name="orientation" value="0.396593 0 0.917994 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="-3735.12 -1856.6 2588.18"/>
+    <Property name="orientation" value="0.647998 0 -0.761641 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="-4900 -1857.77 2400"/>
+    <Property name="orientation" value="0.962941 0 -0.269707 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="-2500 -1851.22 2800"/>
+    <Property name="orientation" value="0.69198 0 -0.721916 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="-700 -1853.45 2700"/>
+    <Property name="orientation" value="0.765742 0 -0.643148 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="600 -1854.83 2300"/>
+    <Property name="orientation" value="0.716031 0 -0.698069 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="2900 -1856.99 2800"/>
+    <Property name="orientation" value="0.716031 0 -0.698069 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="4000 -1854.36 800"/>
+    <Property name="orientation" value="0.970512 0 -0.241055 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="4500 -1856.07 200"/>
+    <Property name="orientation" value="0.773849 0 -0.633371 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="4100 -1855.19 2500"/>
+    <Property name="orientation" value="0.92266 0 -0.385616 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="-4800 -1853.35 3700"/>
+    <Property name="orientation" value="0.925891 0 -0.377787 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="6000 -1854.66 4000"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="5500 -1850.78 3200"/>
+    <Property name="orientation" value="-0.255409 0 0.966833 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_神秘海域_海岸浪花_01"/>
+    <Property name="position" value="2900 -1860.56 5600"/>
+    <Property name="orientation" value="0.744937 0 0.667136 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-5200 -1852.48 3600"/>
+    <Property name="orientation" value="0.32828 0 0.944581 0"/>
+  </Object>
+
+</Scene>

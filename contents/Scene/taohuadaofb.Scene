@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="taohuadaofb">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="taohuadaofb.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.603922 0.803922 0.94902"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.27451 0.537255 0.792157"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="9000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.984314 0.827451 0.639216"/>
+    <Property name="specular" value="0.341176 0.592157 0.756863"/>
+    <Property name="position" value="0 184.195 0"/>
+    <Property name="direction" value="-0.189107 -0.477618 -0.445415"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.0823529 0.313726 0.658824"/>
+    <Property name="specular" value="0.0901961 0.258824 0.509804"/>
+    <Property name="direction" value="0.406959 -0.290863 0.39738"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="EnableCamDisCull" value="true"/>
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-1286.71 -978.34 -2135.53"/>
+    <Property name="orientation" value="-0.972899 0 0.231229 0"/>
+    <Property name="scale" value="1.18202 1.18202 1.18202"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-2600 -1277.55 -100"/>
+    <Property name="orientation" value="-0.839453 0 -0.543433 0"/>
+    <Property name="scale" value="1.50438 1.50438 1.50438"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-5619.01 -1373.08 829.441"/>
+    <Property name="orientation" value="-0.6103 0 -0.79217 0"/>
+    <Property name="scale" value="1.50438 1.50438 1.50438"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-1456.36 -1128.03 2903.59"/>
+    <Property name="orientation" value="-0.99999 0 0.00446479 0"/>
+    <Property name="scale" value="1.25365 1.25365 1.25365"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="859.613 -1104.68 2715.03"/>
+    <Property name="orientation" value="-0.996291 0 -0.0860512 0"/>
+    <Property name="scale" value="1.25365 1.25365 1.25365"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="5294.83 -1379.06 6135.66"/>
+    <Property name="orientation" value="-0.978354 0 -0.206939 0"/>
+    <Property name="scale" value="1.50438 1.50438 1.50438"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="253.623 -958.402 -2510.64"/>
+    <Property name="orientation" value="-0.997327 0 0.0730662 0"/>
+    <Property name="scale" value="1.07456 1.07456 1.07456"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="2399.22 -1476.83 -483.163"/>
+    <Property name="orientation" value="-0.690882 0 -0.722969 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="1415.87 -1465.93 -1991.95"/>
+    <Property name="orientation" value="-0.931125 0 0.364701 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-1424.64 -1938.42 5693.47"/>
+    <Property name="orientation" value="-0.135154 0 -0.990824 0"/>
+    <Property name="scale" value="1.95569 1.95569 1.95569"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-2287.67 -1012.53 -1475.82"/>
+    <Property name="orientation" value="0.435614 0 -0.900134 0"/>
+    <Property name="scale" value="1.18202 1.18202 1.18202"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="6003.74 -1661.56 -864.837"/>
+    <Property name="orientation" value="-0.72906 0 -0.684452 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="2048.34 -1285.55 1287.58"/>
+    <Property name="orientation" value="-0.620666 0 0.784076 0"/>
+    <Property name="scale" value="1.50438 1.50438 1.50438"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-2404.34 -1328.03 1847.72"/>
+    <Property name="orientation" value="-0.730673 0 -0.682726 0"/>
+    <Property name="scale" value="1.50438 1.50438 1.50438"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-5934.98 -1226.18 3062.89"/>
+    <Property name="orientation" value="-0.58824 0 0.808688 0"/>
+    <Property name="scale" value="1.25365 1.25365 1.25365"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新潮京城小灌木02.mesh"/>
+    <Property name="position" value="2800 -728.92 100"/>
+    <Property name="orientation" value="0.869657 0 0.493657 0"/>
+    <Property name="scale" value="1.76471 1.76471 1.76471"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新潮京城小灌木02.mesh"/>
+    <Property name="position" value="1832.74 -147.548 -913.25"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新潮京城小灌木02.mesh"/>
+    <Property name="position" value="-2594.34 -298.543 368.803"/>
+    <Property name="orientation" value="0.93303 0 0.359799 0"/>
+    <Property name="scale" value="2.83333 2.83333 2.83333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新潮京城小灌木02.mesh"/>
+    <Property name="position" value="2017.4 -180.464 1944.71"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新潮京城小灌木02.mesh"/>
+    <Property name="position" value="-1503.79 -159.426 -2169.08"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_guigu_yun02"/>
+    <Property name="position" value="400 -976.915 -4200"/>
+    <Property name="orientation" value="0.907906 0 0.419172 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_guigu_yun02"/>
+    <Property name="position" value="3200 -720.572 500"/>
+    <Property name="orientation" value="0.99193 0 -0.12678 0"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="taohuadaofb.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_guigu_yun02"/>
+    <Property name="position" value="-4735.01 -529.989 4746.19"/>
+    <Property name="orientation" value="0.943036 0 0.33269 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-6368.24 -1491.57 -1448.23"/>
+    <Property name="orientation" value="0.763874 0 -0.645363 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="chuansongdian"/>
+    <Property name="position" value="-296 -47.0139 2308"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石01.mesh"/>
+    <Property name="position" value="3129.08 -699.476 -154.724"/>
+    <Property name="orientation" value="0.99722 0 -0.074524 0"/>
+    <Property name="scale" value="1.68 1.68 1.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石04.mesh"/>
+    <Property name="position" value="-3059.39 -854.569 -2468.2"/>
+    <Property name="orientation" value="0.970212 -0.0799265 0.22698 0.02794"/>
+    <Property name="scale" value="2.33333 2.33333 2.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石05.mesh"/>
+    <Property name="position" value="-1951.24 -124.923 1841.71"/>
+    <Property name="orientation" value="0.342362 0 0.939569 0"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="haihuwaterlan"/>
+    <Property name="showNewWaterEnabled" value="true"/>
+    <Property name="position" value="-4500 -440.892 -3600"/>
+    <Property name="subdivision" value="20"/>
+    <Property name="texture rotate" value="25"/>
+    <Property name="texture scale" value="0.25"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.004"/>
+    <Property name="depth texture layer.height adjust" value="0.002"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.239216 0.513726 0.760784 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="200"/>
+    <Property name="ShaderParams.uvScale" value="0.03 0.03"/>
+    <Property name="ShaderParams.Wave Speed" value="35"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.6"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="100"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.15"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="-934.901 -871.052 4467.15"/>
+    <Property name="orientation" value="0.861957 0 0.506979 0"/>
+    <Property name="scale" value="1.63333 1.63333 1.63333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="2804.58 -898.623 3127.81"/>
+    <Property name="orientation" value="-0.999909 0 0.013216 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="-259.24 -835.307 -4063.1"/>
+    <Property name="orientation" value="-0.966172 0 0.257893 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="4786.34 -735.775 2009.81"/>
+    <Property name="orientation" value="0.257212 0 0.966353 0"/>
+    <Property name="scale" value="1.36111 1.36111 1.36111"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="2449.23 -796.994 -2951.1"/>
+    <Property name="orientation" value="-0.964612 0 -0.263659 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石04.mesh"/>
+    <Property name="position" value="-3788.38 -917.307 3034.92"/>
+    <Property name="orientation" value="-0.862651 -0.00692225 0.505723 -0.00535343"/>
+    <Property name="scale" value="2.8 2.8 2.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="-4170.51 -838.435 179.205"/>
+    <Property name="orientation" value="0.908006 0 0.418955 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="5424.07 -865.366 -3389.53"/>
+    <Property name="orientation" value="0.0953228 0 0.995443 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="5378.53 -492.599 -5344.78"/>
+    <Property name="orientation" value="-0.992647 0 -0.120996 0"/>
+    <Property name="scale" value="1.66667 1.66667 1.66667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="-4945.48 -435.014 -5390.57"/>
+    <Property name="orientation" value="0.991097 0 -0.133119 0"/>
+    <Property name="scale" value="1.63333 1.63333 1.63333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="800 -1960.66 -5600"/>
+    <Property name="orientation" value="-0.360451 0 -0.932778 0"/>
+    <Property name="scale" value="2.06316 2.06316 2.06316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="2900 -1744.27 -5300"/>
+    <Property name="orientation" value="0.983737 0 -0.179614 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-2300 -1591.12 -5600"/>
+    <Property name="orientation" value="0.188248 0 -0.982121 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-5709.75 -1618.45 -2551.77"/>
+    <Property name="orientation" value="-0.667529 0 -0.744582 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="-3761.83 -814.948 5480.9"/>
+    <Property name="orientation" value="0.893247 0 0.449565 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="-5554.33 -682.711 2104.03"/>
+    <Property name="orientation" value="-0.0207596 -0.000548839 -0.999429 -0.0264227"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="-2800 -673.172 -6400"/>
+    <Property name="orientation" value="-0.36209 0.0186862 -0.930531 0.0514063"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="2400 -747.781 -5940"/>
+    <Property name="orientation" value="0.433145 0 -0.90132 0"/>
+    <Property name="scale" value="1.63333 1.63333 1.63333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="5700 -1687.11 -4600"/>
+    <Property name="orientation" value="-0.584549 0 0.811359 0"/>
+    <Property name="scale" value="2.06316 2.06316 2.06316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石04.mesh"/>
+    <Property name="position" value="6100 -600.125 500"/>
+    <Property name="orientation" value="-0.439196 -0.00481591 -0.898346 0.00730643"/>
+    <Property name="scale" value="2.8 2.8 2.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="6315.28 -1668.22 -2454.1"/>
+    <Property name="orientation" value="0.594623 0 -0.804006 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="6400 -1770.19 2600"/>
+    <Property name="orientation" value="0.740052 0 -0.672553 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="6261.71 -563.228 5208.3"/>
+    <Property name="orientation" value="0.140314 0 0.990102 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="7000 -1750.98 4700"/>
+    <Property name="orientation" value="0.941731 0 -0.336375 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_guigu_yun02"/>
+    <Property name="position" value="4500 -455.045 -2700"/>
+    <Property name="orientation" value="0.990017 0 -0.14094 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="1800 -1772.34 6240"/>
+    <Property name="orientation" value="-0.269159 0 0.963095 0"/>
+    <Property name="scale" value="1.7193 1.7193 1.7193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石04.mesh"/>
+    <Property name="position" value="3613.02 -422.359 6571.68"/>
+    <Property name="orientation" value="-0.192957 -0.00277122 -0.981165 0.00830043"/>
+    <Property name="scale" value="2.8 2.8 2.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="200 -817.222 6900"/>
+    <Property name="orientation" value="0.252036 -0.00771951 -0.96735 -0.0252758"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石04.mesh"/>
+    <Property name="position" value="1891.65 -887.082 5036.56"/>
+    <Property name="orientation" value="-0.862368 -0.00805062 -0.506203 0.00342992"/>
+    <Property name="scale" value="2.33333 2.33333 2.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石02.mesh"/>
+    <Property name="position" value="-3801.54 -948.767 8059.5"/>
+    <Property name="orientation" value="0.948353 0 0.317216 0"/>
+    <Property name="scale" value="1.63333 1.63333 1.63333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="677.285 -1355.64 5689.23"/>
+    <Property name="orientation" value="-0.135154 0 -0.990824 0"/>
+    <Property name="scale" value="1.22231 1.22231 1.22231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-6100 -1731.57 4700"/>
+    <Property name="orientation" value="0.873961 0 -0.485993 0"/>
+    <Property name="scale" value="1.95569 1.95569 1.95569"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石04.mesh"/>
+    <Property name="position" value="900 -838.662 -8600"/>
+    <Property name="orientation" value="-0.0469018 -0.0015233 -0.998858 0.00861721"/>
+    <Property name="scale" value="2.8 2.8 2.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="7700 -879.09 -1500"/>
+    <Property name="orientation" value="-0.930244 0 -0.366927 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="-6456.38 -710.479 5786.15"/>
+    <Property name="orientation" value="0.0622631 0 0.998055 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新潮京城小灌木02.mesh"/>
+    <Property name="position" value="-1012.42 -163.79 2730.36"/>
+    <Property name="orientation" value="0.98223 0 0.187678 0"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石05.mesh"/>
+    <Property name="position" value="1232.24 -42.7311 -1385.17"/>
+    <Property name="orientation" value="-0.895862 0 0.444334 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石05.mesh"/>
+    <Property name="position" value="1485.26 -54.5886 1942.92"/>
+    <Property name="orientation" value="-0.393012 0 0.919534 0"/>
+    <Property name="scale" value="0.875 0.875 0.875"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_guigu_yun02"/>
+    <Property name="position" value="3500 -805.957 5400"/>
+    <Property name="orientation" value="0.857347 0 0.514744 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_guigu_yun02"/>
+    <Property name="position" value="-4600 -836.454 -4100"/>
+    <Property name="orientation" value="0.943036 0 0.33269 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="三百迷津/三百迷津_礁石03.mesh"/>
+    <Property name="position" value="-7500 -669.526 -4800"/>
+    <Property name="orientation" value="0.381568 0.00044057 -0.924326 0.00422315"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="4312.14 -409.05 1855.47"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="2872 -421.661 423"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-3300 -419.364 3200"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-4300 -418.487 1100"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="-906 -403.42 -3779"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_神秘海域_浪花"/>
+    <Property name="position" value="2900 -385.182 -2800"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object name="taohuadaofb_merge_1_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taohuadaofb/taohuadaofb_merge_1_1.mesh"/>
+    <Property name="position" value="-1109.68 -118.566 -1139.19"/>
+  </Object>
+
+  <Object name="taohuadaofb_merge_2_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taohuadaofb/taohuadaofb_merge_2_1.mesh"/>
+    <Property name="position" value="952.571 -72.0141 -1200.55"/>
+  </Object>
+
+  <Object name="taohuadaofb_merge_1_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taohuadaofb/taohuadaofb_merge_1_2.mesh"/>
+    <Property name="position" value="-1272.67 -158.319 1349.17"/>
+  </Object>
+
+  <Object name="taohuadaofb_merge_2_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taohuadaofb/taohuadaofb_merge_2_2.mesh"/>
+    <Property name="position" value="1029.51 -102.764 1330.92"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="thd_落叶_浅色"/>
+    <Property name="position" value="2200 425.159 -200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_散落花瓣03.mesh"/>
+    <Property name="position" value="1747 -47.9792 -327"/>
+    <Property name="orientation" value="0.99999 0 0.00497155 0"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_散落花瓣03.mesh"/>
+    <Property name="position" value="2091.36 -76.9792 314.081"/>
+    <Property name="orientation" value="0.99999 0 0.00497155 0"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_散落花瓣02.mesh"/>
+    <Property name="position" value="2034.12 -10.9792 -278.68"/>
+    <Property name="orientation" value="0.995915 0 -0.0903282 0"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_散落花瓣01.mesh"/>
+    <Property name="position" value="2202.95 -33.9792 -30.02"/>
+    <Property name="orientation" value="0.795686 0.00252299 0.605702 -0.00331435"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_散落花瓣01.mesh"/>
+    <Property name="position" value="1800 -73.0116 -23"/>
+    <Property name="orientation" value="0.971672 0.0315479 0.2314 -0.0364683"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱_三百迷津"/>
+    <Property name="position" value="536.239 -49.084 418.433"/>
+    <Property name="orientation" value="0.900715 0.371549 0.196181 -0.110278"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱_三百迷津"/>
+    <Property name="position" value="-1400 -30.6408 700"/>
+    <Property name="orientation" value="0.885451 0.389082 0.158589 -0.198553"/>
+  </Object>
+
+</Scene>

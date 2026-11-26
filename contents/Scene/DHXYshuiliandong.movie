@@ -1,0 +1,56 @@
+<MovieData>
+    <Scene name="DHXYshuiliandong" />
+    <Segment name="DHXYshuiliandong_1">
+        <Node name="Node_AutoGen_Cam_0_2" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="5350.79 1176.64 -4554.4" quat="0.815745 -0.034106 -0.576902 -0.0241196" />
+                <Key time="3.72" create_tweens="false" vector3="5627.38 1096.84 -4655.13" quat="0.815745 -0.034106 -0.576902 -0.0241196" />
+                <Key time="3.76" vector3="6761.05 926.199 -5005.08" quat="0.789843 -0.00697374 0.613246 0.00481848" />
+                <Key time="6.96" create_tweens="false" vector3="6761.62 921.623 -5016.05" quat="0.776691 0.00173954 0.629872 -0.00176534" />
+                <Key time="7" vector3="6661.08 944.205 -5033.54" quat="0.718986 -0.161652 -0.658409 -0.153054" />
+                <Key time="7.48" vector3="6655.66 945.659 -5033.77" quat="0.706896 -0.17684 -0.663742 -0.168736" />
+                <Key time="8.32" create_tweens="false" vector3="6646.18 948.202 -5034.18" quat="0.708329 -0.0883163 -0.694774 -0.0880867" />
+                <Key time="8.36" vector3="6716.3 931.173 -5034.93" quat="0.668775 0.0292485 0.742151 -0.0324549" />
+                <Key time="9.88" vector3="6718.98 931.173 -5034.93" quat="0.671004 0.0479406 0.738022 -0.0527262" />
+                <Key time="15.96" vector3="6729.72 931.173 -5034.94" quat="0.668775 0.0292485 0.742151 -0.0324549" />
+            </Track>
+        </Node>
+        <Node name="Node_大话一阶段动画1至尊宝金箍石台.obj_1" type="1" object_res_name="大话一阶段动画1至尊宝金箍石台.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="走过去跪下" start_time="0" />
+                <Key time="3.4" anim_name="跪动作" loop="true" start_time="0" />
+                <Key time="6.44" anim_name="戴金箍" start_time="0" />
+                <Key time="10.8" anim_name="结束特写" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="6725 838.747 -5038.85" quat="0.678205 0 0.734872 0" />
+            </Track>
+        </Node>
+    </Segment>
+    <Segment name="DHXYshuiliandong_2">
+        <Node name="Node_AutoGen_Cam_0_2" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-4049.09 1766.81 3481.83" quat="0.999592 -0.0276142 0.00726376 0.000200665" />
+                <Key time="4" vector3="-4051.99 1755.77 3282.16" quat="1 0 0 0" />
+                <Key time="8" vector3="-4051.99 1755.77 3282.16" quat="1 0 0 0" />
+            </Track>
+        </Node>
+        <Node name="Node_大话西游_五百年后_新字体_1" type="2" object_res_name="大话西游_五百年后_新字体">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-4051.99 1800.23 2057.58" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="2.4" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_大话西游_转场_经典洛阳渲染图_0" type="2" object_res_name="大话西游_转场_经典洛阳渲染图">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-4051.99 1755.77 1767.4" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="1" bool_value="true" />
+            </Track>
+        </Node>
+    </Segment>	
+</MovieData>

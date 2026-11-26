@@ -1,0 +1,1403 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="shaolinchanyuan">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="shaolinchanyuan.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.109804 0.254902 0.290196"/>
+    <Property name="fog.colour" value="0.3075 0.573 0.75"/>
+    <Property name="fog.linear start" value="2000"/>
+    <Property name="fog.linear end" value="10000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.533333 0.513726 0.466667"/>
+    <Property name="specular" value="0.392157 0.407843 0.282353"/>
+    <Property name="direction" value="-1 -1 -1"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.384314 0.427451 0.615686"/>
+    <Property name="specular" value="0.603922 0.521569 0.184314"/>
+    <Property name="direction" value="0.393258 -0.280755 0.353468"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙弯.mesh"/>
+    <Property name="position" value="2200 0 400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-1788.46 0.000244141 -1271.71"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙3.mesh"/>
+    <Property name="position" value="-64.378 0 -46.9625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="1900 -0.00012207 -900"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林僧房.mesh"/>
+    <Property name="position" value="-2835 0.000244141 -400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林钟楼.mesh"/>
+    <Property name="position" value="908.383 400 2147.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林藏经阁.mesh"/>
+    <Property name="position" value="-26.987 400 2232.67"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-2800 0 -900"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林山门.mesh"/>
+    <Property name="position" value="-1071.71 400 3017.87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林钟楼.mesh"/>
+    <Property name="position" value="3371.55 0 -1103.19"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林藏经阁.mesh"/>
+    <Property name="position" value="-2200 400 2200"/>
+    <Property name="orientation" value="-1 0 -1.5608e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙2.mesh"/>
+    <Property name="position" value="-86 -0.999756 400.447"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松02.mesh"/>
+    <Property name="position" value="-1500 0 -1900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="-2600 400 3100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松03.mesh"/>
+    <Property name="position" value="-200 400 3200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松03.mesh"/>
+    <Property name="position" value="1700 400 2600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="-1900 400 -3800"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="2700 400 -2900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="1582.91 0 -1959.9"/>
+    <Property name="orientation" value="3.66694e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2000 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2400 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2800 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1800 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1400 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1000 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="600 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="200 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-200 400 1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙弯.mesh"/>
+    <Property name="position" value="-600 400 1800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-600 400 2200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-600 400 2600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-600 400 3000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1600 400 2600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1600 400 2200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1600 400 3000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙弯.mesh"/>
+    <Property name="position" value="-1600 400 1800"/>
+    <Property name="orientation" value="1 0 -1.14369e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-3100 400 1900"/>
+    <Property name="orientation" value="1 0 -6.98344e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1400 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1800 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="1600 400 2100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1500 0 -1700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1800 0 -1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1500 0 -1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1300 0 -1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="2000 30.9639 -500"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-700 0 -1800"/>
+    <Property name="orientation" value="0.568344 0 -0.822792 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1000 0 -1800"/>
+    <Property name="orientation" value="4.91881e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1213.94 -0.00012207 -1698.89"/>
+    <Property name="orientation" value="0.390821 0 -0.920467 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1828.33 14.3146 -101.187"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1200 0 -1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1300 0 -1800"/>
+    <Property name="orientation" value="0.745012 0 -0.667051 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-1000 0 -1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-1100 0 -1800"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-1000 0.00012207 -1900"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="951 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1151 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1351 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1551 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="-900 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="-1100 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="-1300 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="-1500 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆头.mesh"/>
+    <Property name="position" value="851 0 -1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1800 0 -500"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1900 11.7189 -300"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1900 11.7189 -300"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1900 38.9487 -400"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1714.29 0 -385.714"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1714.29 0 -1285.71"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1714.29 0 -1485.71"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1714.29 0 214.286"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆头.mesh"/>
+    <Property name="position" value="1714.29 0 314.286"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1714.29 0 -185.714"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="1714.29 0 14.2859"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙2.mesh"/>
+    <Property name="position" value="1800 0 1055"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/台阶边2.mesh"/>
+    <Property name="position" value="-779.753 5.45963 2448.12"/>
+    <Property name="orientation" value="0.707106 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/台阶边2.mesh"/>
+    <Property name="position" value="-1300 0 2442"/>
+    <Property name="orientation" value="0.707106 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1200 0 600"/>
+    <Property name="orientation" value="0.568344 0 -0.822792 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1000 0 600"/>
+    <Property name="orientation" value="-8.9407e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-700 0 600"/>
+    <Property name="orientation" value="-5.21541e-008 0 -1 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-800 22.0776 600"/>
+    <Property name="orientation" value="1 0 2.68221e-007 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1400 0 600"/>
+    <Property name="orientation" value="3.42727e-007 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="800 0 500"/>
+    <Property name="orientation" value="-0.267688 0 -0.963507 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="900 0 600"/>
+    <Property name="orientation" value="-0.763126 0 -0.646251 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1400 0 500"/>
+    <Property name="orientation" value="0.764673 0 -0.644419 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-600 0 700"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-500 0 600"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-800 0 500"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-1000 0 600"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-1100 0 600"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-1200 0 700"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-1300 0 500"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松02.mesh"/>
+    <Property name="position" value="-1940.69 0 125.128"/>
+    <Property name="orientation" value="1 0 -2.98023e-008 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1500 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-900 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1300 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆头.mesh"/>
+    <Property name="position" value="-1600 0 -1600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1900 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="-1600 0 69"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="-1600 0 269"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆头.mesh"/>
+    <Property name="position" value="-1600 0 369"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2300 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2700 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1500 0 1400"/>
+    <Property name="orientation" value="2.98023e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1100 0 1500"/>
+    <Property name="orientation" value="-0.833628 0 -0.552326 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1000 0 1400"/>
+    <Property name="orientation" value="1.41264e-007 0 -1 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1600 0 600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1600 0 1500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-3300 400 -100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3200 400 400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3200 400 1600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-1600 0 1100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/台阶边2.mesh"/>
+    <Property name="position" value="-2742.94 0 1363.18"/>
+    <Property name="orientation" value="1 0 1.17174e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/台阶边2.mesh"/>
+    <Property name="position" value="-2736.82 0 842.937"/>
+    <Property name="orientation" value="1 0 1.17174e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-3400 400 1000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3200 400 -500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3200 400 -900"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3200 400 -1300"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3200 400 -1700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3200 400 -2100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙弯.mesh"/>
+    <Property name="position" value="-3200 400 -2500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2800 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2400 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2000 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1600 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1200 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-800 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-400 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="0 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="400 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="800 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1200 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1600 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2000 400 -2500"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙弯.mesh"/>
+    <Property name="position" value="2300 400 -2500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/台阶边2.mesh"/>
+    <Property name="position" value="2274.94 0 -1383.18"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/台阶边2.mesh"/>
+    <Property name="position" value="2780.18 0 -1377.06"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙弯.mesh"/>
+    <Property name="position" value="3100 400 -3200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2700 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2300 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1900 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1500 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1100 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-500 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-100 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-900 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1300 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-1700 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2100 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2500 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-2900 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林大雄宝殿.mesh"/>
+    <Property name="position" value="-3600 400 -2900"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="3600 0 1500"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="3900 0 -700"/>
+    <Property name="orientation" value="-1.57086e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="-100 400 -2600"/>
+    <Property name="orientation" value="3.66694e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="700 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="300 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="-3300 400 -3200"/>
+    <Property name="orientation" value="1 0 -1.66008e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 1900"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 2300"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 1500"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 1100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 -500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 -900"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3000 0 -100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3100 400 -2400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="3100 400 -2800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2200 0 -600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2200 0 -1000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2200 0 200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2200 0 -200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="1000 0 400"/>
+    <Property name="orientation" value="1 0 -9.48995e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="600 0 400"/>
+    <Property name="orientation" value="2.25616e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙头.mesh"/>
+    <Property name="position" value="-500 0 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙头.mesh"/>
+    <Property name="position" value="400 0 400"/>
+    <Property name="orientation" value="-1.01819e-007 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙头.mesh"/>
+    <Property name="position" value="1800 0 600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙头.mesh"/>
+    <Property name="position" value="1800 0 1500"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="3100 400 -1767"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙头.mesh"/>
+    <Property name="position" value="2300 400 -1700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙1.mesh"/>
+    <Property name="position" value="2300 400 -2100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="900 0 700"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1000 0 700"/>
+    <Property name="orientation" value="2.12622e-007 0 -1 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="800 0 600"/>
+    <Property name="orientation" value="0.965167 0 -0.261636 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1500 0 600"/>
+    <Property name="orientation" value="1 0 2.38419e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1900 28.3407 100"/>
+    <Property name="orientation" value="0.706258 0 -0.707954 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子02.mesh"/>
+    <Property name="position" value="1400 24.4458 1500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子01.mesh"/>
+    <Property name="position" value="1300 0 600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子01.mesh"/>
+    <Property name="position" value="2000 5.1549 -200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子02.mesh"/>
+    <Property name="position" value="2000 0 100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子03.mesh"/>
+    <Property name="position" value="900 0 600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子04.mesh"/>
+    <Property name="position" value="500 0 600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子04.mesh"/>
+    <Property name="position" value="500 0 1500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子04.mesh"/>
+    <Property name="position" value="-200 0 1400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子05.mesh"/>
+    <Property name="position" value="-500 0 1400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子05.mesh"/>
+    <Property name="position" value="-700 0 600"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子05.mesh"/>
+    <Property name="position" value="1900 0 -1400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子05.mesh"/>
+    <Property name="position" value="-852.973 0 -2014.21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林僧房.mesh"/>
+    <Property name="position" value="-2800 67.1016 -1400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子01.mesh"/>
+    <Property name="position" value="-2700 0 100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子02.mesh"/>
+    <Property name="position" value="-2700 0 -100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子03.mesh"/>
+    <Property name="position" value="-2800 0 -1700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-2100 0 -2100"/>
+    <Property name="orientation" value="9.83761e-009 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子04.mesh"/>
+    <Property name="position" value="-2600 0 -2000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松04.mesh"/>
+    <Property name="position" value="1500 400 -3300"/>
+    <Property name="orientation" value="-1 0 0 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松02.mesh"/>
+    <Property name="position" value="3900 0 600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子03.mesh"/>
+    <Property name="position" value="1100 0 1500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子03.mesh"/>
+    <Property name="position" value="200 0 1400"/>
+    <Property name="orientation" value="8.14007e-008 0 -1 0"/>
+    <Property name="scale" value="0.888889 0.888889 0.888889"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-400 0 1500"/>
+    <Property name="orientation" value="-0.267688 0 -0.963507 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-600 0 1400"/>
+    <Property name="orientation" value="-0.707109 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子03.mesh"/>
+    <Property name="position" value="-1200 0 600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="-300 0 1400"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="100 0 1400"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="300 0 1400"/>
+    <Property name="orientation" value="1.44969e-007 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1100 0 1400"/>
+    <Property name="orientation" value="0.795587 0 -0.60584 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1600 0 1500"/>
+    <Property name="orientation" value="5.32679e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新天竺兰.mesh"/>
+    <Property name="position" value="1000 0 1500"/>
+    <Property name="orientation" value="1 0 7.14909e-008 0"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="shaolinchanyuan.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林藏经阁.mesh"/>
+    <Property name="position" value="2600 0 2800"/>
+    <Property name="orientation" value="5.96046e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子05.mesh"/>
+    <Property name="position" value="1900 0 -1900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林墙头.mesh"/>
+    <Property name="position" value="2200 0 -1400"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-1782.69 0.00012207 -607.261"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林厢房.mesh"/>
+    <Property name="position" value="-49 0 -1800"/>
+    <Property name="orientation" value="1 0 -8.19564e-008 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳石栏杆.mesh"/>
+    <Property name="position" value="-1600 0 -131"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林僧房.mesh"/>
+    <Property name="position" value="-600 0 -1800"/>
+    <Property name="orientation" value="-1 0 -8.3819e-009 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="少林/少林僧房.mesh"/>
+    <Property name="position" value="523.931 0 -1816.93"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子01.mesh"/>
+    <Property name="position" value="1966.06 9.76437 609.903"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子01.mesh"/>
+    <Property name="position" value="2000 2.49749 1400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="800 24.9381 1400"/>
+    <Property name="orientation" value="-1 0 4.47035e-008 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1759.07 0 -130.885"/>
+    <Property name="orientation" value="-0.833628 0 -0.552326 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1900 37.6931 -200"/>
+    <Property name="orientation" value="-0.833628 0 -0.552326 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1200 0 600"/>
+    <Property name="orientation" value="-1 0 -1.19209e-007 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="300 23.3053 600"/>
+    <Property name="orientation" value="-0.833628 0 -0.552326 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-400 0 600"/>
+    <Property name="orientation" value="-0.833628 0 -0.552326 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+</Scene>

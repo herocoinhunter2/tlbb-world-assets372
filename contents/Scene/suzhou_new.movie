@@ -1,0 +1,36 @@
+<MovieData>
+    <Scene name="suzhou_new" />
+    <Segment name="ERGyure_suzhou">
+        <Node name="Node_AutoGen_Cam_0_0" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-3631.27 390.596 15482.5" quat="0.276773 -0.0066898 0.960629 0.0232197" />
+                <Key time="0.68" create_tweens="false" vector3="-3658.03 389.499 15520.8" quat="0.276773 -0.0066898 0.960629 0.0232197" />
+                <Key time="0.76" vector3="-3676.92 412.616 15499.4" quat="0.31073 0.104637 0.943699 0.0439364" in_tangent_gen_type="2" out_tangent_gen_type="2" />
+                <Key time="1.08" vector3="-3748.86 373.736 15466.7" quat="0.576199 0.0119681 0.768007 -0.279313" in_tangent_gen_type="2" out_tangent_gen_type="2" />
+                <Key time="1.8" vector3="-3810.38 172.355 15427.7" quat="0.556115 -0.406893 0.466521 -0.554567" />
+                <Key time="5" vector3="-3810.38 172.355 15427.7" quat="0.556115 -0.406893 0.466521 -0.554567" />
+            </Track>
+        </Node>
+        <Node name="Node_cj_¶ñÈË¹ÈÔ¤ÈÈ_ºÚÆÁ_2" type="2" object_res_name="cj_¶ñÈË¹ÈÔ¤ÈÈ_ºÚÆÁ">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-3838.49 172.206 15426" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="1.96" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_npc_2024¶ñÈË¹ÈÔ¤ÈÈÊ©ºÆÈ».obj_1" type="1" object_res_name="npc_2024¶ñÈË¹ÈÔ¤ÈÈÊ©ºÆÈ».obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+                <Key time="0.28" anim_name="¹¥»÷" start_time="0" />
+                <Key time="1.48" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-3849.38 248.431 15841" quat="1 0 0 0" />
+                <Key time="0.28" vector3="-3849.38 248.431 15841" quat="1 0 0 0" />
+                <Key time="0.4" vector3="-3849.38 248.431 15841" quat="0.173319 0 0.984863 0" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

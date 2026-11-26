@@ -1,0 +1,4418 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="tianxiahuiwu2023">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="tianxiahuiwu2023.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.627451 0.647059 0.792157"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.603922 0.419608 0.321569"/>
+    <Property name="fog.linear start" value="1800"/>
+    <Property name="fog.linear end" value="70000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.819608 0.694118 0.556863"/>
+    <Property name="specular" value="0.776471 0.776471 0.729412"/>
+    <Property name="direction" value="-0.105469 -0.311505 -0.655172"/>
+    <Property name="intensity" value="1.3"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.556863 0.431373 0.219608"/>
+    <Property name="specular" value="0.313726 0.337255 0.34902"/>
+    <Property name="direction" value="0.221032 -0.299097 0.592409"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="12322.4 6262.35 -10676.3"/>
+    <Property name="orientation" value="0.855603 0 -0.517643 0"/>
+    <Property name="scale" value="3 2.76546 0.886364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="12815 7593.9 -10218.5"/>
+    <Property name="orientation" value="0.950146 0 -0.311836 0"/>
+    <Property name="scale" value="1.95 2.12728 0.886364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="12082.6 4372.75 -4868.88"/>
+    <Property name="orientation" value="0.993607 -0.0579383 0.0925078 -0.0290135"/>
+    <Property name="scale" value="2.43751 1.48959 0.861743"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/夙阳镇_瀑布_04.mesh"/>
+    <Property name="position" value="11622.8 5632.6 -6016.07"/>
+    <Property name="orientation" value="0.977532 -0.186902 -0.0178119 0.0958273"/>
+    <Property name="scale" value="0.913043 1.90909 1.16667"/>
+    <Property name="transparency" value="0.6"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="PBRScene_Water2"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_潭水.mesh"/>
+    <Property name="position" value="11220.7 7159.8 -9138.15"/>
+    <Property name="orientation" value="0.932744 0 0.360477 0"/>
+    <Property name="scale" value="1.452 1.452 1.452"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="1"/>
+    <Property name="texture scale" value="3"/>
+    <Property name="texture depth" value="10"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.03"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.458824 0.701961 0.682353 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="15"/>
+    <Property name="ShaderParams.uvScale" value="0.1 0.1"/>
+    <Property name="ShaderParams.Wave Speed" value="0.1"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.5"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.2"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.1"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.2"/>
+    <Property name="ShaderParams.SunShine Pow" value="50"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.1"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="9850.34 3915.09 -8781.48"/>
+    <Property name="orientation" value="0.879492 0.104218 -0.459425 0.0675347"/>
+    <Property name="scale" value="2.73 1.625 1.15227"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_黄山奇石02.mesh"/>
+    <Property name="position" value="24334.6 -9700 54479.4"/>
+    <Property name="orientation" value="0.992675 -0.054773 0.10217 -0.0336663"/>
+    <Property name="scale" value="18.5924 18.5924 18.5924"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="-10264.9 9207.02 16684.4"/>
+    <Property name="orientation" value="-0.763937 0 0.645291 0"/>
+    <Property name="scale" value="0.66 0.66 0.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="14523.1 7558.83 -7691.82"/>
+    <Property name="orientation" value="0.990615 0.00222455 0.114265 0.0748909"/>
+    <Property name="scale" value="0.66 0.66 0.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="13793.7 13207 -12714.9"/>
+    <Property name="orientation" value="0.98553 -0.00868971 -0.152247 0.0738719"/>
+    <Property name="scale" value="0.66 0.66 0.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_石兽01.mesh"/>
+    <Property name="position" value="-3389.37 7351.24 -3.04456"/>
+    <Property name="orientation" value="-0.709166 0 0.70504 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_石兽01.mesh"/>
+    <Property name="position" value="-2.1199 7350 3386.83"/>
+    <Property name="orientation" value="0.999994 0 -0.00107946 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_石兽01.mesh"/>
+    <Property name="position" value="3379.94 7351 -11.5626"/>
+    <Property name="orientation" value="0.702175 0 0.712 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_石兽01.mesh"/>
+    <Property name="position" value="-8.09021 7350 -3390.31"/>
+    <Property name="orientation" value="-0.00211724 0 0.999994 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-20778.1 3400 503.693"/>
+    <Property name="orientation" value="0.513423 0 0.858129 0"/>
+    <Property name="scale" value="1.12 1.12 1.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-5970.1 -1320.44 -19610.9"/>
+    <Property name="orientation" value="0.545314 0 0.83821 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-42878.5 -4000 15603.9"/>
+    <Property name="orientation" value="0.985667 0.00591357 -0.16854 -0.00163651"/>
+    <Property name="scale" value="1.56 1.56 1.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-11775 1200 8759.84"/>
+    <Property name="orientation" value="-0.940576 0 -0.339579 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿01.mesh"/>
+    <Property name="position" value="-8677.34 8803 10592.2"/>
+    <Property name="orientation" value="0.331747 0 0.943363 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_主殿.mesh"/>
+    <Property name="position" value="6655.12 7700 -9318.77"/>
+    <Property name="orientation" value="0.930293 0 -0.366823 0"/>
+    <Property name="scale" value="1.17 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_主殿台子.mesh"/>
+    <Property name="position" value="9805.19 7698 -6368.21"/>
+    <Property name="orientation" value="0.930294 0 -0.366823 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿02.mesh"/>
+    <Property name="position" value="-11058.7 9674 14127.4"/>
+    <Property name="orientation" value="0.331747 0 0.943362 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿03.mesh"/>
+    <Property name="position" value="8174.48 10208 -13777.4"/>
+    <Property name="orientation" value="0.930294 0 -0.366823 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿04.mesh"/>
+    <Property name="position" value="17468.3 9000 -8249.58"/>
+    <Property name="orientation" value="0.878598 0 0.47757 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木台子01.mesh"/>
+    <Property name="position" value="-7965.44 7200 9775.53"/>
+    <Property name="orientation" value="0.331747 0 0.943362 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木台子02.mesh"/>
+    <Property name="position" value="-9782.8 7200 8315.31"/>
+    <Property name="orientation" value="0.331747 0 0.943363 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_牌坊.mesh"/>
+    <Property name="position" value="10242.2 8890 -6825.92"/>
+    <Property name="orientation" value="0.930294 0 -0.366823 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="-11442.8 7200 9490.71"/>
+    <Property name="orientation" value="-0.331747 0 -0.943362 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_亭子01.mesh"/>
+    <Property name="position" value="-11530.5 8801 9614.95"/>
+    <Property name="orientation" value="0.331747 0 0.943363 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊01.mesh"/>
+    <Property name="position" value="7714.9 9512 -9671.12"/>
+    <Property name="orientation" value="0.9172 0 0.398435 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊03.mesh"/>
+    <Property name="position" value="9528.39 10588 -11622.8"/>
+    <Property name="orientation" value="0.402809 0 -0.915289 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊04.mesh"/>
+    <Property name="position" value="9083.13 10455 -11135.8"/>
+    <Property name="orientation" value="0.398434 0 -0.9172 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊05.mesh"/>
+    <Property name="position" value="8789.85 11069 -13304"/>
+    <Property name="orientation" value="0.932033 0 -0.362377 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊06.mesh"/>
+    <Property name="position" value="8536.94 9993 -10551.9"/>
+    <Property name="orientation" value="0.930294 0 -0.366823 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊06.mesh"/>
+    <Property name="position" value="-12679.1 9936.84 11030"/>
+    <Property name="orientation" value="0.331747 0 0.943363 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊05.mesh"/>
+    <Property name="position" value="-12246.5 10553 13174.7"/>
+    <Property name="orientation" value="-0.331747 0 -0.943362 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊03.mesh"/>
+    <Property name="position" value="-13093 10072 11545.5"/>
+    <Property name="orientation" value="0.90164 0 0.432477 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊03.mesh"/>
+    <Property name="position" value="-11731 10742 13588.4"/>
+    <Property name="orientation" value="0.331747 0 0.943362 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊01.mesh"/>
+    <Property name="position" value="-11925.6 9512 10091.2"/>
+    <Property name="orientation" value="-0.432477 0 0.90164 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊01.mesh"/>
+    <Property name="position" value="-11731 10742 13588.4"/>
+    <Property name="orientation" value="-0.331747 0 -0.943362 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-11396.4 3700 14300.1"/>
+    <Property name="orientation" value="-0.816418 0 0.577445 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-6870.19 5271 9639.95"/>
+    <Property name="orientation" value="0.951979 0 -0.306082 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-9235.28 100 8275.07"/>
+    <Property name="orientation" value="0.999102 0 -0.042048 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="-1290.99 5304.86 21282.5"/>
+    <Property name="orientation" value="0.949273 0 0.314416 0"/>
+    <Property name="scale" value="1.87 1.43846 1.87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-17858.3 6000 21233.2"/>
+    <Property name="orientation" value="0.463573 0 0.886054 0"/>
+    <Property name="scale" value="1.56 1.56 1.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木拱桥.mesh"/>
+    <Property name="position" value="8364.65 8998 -7718.47"/>
+    <Property name="orientation" value="0.930294 0 -0.366823 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-13250.6 2100 11381.3"/>
+    <Property name="orientation" value="-0.745163 0 -0.666884 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-4248.97 -1200 10029.3"/>
+    <Property name="orientation" value="0.924529 0 -0.381102 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-20443.8 2490 15059.8"/>
+    <Property name="orientation" value="0.920489 0.0333894 -0.38932 0.0013068"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-261.873 -1300 15169.7"/>
+    <Property name="orientation" value="0.546872 0 -0.837201 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="-13683.7 7500 15800.9"/>
+    <Property name="orientation" value="-0.556731 0 -0.830702 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-8999.53 6800 15992.4"/>
+    <Property name="orientation" value="0.816255 0 -0.5777 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="-2925.55 5800 15815.1"/>
+    <Property name="orientation" value="0.0140395 0 -0.999911 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-7199.48 -80.3413 13008.1"/>
+    <Property name="orientation" value="-0.531444 0 0.847097 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="-11181 9878.02 18744"/>
+    <Property name="orientation" value="-0.14633 0 0.98924 0"/>
+    <Property name="scale" value="0.66 0.66 0.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-10100 6600 17900"/>
+    <Property name="orientation" value="0.735219 0 -0.67784 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-12643.4 3497 21233.2"/>
+    <Property name="orientation" value="0.986596 0 0.163191 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿03.mesh"/>
+    <Property name="position" value="-12365.1 12345 20876.1"/>
+    <Property name="orientation" value="0.515086 0 0.857145 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿04.mesh"/>
+    <Property name="position" value="-20219.4 13307 15688.8"/>
+    <Property name="orientation" value="0.968255 0 0.249966 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿03.mesh"/>
+    <Property name="position" value="-21361.9 13306 15772"/>
+    <Property name="orientation" value="-0.865027 0 0.501726 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-15617.2 2499 10824"/>
+    <Property name="orientation" value="-0.989992 0 0.141169 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-6830.27 2317 9047.04"/>
+    <Property name="orientation" value="-0.815454 0 0.578833 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿03.mesh"/>
+    <Property name="position" value="-16033.1 9634.04 10738.5"/>
+    <Property name="orientation" value="0.271863 0 0.96234 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿03.mesh"/>
+    <Property name="position" value="-10664.3 6229 6408.86"/>
+    <Property name="orientation" value="-0.00477472 0 0.999995 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-10671.4 62.6177 6856.14"/>
+    <Property name="orientation" value="0.883744 0 0.467972 0"/>
+    <Property name="scale" value="1 0.714286 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-17836.7 8528.66 15581.5"/>
+    <Property name="orientation" value="0.670005 0.00107724 0.742364 -0.000972231"/>
+    <Property name="scale" value="1.21875 1.77273 0.886364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-10748.3 3844.69 11524"/>
+    <Property name="orientation" value="0.479011 0 0.877812 0"/>
+    <Property name="scale" value="1.625 1.77273 0.755424"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/夙阳镇_瀑布_04.mesh"/>
+    <Property name="position" value="-7394.85 5760.14 6633.4"/>
+    <Property name="orientation" value="0.203925 -0.0450414 0.976727 0.0489234"/>
+    <Property name="scale" value="0.507246 1.90909 0.77778"/>
+    <Property name="transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊03.mesh"/>
+    <Property name="position" value="8302.07 11203 -13750.5"/>
+    <Property name="orientation" value="0.932036 0 -0.362379 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_回廊01.mesh"/>
+    <Property name="position" value="8302.02 11203 -13750.5"/>
+    <Property name="orientation" value="-0.932037 0 0.362378 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwushishou_01A"/>
+    <Property name="position" value="-0.119411 7728.83 3517.24"/>
+    <Property name="orientation" value="0.999994 0 -0.00107946 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="5007.68 1600 -10193.2"/>
+    <Property name="orientation" value="-0.935744 0 -0.352708 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="8202.72 2500 -9762.89"/>
+    <Property name="orientation" value="-0.986937 0 -0.16135 0"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="7119.15 3700 -9453.52"/>
+    <Property name="orientation" value="-0.885228 0 0.465183 0"/>
+    <Property name="scale" value="0.6 0.384615 0.553846"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="10443.9 2800 -5845.5"/>
+    <Property name="orientation" value="-0.339024 0 0.94078 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="6667.22 3700 -7697.08"/>
+    <Property name="orientation" value="0.950395 0 0.311048 0"/>
+    <Property name="scale" value="0.407407 0.407407 0.407407"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="9890.67 5100 -6147.1"/>
+    <Property name="orientation" value="0.336785 0.127178 -0.928831 0.0875904"/>
+    <Property name="scale" value="0.407407 0.407407 0.407407"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/夙阳镇_瀑布_04.mesh"/>
+    <Property name="position" value="5397.65 5033.67 -7691.44"/>
+    <Property name="orientation" value="0.59056 -0.190894 -0.779183 -0.0876075"/>
+    <Property name="scale" value="0.507246 1.90909 0.77778"/>
+    <Property name="transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="10683.3 2757.9 -8980.98"/>
+    <Property name="orientation" value="-0.605099 -0.0481518 0.792603 -0.0576308"/>
+    <Property name="scale" value="0.666667 0.550964 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="9774.42 6200 -11620.1"/>
+    <Property name="orientation" value="0.314977 0 -0.949102 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="7170.36 7840 -16348.2"/>
+    <Property name="orientation" value="0.909733 0 -0.415188 0"/>
+    <Property name="scale" value="0.833333 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="10709.1 6500 -12082.1"/>
+    <Property name="orientation" value="0.404048 0.0204873 -0.91333 0.0463121"/>
+    <Property name="scale" value="0.537777 0.407407 0.488888"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="8345.01 3155.77 -7282.33"/>
+    <Property name="orientation" value="0.709032 -4.90107e-007 -0.705177 -1.51405e-007"/>
+    <Property name="scale" value="0.407407 0.254629 0.407407"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="6493.01 840 -6604.49"/>
+    <Property name="orientation" value="0.295496 0 0.955341 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="4587.34 2598.01 -7464.52"/>
+    <Property name="orientation" value="0.913319 -0.00355198 -0.406875 -0.0174366"/>
+    <Property name="scale" value="1.70455 1.48959 1.20644"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/pubu_2_1.mesh"/>
+    <Property name="position" value="8469.96 1139.38 -4519.73"/>
+    <Property name="orientation" value="0.794652 0.111437 -0.596494 0.0170462"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="13525.6 5566.18 -13021.9"/>
+    <Property name="orientation" value="-0.102961 0 -0.994691 0"/>
+    <Property name="scale" value="0.928572 0.928572 0.928572"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="14144.9 4454.88 -6672.39"/>
+    <Property name="orientation" value="-0.114287 0 0.993443 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="14277.5 7000 -10231"/>
+    <Property name="orientation" value="-0.0245409 0 -0.999695 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="13613.3 4812.5 -7961.75"/>
+    <Property name="orientation" value="-0.254532 0.0535526 0.963776 -0.0589995"/>
+    <Property name="scale" value="1.1 0.769231 1.43"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="10499.6 5400 -6644.42"/>
+    <Property name="orientation" value="0.603433 -0.0127317 -0.791085 0.0994262"/>
+    <Property name="scale" value="0.407407 0.37037 0.407407"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="6866.99 2360.4 -13857.8"/>
+    <Property name="orientation" value="-0.198615 0 -0.98012 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="16775.4 8620.37 -9262.19"/>
+    <Property name="orientation" value="0.888278 0.0282481 0.453145 0.0693948"/>
+    <Property name="scale" value="0.66 0.66 0.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="17170.3 5693.65 -7536.35"/>
+    <Property name="orientation" value="-0.758444 -0.0171745 -0.650961 -0.0267704"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="11633.6 7458.83 -7048.07"/>
+    <Property name="orientation" value="0.961629 -0.0363461 0.0995115 -0.253051"/>
+    <Property name="scale" value="0.66 0.66 0.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/pubu_2_1.mesh"/>
+    <Property name="position" value="6671.14 723 -5996.92"/>
+    <Property name="orientation" value="0.634272 0.0580702 -0.770811 0.0134366"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="6675.65 1007.29 -4278.82"/>
+    <Property name="orientation" value="0.96566 -0.0418891 -0.256336 -0.00649393"/>
+    <Property name="scale" value="2.69076 2.29397 1.56837"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="PBRScene_Water2"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_潭水.mesh"/>
+    <Property name="position" value="8256.21 5466.8 -7428.23"/>
+    <Property name="orientation" value="0.999497 0 0.0305976 0"/>
+    <Property name="scale" value="1.452 1.452 1.452"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="2"/>
+    <Property name="texture scale" value="3"/>
+    <Property name="texture depth" value="10"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.03"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.345098 0.545098 0.521569 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="70"/>
+    <Property name="ShaderParams.uvScale" value="0.1 0.1"/>
+    <Property name="ShaderParams.Wave Speed" value="0.08"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="1"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.3"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.2"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.05"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.2"/>
+    <Property name="ShaderParams.SunShine Pow" value="50"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.1"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="16376.7 6700 -12309.2"/>
+    <Property name="orientation" value="-0.0589145 0.0245545 -0.997925 0.00664526"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="13434.9 8100 -17239.1"/>
+    <Property name="orientation" value="-0.909506 0 0.415713 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="11217.5 13087.6 -14618.7"/>
+    <Property name="orientation" value="0.418763 0.0635634 0.904028 -0.0574938"/>
+    <Property name="scale" value="0.66 0.66 0.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="20293.9 3900 -11301.7"/>
+    <Property name="orientation" value="-0.809126 0.0669614 -0.583815 0.00136649"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="14803.5 1300 13473.2"/>
+    <Property name="orientation" value="-0.131199 0 0.991351 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_亭子01.mesh"/>
+    <Property name="position" value="2306.28 6562 -10698.1"/>
+    <Property name="orientation" value="0.999346 0 -0.0361346 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="2329.25 3118 -10931.4"/>
+    <Property name="orientation" value="0.646606 -0.0122057 -0.762661 0.0092285"/>
+    <Property name="scale" value="0.666667 1 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="3511.89 -2282.68 -10061.4"/>
+    <Property name="orientation" value="0.54243 0 -0.840086 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="2457.08 1900 -17368"/>
+    <Property name="orientation" value="-0.653595 0 -0.756837 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="797.999 7123 -18640.3"/>
+    <Property name="orientation" value="0.885114 0 0.465373 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="1316.84 7120 -19098.2"/>
+    <Property name="orientation" value="0.971017 0 0.23901 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="600 7055 -18100"/>
+    <Property name="orientation" value="0.705261 0.0510564 0.705261 0.0510564"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="600 6998 -17300"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="600 6998 -16500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="1379.29 6998 -15529.9"/>
+    <Property name="orientation" value="0.156165 0 0.987731 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="822.049 7000 -15906.7"/>
+    <Property name="orientation" value="0.423854 0 0.90573 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="8236.85 8959.25 -18829.3"/>
+    <Property name="orientation" value="-0.507067 0 -0.861903 0"/>
+    <Property name="scale" value="1 1.1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="4251.64 6165.44 -11757"/>
+    <Property name="orientation" value="0.942178 -0.0225034 -0.328406 0.06272"/>
+    <Property name="scale" value="0.8712 0.8712 0.8712"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="14321.7 -2101.09 -4340.3"/>
+    <Property name="orientation" value="0.573021 0 0.819544 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-495.903 664.586 -12518.4"/>
+    <Property name="orientation" value="0.754275 0.0726965 0.64159 -0.11896"/>
+    <Property name="scale" value="1.694 1.694 1.694"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-491.037 2412.75 -19425.5"/>
+    <Property name="orientation" value="0.685964 0.0170777 0.726641 -0.0339838"/>
+    <Property name="scale" value="1.32 1.32 1.32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="12530.2 -410.451 14839.3"/>
+    <Property name="orientation" value="-0.74097 0.1117 0.657839 0.0760381"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="17787.1 1041.93 9154.86"/>
+    <Property name="orientation" value="0.927681 0.0044432 -0.373185 0.0110451"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="15293.4 6104.14 13918.6"/>
+    <Property name="orientation" value="0.98539 0 -0.170309 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="16603.6 -187.781 8910.4"/>
+    <Property name="orientation" value="-0.154891 0 0.98793 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="17231 7412.67 11192.7"/>
+    <Property name="orientation" value="0.389892 -0.0378004 -0.920075 -0.00155228"/>
+    <Property name="scale" value="0.609231 0.609231 0.609231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_亭子02.mesh"/>
+    <Property name="position" value="11806 6981 14104.4"/>
+    <Property name="orientation" value="0.0795544 0 0.996831 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="12200.3 -1546.21 9849.46"/>
+    <Property name="orientation" value="-0.918004 -0.00177049 -0.396559 0.00409855"/>
+    <Property name="scale" value="0.909091 1 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="2585.11 5961.09 -13475.5"/>
+    <Property name="orientation" value="0.737867 -0.0358851 0.673977 -0.000520889"/>
+    <Property name="scale" value="0.8712 0.8712 0.8712"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="12237 6155.53 12899.8"/>
+    <Property name="orientation" value="-0.569206 0.0490918 0.819846 -0.0377542"/>
+    <Property name="scale" value="0.467532 0.467532 0.467532"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿04.mesh"/>
+    <Property name="position" value="13027.2 6114.38 11910.6"/>
+    <Property name="orientation" value="0.970961 0 0.239278 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwushishou_01A"/>
+    <Property name="position" value="3506.92 7726.83 -13.332"/>
+    <Property name="orientation" value="0.999994 0 -0.00107946 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwushishou_01A"/>
+    <Property name="position" value="-6.58691 7728.83 -3513.79"/>
+    <Property name="orientation" value="0.999994 0 -0.00107946 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwushishou_01A"/>
+    <Property name="position" value="-3517.27 7728.83 -3.74658"/>
+    <Property name="orientation" value="0.999994 0 -0.00107946 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="15378.8 -3800 9145.05"/>
+    <Property name="orientation" value="0.89522 0 0.445624 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="-17387.6 -2318.84 9657.29"/>
+    <Property name="orientation" value="0.992916 -0.0374831 0.112666 -0.0042532"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="2693.63 -1423.09 18129.5"/>
+    <Property name="orientation" value="-0.12467 0 -0.992212 0"/>
+    <Property name="scale" value="1.4 1.68 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="49961.8 -8500 8225.37"/>
+    <Property name="orientation" value="-0.693365 0 0.720595 0"/>
+    <Property name="scale" value="2.31405 2.31405 2.31405"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="-19907.3 400 542.552"/>
+    <Property name="orientation" value="-0.342657 0 -0.939451 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-14389.3 -2200 -1534.27"/>
+    <Property name="orientation" value="0.278512 -0.00095986 0.9604 -0.00606027"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-18911.3 -2572.24 -2255.26"/>
+    <Property name="orientation" value="0.858984 0 -0.511994 0"/>
+    <Property name="scale" value="2.66 2.04615 2.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="39981.6 -2464.15 11528.7"/>
+    <Property name="orientation" value="-0.801122 0 -0.598487 0"/>
+    <Property name="scale" value="2.16667 2.16667 2.16667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="39482.2 -1079.16 -44.9988"/>
+    <Property name="orientation" value="0.429247 0 -0.903181 0"/>
+    <Property name="scale" value="1.7 1.98333 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="2817.86 7600 -17012.8"/>
+    <Property name="orientation" value="-0.273479 0 -0.961875 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="2306.96 5101.2 -10827.4"/>
+    <Property name="orientation" value="-0.0351266 0 -0.999378 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿04.mesh"/>
+    <Property name="position" value="2887.76 9024 -17025.6"/>
+    <Property name="orientation" value="0.274137 0 0.961696 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿01.mesh"/>
+    <Property name="position" value="9133.91 14281.5 -17369.6"/>
+    <Property name="orientation" value="0.705839 0 0.708374 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="8994.53 13668.5 -17364.6"/>
+    <Property name="orientation" value="0.706919 0 0.707305 0"/>
+    <Property name="scale" value="3.264 2.04 5.8344"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="17463.3 8600 -15287.4"/>
+    <Property name="orientation" value="-0.306948 0 0.951761 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="9515.33 3700 -25430.4"/>
+    <Property name="orientation" value="0.982617 0.0391709 -0.181204 0.0115927"/>
+    <Property name="scale" value="1.54545 1.54545 1.54545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="2126.83 6993 -15357.2"/>
+    <Property name="orientation" value="0.0723426 0 0.99738 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_主殿.mesh"/>
+    <Property name="position" value="8395.53 12804.1 -20438.9"/>
+    <Property name="orientation" value="0.713786 0 0.700367 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="7981.24 1749.13 -12372.4"/>
+    <Property name="orientation" value="0.351582 0.0263248 0.935753 -0.00911878"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_亭子01.mesh"/>
+    <Property name="position" value="20081.2 12075 -12218.9"/>
+    <Property name="orientation" value="0.999346 0 -0.0361346 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="20081.8 10614.2 -12348.2"/>
+    <Property name="orientation" value="-0.0351266 0 -0.999378 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="11195.3 6513.71 -13044"/>
+    <Property name="orientation" value="0.950618 0.0145223 0.30845 -0.0309018"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="16620.8 12400 -24453"/>
+    <Property name="orientation" value="0.93461 0 -0.355718 0"/>
+    <Property name="scale" value="1.92 1.92 1.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="11746.9 5868.44 -32145.6"/>
+    <Property name="orientation" value="-0.715223 -0.00216467 -0.698796 -0.0124134"/>
+    <Property name="scale" value="2.0384 2.44608 2.0384"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_圆台.mesh"/>
+    <Property name="position" value="-2.38 7596 -6.30005"/>
+    <Property name="scale" value="0.862 0.8 0.862"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="20999.4 3600 -19658"/>
+    <Property name="orientation" value="-0.215786 -0.00860897 -0.976371 -0.00920134"/>
+    <Property name="scale" value="2.0384 2.44608 2.0384"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_主殿台子.mesh"/>
+    <Property name="position" value="17300 16147 -15700"/>
+    <Property name="orientation" value="0.999988 0 0.00483645 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿01.mesh"/>
+    <Property name="position" value="17286.5 17343 -15689.9"/>
+    <Property name="orientation" value="-9.26782e-007 0 0.999994 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木拱桥.mesh"/>
+    <Property name="position" value="11255.6 18163.8 -18708.4"/>
+    <Property name="orientation" value="0.835277 0.0394616 -0.544773 -0.063125"/>
+    <Property name="scale" value="2.6 1.4 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木拱桥.mesh"/>
+    <Property name="position" value="9220.18 17800.7 -23341.7"/>
+    <Property name="orientation" value="0.827941 -0.0923655 -0.542008 0.110534"/>
+    <Property name="scale" value="2.6 1.4 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_牌坊.mesh"/>
+    <Property name="position" value="9121.22 18054.4 -24750.2"/>
+    <Property name="orientation" value="0.999878 0 0.0157444 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿02.mesh"/>
+    <Property name="position" value="14200 19029 -17700"/>
+    <Property name="orientation" value="-0.960424 0 0.278518 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-24130.5 6268.86 22275.8"/>
+    <Property name="orientation" value="0.926136 0.0112583 -0.377006 -0.00565954"/>
+    <Property name="scale" value="2.0384 2.44608 2.0384"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-21620.6 12400 26970.1"/>
+    <Property name="orientation" value="0.998859 0 0.0480937 0"/>
+    <Property name="scale" value="1.92 1.92 1.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-15741.5 5960.31 33380"/>
+    <Property name="orientation" value="0.739507 0.0125189 -0.673044 -0.00143354"/>
+    <Property name="scale" value="2.0384 2.44608 2.0384"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="-241.19 11270.7 20502.5"/>
+    <Property name="orientation" value="-0.431644 -0.0115948 -0.901973 0.00343763"/>
+    <Property name="scale" value="0.866667 1.96445 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-13000 7000 25100"/>
+    <Property name="orientation" value="0.7905 0 -0.612453 0"/>
+    <Property name="scale" value="1.12 1.12 1.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_木板桥.mesh"/>
+    <Property name="position" value="-13239.4 15168.5 29605"/>
+    <Property name="orientation" value="0.706919 0 0.707305 0"/>
+    <Property name="scale" value="3.264 2.04 5.8344"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_主殿.mesh"/>
+    <Property name="position" value="-13938.4 14604.1 24830.7"/>
+    <Property name="orientation" value="0.713786 0 0.700367 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_侧殿01.mesh"/>
+    <Property name="position" value="-13100 15781.5 29600"/>
+    <Property name="orientation" value="0.705839 0 0.708374 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_主殿.mesh"/>
+    <Property name="position" value="-19976.3 6004.1 9644.34"/>
+    <Property name="orientation" value="0.062626 0 0.99804 0"/>
+    <Property name="scale" value="0.826446 0.826446 0.826446"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-13571.4 6247.71 23067.8"/>
+    <Property name="orientation" value="0.997343 -0.00302941 0.0530722 0.0495832"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="-12507.5 10881.2 20948.7"/>
+    <Property name="orientation" value="0.858587 0 -0.512657 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="-10669.1 4800 6571.12"/>
+    <Property name="orientation" value="0.999925 0 0.0120616 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="-20916.8 11008.4 15443.5"/>
+    <Property name="orientation" value="0.863177 0 -0.504896 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="-14125.6 12002.8 18640.3"/>
+    <Property name="orientation" value="-0.42015 -0.0556818 -0.904108 -0.0542038"/>
+    <Property name="scale" value="0.8712 0.8712 0.8712"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="-17379.7 12515.2 16623.2"/>
+    <Property name="orientation" value="0.984575 -0.000173488 -0.16582 -0.0556001"/>
+    <Property name="scale" value="0.8712 0.8712 0.8712"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-16107 4899 17832"/>
+    <Property name="orientation" value="0.968907 0.00473523 0.247298 -0.00390205"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="-9944.28 4000 23380.7"/>
+    <Property name="orientation" value="0.817173 -0.0349292 0.575153 0.0142485"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-12041.6 5734.45 11782.7"/>
+    <Property name="orientation" value="0.538163 0 0.842854 0"/>
+    <Property name="scale" value="2.08 1.77273 1.24091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-11178.8 4628.41 10889.2"/>
+    <Property name="orientation" value="0.36404 0 0.931394 0"/>
+    <Property name="scale" value="1.3 1.18182 0.443182"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-3641.3 -1168.07 -19717.2"/>
+    <Property name="orientation" value="0.597271 0 0.802015 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="7722.33 1491.72 -3087.79"/>
+    <Property name="orientation" value="0.979335 0.189123 0.000881522 0.0715575"/>
+    <Property name="scale" value="1.77273 1.77273 1.77273"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-3262.71 1095.12 -9289.02"/>
+    <Property name="orientation" value="0.927174 0.133055 -0.337966 0.0917557"/>
+    <Property name="scale" value="1.70455 1.70455 1.70455"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="3470.9 4868.38 -11279.4"/>
+    <Property name="orientation" value="0.767049 0.0814655 0.62857 -0.0994128"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="1368.14 3903.81 -11798.4"/>
+    <Property name="orientation" value="0.950785 0.0303483 0.227144 0.208532"/>
+    <Property name="scale" value="1.41667 1.41667 1.41667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树03.mesh"/>
+    <Property name="position" value="4630.77 6460.92 -10473.4"/>
+    <Property name="orientation" value="0.921804 0.0254033 -0.380926 0.0672319"/>
+    <Property name="scale" value="1.18343 1.18343 1.18343"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="2120.31 5376.22 -10368"/>
+    <Property name="orientation" value="0.973864 0.203462 -0.085793 0.0531279"/>
+    <Property name="scale" value="1.75824 1.93407 2.12747"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色01.mesh"/>
+    <Property name="position" value="2309.75 4110.23 -9092.12"/>
+    <Property name="orientation" value="0.447675 -0.0688999 0.876166 0.164782"/>
+    <Property name="scale" value="0.757576 0.688705 0.757576"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="13687.8 9630.19 -9162.95"/>
+    <Property name="orientation" value="-0.952381 -0.141853 0.26987 -0.00467141"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="5469.81 9952.25 -14700.3"/>
+    <Property name="orientation" value="0.996785 0.000184746 -0.0800366 0.00440848"/>
+    <Property name="scale" value="0.942857 0.942857 0.942857"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="6972.38 10327.1 -14023.4"/>
+    <Property name="orientation" value="0.597238 0 0.802063 0"/>
+    <Property name="scale" value="0.825 0.634615 0.825"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-3304.14 2835.31 -15985.3"/>
+    <Property name="orientation" value="0.98594 0.15237 0.0601859 0.0326373"/>
+    <Property name="scale" value="1.25874 1.25874 1.25874"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="3319.2 7268.9 -15600.4"/>
+    <Property name="orientation" value="0.980785 0 0.19509 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="5897.9 9146.48 -20307.4"/>
+    <Property name="orientation" value="0.777749 0.00105776 -0.628336 -0.0177633"/>
+    <Property name="scale" value="2.21592 1.48959 1.20644"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="13224 5051.01 -4043.83"/>
+    <Property name="orientation" value="0.919654 -0.0380846 0.387028 0.0548345"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-1166.89 2632.52 -14912.1"/>
+    <Property name="orientation" value="0.967526 0.115668 -0.19906 0.104366"/>
+    <Property name="scale" value="1.02452 1.02452 1.02452"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03_深色.mesh"/>
+    <Property name="position" value="702.052 5858.38 -16853.6"/>
+    <Property name="orientation" value="0.652142 0.18828 -0.724502 0.11988"/>
+    <Property name="scale" value="1.1708 1.1708 1.1708"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色02.mesh"/>
+    <Property name="position" value="3147.31 6398.91 -9717.88"/>
+    <Property name="orientation" value="-0.0898467 -0.102724 0.990408 -0.0217448"/>
+    <Property name="scale" value="0.564234 0.564234 0.564234"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="3833.49 5149.77 -8876.52"/>
+    <Property name="orientation" value="-0.850235 -0.217612 0.458061 0.141171"/>
+    <Property name="scale" value="1.20159 1.20159 1.20159"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="5671.83 9668.52 -13072.5"/>
+    <Property name="orientation" value="0.903506 -0.0527729 0.410049 0.112879"/>
+    <Property name="scale" value="0.520833 0.520833 0.520833"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="13845.9 -1347.62 -552.814"/>
+    <Property name="orientation" value="-0.653791 0 0.756648 0"/>
+    <Property name="scale" value="1.2 0.8 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_主殿台子.mesh"/>
+    <Property name="position" value="-7494.06 7798 -6331.58"/>
+    <Property name="orientation" value="0.931191 0 -0.364538 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="-8129.89 265.47 -5824.93"/>
+    <Property name="orientation" value="-0.941893 0.0083549 0.335715 -0.0108801"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-6802.03 -1709.32 -6582.03"/>
+    <Property name="orientation" value="0.520867 0 -0.853631 0"/>
+    <Property name="scale" value="2.16667 2.16667 2.16667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-7285.23 1925.34 -7283.39"/>
+    <Property name="orientation" value="-0.913859 -0.0114302 0.40586 0.00530374"/>
+    <Property name="scale" value="0.728 0.8736 0.728"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-6824.6 -475.011 -6254.13"/>
+    <Property name="orientation" value="0.971275 0.0110676 -0.23685 0.019501"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="-17951.1 6712.14 -770.583"/>
+    <Property name="orientation" value="-0.47231 -0.022491 -0.880613 -0.0304208"/>
+    <Property name="scale" value="0.609231 0.609231 0.609231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="-17618.2 5940.67 1540.07"/>
+    <Property name="orientation" value="-0.833165 -0.00539292 -0.551716 -0.0374457"/>
+    <Property name="scale" value="0.609231 0.609231 0.609231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_亭子02.mesh"/>
+    <Property name="position" value="-19648.1 8098.67 -2830.46"/>
+    <Property name="orientation" value="0.934856 0 0.355028 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="-19724.4 -5531.56 -1547.96"/>
+    <Property name="orientation" value="0.611495 -0.0125803 -0.791159 0.000716195"/>
+    <Property name="scale" value="1.568 1.8816 1.568"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="-17520.4 5909.25 80.1147"/>
+    <Property name="orientation" value="0.89134 0.222816 0.345302 -0.191359"/>
+    <Property name="scale" value="1.76768 1.76768 1.76768"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-8680.65 8061.3 -5286.41"/>
+    <Property name="orientation" value="0.671648 0.0438471 0.73942 -0.0142018"/>
+    <Property name="scale" value="0.928573 0.928573 0.928573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_牌坊.mesh"/>
+    <Property name="position" value="-8084.47 8990 -6838.56"/>
+    <Property name="orientation" value="0.915391 0 0.402572 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树01.mesh"/>
+    <Property name="position" value="-6060.37 4487.78 -4310.93"/>
+    <Property name="orientation" value="-0.917953 -0.0325249 -0.369011 0.141999"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03_深色.mesh"/>
+    <Property name="position" value="-7521.3 7763.87 -8052.9"/>
+    <Property name="orientation" value="-0.704235 0.153727 0.691024 0.0540561"/>
+    <Property name="scale" value="1.2 0.923077 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-8611.57 1600 11927.6"/>
+    <Property name="orientation" value="0.530565 0.0242224 0.846594 -0.0344323"/>
+    <Property name="scale" value="1.9697 1.9697 1.9697"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="18391.7 7311.49 -8628.73"/>
+    <Property name="orientation" value="0.784901 0.0762243 -0.60966 -0.0802332"/>
+    <Property name="scale" value="1.70455 1.70455 1.70455"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="1792.78 5338.25 -14646.8"/>
+    <Property name="orientation" value="0.290819 -0.0484813 0.950212 0.10092"/>
+    <Property name="scale" value="1.09091 1.09091 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树06.mesh"/>
+    <Property name="position" value="14191.5 7687.44 -6785.45"/>
+    <Property name="orientation" value="0.736107 0.0286648 -0.674887 0.0432235"/>
+    <Property name="scale" value="0.88 0.88 0.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_石台子.mesh"/>
+    <Property name="position" value="17393.1 7832.08 -8285.7"/>
+    <Property name="orientation" value="-0.284079 0 -0.9588 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="8430.3 6370.19 -6393.6"/>
+    <Property name="orientation" value="-0.283757 0.112351 -0.95104 0.048924"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="6520.02 6168.57 -7341.34"/>
+    <Property name="orientation" value="0.337809 0.126948 0.899266 0.247164"/>
+    <Property name="scale" value="0.972222 0.972222 0.972222"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="3075.21 6019.77 -13334.4"/>
+    <Property name="orientation" value="-0.707781 0 -0.706434 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="8600.09 5613.19 -5040.5"/>
+    <Property name="orientation" value="0.988701 0.0249439 -0.017555 0.146761"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="7960.06 9192.16 -13000.4"/>
+    <Property name="orientation" value="-0.734023 0.0565795 -0.676464 -0.0201401"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="6521.78 9332.64 -12651.9"/>
+    <Property name="orientation" value="-0.769702 0.0465337 -0.629337 -0.0965983"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="6927.59 12106.6 -17586.8"/>
+    <Property name="orientation" value="0.795633 0.170745 0.566507 0.129972"/>
+    <Property name="scale" value="0.664836 0.664836 0.664836"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="13254.5 11072.6 -9691.93"/>
+    <Property name="orientation" value="0.985467 0.146847 0.0786834 0.0332484"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="12986.6 11945.6 -11983"/>
+    <Property name="orientation" value="-0.607292 0.0145489 -0.760966 -0.227857"/>
+    <Property name="scale" value="0.936307 0.936307 0.936307"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-9582.51 5178.29 6287.33"/>
+    <Property name="orientation" value="0.739518 -0.102105 -0.665325 -0.00544024"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="5717.51 4.68457 12158.4"/>
+    <Property name="orientation" value="-0.06724 0.0800729 -0.97615 0.190248"/>
+    <Property name="scale" value="2.18182 2.18182 2.18182"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-11079 6693.5 7596.47"/>
+    <Property name="orientation" value="0.996603 0.0318714 0.00640389 -0.0756966"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-12862.9 6843.54 10367.9"/>
+    <Property name="orientation" value="-0.150743 0.00558962 -0.986474 0.0640825"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-4906.24 6620.71 11877.9"/>
+    <Property name="orientation" value="0.868953 -0.0812812 0.485223 -0.0536727"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-14490.3 3341.65 7517.81"/>
+    <Property name="orientation" value="0.863058 -0.10852 0.490857 0.0491022"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树06.mesh"/>
+    <Property name="position" value="-18747.5 4075.5 8185.55"/>
+    <Property name="orientation" value="-0.479192 -0.0416823 -0.868997 0.116098"/>
+    <Property name="scale" value="1.53345 1.53345 1.53345"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树01.mesh"/>
+    <Property name="position" value="-20708.4 7203.6 -3560.38"/>
+    <Property name="orientation" value="0.494852 0.0146244 -0.868859 0.00240709"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-16548.6 3679.49 298.12"/>
+    <Property name="orientation" value="0.508069 0.214764 0.828298 0.0983502"/>
+    <Property name="scale" value="0.953594 0.953594 0.953594"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-2031.68 2817.51 -13187.7"/>
+    <Property name="orientation" value="0.0671202 -0.363743 0.929053 -0.00929411"/>
+    <Property name="scale" value="0.984848 0.984848 0.984848"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山02.mesh"/>
+    <Property name="position" value="-21744.1 -2290.23 2972.15"/>
+    <Property name="orientation" value="0.997229 0 -0.0741711 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-8298.17 7011.91 7504.77"/>
+    <Property name="orientation" value="-0.196945 -0.0974221 -0.973133 0.0688002"/>
+    <Property name="scale" value="0.928573 0.928573 0.928573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色02.mesh"/>
+    <Property name="position" value="-8697.18 7272.09 7347.79"/>
+    <Property name="orientation" value="-0.940381 -0.013406 -0.178561 -0.289178"/>
+    <Property name="scale" value="0.826446 0.826446 0.826446"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="2689.07 4979.74 13231"/>
+    <Property name="orientation" value="0.926552 -0.0754759 0.139221 -0.341219"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="6230.34 7407.14 18007.1"/>
+    <Property name="orientation" value="0.0987723 0.158078 0.975788 -0.114533"/>
+    <Property name="scale" value="1.2 0.923077 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-5467.53 8342.65 10289.2"/>
+    <Property name="orientation" value="-0.586103 0.123014 0.799585 0.0451081"/>
+    <Property name="scale" value="1.2 0.923077 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树06.mesh"/>
+    <Property name="position" value="-6144.19 7480.4 8669.48"/>
+    <Property name="orientation" value="-0.957092 0.0605364 0.270884 0.0835383"/>
+    <Property name="scale" value="1.02143 1.02143 1.02143"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-6897.87 5245.93 7008.41"/>
+    <Property name="orientation" value="-0.971465 0.185947 0.0685213 0.130546"/>
+    <Property name="scale" value="1.18182 1.18182 1.18182"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-8716.47 8934.04 15534.6"/>
+    <Property name="orientation" value="0.0406802 -0.0310105 -0.993751 0.0992674"/>
+    <Property name="scale" value="0.928573 0.928573 0.928573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_蕨类灌木03.mesh"/>
+    <Property name="position" value="-7287.3 8550.39 11637.4"/>
+    <Property name="orientation" value="0.316153 0 0.948711 0"/>
+    <Property name="scale" value="1.46154 1.46154 1.46154"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_蕨类灌木01.mesh"/>
+    <Property name="position" value="-7458.14 8609.79 12636.9"/>
+    <Property name="orientation" value="0.993308 0.0310332 -0.00258801 0.11123"/>
+    <Property name="scale" value="1.23077 1.23077 1.23077"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-16724.1 7107.39 9555.69"/>
+    <Property name="orientation" value="-0.667989 0.0764546 -0.734018 0.0959628"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-20599.8 6630.65 9969.09"/>
+    <Property name="orientation" value="-0.973113 -0.000477017 0.155427 -0.169965"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_05.mesh"/>
+    <Property name="position" value="-6017.67 8322.77 10440"/>
+    <Property name="orientation" value="0.867301 -0.135669 -0.474418 0.065678"/>
+    <Property name="scale" value="1.84615 1.84615 1.84615"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-18228.8 7710.7 14941"/>
+    <Property name="orientation" value="0.401841 0 0.915718 0"/>
+    <Property name="scale" value="2.4375 2.48182 1.15227"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-17700 11781.4 16677.2"/>
+    <Property name="orientation" value="-0.73776 0.210868 -0.509037 0.389963"/>
+    <Property name="scale" value="1.716 1.43 1.43"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="-17161.6 12175 15371.3"/>
+    <Property name="orientation" value="-0.138262 -0.837988 -0.172763 -0.498784"/>
+    <Property name="scale" value="3.8675 3.8675 3.8675"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="-8849.76 12282.9 11619"/>
+    <Property name="orientation" value="-0.0274296 0.363104 0.0854113 -0.927396"/>
+    <Property name="scale" value="3.57 9.282 3.57"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="-9446.93 15482.9 28008.1"/>
+    <Property name="orientation" value="-0.0935502 0.229764 0.0174823 -0.968558"/>
+    <Property name="scale" value="3.57 9.282 3.57"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="-11132.7 17082.9 22487.8"/>
+    <Property name="orientation" value="-0.0785045 0.601589 0.0537974 -0.793082"/>
+    <Property name="scale" value="2.74615 9.282 3.24545"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-10000 6100 33200"/>
+    <Property name="orientation" value="0.986005 -0.00339031 -0.145034 0.0817106"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-11500 12300 33200"/>
+    <Property name="orientation" value="0.382879 0.081698 -0.90656 0.157506"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树01.mesh"/>
+    <Property name="position" value="-4933.24 10524.4 15752.3"/>
+    <Property name="orientation" value="0.933404 0.0530054 -0.181278 0.304999"/>
+    <Property name="scale" value="1.144 0.953333 0.953333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-22800 2800 11900"/>
+    <Property name="orientation" value="0.723724 0.0962853 0.674006 0.112306"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-8344.26 8034 25796"/>
+    <Property name="orientation" value="-0.957359 -0.00139186 0.283567 -0.0548803"/>
+    <Property name="scale" value="0.177015 0.177015 0.177015"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-10993 10135 25500"/>
+    <Property name="orientation" value="0.992455 -0.0300708 -0.118387 -0.00836509"/>
+    <Property name="scale" value="0.318627 0.318627 0.318627"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-3274.21 5711.4 9500"/>
+    <Property name="orientation" value="-0.0340154 -0.182777 -0.981453 0.0467445"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="2809.02 600 14364.3"/>
+    <Property name="orientation" value="0.346207 0 0.93816 0"/>
+    <Property name="scale" value="1.41667 1.41667 1.41667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-100 2300 -17995"/>
+    <Property name="orientation" value="0.57539 -0.00326771 0.817351 -0.0288109"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="19048 14816 -11734.7"/>
+    <Property name="orientation" value="-0.127288 0.848493 0.061994 -0.50987"/>
+    <Property name="scale" value="3.57 9.282 3.57"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="8361.94 15272.4 -15164.4"/>
+    <Property name="orientation" value="-0.0391569 0.371119 0.04423 -0.926692"/>
+    <Property name="scale" value="3.22292 10.829 2.41719"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="1699.27 10728.4 -13660.6"/>
+    <Property name="orientation" value="-0.0227311 0.33668 0.0128531 -0.941243"/>
+    <Property name="scale" value="3.22292 10.829 2.41719"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="7002.6 18013.1 -30673.4"/>
+    <Property name="orientation" value="0.0938291 0.376543 -0.0461892 -0.920454"/>
+    <Property name="scale" value="5.15667 17.3264 3.8675"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-20674.8 15783.2 18251.9"/>
+    <Property name="orientation" value="-0.47221 0.267781 -0.518114 0.660962"/>
+    <Property name="scale" value="1.03306 1.03306 1.03306"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-17900 17277.6 19203.2"/>
+    <Property name="orientation" value="0.99506 0.066342 -0.0690078 0.0261186"/>
+    <Property name="scale" value="1.34298 1.34298 1.34298"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="6286 8382.94 -12317"/>
+    <Property name="orientation" value="0.97858 0.107042 0.0624134 0.164414"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="PBR/黄山之巅/HJ_鹤17黄山.model"/>
+    <Property name="position" value="61.3716 9700 165.107"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树06.mesh"/>
+    <Property name="position" value="8885.74 6708.57 -5662.6"/>
+    <Property name="orientation" value="0.806732 0.1597 -0.527102 0.21413"/>
+    <Property name="scale" value="1.01538 1.01538 1.01538"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="9396.02 7329 -5390.42"/>
+    <Property name="orientation" value="-0.890523 -0.176384 0.411724 0.0802084"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="14275.9 10100 -15799.4"/>
+    <Property name="orientation" value="-0.916815 -0.00882755 -0.399081 0.00986782"/>
+    <Property name="scale" value="1.01818 1.01818 1.01818"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="10134.4 5326 -11643.1"/>
+    <Property name="orientation" value="-0.779351 0.0436749 0.624937 0.0143118"/>
+    <Property name="scale" value="0.549451 0.549451 0.549451"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="9120.29 8317.27 -9478.69"/>
+    <Property name="orientation" value="-0.617402 -0.00453973 -0.785531 0.041422"/>
+    <Property name="scale" value="1.53333 1.53333 1.53333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="9024.76 3637 -11282.8"/>
+    <Property name="orientation" value="0.841464 0.184352 0.497066 0.104168"/>
+    <Property name="scale" value="0.641026 0.641026 0.641026"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="2115.49 8212.92 -16308.5"/>
+    <Property name="orientation" value="-0.19198 0.116496 -0.973723 0.0380121"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="10158 7093.89 -10170"/>
+    <Property name="orientation" value="0.296342 0.10565 0.942568 0.112019"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="4300 6053.27 -8800"/>
+    <Property name="orientation" value="-0.175941 -0.0700697 -0.97808 0.0864811"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="5500 5772.89 -9500"/>
+    <Property name="orientation" value="0.655415 0.252113 0.670648 0.238839"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树01.mesh"/>
+    <Property name="position" value="-336.161 8570.62 -18412.6"/>
+    <Property name="orientation" value="0.926653 -0.0848171 0.11042 0.349188"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="2700 11009.3 16900"/>
+    <Property name="orientation" value="0.227599 0.0755778 0.926488 -0.289945"/>
+    <Property name="scale" value="2.21 2.00909 2.21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树01.mesh"/>
+    <Property name="position" value="-1081.6 9991.23 13805.5"/>
+    <Property name="orientation" value="0.974687 -0.175155 -0.0885106 0.106846"/>
+    <Property name="scale" value="1.4375 1.4375 1.4375"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="2959.04 15614.6 20556.8"/>
+    <Property name="orientation" value="0.610578 -0.228251 -0.74017 0.164835"/>
+    <Property name="scale" value="1.21 0.930769 1.21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="1366.75 16537.7 20317.9"/>
+    <Property name="orientation" value="0.452536 -0.34255 -0.751884 0.335365"/>
+    <Property name="scale" value="1.1 0.846154 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="8900 12269.8 -16100"/>
+    <Property name="orientation" value="-0.781327 -0.269853 0.562698 -0.00607332"/>
+    <Property name="scale" value="1.573 1.573 1.573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="1039.67 4000 -21088.8"/>
+    <Property name="orientation" value="0.882782 0.0281772 -0.468841 -0.00683903"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="1434.69 10455.5 -20018.4"/>
+    <Property name="orientation" value="0.941202 0.0496995 0.331322 -0.0432761"/>
+    <Property name="scale" value="1 0.769231 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="2974.45 9067.39 -17383.6"/>
+    <Property name="orientation" value="0.119916 0.0042359 0.992757 0.00127822"/>
+    <Property name="scale" value="0.809527 0.809527 0.809527"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="21324.4 17879.8 -18554.2"/>
+    <Property name="orientation" value="-0.614127 0.051438 0.775228 -0.138303"/>
+    <Property name="scale" value="0.444444 0.555556 0.606061"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_战鼓.mesh"/>
+    <Property name="position" value="10269.3 8906.88 -6846.07"/>
+    <Property name="orientation" value="0.929448 0 -0.368947 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗杆.mesh"/>
+    <Property name="position" value="9731.6 8889 -7407.51"/>
+    <Property name="orientation" value="0.932336 0 -0.361588 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗杆.mesh"/>
+    <Property name="position" value="10848.5 8889 -6365.9"/>
+    <Property name="orientation" value="0.929449 0 -0.368947 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子01.mesh"/>
+    <Property name="position" value="4884.07 7935.5 -8515.71"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子01.mesh"/>
+    <Property name="position" value="5969.37 7939.63 -7505.16"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子02.mesh"/>
+    <Property name="position" value="5639.69 9039.47 -8793.95"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子03.mesh"/>
+    <Property name="position" value="5911.56 8762.63 -8523.64"/>
+    <Property name="orientation" value="0.930031 0 -0.367478 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="7068.65 9258.9 -7845"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="9989.32 8975.53 -7157.3"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="10592.2 8975.53 -6593.21"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子02.mesh"/>
+    <Property name="position" value="6207.88 9039.47 -8266.29"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="5153 9258.9 -9630"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="6242.35 9258.9 -10791"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="8158 9258.9 -9006"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="4124.38 8276.9 -9646.21"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="7155.89 8276.9 -6809.24"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="6148 8267.9 -11792"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="9140.51 8266.9 -8964.03"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-10823.7 9198.61 9535.44"/>
+    <Property name="orientation" value="0.658797 0 -0.752322 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_竹帘.mesh"/>
+    <Property name="position" value="-9237.38 8931.29 9623.75"/>
+    <Property name="orientation" value="0.901533 0 0.432712 0"/>
+    <Property name="scale" value="0.65 0.65 0.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_战鼓.mesh"/>
+    <Property name="position" value="-9944.52 8543.63 7847.46"/>
+    <Property name="orientation" value="0.999392 0 0.0348827 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="-8790.4 8832.61 8378.37"/>
+    <Property name="orientation" value="0.987313 0 0.158797 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子03.mesh"/>
+    <Property name="position" value="-8974.67 8973.15 9592.6"/>
+    <Property name="orientation" value="0.943923 0 -0.330172 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_竹帘.mesh"/>
+    <Property name="position" value="-9742.46 8931.29 10248.5"/>
+    <Property name="orientation" value="0.901533 0 0.432712 0"/>
+    <Property name="scale" value="0.65 0.65 0.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_竹帘.mesh"/>
+    <Property name="position" value="-7608 8931.29 10930"/>
+    <Property name="orientation" value="0.901533 0 0.432712 0"/>
+    <Property name="scale" value="0.65 0.65 0.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_竹帘.mesh"/>
+    <Property name="position" value="-8113.08 8931.29 11554.8"/>
+    <Property name="orientation" value="0.901533 0 0.432712 0"/>
+    <Property name="scale" value="0.65 0.65 0.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_竹帘.mesh"/>
+    <Property name="position" value="-7878.01 8970.29 10664.3"/>
+    <Property name="orientation" value="0.901533 0 0.432712 0"/>
+    <Property name="scale" value="0.65 0.65 0.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子03.mesh"/>
+    <Property name="position" value="-7642.04 8973.15 10666.8"/>
+    <Property name="orientation" value="0.943923 0 -0.330172 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_竹帘.mesh"/>
+    <Property name="position" value="-8906.42 8972.68 9827.14"/>
+    <Property name="orientation" value="0.901533 0 0.432712 0"/>
+    <Property name="scale" value="0.65 0.65 0.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子02.mesh"/>
+    <Property name="position" value="-8594.42 8895.4 11036"/>
+    <Property name="orientation" value="0.944971 0 -0.32716 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子02.mesh"/>
+    <Property name="position" value="-9133.85 8895.4 10603.3"/>
+    <Property name="orientation" value="0.944971 0 -0.32716 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="-9129.44 8832.61 8803.11"/>
+    <Property name="orientation" value="0.949571 0 0.313565 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="-9551.43 8559.3 7650.37"/>
+    <Property name="orientation" value="0.981748 0 -0.1902 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="-10377.3 8564.3 7695.13"/>
+    <Property name="orientation" value="0.976918 0 0.213629 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="-11119.5 8832.61 8640.46"/>
+    <Property name="orientation" value="0.873376 0 -0.487057 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="-10695.5 8832.61 8995.78"/>
+    <Property name="orientation" value="0.812755 0 -0.582616 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-11607.9 9198.61 8906.5"/>
+    <Property name="orientation" value="0.76582 0 -0.643061 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-11452.8 9198.61 10320.9"/>
+    <Property name="orientation" value="0.658797 0 -0.752322 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-12237 9198.61 9692"/>
+    <Property name="orientation" value="0.76582 0 -0.643061 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_钟.mesh"/>
+    <Property name="position" value="-11609 9613 9017"/>
+    <Property name="orientation" value="0.0398568 0 0.999209 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_钟.mesh"/>
+    <Property name="position" value="-10929 9613 9560"/>
+    <Property name="orientation" value="-0.824658 0 0.565641 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_钟.mesh"/>
+    <Property name="position" value="-12135 9613 9674"/>
+    <Property name="orientation" value="0.0398568 0 0.999209 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_钟.mesh"/>
+    <Property name="position" value="-11455 9613 10215"/>
+    <Property name="orientation" value="-0.824658 0 0.565641 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-9473 8976.61 9811"/>
+    <Property name="orientation" value="0.127233 0 -0.991878 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-9611 8976.61 9982"/>
+    <Property name="orientation" value="0.784952 0 -0.619567 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-7885.06 8976.61 11378.3"/>
+    <Property name="orientation" value="0.784952 0 -0.619567 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼.mesh"/>
+    <Property name="position" value="-7747.06 8976.61 11207.3"/>
+    <Property name="orientation" value="0.127233 0 -0.991878 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="6947.95 8923.61 -7574.65"/>
+    <Property name="orientation" value="0.997541 0 0.0701102 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_灯笼01.mesh"/>
+    <Property name="position" value="4908.37 8923.61 -9503.56"/>
+    <Property name="orientation" value="0.803358 0 -0.5955 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="12400.5 5515.49 -10182.8"/>
+    <Property name="orientation" value="0.138009 0.0149294 0.99027 -0.00583294"/>
+    <Property name="scale" value="0.3108 0.427351 0.466201"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="7436 5648.39 -5765.99"/>
+    <Property name="orientation" value="0.975451 0 -0.220218 0"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="6918.36 5517.92 -6235.33"/>
+    <Property name="orientation" value="0.796435 0 -0.604727 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="7241.29 5575.36 -6214.19"/>
+    <Property name="orientation" value="0.856371 0 -0.51637 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="7683.11 5567.64 -5811.23"/>
+    <Property name="orientation" value="0.942198 0 -0.335062 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="10039.8 7280.36 -9180.52"/>
+    <Property name="orientation" value="0.714121 0 -0.700028 0"/>
+    <Property name="scale" value="0.923077 0.923077 0.923077"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="10387.1 7319.64 -8583.46"/>
+    <Property name="orientation" value="0.823525 0 -0.567286 0"/>
+    <Property name="scale" value="1.32 1.32 1.32"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="10142.8 7367.82 -8570.43"/>
+    <Property name="orientation" value="0.818075 0 -0.575116 0"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="9698.63 7367.82 -9067.6"/>
+    <Property name="orientation" value="0.834244 0 -0.5514 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="12119.5 9141.55 -9805.93"/>
+    <Property name="orientation" value="0.92205 0 -0.387076 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="11648.7 7319.64 -9929.62"/>
+    <Property name="orientation" value="0.931037 0 -0.364938 0"/>
+    <Property name="scale" value="1.32 1.32 1.32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="12116.8 7319.64 -9175.65"/>
+    <Property name="orientation" value="0.832468 0 -0.554082 0"/>
+    <Property name="scale" value="0.688696 0.688696 0.688696"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="11511 7367.82 -9835.45"/>
+    <Property name="orientation" value="0.880097 0 -0.4748 0"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="12099.6 7367.82 -9236.09"/>
+    <Property name="orientation" value="0.838614 0 -0.544731 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="11540.8 7315.64 -9347.25"/>
+    <Property name="orientation" value="0.863694 0 -0.504027 0"/>
+    <Property name="scale" value="1.716 1.32 1.32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="11875 8536.94 -9518.34"/>
+    <Property name="orientation" value="0.92019 0 -0.391476 0"/>
+    <Property name="scale" value="0.909091 0.880952 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="8456.01 5539.64 -7560.43"/>
+    <Property name="orientation" value="0.941126 0 -0.338066 0"/>
+    <Property name="scale" value="1.32 1.32 1.32"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="8711.22 5430.05 -8055.48"/>
+    <Property name="orientation" value="0.887555 0 -0.460704 0"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="8902.89 5430.05 -7866.38"/>
+    <Property name="orientation" value="0.944848 0 -0.327512 0"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="5102.08 5095.24 -7169.25"/>
+    <Property name="orientation" value="0.959562 -0.096949 -0.260119 -0.0469779"/>
+    <Property name="scale" value="0.658307 0.805276 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="5835.89 6735.25 -8584.11"/>
+    <Property name="orientation" value="0.858998 -0.0719836 -0.505559 -0.0370647"/>
+    <Property name="scale" value="2.93636 1.07211 1"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="5718.94 5534.78 -8338.59"/>
+    <Property name="orientation" value="0.944326 0 -0.329018 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="8375.03 5115.49 -8980.47"/>
+    <Property name="orientation" value="0.280249 0.64694 0.649186 0.285351"/>
+    <Property name="scale" value="0.182824 0.251383 0.274236"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="6293.74 5029.19 -5435.55"/>
+    <Property name="orientation" value="0.878661 -0.0734178 -0.470558 -0.0341358"/>
+    <Property name="scale" value="1.27273 0.867901 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="6543.42 4305.47 -5643.27"/>
+    <Property name="orientation" value="0.901431 0.00362465 -0.432926 -0.00130991"/>
+    <Property name="scale" value="1.13637 0.616382 0.618687"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="9763.65 7367.82 -9544.74"/>
+    <Property name="orientation" value="0.32982 0 -0.944047 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-6811.31 7662.44 -5411.8"/>
+    <Property name="orientation" value="0.61196 0.202294 -0.758065 -0.0996745"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_吊桥.mesh"/>
+    <Property name="position" value="-21366.9 7979.14 -1949.01"/>
+    <Property name="orientation" value="0.176427 -0.0365179 -0.983584 -0.00988592"/>
+    <Property name="scale" value="0.609231 0.609231 0.609231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-21915.4 34.999 -992.35"/>
+    <Property name="orientation" value="0.275448 -0.000979187 0.961285 -0.00605719"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-15029.5 5058.68 -1626.69"/>
+    <Property name="orientation" value="0.367958 0.236552 0.898188 -0.0436324"/>
+    <Property name="scale" value="1.2 1.09091 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="10389.7 -394.439 9731.43"/>
+    <Property name="orientation" value="0.699226 0.0686926 -0.696574 0.145416"/>
+    <Property name="scale" value="1.63637 1.63637 1.63637"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="16531.1 2213.08 9604.35"/>
+    <Property name="orientation" value="0.999539 0.0218043 -0.00660552 -0.0191129"/>
+    <Property name="scale" value="0.595238 0.595238 0.595238"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="16499.7 -997.541 8156.85"/>
+    <Property name="orientation" value="0.891593 0.0280412 -0.451863 -0.00737697"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="16263 2571.87 8895"/>
+    <Property name="orientation" value="0.868046 0.199825 -0.444267 0.095967"/>
+    <Property name="scale" value="1.25 1.25 1.25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-21757 -400 -3123.62"/>
+    <Property name="orientation" value="-0.944425 -0.0061024 0.328646 0.000639756"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="11900 -4100 8900"/>
+    <Property name="orientation" value="-0.158977 -0.00345944 0.987253 -0.0050676"/>
+    <Property name="scale" value="0.8 1 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="15600 144.551 6500"/>
+    <Property name="orientation" value="0.236302 0.0639126 -0.958334 0.147259"/>
+    <Property name="scale" value="2.04546 2.04546 2.04546"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_侠客雕像大山02.mesh"/>
+    <Property name="position" value="13188.8 2106.47 -390.838"/>
+    <Property name="orientation" value="0.755537 0 -0.655088 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-41694.4 -3295.63 12576.4"/>
+    <Property name="orientation" value="-0.389198 -0.00456534 0.921118 -0.0040995"/>
+    <Property name="scale" value="0.8 1 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色02.mesh"/>
+    <Property name="position" value="-9273.37 6850.07 6937.74"/>
+    <Property name="orientation" value="0.960915 0.157322 -0.201619 0.106123"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-2200 13980.5 17700"/>
+    <Property name="orientation" value="0.93976 -0.311048 -0.113958 0.0842407"/>
+    <Property name="scale" value="1.15385 0.953592 1.15385"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树01.mesh"/>
+    <Property name="position" value="-2900 12493.2 16400"/>
+    <Property name="orientation" value="0.884149 -0.381542 -0.222594 0.152204"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_05.mesh"/>
+    <Property name="position" value="-6901.9 8411.39 8944.57"/>
+    <Property name="orientation" value="0.778585 -0.239683 -0.577155 0.0570227"/>
+    <Property name="scale" value="1.7723 1.7723 1.7723"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-18366.1 5227.74 3393.81"/>
+    <Property name="orientation" value="0.741273 -0.308753 -0.594812 -0.0374363"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-14600 16533.8 21100"/>
+    <Property name="orientation" value="-0.0723984 -0.405516 -0.911141 0.0112245"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_榆树.mesh"/>
+    <Property name="position" value="-13961 13930.7 21664.4"/>
+    <Property name="orientation" value="-0.76088 -0.146368 -0.60551 0.181741"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="-1229.44 -6900 -14026.5"/>
+    <Property name="orientation" value="0.956459 0 -0.291849 0"/>
+    <Property name="scale" value="1.7 2.38 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-11058.3 10360.9 22354.3"/>
+    <Property name="orientation" value="0.0574775 -0.0114461 -0.997748 0.0324158"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-5300 4978.29 8600"/>
+    <Property name="orientation" value="0.62842 -0.216297 -0.747155 0.00836829"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-9629.02 9676.18 18585"/>
+    <Property name="orientation" value="-0.128635 0.0191599 0.990561 -0.0435302"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="-28312.9 12621.5 22071.9"/>
+    <Property name="orientation" value="0.969166 -0.0539171 -0.236356 -0.0438283"/>
+    <Property name="scale" value="1.87 1.43846 1.87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山01.mesh"/>
+    <Property name="position" value="-29500 -2583.64 17000"/>
+    <Property name="orientation" value="0.459999 0.0311006 0.88729 0.0108365"/>
+    <Property name="scale" value="1.87 2.15769 1.87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-43991.5 -2732.23 13766.3"/>
+    <Property name="orientation" value="-0.902931 0 -0.429769 0"/>
+    <Property name="scale" value="2.16667 2.16667 2.16667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-21583 5024.13 4263.83"/>
+    <Property name="orientation" value="0.128338 -0.198212 -0.94171 -0.23967"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="选人/选人场景_远景雾.mesh"/>
+    <Property name="position" value="-27012.7 10782.9 11158.2"/>
+    <Property name="orientation" value="-0.185831 -0.739719 -0.27775 -0.584031"/>
+    <Property name="scale" value="3.57 9.282 3.57"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-32089.4 9099.19 15148.2"/>
+    <Property name="orientation" value="0.688226 -0.03829 -0.722509 0.0530121"/>
+    <Property name="scale" value="1.91667 1.91667 1.91667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-2618.28 5226.42 -19060.1"/>
+    <Property name="orientation" value="0.962861 0.198923 0.174208 -0.0544929"/>
+    <Property name="scale" value="1.452 1.32 1.452"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_侠客雕像大山.mesh"/>
+    <Property name="position" value="-583.015 1462.1 12130.2"/>
+    <Property name="orientation" value="0.114266 0.000178185 -0.993426 0.00490549"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山06.mesh"/>
+    <Property name="position" value="-7390.9 6910.71 -6468.91"/>
+    <Property name="orientation" value="0.408279 -0.000115051 0.912821 -0.00613473"/>
+    <Property name="scale" value="0.8 0.185185 0.998623"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-2361.95 4882.79 11407.6"/>
+    <Property name="orientation" value="0.834093 -0.0491724 0.54485 0.0709906"/>
+    <Property name="scale" value="1.32634 1.32634 1.32634"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色01.mesh"/>
+    <Property name="position" value="-1870.6 8400.39 12785.8"/>
+    <Property name="orientation" value="0.852937 -0.199201 -0.475026 0.0846963"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_战鼓.mesh"/>
+    <Property name="position" value="-8073.31 9005.61 -6826.75"/>
+    <Property name="orientation" value="-0.400791 0 0.916166 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗杆.mesh"/>
+    <Property name="position" value="-7543.67 8989 -7501.91"/>
+    <Property name="orientation" value="0.920605 0 0.390492 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子02.mesh"/>
+    <Property name="position" value="-7520.16 9035.47 -7479.13"/>
+    <Property name="orientation" value="0.400241 0 -0.916407 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子02.mesh"/>
+    <Property name="position" value="10824.9 8935.47 -6340.38"/>
+    <Property name="orientation" value="0.925309 0 -0.379211 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武/天下会武_旗子02.mesh"/>
+    <Property name="position" value="9711 8935.47 -7385"/>
+    <Property name="orientation" value="0.929226 0 -0.369505 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="33773.8 -2045.93 43399.7"/>
+    <Property name="orientation" value="0.999991 0 -0.0037304 0"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.290196 0.388235 0.67451"/>
+    <Property name="position" value="0 11468.5 0"/>
+    <Property name="range" value="10000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_锁链01.mesh"/>
+    <Property name="position" value="-3870.13 7499.45 10.0749"/>
+    <Property name="orientation" value="0.99993 0 0 -0.0118548"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_锁链02.mesh"/>
+    <Property name="position" value="-16.8119 7494.76 -3879.66"/>
+    <Property name="orientation" value="0.710629 0.00980487 -0.703436 -0.00935081"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_锁链03.mesh"/>
+    <Property name="position" value="-2.01124 7504 3863.82"/>
+    <Property name="orientation" value="0.706948 -0.0059847 0.70724 0.0011946"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_锁链04.mesh"/>
+    <Property name="position" value="3838.45 7493.88 -30.4696"/>
+    <Property name="orientation" value="-1.48926e-007 0.0338652 -0.999427 -5.0463e-009"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/夙阳镇_瀑布_04.mesh"/>
+    <Property name="position" value="-3017.23 2819.43 8295.08"/>
+    <Property name="orientation" value="0.327571 -0.0293452 0.943421 0.0423927"/>
+    <Property name="scale" value="0.507246 3.05454 0.77778"/>
+    <Property name="transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="-3.72589 8183 6499.17"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="6543 7970.39 -29.3832"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="-6609.29 7795.02 2.20703"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="-44.291 7818.39 -6606.49"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="-171.273 7798.05 -6741.59"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="88.4678 7771.04 -6732.98"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="6647.21 7970.39 99.1367"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="6667.08 7947.6 -155.848"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="103.995 8180.67 6621.73"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="-145.771 8161.58 6594.76"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="-6729.31 7793.32 119.23"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_huiwusuolian_01A"/>
+    <Property name="position" value="-6737.56 7819.63 -99.0575"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="16801.7 -10500 55947.3"/>
+    <Property name="orientation" value="0.998934 0 0.0460512 0"/>
+    <Property name="scale" value="3.5 3.5 3.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山03.mesh"/>
+    <Property name="position" value="2654.76 -4100 22775.4"/>
+    <Property name="orientation" value="0.674763 0 -0.738019 0"/>
+    <Property name="scale" value="2.33333 2.33333 2.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="37602.2 -20027.4 32967.3"/>
+    <Property name="orientation" value="0.215775 0 -0.97644 0"/>
+    <Property name="scale" value="5.586 7.11732 5.586"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="40711.1 -16441.6 -2011.6"/>
+    <Property name="orientation" value="0.32273 0 -0.946485 0"/>
+    <Property name="scale" value="2.856 4.99799 2.856"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-6447.57 -2504.15 1026.34"/>
+    <Property name="orientation" value="0.984572 0 0.174927 0"/>
+    <Property name="scale" value="2.793 0.127095 2.793"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="5487.16 -2420.83 7736.33"/>
+    <Property name="orientation" value="0.225614 0 0.974206 0"/>
+    <Property name="scale" value="2.793 0.127095 2.793"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="7700 -2572.38 1967.67"/>
+    <Property name="orientation" value="0.239501 0 0.970879 0"/>
+    <Property name="scale" value="2.793 0.127095 2.793"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="3139.92 -3400 -4702.13"/>
+    <Property name="orientation" value="0.988362 0 -0.152012 0"/>
+    <Property name="scale" value="2.793 0.127095 2.793"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-8809.25 -600 -34728"/>
+    <Property name="orientation" value="0.939788 0 0.341691 0"/>
+    <Property name="scale" value="2.68558 1.52514 2.68558"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-22860.2 -684.968 -14209.1"/>
+    <Property name="orientation" value="0.936317 0 0.351133 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-11666.2 920.937 -15472.4"/>
+    <Property name="orientation" value="0.237466 0 -0.971387 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-11252.8 168.023 -15783.6"/>
+    <Property name="orientation" value="0.898771 0.155074 0.387889 -0.133049"/>
+    <Property name="scale" value="2.04547 2.04547 2.04547"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="-51533.7 -1228.49 -2129.35"/>
+    <Property name="orientation" value="0.853042 0 0.52184 0"/>
+    <Property name="scale" value="1.69231 1.28205 1.69231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-47640.3 -2328.46 2823.6"/>
+    <Property name="orientation" value="-0.505668 0 0.862717 0"/>
+    <Property name="scale" value="2.793 1.44888 2.793"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="38969 -1388.19 21209.2"/>
+    <Property name="orientation" value="-0.550144 0 0.83507 0"/>
+    <Property name="scale" value="1.69231 1.28205 1.69231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="17755.9 677.366 26373.1"/>
+    <Property name="orientation" value="-0.023499 0 0.999715 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="17914.6 -814.383 23775"/>
+    <Property name="orientation" value="0.142777 0.203604 -0.952532 0.175663"/>
+    <Property name="scale" value="2.45455 2.45455 2.45455"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="11260.9 1484.84 16562.2"/>
+    <Property name="orientation" value="0.0558071 0.182681 -0.961866 0.195802"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="47522.4 -1241.98 -16446.9"/>
+    <Property name="orientation" value="0.767052 0 -0.641589 0"/>
+    <Property name="scale" value="1.69231 1.28205 1.69231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="30412.2 552.946 3485.69"/>
+    <Property name="orientation" value="0.523126 0.106613 -0.837011 0.120017"/>
+    <Property name="scale" value="1.9091 1.9091 1.9091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="23155.1 185.56 1002.25"/>
+    <Property name="orientation" value="0.930953 0.193492 0.309595 -0.00718195"/>
+    <Property name="scale" value="1.78321 1.78321 1.78321"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="6315.99 5339.38 -8959.6"/>
+    <Property name="orientation" value="0.912717 0.00358821 -0.408594 -0.00140665"/>
+    <Property name="scale" value="2.55001 1.01703 0.680556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-14011.5 543.4 -25114.4"/>
+    <Property name="orientation" value="0.931056 0.0800115 0.353761 -0.039871"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-16027 718.368 -24482.4"/>
+    <Property name="orientation" value="0.997628 0 0.0687102 0"/>
+    <Property name="scale" value="1.07692 0.923077 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-24857.1 414.956 -12886.1"/>
+    <Property name="orientation" value="-0.80779 -0.171092 0.537302 0.171798"/>
+    <Property name="scale" value="1.63637 1.63637 1.63637"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-42161.9 -6587.86 -22921.8"/>
+    <Property name="orientation" value="0.770176 0 -0.637825 0"/>
+    <Property name="scale" value="5.586 2.03352 5.586"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_天下_树枝透光_光点2A"/>
+    <Property name="position" value="2120.04 2910.56 8367.87"/>
+    <Property name="orientation" value="0.809445 0.510072 0.0381528 -0.28839"/>
+    <Property name="scale" value="30 30 30"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_天下_树枝透光_光束"/>
+    <Property name="position" value="2120.04 2910.56 8367.87"/>
+    <Property name="orientation" value="0.809445 0.510072 0.0381528 -0.28839"/>
+    <Property name="scale" value="30 30 30"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_圆台.mesh"/>
+    <Property name="position" value="-13.4897 -9845.86 -7.60034"/>
+    <Property name="scale" value="25 2 25"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-14147 -3846.67 -24826.7"/>
+    <Property name="orientation" value="0.0420612 0 0.999105 0"/>
+    <Property name="scale" value="2.47692 1.75385 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="1674.75 848.657 85.46"/>
+    <Property name="orientation" value="-0.486831 0 0.873484 0"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山04.mesh"/>
+    <Property name="position" value="4084.14 -1019.25 5064.12"/>
+    <Property name="orientation" value="-0.192754 0 0.981247 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/天下会武秋天版/天下会武秋天版_中景山05.mesh"/>
+    <Property name="position" value="-3551.09 232.95 1041.04"/>
+    <Property name="orientation" value="-0.998002 0 0.0630074 0"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="10816.1 8892.06 -6272.18"/>
+    <Property name="orientation" value="0.376227 0 -0.926526 0"/>
+    <Property name="scale" value="1.18182 1.18182 1.18182"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="9841.25 8892.06 -5172.91"/>
+    <Property name="orientation" value="-0.364052 0 -0.931375 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="10944.2 8892.06 -6294.71"/>
+    <Property name="orientation" value="-0.512191 0 -0.858865 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="9410.58 8892.06 -5485.1"/>
+    <Property name="orientation" value="0.869399 0 -0.494104 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="6922.62 8898.31 -7930.41"/>
+    <Property name="orientation" value="-0.57303 0 -0.819529 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-7648.95 8991.96 -7426.16"/>
+    <Property name="orientation" value="0.76653 0 -0.642203 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="-7963.88 8994.96 -5621.07"/>
+    <Property name="orientation" value="0.164164 0 0.98643 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="-8631.01 8991.96 -6184.15"/>
+    <Property name="orientation" value="0.909369 0 0.415978 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-8320.55 9016.52 -6543.52"/>
+    <Property name="orientation" value="0.364049 0 -0.931369 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-8588.74 8991.96 -6100"/>
+    <Property name="orientation" value="0.998486 0 -0.0549759 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-6789.16 8805.96 9328.99"/>
+    <Property name="orientation" value="0.719761 0 -0.694217 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="-6334.23 8805.96 9557.96"/>
+    <Property name="orientation" value="-0.119889 0 0.992784 0"/>
+    <Property name="scale" value="1.87 1.87 1.87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-6759.01 8805.96 10065.5"/>
+    <Property name="orientation" value="0.999712 0 0.0234291 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-8192.1 8805.96 7942.59"/>
+    <Property name="orientation" value="-0.827538 0 0.561394 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-8237.26 8805.96 11895"/>
+    <Property name="orientation" value="0.851428 0 -0.524461 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="-8053.48 8808.42 8112.58"/>
+    <Property name="orientation" value="0.898674 0 -0.438616 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-6265.04 8824.42 9716.63"/>
+    <Property name="orientation" value="-0.13323 0 0.991083 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="8504.91 9091.46 -7834.27"/>
+    <Property name="orientation" value="0.42912 0 0.903243 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="7972.21 9069.15 -7801.81"/>
+    <Property name="orientation" value="0.957726 -0.0356371 -0.279648 0.0573251"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-8061.37 968.539 -19101.4"/>
+    <Property name="orientation" value="0.291699 -0.0678834 0.945464 0.128086"/>
+    <Property name="scale" value="1.15385 1.15385 1.15385"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-5004.27 83.0229 -14683.1"/>
+    <Property name="orientation" value="0.612418 0.0699013 0.775157 0.138499"/>
+    <Property name="scale" value="1.7875 1.7875 1.7875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="991.455 1127.83 -8177.5"/>
+    <Property name="orientation" value="-0.888256 -0.0891348 0.448362 0.0449923"/>
+    <Property name="scale" value="1.7875 1.7875 1.7875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-3336.25 1167.24 -6160.16"/>
+    <Property name="orientation" value="0.466579 0 -0.88448 0"/>
+    <Property name="scale" value="1.44192 1.44192 1.44192"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色02.mesh"/>
+    <Property name="position" value="-4881.72 957.35 -2936.8"/>
+    <Property name="orientation" value="0.236361 0 -0.971666 0"/>
+    <Property name="scale" value="1.44 1.44 1.44"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-8687.95 765.419 -1534.01"/>
+    <Property name="orientation" value="-0.191077 0 -0.981571 0"/>
+    <Property name="scale" value="1.70409 1.70409 1.70409"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-5984.13 902.896 -413.568"/>
+    <Property name="orientation" value="0.468989 0 -0.883203 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-3023 2101.29 602.436"/>
+    <Property name="orientation" value="0.481762 -0.0715397 0.872485 0.0395022"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="1205.26 2754.05 188.321"/>
+    <Property name="orientation" value="0.130091 -0.0521872 0.988131 0.0628876"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="3572.84 -70.1877 163.812"/>
+    <Property name="orientation" value="0.744396 0 0.667736 0"/>
+    <Property name="scale" value="1.63854 1.63854 1.63854"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色02.mesh"/>
+    <Property name="position" value="4671.47 273.892 -4394.69"/>
+    <Property name="orientation" value="0.401348 -0.0230793 0.913255 0.0659913"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树06.mesh"/>
+    <Property name="position" value="4830.35 2460.58 -5995.71"/>
+    <Property name="orientation" value="0.8521 0 -0.52338 0"/>
+    <Property name="scale" value="1.44 1.44 1.44"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-1330.37 1027.35 -6370.11"/>
+    <Property name="orientation" value="0.690529 0 0.723307 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="11338.9 895.394 1715.61"/>
+    <Property name="orientation" value="0.741459 -0.0518945 0.667637 -0.0423523"/>
+    <Property name="scale" value="1.80239 1.80239 1.80239"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="11828.1 3376.13 -2485"/>
+    <Property name="orientation" value="0.94431 0 0.329057 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="10739.8 3002.3 -3283.82"/>
+    <Property name="orientation" value="0.550536 0 -0.83481 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-9509.65 6924.95 -6537.04"/>
+    <Property name="orientation" value="0.997587 0 -0.0694217 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="5508.62 2525.33 4774.97"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="6774.95 1585.01 4313"/>
+    <Property name="orientation" value="0.986133 -0.14704 -0.0113489 -0.0761119"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="10980.4 6685.08 -5002.81"/>
+    <Property name="orientation" value="0.981913 0.131999 0.13377 0.0228429"/>
+    <Property name="scale" value="2.28 2.28 2.28"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="10943.6 6864.52 -6144.13"/>
+    <Property name="orientation" value="0.00906223 0 0.999957 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="14460.5 5733.68 -4737.73"/>
+    <Property name="orientation" value="0.867743 0.0917458 -0.48776 -0.0263524"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="14602.8 7671.9 -5916.44"/>
+    <Property name="orientation" value="0.964077 0 -0.265621 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色02.mesh"/>
+    <Property name="position" value="15381.5 8096.47 -6585.35"/>
+    <Property name="orientation" value="0.736628 -0.0257809 0.675634 -0.0155176"/>
+    <Property name="scale" value="0.857143 0.857143 0.857143"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="19402.2 10649.1 -11355.2"/>
+    <Property name="orientation" value="0.12258 0 0.992463 0"/>
+    <Property name="scale" value="0.916667 0.916667 0.916667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="19713.9 11287.7 -13728.1"/>
+    <Property name="orientation" value="0.969062 0 -0.246826 0"/>
+    <Property name="scale" value="1.58611 1.58611 1.58611"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="10870.2 8831.41 -12005.6"/>
+    <Property name="orientation" value="0.543023 0 -0.839719 0"/>
+    <Property name="scale" value="1.44192 1.44192 1.44192"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="10762.8 10641.9 -13761.2"/>
+    <Property name="orientation" value="0.948917 0 0.31553 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="10687.9 12326.2 -13955"/>
+    <Property name="orientation" value="0.573364 -0.0809495 0.808637 -0.104003"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="9619.06 12899.7 -20213"/>
+    <Property name="orientation" value="0.720559 0.0422139 -0.688556 0.070106"/>
+    <Property name="scale" value="2.16288 2.16288 2.16288"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="5900 4000 -11000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="19.5153 12502.2 -19953.9"/>
+    <Property name="orientation" value="0.305654 0.165603 -0.929604 -0.122449"/>
+    <Property name="scale" value="1.13637 1.13637 1.13637"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="7819.77 13038.4 -17549.2"/>
+    <Property name="orientation" value="0.872773 0 0.488129 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="9809.82 14150.3 -16755.7"/>
+    <Property name="orientation" value="0.857257 0.146945 -0.492525 0.0307765"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="6818.04 11307.5 -22507.9"/>
+    <Property name="orientation" value="-0.980972 0.0214545 0.137432 -0.135492"/>
+    <Property name="scale" value="1.02994 1.02994 1.02994"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="7878.68 13715 -28287.6"/>
+    <Property name="orientation" value="0.944817 0.0746485 -0.177824 0.264857"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03_深色.mesh"/>
+    <Property name="position" value="6829.06 12718.1 -30988.3"/>
+    <Property name="orientation" value="0.556967 0.224175 -0.77665 0.19073"/>
+    <Property name="scale" value="1.28788 1.28788 1.28788"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="16209.8 15811.5 -14430.6"/>
+    <Property name="orientation" value="-0.882514 -0.138293 0.448366 -0.0319235"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="17594 16408.9 -16551.4"/>
+    <Property name="orientation" value="0.953975 0 -0.29989 0"/>
+    <Property name="scale" value="1.44192 1.44192 1.44192"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="15592.3 18036.8 -17394.8"/>
+    <Property name="orientation" value="0.813988 0.043508 -0.575956 -0.0617729"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="13393.6 18468.3 -19236.9"/>
+    <Property name="orientation" value="-0.983664 -0.0498917 0.0437635 -0.167304"/>
+    <Property name="scale" value="1.53333 1.53333 1.53333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="10978.1 18562.1 -26884.7"/>
+    <Property name="orientation" value="0.988949 0.000985875 0.00319531 0.148255"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-6237.08 7365.28 -6859.41"/>
+    <Property name="orientation" value="0.375147 0.0726118 0.923049 -0.0445068"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-14001.5 569.988 -13829.9"/>
+    <Property name="orientation" value="0.977953 0.197702 -0.0470119 0.0482167"/>
+    <Property name="scale" value="1.96625 1.48958 1.96625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-21204.1 1135.5 -17682"/>
+    <Property name="orientation" value="0.965527 -0.00531553 0.0242041 -0.259138"/>
+    <Property name="scale" value="1.44192 1.44192 1.44192"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-22895.2 973.555 -12470.4"/>
+    <Property name="orientation" value="0.551564 -0.110074 -0.82286 -0.0810422"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-10973.9 194.736 -31428.5"/>
+    <Property name="orientation" value="0.92086 0.0342691 -0.388309 -0.00760882"/>
+    <Property name="scale" value="1.7875 1.7875 1.7875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-10406.5 3740.07 -4591.59"/>
+    <Property name="orientation" value="0.483542 0.165289 0.851577 0.117018"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="17930.9 8441.89 9272.26"/>
+    <Property name="orientation" value="0.940145 0 0.340801 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="14206.5 10603.7 14128.4"/>
+    <Property name="orientation" value="0.95227 0.0390312 0.269578 0.137876"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="12334.6 6550.82 9597.26"/>
+    <Property name="orientation" value="0.913229 0 -0.407449 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-16031.5 141.27 -5054.52"/>
+    <Property name="orientation" value="0.799118 -0.0581952 -0.578914 -0.151313"/>
+    <Property name="scale" value="1.58611 1.58611 1.58611"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色01.mesh"/>
+    <Property name="position" value="-14406.3 1324.18 -217.956"/>
+    <Property name="orientation" value="-0.719885 0.0665609 0.670461 0.166753"/>
+    <Property name="scale" value="0.909091 0.826446 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-18026.1 6925.33 -1800.91"/>
+    <Property name="orientation" value="0.740913 0.0905611 0.65625 0.110235"/>
+    <Property name="scale" value="0.674606 0.674606 0.674606"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-19463.7 10146.2 892.891"/>
+    <Property name="orientation" value="0.530566 0 0.847646 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-20458.9 7613.19 3165.13"/>
+    <Property name="orientation" value="0.832841 0.0652301 0.54585 0.064633"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-19091.6 6059.1 -2628.16"/>
+    <Property name="orientation" value="0.956814 0.0243249 0.288793 -0.022936"/>
+    <Property name="scale" value="1.48958 1.48958 1.48958"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-15348.9 2522.94 4237.44"/>
+    <Property name="orientation" value="0.572182 0.102229 0.812913 0.0365797"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-12948.9 57.3613 4211.4"/>
+    <Property name="orientation" value="0.855627 -0.139994 -0.491774 0.0804621"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-8633.34 453.689 4515.32"/>
+    <Property name="orientation" value="0.0345816 0 0.999408 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色02.mesh"/>
+    <Property name="position" value="-5582.63 -156.105 5580.2"/>
+    <Property name="orientation" value="0.965866 -0.121757 -0.165818 -0.157524"/>
+    <Property name="scale" value="1.936 1.936 1.936"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-1925.45 -340.372 7734.53"/>
+    <Property name="orientation" value="0.948256 -0.127295 -0.290837 -0.00615787"/>
+    <Property name="scale" value="2.09 2.09 2.09"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-597.124 2579.95 10146.8"/>
+    <Property name="orientation" value="-0.356649 0.0415506 0.933319 -0.00444114"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="2382.77 -400.589 9707.92"/>
+    <Property name="orientation" value="0.97891 -0.134567 -0.149779 0.0348569"/>
+    <Property name="scale" value="1.64214 1.64214 1.64214"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色02.mesh"/>
+    <Property name="position" value="8571.19 -248.163 15359.5"/>
+    <Property name="orientation" value="0.740952 0 -0.671561 0"/>
+    <Property name="scale" value="1.30909 1.30909 1.30909"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="9531.92 380.683 17393.4"/>
+    <Property name="orientation" value="0.82613 0 0.563482 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="7762.16 3053.42 19144.6"/>
+    <Property name="orientation" value="0.988231 0.00861563 0.136964 -0.0675771"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-20475 1208.56 5769.88"/>
+    <Property name="orientation" value="0.108589 -0.0327619 -0.986275 -0.120012"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-30224.3 1158.76 11901.6"/>
+    <Property name="orientation" value="-0.0562162 0.110504 0.93264 -0.338831"/>
+    <Property name="scale" value="1.68 1.52727 1.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-39965.4 -419.89 9438.05"/>
+    <Property name="orientation" value="0.624254 0.0632669 0.745837 -0.223698"/>
+    <Property name="scale" value="1.65 1.65 1.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-21339.1 4850.12 7934.72"/>
+    <Property name="orientation" value="0.941839 -0.235936 0.229172 -0.0689994"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="3769.21 10971.3 17429.7"/>
+    <Property name="orientation" value="0.96783 0.0029057 0.231909 -0.0975359"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="885.446 8422.8 15906.4"/>
+    <Property name="orientation" value="0.1705 -0.200074 -0.964103 0.0374928"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-7076.56 6668.68 7869.89"/>
+    <Property name="orientation" value="0.167578 -0.0380632 0.944152 -0.281151"/>
+    <Property name="scale" value="1.18182 1.18182 1.18182"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-7586.12 7109.15 7683.78"/>
+    <Property name="orientation" value="0.918036 0 -0.396497 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-8185.45 8805.96 8076.96"/>
+    <Property name="orientation" value="-0.954991 0 -0.296599 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-4404.24 6412.02 9879.86"/>
+    <Property name="orientation" value="0.998659 0 0.0517915 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03变色01.mesh"/>
+    <Property name="position" value="-5313.07 7309.57 10163.8"/>
+    <Property name="orientation" value="0.999849 -0.000148733 -0.0109072 -0.0136342"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03变色01.mesh"/>
+    <Property name="position" value="-10569.5 6548.86 6875.17"/>
+    <Property name="orientation" value="0.442693 0.0258861 0.894797 -0.0518514"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-12372.8 7507.29 8645.58"/>
+    <Property name="orientation" value="0.848148 -0.0301898 0.524336 0.0692173"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-9891.1 7432.1 9478.01"/>
+    <Property name="orientation" value="0.566707 0 -0.823922 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-9427.07 7803.57 11941.7"/>
+    <Property name="orientation" value="0.989571 0 -0.144032 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-6980.69 8127.59 13278"/>
+    <Property name="orientation" value="0.0919859 -0.094895 -0.991189 -0.00880661"/>
+    <Property name="scale" value="0.631313 0.631313 0.631313"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-6642.51 6753.97 14628.9"/>
+    <Property name="orientation" value="0.834489 0 0.551027 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-15133.5 8781.76 10299.6"/>
+    <Property name="orientation" value="0.556703 0 0.830712 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色02.mesh"/>
+    <Property name="position" value="-11572.2 8570.91 13354.9"/>
+    <Property name="orientation" value="-0.983744 0.170358 0.0477845 0.0305743"/>
+    <Property name="scale" value="0.826446 0.826446 0.826446"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-10162.8 8671.79 13794"/>
+    <Property name="orientation" value="0.872032 -0.0396961 -0.487736 0.00982836"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-6687.42 6806.07 18676.3"/>
+    <Property name="orientation" value="0.52575 0 0.850639 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色01.mesh"/>
+    <Property name="position" value="-5789.68 9486.57 22254.4"/>
+    <Property name="orientation" value="0.723665 0.0294535 -0.53774 0.4316"/>
+    <Property name="scale" value="0.826446 0.826446 0.826446"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-8997.34 9406.2 25863.1"/>
+    <Property name="orientation" value="0.122411 0 0.992479 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_05.mesh"/>
+    <Property name="position" value="-5757.23 8214.71 10048.8"/>
+    <Property name="orientation" value="0.987525 -0.135068 -0.0693599 0.0416024"/>
+    <Property name="scale" value="1.84615 1.84615 1.84615"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-13256.7 9008.86 15083.9"/>
+    <Property name="orientation" value="0.513531 -0.15095 0.831071 -0.15106"/>
+    <Property name="scale" value="1.65 1.65 1.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-11228.3 10352.5 15279.7"/>
+    <Property name="orientation" value="0.966807 0.0209555 -0.178391 -0.181686"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-10857.6 8291.76 19439.4"/>
+    <Property name="orientation" value="0.458574 0 0.888653 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-18984.7 9693.66 13458.9"/>
+    <Property name="orientation" value="0.394294 0.064888 0.898232 -0.18299"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-19145 11642.4 14208"/>
+    <Property name="orientation" value="0.403281 -0.122541 0.887148 -0.187912"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-22880.6 11665.8 15495.9"/>
+    <Property name="orientation" value="0.653897 -0.141387 0.740196 -0.0672928"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-23146.6 13734.8 17085.4"/>
+    <Property name="orientation" value="0.480583 -0.065674 0.872211 -0.0629027"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="-29947.3 15881.6 17208.7"/>
+    <Property name="orientation" value="0.463596 0.113371 0.874649 -0.0848531"/>
+    <Property name="scale" value="2.98571 2.98571 2.98571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树03.mesh"/>
+    <Property name="position" value="-15454.3 12391.4 17091.2"/>
+    <Property name="orientation" value="0.918081 0 -0.396391 0"/>
+    <Property name="scale" value="3.8 3.8 3.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-12817 12422.2 22427.1"/>
+    <Property name="orientation" value="0.0891958 0.122246 0.988461 0.00633983"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-14627.7 15689.4 25576.7"/>
+    <Property name="orientation" value="0.710953 0 0.70324 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色02.mesh"/>
+    <Property name="position" value="-13973.7 15479 26688.6"/>
+    <Property name="orientation" value="-0.389774 -0.129296 -0.897112 0.162954"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-13100 14600 26800"/>
+    <Property name="orientation" value="0.996958 0.0193281 0.0161318 -0.073795"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-12900 18700 32389"/>
+    <Property name="orientation" value="0.60027 0.0873694 -0.786721 -0.114507"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-12200 16100 32000"/>
+    <Property name="orientation" value="0.352655 0.0280351 0.928726 -0.110984"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-13200 15900 30409"/>
+    <Property name="orientation" value="0.919881 0.0545177 -0.388331 0.00661642"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-14958.1 17614.2 27429.3"/>
+    <Property name="orientation" value="0.851418 0.282251 0.435496 -0.0759066"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-10118 12910.3 32007.1"/>
+    <Property name="orientation" value="-0.0400579 -0.404863 -0.913134 0.0255908"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_05.mesh"/>
+    <Property name="position" value="12715.6 5566 -9495.1"/>
+    <Property name="orientation" value="0.867301 -0.135669 -0.474418 0.065678"/>
+    <Property name="scale" value="3.13846 3.13846 3.13846"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_05.mesh"/>
+    <Property name="position" value="11613.4 5473.29 -10246.8"/>
+    <Property name="orientation" value="0.928108 -0.0398898 0.340439 0.145357"/>
+    <Property name="scale" value="3.13846 3.13846 3.13846"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/天下会武秋天版_远山片02.mesh"/>
+    <Property name="position" value="-18015 -1200.36 -47106.2"/>
+    <Property name="orientation" value="-0.127062 0 0.991892 0"/>
+    <Property name="scale" value="2.72 2.72 2.72"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/天下会武秋天版_远山片01.mesh"/>
+    <Property name="position" value="-43790.8 200 -19607.2"/>
+    <Property name="orientation" value="0.843717 0 0.53679 0"/>
+    <Property name="scale" value="2.8 2.8 2.8"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/天下会武秋天版_远山片01.mesh"/>
+    <Property name="position" value="253.174 -488.225 -48352.2"/>
+    <Property name="orientation" value="0.991466 0 -0.130387 0"/>
+    <Property name="scale" value="3.64 3.64 3.64"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/天下会武秋天版_远山片02.mesh"/>
+    <Property name="position" value="-38238 -1100 -5942.3"/>
+    <Property name="orientation" value="0.827135 0 0.561999 0"/>
+    <Property name="scale" value="2.72 2.72 2.72"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/天下会武秋天版_远山片02.mesh"/>
+    <Property name="position" value="43339.2 -1100 35693.9"/>
+    <Property name="orientation" value="0.869634 0 0.493697 0"/>
+    <Property name="scale" value="2.72 2.72 2.72"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-21241.5 3319.8 -15244.5"/>
+    <Property name="orientation" value="0.885565 0.155988 0.437345 0.0133896"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/天下会武秋天版_远山片03.mesh"/>
+    <Property name="position" value="-27692.1 395.468 -30564.9"/>
+    <Property name="orientation" value="0.935744 0 0.352674 0"/>
+    <Property name="scale" value="2.33333 2.33333 2.33333"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-15489.8 1301.61 -24876.9"/>
+    <Property name="orientation" value="0.0988363 -0.140622 0.964369 0.201071"/>
+    <Property name="scale" value="1.625 1.625 1.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01_深色.mesh"/>
+    <Property name="position" value="-8824.3 2445.87 -34131.8"/>
+    <Property name="orientation" value="0.89653 0.145326 0.332482 0.254072"/>
+    <Property name="scale" value="1.25874 1.25874 1.25874"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树03.mesh"/>
+    <Property name="position" value="4383.09 3436.44 13858.8"/>
+    <Property name="orientation" value="0.946227 -0.0731761 0.305242 -0.0782529"/>
+    <Property name="scale" value="1.90909 1.90909 1.90909"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-2200 12355.9 15000"/>
+    <Property name="orientation" value="0.949633 -0.301947 0.0808062 -0.0221989"/>
+    <Property name="scale" value="1.19167 1.19167 1.19167"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-15457 7945.6 9726.79"/>
+    <Property name="orientation" value="0.931133 0 -0.364679 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-6553.06 4588.03 -3988.3"/>
+    <Property name="orientation" value="0.926992 0.19839 0.282704 -0.146265"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树02.mesh"/>
+    <Property name="position" value="-9024.53 3821.24 -3743.36"/>
+    <Property name="orientation" value="0.567967 0.0416816 -0.811511 -0.130842"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="-8100 7500.44 -5100"/>
+    <Property name="orientation" value="0.237486 0.142775 -0.955655 -0.0996653"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木黄叶树01.mesh"/>
+    <Property name="position" value="-9000 7669.37 -5600"/>
+    <Property name="orientation" value="0.834359 0 0.551209 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树02.mesh"/>
+    <Property name="position" value="-6018.28 7631.65 -5716.75"/>
+    <Property name="orientation" value="0.963157 0.00417074 -0.241962 -0.117316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="4219.24 6419.66 -9553.94"/>
+    <Property name="orientation" value="0.844843 0.00803208 -0.525195 0.101695"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="9558.87 2457.39 -3273.65"/>
+    <Property name="orientation" value="0.976638 0.0385437 -0.203057 0.0588117"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树06.mesh"/>
+    <Property name="position" value="132.679 3118.15 -9325.13"/>
+    <Property name="orientation" value="0.542392 0.0440908 0.838932 -0.00744824"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="752.574 4174.08 -10292.3"/>
+    <Property name="orientation" value="0.990207 0.0782973 0.112346 0.0271409"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="13078.4 8426.75 -8774.85"/>
+    <Property name="orientation" value="0.960843 0.1105 -0.240222 0.0828463"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木黄叶树01.mesh"/>
+    <Property name="position" value="13805.1 8577 -8293.45"/>
+    <Property name="orientation" value="0.880444 0.0645747 0.469719 -0.00349693"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="8929.57 8297.41 -9138.49"/>
+    <Property name="orientation" value="0.120728 0.00725177 -0.988154 -0.0944027"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="7009.81 9290.08 -12763.5"/>
+    <Property name="orientation" value="0.143508 0.00507051 -0.985105 -0.0945453"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="11113.4 3883.69 13992.6"/>
+    <Property name="orientation" value="-0.575307 0.0632873 -0.81513 -0.0243263"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="12575 3799.16 11228"/>
+    <Property name="orientation" value="-0.502026 0.188206 -0.842496 -0.0526008"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="11045.2 3943.23 9169.63"/>
+    <Property name="orientation" value="0.873606 -0.118862 0.467589 -0.0636197"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树02.mesh"/>
+    <Property name="position" value="13172.4 8265.34 13123.1"/>
+    <Property name="orientation" value="0.199413 0.247878 -0.947995 -0.0108101"/>
+    <Property name="scale" value="1.41818 1.41818 1.41818"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="16680.4 5105.89 8597.6"/>
+    <Property name="orientation" value="0.92522 0 0.379444 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-5692.92 3410.4 -18843.5"/>
+    <Property name="orientation" value="-0.126398 0.0109573 -0.963721 -0.234835"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-6712.57 7724.86 -5650.64"/>
+    <Property name="orientation" value="0.529215 -0.0308741 -0.843092 -0.0904744"/>
+    <Property name="scale" value="1.4876 0.757575 1.45455"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-7124.91 7642.33 8418.66"/>
+    <Property name="orientation" value="0.845468 -0.0212899 -0.532712 -0.0309239"/>
+    <Property name="scale" value="1.56 0.857143 1.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-11880.5 7430.77 8158.35"/>
+    <Property name="orientation" value="0.838368 -0.0208801 -0.543821 -0.0312021"/>
+    <Property name="scale" value="1.56 0.857143 1.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-17295.8 3560.37 1477.31"/>
+    <Property name="orientation" value="0.998744 0.0494522 0.00823545 -0.000407774"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-20534.4 4440.84 4035"/>
+    <Property name="orientation" value="0.999609 0 0.0280317 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树04.mesh"/>
+    <Property name="position" value="-19506.2 7667.69 -1781.68"/>
+    <Property name="orientation" value="0.998859 0 -0.0478069 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="-18443.2 8299.75 1395.31"/>
+    <Property name="orientation" value="0.835573 0.0750828 0.542137 0.0476664"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-12171.6 2825.99 -14910.9"/>
+    <Property name="orientation" value="0.997 0 0.0774316 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树01.mesh"/>
+    <Property name="position" value="-12264.4 3730.35 -14829.4"/>
+    <Property name="orientation" value="-0.617009 -0.00212856 -0.759244 -0.207043"/>
+    <Property name="scale" value="1.76 1.76 1.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-21973.2 4411.05 -14152.9"/>
+    <Property name="orientation" value="0.897474 0 0.441092 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色01.mesh"/>
+    <Property name="position" value="5602.23 8950.29 -13033.2"/>
+    <Property name="orientation" value="0.13013 -0.0100528 0.975267 0.178324"/>
+    <Property name="scale" value="0.757576 0.688705 0.757576"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="13200 8310.94 13400"/>
+    <Property name="orientation" value="0.787168 0 0.616746 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="16788.9 6735.79 9771.13"/>
+    <Property name="orientation" value="0.700492 -0.0343152 0.710403 -0.0588504"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木胡杨01.mesh"/>
+    <Property name="position" value="15257.7 7764.77 11454"/>
+    <Property name="orientation" value="0.9139 -0.163432 0.322476 0.184649"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="tianxiahuiwu2023.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/九寨/九寨沟_黄绿树.mesh"/>
+    <Property name="position" value="-907.064 3821.91 -10757"/>
+    <Property name="orientation" value="0.0812242 -0.0391821 -0.968575 -0.231802"/>
+    <Property name="scale" value="1.8 0.833333 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-4216.02 4755.06 -20501.2"/>
+    <Property name="orientation" value="-0.931436 -0.175769 0.309875 -0.0741996"/>
+    <Property name="scale" value="1.7875 1.7875 1.7875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新树木天龙寺古树01.mesh"/>
+    <Property name="position" value="-2783.33 3350.97 -15189.8"/>
+    <Property name="orientation" value="0.97581 0.0936086 -0.155216 -0.122213"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树02.mesh"/>
+    <Property name="position" value="-5881.92 3638.15 -19820.7"/>
+    <Property name="orientation" value="0.102493 0.0900201 -0.967482 -0.212992"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-6227.59 3274 -20121.1"/>
+    <Property name="orientation" value="0.5626 -0.0646738 0.80618 0.171339"/>
+    <Property name="scale" value="1.25 1.25 1.25"/>
+  </Object>
+
+</Scene>

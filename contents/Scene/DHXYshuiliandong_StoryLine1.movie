@@ -1,0 +1,69 @@
+<MovieData>
+    <Scene name="DHXYshuiliandong_StoryLine1" />
+    <Segment name="DHXYshuiliandong_StoryLine1_">
+        <Node name="Node_AutoGen_Cam_0_1" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="5498.52 179.345 4814.1" quat="0.645904 -0.0322484 -0.761788 -0.0380342" in_tangent_gen_type="2" out_tangent_gen_type="3" out_tangent="5517.56 179.345 4699.26" />
+                <Key time="1" vector3="5747.22 179.345 4568.95" quat="-0.0747817 0.00373364 0.995952 0.0497252" in_tangent_gen_type="2" out_tangent_gen_type="2" />
+                <Key time="2.48" create_tweens="false" vector3="6057.23 179.345 4729.73" quat="0.524917 -0.0262076 0.849692 0.0424227" in_tangent_gen_type="2" />
+                <Key time="2.52" create_tweens="false" vector3="5618.65 95.4603 5364.57" quat="0.988548 -0.00836161 -0.150666 -0.00127435" in_tangent_gen_type="2" />
+                <Key time="4.44" create_tweens="false" vector3="5771.35 173.988 5527.9" quat="0.470517 -0.0316414 0.879831 0.0591667" />
+                <Key time="5.48" vector3="5823.25 48.2881 5462.62" quat="0.994808 0.0431295 0.0920837 -0.00399232" />
+                <Key time="6.16" create_tweens="false" vector3="5730.91 85.7848 5210.97" quat="0.997931 0.0339073 0.00182285 0.0546018" />
+                <Key time="6.2" vector3="5714.89 33.9109 5330.42" quat="0.273874 0.0772776 0.953652 -0.0978153" />
+                <Key time="6.96" create_tweens="false" vector3="5573.04 104.645 5499.26" quat="0.21118 0.0111416 0.976026 -0.0514935" />
+                <Key time="7" vector3="5885.23 108.776 4539.79" quat="0.109767 0.00300652 0.993631 -0.0252697" />
+                <Key time="10" create_tweens="false" vector3="5984.55 119.541 4603.23" quat="0.188036 0.00372129 0.981984 -0.018262" />
+                <Key time="10.04" vector3="5537.06 217.512 5408.33" quat="0.0184062 -0.00519843 0.962176 0.271746" />
+                <Key time="13" vector3="5534.77 194.89 5443.98" quat="0.0184063 -0.00519845 0.962179 0.271747" />
+            </Track>
+        </Node>
+        <Node name="Node_npc_2024大话天兵天将_剧情攻击_爆炸_0" type="2" object_res_name="npc_2024大话天兵天将_剧情攻击_爆炸">
+            <Track name="transform" usagetype="3">
+                <Key time="0" create_tweens="false" vector3="5514.05 -63.5595 5455.25" quat="1 0 0 0" />
+                <Key time="6" create_tweens="false" vector3="5544.83 105.657 5556.8" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="6.92" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_大话二阶段动画1孙悟空.obj_3" type="1" object_res_name="大话二阶段动画1孙悟空.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="站立" loop="true" start_time="0" />
+                <Key time="4.44" anim_name="惊讶" start_time="0" />
+                <Key time="6.2" anim_name="挡技能" blend="false" start_time="0" />
+                <Key time="7" anim_name="虚弱" loop="true" blend="false" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" create_tweens="false" vector3="5650.02 1.98792 5648.72" quat="0.130312 0 0.991472 0" />
+                <Key time="6.88" create_tweens="false" vector3="5650.02 1.98792 5648.72" quat="0.199197 0 0.979958 0" />
+                <Key time="7" create_tweens="false" vector3="5526.27 1.98792 5648.72" quat="0.279956 0 0.960014 0" />
+            </Track>
+        </Node>
+        <Node name="Node_大话二阶段动画1唐僧.obj_2" type="1" object_res_name="大话二阶段动画1唐僧.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="站立" loop="true" start_time="0" />
+                <Key time="4.44" anim_name="惊讶" blend="false" start_time="0" />
+                <Key time="7" anim_name="跪地关心" loop="true" blend="false" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" create_tweens="false" vector3="5458.11 0 5680.43" quat="0.119229 0 0.992867 0" />
+                <Key time="7" create_tweens="false" vector3="5450.51 0 5693.18" quat="0.135298 0 0.990807 0" />
+            </Track>
+        </Node>
+        <Node name="Node_大话二阶段动画1天兵天将.obj_4" type="1" object_res_name="大话二阶段动画1天兵天将.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="站立" loop="true" start_time="0" />
+                <Key time="2.24" anim_name="npc_2024大话天兵天将_剧情攻击蓄力" blend="false" start_time="0" />
+                <Key time="5.6" anim_name="npc_2024大话天兵天将_剧情攻击" blend="false" start_time="0" />
+                <Key time="7.28" anim_name="站立" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="5791.58 -1.62112 4862.68" quat="0.989351 0 -0.145551 0" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

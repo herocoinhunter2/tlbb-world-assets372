@@ -1,0 +1,3267 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="tongtianta1">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="tongtianta1.Terrain"/>
+
+  <SkySphere enabled="true" filename="tongtianta1.skysphere" objectname="#FairySkySphere"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.113725 0.160784 0.160784"/>
+    <Property name="background" value="0.211765 0.337255 0.313726"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.211765 0.337255 0.313726"/>
+    <Property name="fog.linear start" value="4500"/>
+    <Property name="fog.linear end" value="15000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.466667 0.301961 0.192157"/>
+    <Property name="specular" value="0.129412 0.203922 0.439216"/>
+    <Property name="direction" value="-1 -1 -1"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.27451 0.219608 0.466667"/>
+    <Property name="direction" value="1 -1 -1"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object name="#FairySkySphere" type="SkySphere">
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫.mesh"/>
+    <Property name="position" value="0 2100 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫台子.mesh"/>
+    <Property name="position" value="0 1000 0"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫墙.mesh"/>
+    <Property name="position" value="0 2000 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫墙.mesh"/>
+    <Property name="position" value="0 2000 0"/>
+    <Property name="orientation" value="0.5 0 0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫墙.mesh"/>
+    <Property name="position" value="0 2000 0"/>
+    <Property name="orientation" value="-1.72096e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫墙.mesh"/>
+    <Property name="position" value="0 2000 0"/>
+    <Property name="orientation" value="-0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫大门.mesh"/>
+    <Property name="position" value="1 2100 -12"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石栏.mesh"/>
+    <Property name="position" value="-9252.5 2058 -17.046"/>
+    <Property name="orientation" value="0.857982 0 -0.513676 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫大门.mesh"/>
+    <Property name="position" value="0 2100 7"/>
+    <Property name="orientation" value="3.74574e-008 0 -1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="200 2100 -600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="3.46698 2100 -1000.12"/>
+    <Property name="orientation" value="0.877834 0 0.478964 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="-246.009 2200 -3362.63"/>
+    <Property name="orientation" value="0.59488 0 0.803815 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="-4400 -350 -6100"/>
+    <Property name="orientation" value="0.178202 0 0.983995 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="979.93 2129 176.961"/>
+    <Property name="orientation" value="0.521465 0 -0.853277 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="689.57 2100 444.439"/>
+    <Property name="orientation" value="0.852219 0 -0.52319 0"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="heliuwater"/>
+    <Property name="position" value="-1111 1000 4500"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.003"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-8700 105499 11300"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.933333 0.796079 0.384314"/>
+    <Property name="position" value="-6700 6500 -11500"/>
+    <Property name="range" value="2000"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.933333 0.796079 0.384314"/>
+    <Property name="position" value="-13800 6500 -400"/>
+    <Property name="range" value="2000"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.933333 0.796079 0.384314"/>
+    <Property name="position" value="13100 7500 -100"/>
+    <Property name="range" value="2000"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.933333 0.796079 0.384314"/>
+    <Property name="position" value="6700 6700 -11600"/>
+    <Property name="range" value="2000"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.933333 0.796079 0.384314"/>
+    <Property name="position" value="-6600 7300 11200"/>
+    <Property name="range" value="2000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="6400 2799 -3700"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="12800 -2100 7500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="7.96851 2800 7515.43"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="-8500 2600 7900"/>
+    <Property name="orientation" value="-0.852574 0 0.522606 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="-4000 1800 11600"/>
+    <Property name="orientation" value="-0.999392 0 0.0348729 0"/>
+    <Property name="scale" value="8 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="-11400 2100 3200"/>
+    <Property name="orientation" value="-0.857689 0 0.514167 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="3700 2100 11800"/>
+    <Property name="orientation" value="-0.999993 0 0.00360836 0"/>
+    <Property name="scale" value="8 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="8200 2400 8500"/>
+    <Property name="orientation" value="-0.83989 0 -0.542754 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="11600 2450 3700"/>
+    <Property name="orientation" value="-0.831969 0 -0.554819 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="9100 2100 -7800"/>
+    <Property name="orientation" value="-0.536679 0 -0.843785 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="4000 2300 -11900"/>
+    <Property name="orientation" value="-0.999999 0 -0.000479179 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="-10900 1960 -4400"/>
+    <Property name="orientation" value="-0.466012 0 0.884777 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="-8800 1560 -9100"/>
+    <Property name="orientation" value="-0.530872 0 0.847449 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="-3900 1800 -12400"/>
+    <Property name="orientation" value="-0.999999 0 -0.000479179 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_地裂光"/>
+    <Property name="position" value="11700 2150 -3800"/>
+    <Property name="orientation" value="-0.517974 0 -0.855394 0"/>
+    <Property name="scale" value="9 3 6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="793.612 2100 1407.25"/>
+    <Property name="orientation" value="0.047745 0 -0.998863 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="1594.79 818.41 -749.93"/>
+    <Property name="orientation" value="0.996902 0 -0.078586 0"/>
+    <Property name="scale" value="0.45 0.45 0.45"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="-1366.38 800.632 -1214.14"/>
+    <Property name="orientation" value="0.580813 0 0.814029 0"/>
+    <Property name="scale" value="0.45 0.45 0.45"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="81.5835 800 1662.11"/>
+    <Property name="orientation" value="-0.446521 0 0.894762 0"/>
+    <Property name="scale" value="0.45 0.45 0.45"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="1495.17 824 -954.28"/>
+    <Property name="orientation" value="-0.898666 0 0.438615 0"/>
+    <Property name="scale" value="0.45 0.45 0.45"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="-1397.64 801 776.62"/>
+    <Property name="orientation" value="-0.0670476 0 -0.99774 0"/>
+    <Property name="scale" value="0.45 0.45 0.45"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="-378.828 800 -1502.13"/>
+    <Property name="orientation" value="-0.881098 0 -0.472913 0"/>
+    <Property name="scale" value="0.45 0.45 0.45"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="5219.96 0 14782.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6100 2850 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5800 2850 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5500 2850 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1300 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1000 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1600 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1900 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2200 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2500 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2800 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3100 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3400 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3700 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4000 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4300 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4600 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4900 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5200 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5500 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5800 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6100 2842 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3700 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3400 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1000 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1300 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3100 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4300 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4900 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2500 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5200 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1600 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2200 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1900 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4000 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4600 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2800 2840 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-865 2817 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2686 2277 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2086 2277 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2386 2277 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1786 2277 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-600 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2700 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1800 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1200 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2400 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2100 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1500 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1500 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="900 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-900 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1200 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="600 2270.02 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1500 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="600 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1500 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1200 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2700 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="900 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-900 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1200 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1800 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2400 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-600 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2100 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1800 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2700 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2400 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2100 2280 4927"/>
+    <Property name="orientation" value="-1.71363e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3400 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3700 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1900 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1000 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5200 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2500 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4600 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4900 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2800 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4300 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3100 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1600 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4000 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2200 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="1300 2844 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4300 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5800 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3400 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2500 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5500 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3100 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5200 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4900 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4600 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2200 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2800 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6100 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4000 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1900 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3700 2847 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5800 2850 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="608.201 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1600 2842 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1000 2842 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-1300 2842 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6100 2850 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5500 2850 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8.2009 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="308.201 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-591.799 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-291.799 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="908.201 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-891.799 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="286.7 2840 8846.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-613.3 2840 8846.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="886.7 2840 8846.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-313.3 2840 8846.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="586.7 2840 8846.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-13.2999 2840 8846.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-913.3 2840 8846.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3793.53 2282 -3208.87"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3193.53 2282 -4248.1"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5286.53 2282 -622.918"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5436.53 2282 -363.111"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5136.53 2282 -882.726"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4693.53 2282 -1650.02"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5586.53 2282 -103.303"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3943.53 2282 -2949.06"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4543.53 2282 -1909.83"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2893.53 2282 -4767.72"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3493.53 2282 -3728.49"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4993.53 2281.97 -1130.41"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3643.53 2282 -3468.68"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3343.53 2282 -3988.29"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3043.53 2282 -4507.91"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4843.53 2282 -1390.22"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3221.47 2269 -4262.08"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4714.47 2269 -1676.13"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5014.47 2269 -1156.52"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2921.47 2269 -4781.7"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4864.47 2269 -1416.32"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4564.47 2269 -1935.94"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5464.47 2269 -377.092"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5314.47 2269 -636.899"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5164.47 2269 -896.707"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3814.47 2269 -3234.98"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5614.47 2269 -117.284"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3071.47 2269 -4521.89"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3664.47 2269 -3494.78"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3964.47 2269 -2975.17"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3514.47 2269 -3754.59"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3371.47 2269 -4002.27"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4713.42 2271 1678.02"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5456.42 2271 391.111"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5156.42 2271 910.73"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3663.42 2271 3496.68"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3363.42 2271 4016.29"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3513.42 2271 3756.49"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4563.42 2271 1937.83"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3213.42 2271 4276.1"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3063.42 2271 4535.91"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3813.42 2271 3236.87"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-4863.42 2271 1418.22"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-2913.42 2271 4795.72"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-3963.42 2271 2977.06"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5610.42 2271 133.303"/>
+    <Property name="orientation" value="0.48827 0 0.872696 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5306.42 2271 650.918"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-5013.42 2271 1158.41"/>
+    <Property name="orientation" value="0.5 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3646.58 2280 3522.79"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3796.58 2280 3262.98"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3946.58 2280 3003.17"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5146.58 2280 924.7"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3496.58 2280 3782.6"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4696.58 2280 1704.13"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4846.58 2280 1444.32"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4546.58 2280 1963.94"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5446.58 2280 405.084"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3053.57 2280.06 4549.9"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="2903.57 2280.06 4809.71"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3353.58 2280 4030.28"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="4996.58 2280 1184.51"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="3203.58 2280 4290.09"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5596.58 2280 145.275"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="5296.58 2280 664.893"/>
+    <Property name="orientation" value="0.500001 0 -0.866026 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8113.5 2840 -7692.13"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7513.47 2840 -8731.36"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7063.47 2847 -9510.78"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8863.5 2840 -6393.09"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6470.47 2840 -10537.9"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7963.5 2840 -7951.94"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6770.47 2840 -10018.3"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8713.5 2840 -6652.9"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9013.5 2840 -6133.28"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7663.47 2840 -8471.55"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8263.5 2840 -7432.32"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6320.47 2840 -10797.7"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8563.5 2840 -6912.71"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7213.47 2847 -9250.98"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6913.47 2844.48 -9770.59"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6620.47 2840 -10278.1"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7813.5 2840 -8211.74"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7363.47 2840 -8991.17"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8413.5 2840 -7172.51"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9901 2840 -4595.65"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10351 2840 -3816.23"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9608 2840 -5103.14"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10651 2840 -3296.61"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11851 2840 -1218.15"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10051 2840 -4335.85"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9751 2840 -4855.46"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10801 2840 -3036.81"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11701 2840 -1477.96"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11101 2840 -2517.19"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9308 2840 -5622.77"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10951 2840 -2777"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9158 2840 -5882.57"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9458 2840 -5362.95"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10501 2840 -3556.42"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11551 2840 -1737.77"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11401 2840.4 -1997.58"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10201 2840 -4076.04"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11251 2840 -2257.38"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-12449 2840 -184.096"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-12299 2840 -443.904"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-12149 2840 -703.711"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11999 2840.57 -963.519"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10386.7 2839.8 3751.66"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8298.8 2828 7367.52"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8748.8 2828 6588.1"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9048.8 2828 6068.49"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10086.7 2831.65 4271.27"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6652.26 2832 10221.1"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8898.8 2828 6328.3"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9341.8 2803 5561"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9936.7 2832.42 4531.08"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11886.7 2838.99 1153.59"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8148.8 2828 7627.33"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-12179.7 2842.98 646.097"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10686.7 2831.25 3232.04"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6802.27 2832 9961.3"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6502.26 2842.82 10480.9"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11736.7 2835.99 1413.39"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-12479.7 2837 126.48"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10236.7 2848.99 4011.46"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7998.8 2826.99 7887.14"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11136.7 2838.99 2452.62"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10536.7 2842.99 3491.85"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11286.7 2841.99 2192.81"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-12029.7 2837 905.9"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9786.7 2834 4790.89"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9491.8 2834 5301.19"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7398.79 2837 8926.36"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10836.7 2825.99 2972.23"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11586.7 2837 1673.2"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8448.8 2828 7107.72"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7098.78 2837 9445.98"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7248.79 2837 9186.17"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-11436.7 2838.99 1933.01"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7848.8 2843.04 8146.95"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6352.27 2832.52 10740.7"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-6948.78 2841.24 9705.8"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-10986.7 2837.4 2712.43"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7548.78 2842.82 8666.56"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7698.78 2844.35 8406.75"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-12329.7 2837 386.283"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9191.8 2824.97 5820.81"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8598.8 2828 6847.91"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-9641.8 2834 5041.38"/>
+    <Property name="orientation" value="0.499999 0 0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10250.1 2840 -3982.34"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9505.21 2840 -5272.06"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10700.1 2840 -3202.92"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12043 2840 -876.771"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12193.1 2840 -616.917"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8012.2 2840 -7858.02"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11750.1 2840 -1384.22"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11150 2840 -2423.48"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8312.2 2840 -7338.4"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9950.08 2840 -4501.96"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10100.1 2840 -4242.15"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8912.2 2840 -6299.17"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12493.1 2840 -97.311"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11900.1 2840 -1124.41"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6665.68 2840 -10192"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12343.1 2840 -357.114"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6515.68 2840 -10451.8"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9205.2 2840 -5791.69"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11300 2840 -2163.68"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6815.68 2840 -9932.16"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9062.2 2840 -6039.37"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8462.2 2840 -7078.6"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6365.68 2840 -10711.6"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7412.2 2840 -8897.25"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10850.1 2840 -2943.11"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11450 2840 -1903.87"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11000.1 2840 -2683.31"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10550.1 2840 -3462.73"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9655.2 2840 -5012.26"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10400.1 2840 -3722.53"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9355.2 2840 -5531.88"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7862.2 2840 -8117.83"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9800.07 2840 -4761.76"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8762.2 2840 -6558.98"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6962.2 2840 -9676.67"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7112.2 2840 -9416.86"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11600 2840 -1644.07"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7262.2 2840 -9157.05"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7562.2 2840 -8637.44"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8612.2 2840 -6818.79"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8162.2 2840 -7598.21"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7712.2 2840 -8377.63"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6950.31 2840 9737"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7550.32 2840 8697.66"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9937.81 2840 4562.01"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12185.8 2840 670.073"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8900.35 2840 6359.43"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11887.8 2840 1184.52"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8750.34 2840 6619.24"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6357.32 2840 10764.1"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10537.9 2840 3522.75"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6657.31 2840 10244.5"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10987.8 2840 2743.34"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7700.31 2840 8437.86"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12485.9 2840 150.416"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10837.9 2840 3003.14"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12035.8 2840 929.88"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7100.32 2840 9477.16"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6807.31 2840 9984.6"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="6507.31 2840 10504.3"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9344.82 2840 5589.12"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8600.34 2840 6879.04"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="12335.9 2840 410.22"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11437.8 2840 1963.93"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8450.34 2840 7138.84"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8150.35 2840 7658.46"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8300.35 2840 7398.66"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9644.8 2840 5069.5"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11587.8 2840 1704.12"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11287.8 2840 2223.73"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7250.31 2840 9217.26"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10687.9 2840 3262.94"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9050.33 2840 6099.62"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11137.8 2840 2483.53"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10237.9 2840 4042.35"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9787.82 2840 4821.81"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7850.34 2840 8178.06"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9494.81 2840 5329.31"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8000.34 2840 7918.26"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7400.31 2840 8957.46"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="11737.8 2840 1444.32"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="9194.82 2840 5848.92"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10387.9 2840 3782.55"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="10087.8 2840 4302.21"/>
+    <Property name="orientation" value="0.5 0 -0.866025 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="6282 2839 10892"/>
+    <Property name="orientation" value="0.959735 0 -0.280909 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="6249 2839 10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-866 2840 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="6255 2840 -10900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="1034.76 2840 8839.82"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="1045.2 2840 -8843.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7629.88 2830.59 -4501.01"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7329.88 2830.59 -5020.63"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7479.88 2830.59 -4760.82"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="8152.48 2830.59 -3594.58"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7929.88 2830.59 -3981.4"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7179.88 2830.59 -5280.43"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7779.88 2830.59 -4241.2"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8079.88 2830.59 -3721.59"/>
+    <Property name="orientation" value="0.866026 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8224.26 2846 3494.47"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7474.26 2846 4793.51"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7924.26 2846 4014.09"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7624.26 2846 4533.71"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7174.26 2846 5313.13"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="8295.26 2842 3371.5"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7774.26 2846 4273.9"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="7324.26 2846 5053.32"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="8074.26 2846 3754.28"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7890.2 2844.74 4046.3"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7440.2 2844.74 4825.72"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-7217.04 2824.74 5213.3"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8040.18 2844.74 3786.49"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7590.2 2844.74 4565.91"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7740.2 2844.74 4306.1"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7182.9 2843.44 -5263.2"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7482.9 2843.44 -4743.59"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7782.9 2843.44 -4223.97"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7332.9 2843.44 -5003.39"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7632.9 2843.44 -4483.78"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-8082.9 2843.44 -3704.36"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-7110.22 2823.44 -5385.23"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7932.9 2843.44 -3964.16"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石栏.mesh"/>
+    <Property name="position" value="4676.82 2103 8040.45"/>
+    <Property name="orientation" value="-0.864697 0 -0.502288 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石栏.mesh"/>
+    <Property name="position" value="9234.42 2100 -112.467"/>
+    <Property name="orientation" value="-0.504573 0 -0.863368 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石栏.mesh"/>
+    <Property name="position" value="4522.08 2100 -7948.59"/>
+    <Property name="orientation" value="-4.16068e-007 0 -0.999998 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石栏.mesh"/>
+    <Property name="position" value="-4579.96 2100 -7914.89"/>
+    <Property name="orientation" value="0.499999 0 -0.866025 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石栏.mesh"/>
+    <Property name="position" value="-4584.36 2100 7972.62"/>
+    <Property name="orientation" value="0.999998 0 -0.000423575 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="12260.3 -800 7368.64"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-727.59 2848.93 -10822.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="724.24 2844.93 -10810.3"/>
+    <Property name="orientation" value="0.999069 0 -0.04317 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-700 2843 10775"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="731 3038 10790"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="-731 3031 -10844"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="700 2967 -10800"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_01"/>
+    <Property name="position" value="0 2433 0"/>
+    <Property name="orientation" value="0.0485171 0 -0.998822 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_04"/>
+    <Property name="position" value="-6520.14 3323 -3802.82"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_03"/>
+    <Property name="position" value="-4704.22 3500 -87.611"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_08"/>
+    <Property name="position" value="-6403.02 3241.95 3696.75"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_06"/>
+    <Property name="position" value="-2.4133 3317 7502.42"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_05"/>
+    <Property name="position" value="6593.34 3323 3804.84"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_02"/>
+    <Property name="position" value="1.3564 3320 -7520.88"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_07"/>
+    <Property name="position" value="6396.18 3321.15 -3696.46"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-12541.8 2835 6"/>
+    <Property name="orientation" value="0.995855 0 0.0909641 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-6500 2800 -3800"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="6600 2800 3800"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="0 2800 -7500"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-6400 2723.75 3700"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.933333 0.796079 0.384314"/>
+    <Property name="position" value="6300 7400 11800"/>
+    <Property name="range" value="2000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="5000 -300 -6999"/>
+    <Property name="orientation" value="-0.688584 0 0.725158 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="-6100 -50 11500"/>
+    <Property name="orientation" value="0.527064 0 0.849828 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫神像.mesh"/>
+    <Property name="position" value="6200 -350 11000"/>
+    <Property name="orientation" value="0.8947 0 -0.446668 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_03"/>
+    <Property name="position" value="-2400 3400 4100"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_03"/>
+    <Property name="position" value="2453 3400 -4173"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_03"/>
+    <Property name="position" value="-2300 3400 -4100"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_03"/>
+    <Property name="position" value="2300 3300 4100"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔地宫_03"/>
+    <Property name="position" value="4800 3300 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="-6900 2200 -11900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="6800 2200 -11800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="13900 2200 -200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="6700 2200 11900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="-6900 2200 11800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="-13700 2200 -300"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="5017.48 800 34.944"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="2553 800 -4373"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="-2492.94 800 -4303.55"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="-4949 800 -16"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="-2500 800 4300"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石座.mesh"/>
+    <Property name="position" value="2521.17 800 4297.87"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="-700 3000 10800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="731 2848 10800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01.mesh"/>
+    <Property name="position" value="-7290.2 2844.74 5085.53"/>
+    <Property name="orientation" value="0.866025 0 -0.5 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="736.853 2269 6262.71"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-3056.64 2269 6476.37"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-886.21 2275 6042.26"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-518.43 0 6227.61"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-537.838 0 6236.84"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="5859.01 2266 -2371.06"/>
+    <Property name="orientation" value="0.963508 0 0.267675 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="5674.77 2269 -2506.81"/>
+    <Property name="orientation" value="0.863443 0 -0.504444 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="4297.46 2276 -4863.77"/>
+    <Property name="orientation" value="0.990983 0 -0.133984 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-4336.48 2273 4696.31"/>
+    <Property name="orientation" value="0.990981 0 -0.133984 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="-6592.82 2272 1073.17"/>
+    <Property name="orientation" value="0.990681 0.000927613 -0.135989 0.00674721"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="-5075.29 2271 3727.32"/>
+    <Property name="orientation" value="0.861213 9.31833e-010 -0.508244 2.30778e-010"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="5844.57 2268 2578.44"/>
+    <Property name="orientation" value="0.865658 0 0.500636 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="6568.96 2270 -1375.68"/>
+    <Property name="orientation" value="0.993445 0 -0.11431 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="6302.4 2273 -1405"/>
+    <Property name="orientation" value="0.992113 -0.00451577 -0.125245 0.000571037"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="332.247 2268 -6293.42"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-541.131 2269 -6234.57"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="-4432.12 2273 -5020.12"/>
+    <Property name="orientation" value="-0.127431 0 0.991847 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-5213.83 2270 -3431.52"/>
+    <Property name="orientation" value="0.866759 0 0.498728 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-7015.5 2270 559.241"/>
+    <Property name="orientation" value="0.868948 0 -0.494904 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-4720.29 2268 -5026.31"/>
+    <Property name="orientation" value="0.853272 0 0.521465 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫顶面.mesh"/>
+    <Property name="position" value="0 2500 0"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.992157 0.901961 0.266667"/>
+    <Property name="position" value="0 4200 0"/>
+    <Property name="range" value="4100"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="宋辽大战副本宋帅台背景_03"/>
+    <Property name="position" value="37.3391 3902 -14251.3"/>
+    <Property name="scale" value="6 6 6"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.47451 0.941176 0.317647"/>
+    <Property name="position" value="100 4000 -13300"/>
+    <Property name="range" value="10000"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.47451 0.941176 0.317647"/>
+    <Property name="position" value="62.661 4200 13351.3"/>
+    <Property name="range" value="3150"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="宋辽大战副本宋帅台背景_03"/>
+    <Property name="position" value="-100 4200 13300"/>
+    <Property name="orientation" value="-0.0424961 0 0.999098 0"/>
+    <Property name="scale" value="6 6 6"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.694118 0 0.92549"/>
+    <Property name="position" value="5600 2800 3300"/>
+    <Property name="range" value="2950"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="5800 3000 -2700"/>
+    <Property name="range" value="3350"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="200 2900 -6300"/>
+    <Property name="range" value="3350"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="-5400 2700 -3200"/>
+    <Property name="range" value="3350"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="-5500 2700 3100"/>
+    <Property name="range" value="3350"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="100 2400 6300"/>
+    <Property name="range" value="3350"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="2300 4100 4000"/>
+    <Property name="range" value="3550"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="4900 3900 0"/>
+    <Property name="range" value="3550"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="2453 3400 -4173"/>
+    <Property name="range" value="3550"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="-4700 4100 -100"/>
+    <Property name="range" value="3550"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="-2300 4100 4000"/>
+    <Property name="range" value="3550"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 0.090196"/>
+    <Property name="position" value="-2400 3900 -4100"/>
+    <Property name="range" value="3550"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕03"/>
+    <Property name="position" value="320.089 10000 16200.6"/>
+    <Property name="scale" value="22.61 22.61 22.61"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕04"/>
+    <Property name="position" value="-86.4489 4100 -15752.9"/>
+    <Property name="scale" value="13 13 13"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="12815.9 2600 -279.792"/>
+    <Property name="scale" value="35 35 35"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="6600 2500 11400"/>
+    <Property name="scale" value="35 35 35"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-6700 2600 10900"/>
+    <Property name="scale" value="35 35 35"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-13100 2900 -400"/>
+    <Property name="scale" value="35 35 35"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-6696 2100 -11500"/>
+    <Property name="scale" value="35 35 35"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="6700 2300 -11800"/>
+    <Property name="scale" value="35 35 35"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕03"/>
+    <Property name="position" value="-125.093 4500 16864.7"/>
+    <Property name="scale" value="12.6 12.6 12.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="-4088.62 2283 2994.92"/>
+    <Property name="orientation" value="0.835157 0 -0.550011 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="-4620.83 2275 2081.13"/>
+    <Property name="orientation" value="0.858584 0 -0.512671 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-4039 2262 2849"/>
+    <Property name="orientation" value="0.871388 0 -0.490594 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-4491 2278.6 -2063"/>
+    <Property name="orientation" value="0.963379 0 -0.268145 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="-450 2278.95 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="4015 2284.57 -2830"/>
+    <Property name="orientation" value="0.866797 0 -0.49866 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="4474 2283.1 2091"/>
+    <Property name="orientation" value="0.962124 0 -0.272613 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔三层围栏01柱子.mesh"/>
+    <Property name="position" value="456 2267.42 4925"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="-4599.12 2285 -2082.27"/>
+    <Property name="orientation" value="0.476377 0 -0.879241 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="-4147.09 2208.03 -2970.9"/>
+    <Property name="orientation" value="0.514661 0 -0.857392 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="512.367 2288.52 -5040.09"/>
+    <Property name="orientation" value="0.997069 0 -0.0764923 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="-544.576 2287.52 -5073.7"/>
+    <Property name="orientation" value="0.999472 0 -0.0324771 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="4600 2279 -2000"/>
+    <Property name="orientation" value="0.835157 0 -0.550011 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="4067.79 2279 -2913.79"/>
+    <Property name="orientation" value="0.858584 0 -0.512671 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="4139.43 2281.74 3037.37"/>
+    <Property name="orientation" value="0.445494 0 -0.895284 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="4670.36 2281.74 2122.84"/>
+    <Property name="orientation" value="0.484516 0 -0.874781 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="-494.836 2283 5045.93"/>
+    <Property name="orientation" value="0.999902 0 -0.0139208 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳香炉.mesh"/>
+    <Property name="position" value="531.626 2283 5040.28"/>
+    <Property name="orientation" value="0.998318 0 -0.057973 0"/>
+  </Object>
+
+</Scene>

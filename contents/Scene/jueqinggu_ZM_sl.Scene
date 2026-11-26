@@ -1,0 +1,3928 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="jueqinggu_ZM_sl">
+
+  <Terrain filename="jueqinggu_ZM_sl.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.521569 0.647059 0.784314"/>
+    <Property name="background" value="0.145098 0.215686 0.396078"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.486275 0.682353 0.858824"/>
+    <Property name="fog.linear start" value="5000"/>
+    <Property name="fog.linear end" value="40000"/>
+    <Property name="uuid" value="d289edf8-c0bd-4ffc-9f35-a16703b3915d"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.894118 0.847059 0.784314"/>
+    <Property name="specular" value="0.301961 0.254902 0.203922"/>
+    <Property name="position" value="0 0 -600"/>
+    <Property name="direction" value="0.2 -0.4 0.5"/>
+    <Property name="cast shadows" value="true"/>
+    <Property name="uuid" value="f049bee1-0717-4f97-9e1e-f03e8929d607"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.266667 0.337255 0.458824"/>
+    <Property name="specular" value="0.164706 0.156863 0.239216"/>
+    <Property name="direction" value="-0.314381 -0.319683 -0.503247"/>
+    <Property name="intensity" value="0.8"/>
+    <Property name="uuid" value="d5e69826-694c-4d8c-a592-402a3b83cae1"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+    <Property name="uuid" value="c847a140-48e7-4289-9cdd-bdd38d6d2cd5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="萤火虫"/>
+    <Property name="position" value="-1385.38 1334.76 -2625.12"/>
+    <Property name="uuid" value="82bc961d-8134-4e25-85a4-d7a238deb2be"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="8917.75 -3673.39 17239.9"/>
+    <Property name="orientation" value="-0.100459 0 0.99494 0"/>
+    <Property name="scale" value="0.576923 0.576923 0.576923"/>
+    <Property name="uuid" value="7d5a40fd-d548-499a-8643-78d8973bf475"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="4900 -4048.09 26003"/>
+    <Property name="orientation" value="-0.637944 0 0.770078 0"/>
+    <Property name="scale" value="0.480549 0.480549 0.480549"/>
+    <Property name="uuid" value="9401db30-35e7-4e4f-ac6b-8bb141607ed1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="阵营PVP/阵营PVP_少林台阶.mesh"/>
+    <Property name="position" value="0 782.827 -335.534"/>
+    <Property name="uuid" value="65f21135-1729-4b1a-a2de-a2097067312a"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="阵营PVP/阵营PVP_少林台阶.mesh"/>
+    <Property name="position" value="0 -475.38 10244.2"/>
+    <Property name="scale" value="1 1 1.5"/>
+    <Property name="uuid" value="f1790112-b623-45dc-8b34-c468df943edc"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="阵营PVP/阵营PVP_少林台阶.mesh"/>
+    <Property name="position" value="0 -1347.22 12768.7"/>
+    <Property name="scale" value="1 1 1.5"/>
+    <Property name="uuid" value="7a876a72-225a-4bb8-8a1e-86db80aea8e8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="700 -4087.65 12399"/>
+    <Property name="orientation" value="-0.679086 0 0.734058 0"/>
+    <Property name="scale" value="0.383632 0.383632 0.383632"/>
+    <Property name="uuid" value="e1543ffb-2a49-45c7-9910-f3e3be966ab6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-1300 -3482.11 11200"/>
+    <Property name="orientation" value="-0.198729 0 0.980054 0"/>
+    <Property name="scale" value="0.326087 0.326087 0.326087"/>
+    <Property name="uuid" value="8e667e51-fb92-424d-8a78-524b0ec699ee"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_新鬼谷山石02.mesh"/>
+    <Property name="position" value="9399 -3099.21 -10014"/>
+    <Property name="orientation" value="0.604659 0.0053893 0.795904 -0.0297809"/>
+    <Property name="scale" value="2.86 2.2 2.2"/>
+    <Property name="uuid" value="79b1ea5c-6db7-4986-86cf-e4bda6763f7d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_公共封边石02_MirrorX.mesh"/>
+    <Property name="position" value="-1800 568.73 -6500"/>
+    <Property name="orientation" value="0.553493 0 -0.832853 0"/>
+    <Property name="uuid" value="982ba1c8-b13b-4819-9b2d-fc0db6c145e2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_公共封边石02_MirrorX.mesh"/>
+    <Property name="position" value="-900 574.53 -7400"/>
+    <Property name="orientation" value="0.175782 0 -0.984428 0"/>
+    <Property name="uuid" value="1f28b2e3-ce88-49d2-a95c-1e3b4e2dcff2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="阵营PVP/阵营PVP_少林台阶.mesh"/>
+    <Property name="position" value="0 86.556 3592"/>
+    <Property name="uuid" value="923c3e54-50ff-449d-9cb6-c6ceb43d2512"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_公共封边石02_MirrorX.mesh"/>
+    <Property name="position" value="300 597.6 -7200"/>
+    <Property name="orientation" value="-0.14553 0 -0.989352 0"/>
+    <Property name="uuid" value="2d3b9a9c-e722-4434-bee3-5825cf8a4f4b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-1954.25 1053.58 243.853"/>
+    <Property name="orientation" value="0.931704 0 -0.363221 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+    <Property name="uuid" value="14e0c9ae-a723-43e2-9a4a-16afbc62929f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/通用物件_石台阶.mesh"/>
+    <Property name="position" value="-3360.18 1671.84 -1247.68"/>
+    <Property name="orientation" value="0.194287 0 0.980945 0"/>
+    <Property name="uuid" value="51baa949-7d2e-492c-a8b8-e61d6a093a73"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/通用物件_石台阶.mesh"/>
+    <Property name="position" value="-3444 1784.09 -981"/>
+    <Property name="orientation" value="0.188506 9.61053e-005 0.979884 -0.0655266"/>
+    <Property name="uuid" value="26dfb808-382c-4724-be1c-42f99763b674"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="1900 869.682 -200"/>
+    <Property name="orientation" value="0.947976 0 -0.318338 0"/>
+    <Property name="uuid" value="e1e10e6a-318c-4d1e-a6ec-3497d307f774"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="6400 633.899 -5901"/>
+    <Property name="orientation" value="-0.276783 0.109609 -0.954446 -0.0201292"/>
+    <Property name="uuid" value="20658862-b3cc-4641-b8ef-58dac6553378"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="1800 808.538 2400"/>
+    <Property name="orientation" value="0.707106 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="c7b16087-7193-4d66-88a3-50b5aa62669e"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="-5071.45 758.827 -4300"/>
+    <Property name="orientation" value="0.718039 0 -0.696003 0"/>
+    <Property name="uuid" value="8eff7d5b-504c-4cf9-b7c0-1da2f9cc1ee5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_新鬼谷山石02.mesh"/>
+    <Property name="position" value="-10800 -6586.78 -7100"/>
+    <Property name="orientation" value="-0.407887 0.00152221 -0.912525 0.0302264"/>
+    <Property name="scale" value="3.718 2.86 2.86"/>
+    <Property name="uuid" value="0d59ffb6-1cdb-4198-8738-0c16c3a6becb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-9400 271.629 -5000"/>
+    <Property name="orientation" value="0.216547 0.0864056 -0.969888 -0.0703803"/>
+    <Property name="uuid" value="208f2bf8-24ec-45fa-adbd-082e8bef8beb"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="-3000 369.659 4498"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.27451 0.45098 0.52549 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="400"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+    <Property name="uuid" value="4eaba236-268c-4c74-bbe4-597f02bb51bd"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_九寨沟_小溪水花A"/>
+    <Property name="position" value="-5031.85 374.011 5104.74"/>
+    <Property name="orientation" value="0.0401641 0 -0.999189 0"/>
+    <Property name="scale" value="0.62857 0.88 0.88"/>
+    <Property name="uuid" value="fdd3b431-c5d2-47fd-b1c3-468dc9083710"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="2900 699.306 2400"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.27451 0.45098 0.52549 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="400"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+    <Property name="uuid" value="721a2577-a5d0-4840-92e7-9f8c5aa6a619"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="5500 1034.58 2900"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.27451 0.45098 0.52549 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="400"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+    <Property name="uuid" value="9ae86f5e-5b8d-4ea4-abfa-9e2c037b3304"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_程式瀑布_水面"/>
+    <Property name="position" value="3076.29 697.891 3175.58"/>
+    <Property name="orientation" value="0.968467 -0.00376223 0.246801 -0.0337681"/>
+    <Property name="scale" value="0.926852 0.926852 0.926852"/>
+    <Property name="uuid" value="e8fc14bc-fe5f-4284-b8f6-bf2e7d8c1461"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-4400 1416.07 -4900"/>
+    <Property name="orientation" value="0.286759 0 -0.958002 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+    <Property name="uuid" value="544ea63d-3ce3-460f-b7b7-9dbefc9f3f9b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_新鬼谷山石02.mesh"/>
+    <Property name="position" value="8700 -2356.8 300"/>
+    <Property name="orientation" value="0.77762 0.0123623 0.627999 -0.0276246"/>
+    <Property name="scale" value="2.86 2.2 2.2"/>
+    <Property name="uuid" value="da975280-ff7a-4241-80b9-b838fd6c63a9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_新鬼谷山石02.mesh"/>
+    <Property name="position" value="15400 -4992.01 -6200"/>
+    <Property name="orientation" value="0.885862 0.0302628 -0.462952 0.000329937"/>
+    <Property name="scale" value="4.004 3.08 3.08"/>
+    <Property name="uuid" value="4ce73b78-72a2-4e33-b98d-ab7656171d16"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_公共封边石02_MirrorX.mesh"/>
+    <Property name="position" value="1400 607.53 -6600"/>
+    <Property name="orientation" value="-0.300836 0 -0.953675 0"/>
+    <Property name="uuid" value="84ad8d3c-272f-40cb-afac-4ac1a68c46cf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_新鬼谷山石02.mesh"/>
+    <Property name="position" value="-5800 -7126.58 -18800"/>
+    <Property name="orientation" value="-0.4609 -0.000259873 -0.886929 0.0302635"/>
+    <Property name="scale" value="4.8334 3.718 3.718"/>
+    <Property name="uuid" value="7e64d3d7-d95e-4498-b9c4-5b9a63027720"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="100 393.63 5661.43"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.27451 0.45098 0.52549 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="400"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+    <Property name="uuid" value="e3af3294-0c66-4a38-a5fd-0849db7758f3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-8000 -6871.41 25800"/>
+    <Property name="orientation" value="-0.891558 0.00109411 -0.452895 0.000555786"/>
+    <Property name="scale" value="0.710144 0.710144 0.710144"/>
+    <Property name="uuid" value="c1960609-7f60-4f74-923a-05bb26159ea8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-4000 -4582.12 27300"/>
+    <Property name="orientation" value="-0.748319 0 -0.663332 0"/>
+    <Property name="scale" value="0.710144 0.710144 0.710144"/>
+    <Property name="uuid" value="9c4ad714-bf0d-4ada-90c9-8f1f601fff19"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="776.79 973.962 2452.12"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="6875fb08-ea88-4033-804a-8bb85f0d4f4b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="-776.79 973.962 2452.12"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="6a3a19d3-a69d-4d4d-8f12-6957d7b37ad8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="-2225.7 798.356 4211.03"/>
+    <Property name="orientation" value="0.983764 0 0.17947 0"/>
+    <Property name="uuid" value="308e57db-429d-4245-ba01-814c1fe9c161"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-1600 857.24 4100"/>
+    <Property name="orientation" value="0.991865 -0.015258 -0.124932 -0.0191071"/>
+    <Property name="uuid" value="d50d0096-dacc-46b3-92fa-5b4b8e82f05d"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="1900 414.657 7500"/>
+    <Property name="orientation" value="0.945585 -0.0469741 -0.321948 -0.00386942"/>
+    <Property name="uuid" value="870a06b9-6023-4c82-8227-20f97ed996af"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树01.mesh"/>
+    <Property name="position" value="2501.46 417.885 6783.7"/>
+    <Property name="orientation" value="0.540572 0 -0.841298 0"/>
+    <Property name="uuid" value="0d4f889b-0597-4e5b-b49c-f0b91a7c6101"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="995.355 285.201 7743.11"/>
+    <Property name="orientation" value="-0.18687 -0.071592 -0.979595 0.0187364"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="95ffc6e0-760b-4c72-8fc7-0a64b01a6250"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="2900 -63.81 8600"/>
+    <Property name="orientation" value="0.983764 0 0.17947 0"/>
+    <Property name="uuid" value="fe8cf33b-5b31-487b-ade4-b8f6738f1ce2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="2500 117.885 7400"/>
+    <Property name="orientation" value="0.15657 0.101397 0.975064 -0.120231"/>
+    <Property name="uuid" value="b7696fcf-3ce4-4196-bbe4-a2da671e5ce2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="-5600 577.14 7000"/>
+    <Property name="orientation" value="0.15657 0.101397 0.975064 -0.120231"/>
+    <Property name="uuid" value="d70c8f0f-053e-4a58-b3fa-40fe75a07146"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-2206.18 319.725 7607.15"/>
+    <Property name="orientation" value="0.92083 0 0.389965 0"/>
+    <Property name="scale" value="0.85 0.85 0.85"/>
+    <Property name="uuid" value="53d03426-cb48-4d54-b2e1-95c93208e6b1"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-1453.81 332.141 8230.56"/>
+    <Property name="orientation" value="0.251601 -0.0402681 -0.958447 0.128279"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="d05aa056-f540-438d-a4a1-f13e1682e351"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-5200 494.209 6400"/>
+    <Property name="orientation" value="0.929058 0 0.369936 0"/>
+    <Property name="uuid" value="9c68d35c-e142-4ff5-bd35-05ae7066992f"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-5600 1069.23 9100"/>
+    <Property name="orientation" value="0.867077 0 -0.498176 0"/>
+    <Property name="uuid" value="ee23c5c2-cc39-4978-9fb4-fccec5c01245"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="-6000 1587.45 9200"/>
+    <Property name="orientation" value="-0.670718 -0.0320517 0.724846 -0.153979"/>
+    <Property name="uuid" value="e3d3ea17-fd50-4374-8f9a-eff9fba29584"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="-4900 804.27 8500"/>
+    <Property name="orientation" value="0.158329 0.101614 0.97478 -0.120048"/>
+    <Property name="uuid" value="20fe139a-3574-4466-a1d2-a5f3d132821a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="5695.59 -387.876 -3968.54"/>
+    <Property name="uuid" value="9b1062aa-3e72-4c5c-a653-819c91bf37dd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="7200 3.70801 -4900"/>
+    <Property name="orientation" value="0.62869 0.0456426 -0.769626 -0.101666"/>
+    <Property name="uuid" value="5ba53182-05ea-40b5-843c-0e0b060c6b3d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮宗门/丐帮_塔楼.mesh"/>
+    <Property name="position" value="-9100 1868.67 -8200"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="uuid" value="d4428405-ac7b-425b-95bc-0d67d1b6adbb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮宗门/丐帮_塔楼.mesh"/>
+    <Property name="position" value="-10100 1643.78 -8000"/>
+    <Property name="scale" value="1.25 1.25 1.25"/>
+    <Property name="uuid" value="6065b550-b8ca-4d22-8a4d-38d9b6f1a30e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮宗门/丐帮_塔楼.mesh"/>
+    <Property name="position" value="-8800 1849.12 -9700"/>
+    <Property name="scale" value="1.04167 1.04167 1.04167"/>
+    <Property name="uuid" value="98d070a3-0c38-47d9-b50f-4dba7afd423c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮宗门/丐帮_塔楼.mesh"/>
+    <Property name="position" value="-5300 495.693 -9200"/>
+    <Property name="scale" value="1.25 1.25 1.25"/>
+    <Property name="uuid" value="8245eba8-9584-4973-82b0-63872ac50cc6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-9700 1376.41 -8200"/>
+    <Property name="orientation" value="0.691315 0 -0.722552 0"/>
+    <Property name="uuid" value="20c631e1-3de9-4332-b30f-0c704c5698c5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-10100 1169.3 -7200"/>
+    <Property name="orientation" value="0.86948 0 -0.493965 0"/>
+    <Property name="uuid" value="87bf76c2-fbfc-447f-a86d-12604e0e45aa"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-8100 1166.18 -9600"/>
+    <Property name="orientation" value="0.932549 0 0.361039 0"/>
+    <Property name="uuid" value="3af0aacc-825e-4d12-801b-f09d35493890"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-5600 -93.991 -9268"/>
+    <Property name="orientation" value="0.932991 0 -0.359895 0"/>
+    <Property name="uuid" value="062e1b75-b372-4d51-a8d5-b5d0ee130e64"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-9100 1308.72 -9000"/>
+    <Property name="orientation" value="0.190959 -0.1465 -0.958406 -0.153379"/>
+    <Property name="uuid" value="4311e852-82b5-4c63-980f-41f9ab03a89c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="6700 1972.33 4500"/>
+    <Property name="orientation" value="0.916678 0 -0.399625 0"/>
+    <Property name="uuid" value="1fa0ad0c-49c0-4276-a2e2-6135a895a862"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="6100 2686.51 5800"/>
+    <Property name="orientation" value="-0.123069 0.0353268 0.979731 -0.154035"/>
+    <Property name="uuid" value="e33135b9-3c6b-444d-965f-869cdfefa64e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="6300 2337.39 2879.33"/>
+    <Property name="orientation" value="0.176572 0.186833 -0.966387 -0.00205386"/>
+    <Property name="uuid" value="42b52c07-1d0a-464f-895a-079efdedd3f4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-2640.21 128.266 -6710.21"/>
+    <Property name="orientation" value="0.180827 -0.0129227 -0.961193 0.207903"/>
+    <Property name="scale" value="1.18343 1.18343 1.18343"/>
+    <Property name="uuid" value="d9eb51f0-d433-473f-a5f4-c7b4398c7fdb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="-1600 736.951 3400"/>
+    <Property name="orientation" value="0.832178 0 -0.554506 0"/>
+    <Property name="uuid" value="ab20a87b-1b60-4560-a1f7-27a1f7137c79"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="5600.75 863.223 700"/>
+    <Property name="orientation" value="-0.494932 -0.0274556 0.854436 -0.155631"/>
+    <Property name="uuid" value="0a765b6f-7721-4e25-959c-83b255c274c0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="3317.73 1612.91 -4613.29"/>
+    <Property name="orientation" value="-0.917929 0.0026548 0.396287 0.0185635"/>
+    <Property name="scale" value="0.641026 0.641026 0.641026"/>
+    <Property name="uuid" value="271ee83a-6b52-48c9-95a6-fc31523bff89"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03.mesh"/>
+    <Property name="position" value="-4966.55 1919.42 498.21"/>
+    <Property name="orientation" value="0.897082 0.0940763 -0.231642 0.364329"/>
+    <Property name="uuid" value="8ba480a2-4065-476b-a999-6569778cf073"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="-4700 1064.5 1600"/>
+    <Property name="orientation" value="0.83498 0.0631739 0.545283 0.0385424"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="95bfb9d2-b5e3-484e-a227-1e568c1c1fe3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-6600 1389.49 7700"/>
+    <Property name="orientation" value="0.8463 0 -0.532707 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="uuid" value="a1afb574-b64a-4ff5-9744-82ec335a5708"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/wm_小动物飞鸟01.mesh"/>
+    <Property name="position" value="-8602.02 1106.57 -4228.44"/>
+    <Property name="uuid" value="4b1c8fa6-6800-4f45-8d2c-1fcb9298ba60"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/wm_小动物飞鸟01.mesh"/>
+    <Property name="position" value="-1091.89 17.452 9139.98"/>
+    <Property name="uuid" value="e597b592-6ff3-4ef9-8ff9-51307c8daf4f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/wm_小动物飞鸟01.mesh"/>
+    <Property name="position" value="-8574.41 536.681 3668.42"/>
+    <Property name="uuid" value="f4f31613-dc62-4311-af50-3ce089832758"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="2101.43 1027.88 -1642.43"/>
+    <Property name="orientation" value="0.966142 0 0.258009 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="e8232ba5-2dca-4a87-a1fc-57f79f8a1584"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_少林封边石02.mesh"/>
+    <Property name="position" value="3794.01 1126.32 -3842.73"/>
+    <Property name="orientation" value="0.825542 0.00372382 0.564328 0.0010497"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="7226240e-9c39-4b57-a946-f92f278e7605"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="-1600 1358.33 600"/>
+    <Property name="uuid" value="1b90b567-02c3-434b-89fb-433db5ae86e2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="1200 1311.14 500"/>
+    <Property name="uuid" value="b5ae6921-d8bb-41e0-a928-02b4221c405f"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="-800 1071.18 3800"/>
+    <Property name="uuid" value="02d37b5f-affb-4c31-9dc8-44a1b4bec1d0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="1300 1338.89 2400"/>
+    <Property name="uuid" value="b1faca77-3cc4-4830-9782-4a5ee5ee700c"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="1700 2010.77 -5000"/>
+    <Property name="uuid" value="5a853cff-6539-4e6f-8764-7a66e7a15070"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="-1600 2010.6 -5200"/>
+    <Property name="uuid" value="141a73a1-4361-44d7-9482-9caf352083b9"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="-4400 1911.32 -4500"/>
+    <Property name="uuid" value="262b91a9-0bc0-4e3f-9bf4-2e1618a8f738"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="-4400 2318.37 300"/>
+    <Property name="uuid" value="50f648b4-a677-4af9-99a6-11e756310e98"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-4500 1988.05 200"/>
+    <Property name="orientation" value="0.959839 0 -0.280551 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="51950d31-6de2-482b-bd1e-590b63f22c04"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-4340.51 1992.05 641.1"/>
+    <Property name="orientation" value="0.0329257 0 0.999459 0"/>
+    <Property name="scale" value="1.90909 1.90909 1.90909"/>
+    <Property name="uuid" value="6b56daa3-a821-4691-94ea-779de7a16ed9"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="1100 1747.24 -5400"/>
+    <Property name="orientation" value="0.959839 0 -0.280551 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="15a6780a-815c-4a66-8652-179ef8c742dd"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="2100 1668.19 -5200"/>
+    <Property name="orientation" value="0.991104 0 0.133083 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="4bf7a5e1-02d1-401d-b1ef-83b20989ff2b"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="3400 1692.46 -4500"/>
+    <Property name="orientation" value="0.929691 0 -0.36834 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="c21f7bfd-ba7d-4666-baf7-784d75827c07"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-1273.68 1807.56 -5575.01"/>
+    <Property name="orientation" value="0.94949 0 -0.313796 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="ce17bcf0-2b97-44cf-add7-a6f0b239a914"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-1700 1756.24 -5495"/>
+    <Property name="orientation" value="0.999773 0 -0.0212775 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="76b9ab44-ca6f-454d-9531-469b9edd136a"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-4500 1581.64 -4601"/>
+    <Property name="orientation" value="0.476932 0 -0.87894 0"/>
+    <Property name="scale" value="1.2426 1.2426 1.2426"/>
+    <Property name="uuid" value="78bee340-2213-4f48-ae86-3c2f99599003"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="500 740.856 4100"/>
+    <Property name="orientation" value="0.934593 0 -0.355718 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="78139126-e308-4018-a6de-9c65d7ed2b63"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="600 739.242 4400"/>
+    <Property name="orientation" value="0.532032 0 -0.846724 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="e1f40df1-c94e-4fd6-ac2f-8ced9907dd57"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="300 738.751 4300"/>
+    <Property name="orientation" value="0.959839 0 -0.280551 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="5363308d-a268-415f-8b13-323aa52ff3fa"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-952.608 418.593 7062.28"/>
+    <Property name="orientation" value="0.959839 0 -0.280551 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="16181800-f309-4389-a56e-16c8042ae284"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-861.941 416.714 7601.63"/>
+    <Property name="orientation" value="0.959839 0 -0.280551 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="16c83707-f4f9-4fac-8fc0-11b71498a195"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="1700 424.747 7300"/>
+    <Property name="orientation" value="0.959839 0 -0.280551 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="4a7ed2b8-812b-46e4-aa8f-a9c9b19d1661"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="2200 424.747 7200"/>
+    <Property name="orientation" value="0.0637946 0 -0.997963 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="7e5bc216-f546-4148-afc7-e2f9ba62bbf5"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="1400 430.206 7100"/>
+    <Property name="orientation" value="0.85679 0 0.515664 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="3662372d-fe7a-4624-8b63-54e0d71d7a74"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="700 986.281 400"/>
+    <Property name="orientation" value="0.997565 0 0.0697321 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="f7ec4c3f-7eb6-459a-a88e-0e185416de2b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="1300 980.823 300"/>
+    <Property name="orientation" value="0.990613 0 -0.136696 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="6943ec02-0a0a-4a6b-b9f1-e239361f1fac"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="1000 980.823 300"/>
+    <Property name="orientation" value="0.934593 0 -0.355718 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="df693ade-b8f6-49ad-94fd-6ffbecd5650b"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="1800 976.54 200"/>
+    <Property name="orientation" value="0.934593 0 -0.355718 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="a17cb342-f0c8-45da-b65c-15f22c3f8986"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-1400 1032.51 400"/>
+    <Property name="orientation" value="0.934593 0 -0.355718 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="dc670dbc-f406-4451-9f65-2e1125e8a2ff"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="-900 980.823 100"/>
+    <Property name="orientation" value="0.835258 0 0.549858 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="46e95fbc-f971-4f99-a5ad-b7cc55ae51e9"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 986.281 700"/>
+    <Property name="orientation" value="0.98624 0 0.165313 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="1d3d0d59-3c42-4163-a94b-1e6e3aa7f097"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="1400 986.281 1700"/>
+    <Property name="orientation" value="0.88106 0 0.473002 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="0b112501-7fb1-4641-8daa-0a7914cfbf7e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="1400 980.823 2000"/>
+    <Property name="orientation" value="0.990935 0 0.134336 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="70dfa264-a314-416e-9999-af0a2068f1eb"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶02.mesh"/>
+    <Property name="position" value="3749 1618.58 5300"/>
+    <Property name="orientation" value="0.997863 0 -0.0653354 0"/>
+    <Property name="scale" value="1.00961 1.00961 1.00961"/>
+    <Property name="uuid" value="6af50f77-fc3a-44d7-88e0-783b1e1dabf4"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="1700 430.206 6900"/>
+    <Property name="orientation" value="0.884607 0 0.466335 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="305a35e5-c12a-4e11-9b67-f8348321ca7a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="-800 430.206 7100"/>
+    <Property name="orientation" value="0.983289 0 0.182046 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="b65ad45f-a005-4b1d-befe-18e8ccfe979c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="-705.093 420.206 8042.89"/>
+    <Property name="orientation" value="0.101708 0 -0.994814 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="6a0b25a3-6055-4bd7-90b8-b7b43f8d5ecd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内圆台.mesh"/>
+    <Property name="position" value="0 1508.17 -5732"/>
+    <Property name="orientation" value="-1.49012e-008 0 -1 0"/>
+    <Property name="uuid" value="bbb1391d-fa4c-46e3-a6d6-148ecfa0950c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="465.713 1416.16 -4878.2"/>
+    <Property name="orientation" value="-5.68107e-008 0 -1 0"/>
+    <Property name="uuid" value="a738336e-613f-4c62-98cc-3c84663a124c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="-465.713 1416.16 -4878.2"/>
+    <Property name="uuid" value="c2ab23bd-35bd-465e-b2dd-c0ba122ccedc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="7000 553.55 900"/>
+    <Property name="orientation" value="0.999991 0 -2.20537e-006 0"/>
+    <Property name="scale" value="0.358127 0.39394 0.39394"/>
+    <Property name="uuid" value="19e2da17-c121-4235-93d4-1af39370a8a2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内装饰门.mesh"/>
+    <Property name="position" value="0 173.727 5141"/>
+    <Property name="orientation" value="-3.12924e-007 0 -1 0"/>
+    <Property name="scale" value="0.409943 0.409943 0.409943"/>
+    <Property name="uuid" value="94decb97-2469-4ae0-b051-76dd7cf5f7f5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_小木桥.mesh"/>
+    <Property name="position" value="-4100 529.8 5000"/>
+    <Property name="orientation" value="0.718218 0 -0.695818 0"/>
+    <Property name="uuid" value="796ee81a-07a0-4fc1-8173-680b29e0bf8f"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_祈门.mesh"/>
+    <Property name="position" value="0 -1421.65 13908"/>
+    <Property name="orientation" value="1.2666e-007 0 1 0"/>
+    <Property name="scale" value="0.727273 0.636364 0.636364"/>
+    <Property name="uuid" value="393e2255-6921-4861-adee-87ada854693a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_祈门.mesh"/>
+    <Property name="position" value="0 400.405 8797.16"/>
+    <Property name="orientation" value="1.2666e-007 0 1 0"/>
+    <Property name="scale" value="0.666667 0.583333 0.583333"/>
+    <Property name="uuid" value="49767af1-c3af-481c-bd63-b7c69fe2b5f2"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_巨树01.mesh"/>
+    <Property name="position" value="1600 -2582.11 14400"/>
+    <Property name="orientation" value="0.952477 -0.264966 -0.150103 -0.00676181"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+    <Property name="uuid" value="ada682ed-47b2-4325-9d36-2d8fb1f67962"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_巨树01.mesh"/>
+    <Property name="position" value="1200 -1472.2 8902"/>
+    <Property name="orientation" value="0.234731 0.0168717 0.956869 0.170328"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+    <Property name="uuid" value="06703d10-7bd0-4f72-89fa-e454ad11263f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_巨树01.mesh"/>
+    <Property name="position" value="-1800 -2082.11 12100"/>
+    <Property name="orientation" value="0.0969973 -0.0608282 -0.959341 -0.257978"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+    <Property name="uuid" value="f695de34-9932-44f1-b85e-cdfce60c5ab3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_巨树01.mesh"/>
+    <Property name="position" value="3500 -766.62 8900"/>
+    <Property name="orientation" value="0.171766 0.0279545 0.97015 0.168863"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+    <Property name="uuid" value="bdbd24ed-8700-49af-912e-0dda080a618a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_巨树01.mesh"/>
+    <Property name="position" value="1100 -2359.04 16600"/>
+    <Property name="orientation" value="0.3811 -0.135617 -0.885723 -0.227729"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+    <Property name="uuid" value="8ded34a1-55ce-4d1c-b4e1-0b549ac202de"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_巨树01.mesh"/>
+    <Property name="position" value="5900 -1527.42 -3900"/>
+    <Property name="orientation" value="0.894169 -0.0700286 -0.439518 -0.0487853"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+    <Property name="uuid" value="608a2a5e-43d5-4e00-8537-be4b8461cf93"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-4926 1881.19 152"/>
+    <Property name="orientation" value="0.641552 0.0349402 -0.762137 -0.0796136"/>
+    <Property name="scale" value="0.75 0.625 0.75"/>
+    <Property name="uuid" value="2a9651b9-f786-4b0c-9491-d3a2849e0fa0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-1400 1438.29 -6700"/>
+    <Property name="orientation" value="-0.937325 0 -0.348453 0"/>
+    <Property name="uuid" value="3554d0fe-33e2-4b28-b481-32f6323cdb48"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-9000 -1376.6 -7400"/>
+    <Property name="orientation" value="0.544663 0 -0.838641 0"/>
+    <Property name="scale" value="0.606061 0.666667 0.666667"/>
+    <Property name="uuid" value="a9f13c0f-1e53-4a48-af76-e2e005fe4a9f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院03.mesh"/>
+    <Property name="position" value="0 1673.42 -6276.25"/>
+    <Property name="orientation" value="0.999999 0 -3.05474e-007 0"/>
+    <Property name="scale" value="0.699301 0.699301 0.699301"/>
+    <Property name="uuid" value="86428adf-c7c6-4676-bd87-2b4d51b0c470"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-4622.16 919.25 -8331.8"/>
+    <Property name="orientation" value="0.69041 0.0748834 -0.70313 0.152724"/>
+    <Property name="scale" value="1.46249 1.32955 1.46249"/>
+    <Property name="uuid" value="59fccb71-e69c-41cf-ac3c-4da55a5a1863"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_后山建筑03.mesh"/>
+    <Property name="position" value="0 1673.42 -8700"/>
+    <Property name="orientation" value="1 0 -5.96046e-008 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="b9c25fcc-cf44-412a-9c18-354a4fcd4a7e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_后山建筑01.mesh"/>
+    <Property name="position" value="0 1673.42 -8700"/>
+    <Property name="orientation" value="1 0 -5.96046e-008 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="fd211a9c-ec64-4f01-8ce9-77a5beac1783"/>
+    <Property name="receive decals" value="true"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_后山建筑02.mesh"/>
+    <Property name="position" value="0 1673.42 -8700"/>
+    <Property name="orientation" value="1 0 -5.96046e-008 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="522c18c5-e083-4dd9-83cc-3e7ec40abaac"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="3500 -1396.35 -8900"/>
+    <Property name="orientation" value="0.707094 0 0.707106 0"/>
+    <Property name="scale" value="0.358127 0.39394 0.39394"/>
+    <Property name="uuid" value="1386e940-8959-4e5a-a501-c5e4c44fb0cc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="6400 -3331.41 -9500"/>
+    <Property name="orientation" value="-5.90086e-006 0 0.99999 0"/>
+    <Property name="scale" value="0.644629 0.709092 0.709092"/>
+    <Property name="uuid" value="b57457d1-4efb-474e-8d75-5703fe14c5cd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_断肠崖.mesh"/>
+    <Property name="position" value="-5000 -10559.9 28200"/>
+    <Property name="orientation" value="-0.949163 0.0275832 -0.313493 -0.00656002"/>
+    <Property name="scale" value="1.41818 1.56 1.56"/>
+    <Property name="uuid" value="2ab440c3-24b8-4164-812e-4bd93c8d437a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-1800 -2592.2 16800"/>
+    <Property name="orientation" value="0.976099 -0.00190696 -0.117205 -0.183009"/>
+    <Property name="uuid" value="507074fb-9ac8-470a-a019-5add8085d0b8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="400 -3182.11 16500"/>
+    <Property name="orientation" value="0.976099 -0.00190696 -0.117205 -0.183009"/>
+    <Property name="uuid" value="68259bbc-f179-4548-8b68-143de64e5d85"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_后山建筑.mesh"/>
+    <Property name="position" value="0 1673.42 -8700"/>
+    <Property name="orientation" value="1 0 -5.96046e-008 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="694187a2-5191-43a1-9f08-134f83f9f6b9"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-2161.62 -3890.76 -9393.68"/>
+    <Property name="orientation" value="0.380731 0.0488753 -0.923159 0.0201572"/>
+    <Property name="scale" value="0.644629 0.709092 0.709092"/>
+    <Property name="uuid" value="ca212292-c0e6-48d3-85bf-03c02b8c88d5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_祈门02.mesh"/>
+    <Property name="position" value="0 975.474 2500"/>
+    <Property name="orientation" value="0.999996 0 -3.91155e-007 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="29176b43-c859-4bc4-9dce-80f77edc23d6"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_天论台.mesh"/>
+    <Property name="position" value="-4200 566.209 6300"/>
+    <Property name="orientation" value="-0.707108 0 -0.707107 0"/>
+    <Property name="uuid" value="cc4ba2c5-1fa3-438c-a8a0-5b07f366c504"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外木地灯.mesh"/>
+    <Property name="position" value="-700 973.96 118"/>
+    <Property name="orientation" value="0.707105 0 0.707107 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+    <Property name="uuid" value="1aaa00a4-1ebb-4bdb-a85e-b67db6ad47f7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外木地灯.mesh"/>
+    <Property name="position" value="700 987.57 118"/>
+    <Property name="orientation" value="0.707105 0 0.707107 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+    <Property name="uuid" value="0fcb79c8-8e83-45d9-b181-41d1771c27a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="1057.79 1316.71 -438.2"/>
+    <Property name="orientation" value="1.2666e-007 0 -1 0"/>
+    <Property name="uuid" value="cbf254a9-8b31-4fbc-a453-026b4ed23999"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="800 898.22 -400"/>
+    <Property name="orientation" value="1.49012e-008 0 -1 0"/>
+    <Property name="uuid" value="5da54901-caf3-4d6e-8ba6-526b26cf2c1c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="-756.21 992.45 -438.2"/>
+    <Property name="orientation" value="1 0 -2.98023e-008 0"/>
+    <Property name="uuid" value="831fe8ed-a48a-43fd-8a7b-f79488056c2e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="-1014 1373.96 -400"/>
+    <Property name="orientation" value="1 0 2.98023e-008 0"/>
+    <Property name="uuid" value="e9e0143e-9751-469b-bb4d-1cce82123492"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="15807.1 -5326.58 -6057.62"/>
+    <Property name="orientation" value="1 0 2.98023e-008 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+    <Property name="uuid" value="dbd9a716-3ec7-4794-905b-77b437e64a06"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="8000 -1231.13 200"/>
+    <Property name="orientation" value="-0.672955 0.001323 -0.739668 0.00145416"/>
+    <Property name="scale" value="0.429752 0.472728 0.472728"/>
+    <Property name="uuid" value="2ce5af1c-e7b9-4908-8a4e-3f0554ae7669"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="5996 1122.58 5900"/>
+    <Property name="orientation" value="-0.743614 0 -0.668595 0"/>
+    <Property name="scale" value="0.306966 0.405196 0.337663"/>
+    <Property name="uuid" value="6f978e1f-cc97-4555-96b7-b2165cfa97f8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-8600 -1656.56 7000"/>
+    <Property name="orientation" value="-0.611215 0 -0.791453 0"/>
+    <Property name="scale" value="0.429752 0.472728 0.472728"/>
+    <Property name="uuid" value="08c68cc1-b43e-4a57-a5a2-db4be8aaa528"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-7200 -347.63 8500"/>
+    <Property name="orientation" value="-0.999527 0 0.0304582 0"/>
+    <Property name="scale" value="0.429752 0.472728 0.472728"/>
+    <Property name="uuid" value="62057d2c-a036-4e05-a9fd-d82499cb8ad2"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="806.789 973.96 2271.31"/>
+    <Property name="uuid" value="d5cabaf1-67d6-4bc7-8e36-de55b6535122"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_乌鸦架.mesh"/>
+    <Property name="position" value="-3454.35 1969.78 56.9855"/>
+    <Property name="orientation" value="0.965869 0 -0.259032 0"/>
+    <Property name="uuid" value="ca76f2f8-3c02-4daf-97a0-9a23d7742282"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_站姿.model"/>
+    <Property name="position" value="-3466.7 1969.78 58.7505"/>
+    <Property name="orientation" value="0.963025 0 -0.269414 0"/>
+    <Property name="uuid" value="edfe5858-4293-469f-a169-c3903fa23aba"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_刀架.mesh"/>
+    <Property name="position" value="1950.32 1674.15 -5194.44"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="uuid" value="87997236-d616-44f5-bf3e-3041288ba02f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院地灯.mesh"/>
+    <Property name="position" value="4520.96 1607.87 4745.58"/>
+    <Property name="orientation" value="0.998601 0 -0.0528624 0"/>
+    <Property name="uuid" value="5a9dcefe-228c-4f7d-a8e0-5870a85bad2d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_文房桌.mesh"/>
+    <Property name="position" value="0 1828.42 -5407.54"/>
+    <Property name="orientation" value="-5.96046e-008 0 1 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="c297f126-3c9d-4b84-94d8-2955fe59b064"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风03.mesh"/>
+    <Property name="position" value="-1541.1 1766.42 -5482.39"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="uuid" value="56c103c3-6950-42c8-8012-8fb6c626940c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风05.mesh"/>
+    <Property name="position" value="-1845.34 1763.42 -5643.45"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="ebcb56b5-bc63-4680-b6f5-75d8e7cb16d6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="-3076.58 370.654 5235"/>
+    <Property name="uuid" value="60af7103-e41d-4aca-85b9-bae1fd9c1580"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="1704.14 702.33 2911.32"/>
+    <Property name="uuid" value="cb256bac-3c00-4fb7-af47-e66bc8ff8e57"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_立体书架.mesh"/>
+    <Property name="position" value="1542.2 1740.38 -7321.83"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.46154 1.46154 1.46154"/>
+    <Property name="uuid" value="96e6d9dc-334f-4f85-bf8d-b38626f5a911"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-7100 482.56 -5999"/>
+    <Property name="orientation" value="0.887164 0 0.461476 0"/>
+    <Property name="scale" value="1.5 1 0.5"/>
+    <Property name="uuid" value="dc4fb639-8b95-4c03-880a-dc44dc5a6f3b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台.mesh"/>
+    <Property name="position" value="0 1283.3 -5600"/>
+    <Property name="orientation" value="1 0 4.39584e-007 0"/>
+    <Property name="scale" value="1.12697 1.12697 1.12697"/>
+    <Property name="uuid" value="9d6d44db-cf2c-4da5-a2aa-93b634ce413c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="6500 1700.91 -10700"/>
+    <Property name="orientation" value="0.875274 0.00328193 -0.470608 -0.111394"/>
+    <Property name="uuid" value="588b47b9-f7af-4aad-b780-a8e2e23d94e3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院03_垂帘.mesh"/>
+    <Property name="position" value="0 1673.42 -6292"/>
+    <Property name="scale" value="0.699301 0.699301 0.699301"/>
+    <Property name="uuid" value="2ecd35b1-5e61-4503-88b9-8eed15376122"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_古筝石桌.mesh"/>
+    <Property name="position" value="3800 1704.87 -3999"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="7e578aeb-831f-48c0-bae6-7f48d1fa5ce2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树02.mesh"/>
+    <Property name="position" value="3436.58 1064.54 -3276.8"/>
+    <Property name="orientation" value="0.0521925 0.0601588 -0.970776 -0.226349"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="509b9e14-0ad0-4abf-8806-a6f80da540e6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="-900 2077.97 -607"/>
+    <Property name="orientation" value="0.988198 0 0.153179 0"/>
+    <Property name="uuid" value="1f94917e-f81c-48ce-99e9-7dba9361c2fc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内小石灯.mesh"/>
+    <Property name="position" value="-6256.97 217.415 2280.05"/>
+    <Property name="uuid" value="47bdf3bc-e872-4b10-ac69-ee8ad62cf092"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内小石灯.mesh"/>
+    <Property name="position" value="-5112.88 623.679 -2943.98"/>
+    <Property name="uuid" value="608e9488-1150-4a0e-ba3c-f19898e9c5e1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内水灯.mesh"/>
+    <Property name="position" value="2100 709.993 3500"/>
+    <Property name="uuid" value="3c6c91cc-c644-4fcc-840f-d7d9cd9b41ad"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内水灯.mesh"/>
+    <Property name="position" value="2400 710.5 2800"/>
+    <Property name="uuid" value="1d20c5ca-bd44-4602-bfe3-9e3ad66ea73a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内水灯.mesh"/>
+    <Property name="position" value="3500 712.82 2400"/>
+    <Property name="uuid" value="911be234-e169-4d64-a917-30e0b84687f5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内水灯.mesh"/>
+    <Property name="position" value="-3100 379.181 5200"/>
+    <Property name="orientation" value="0.390281 -0.000714514 0.920694 -0.00168558"/>
+    <Property name="uuid" value="3bc97895-6cbe-4ca6-aa58-8c215d650084"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内水灯.mesh"/>
+    <Property name="position" value="-1700 378.628 5600"/>
+    <Property name="orientation" value="0.390282 0 0.920696 0"/>
+    <Property name="uuid" value="b9338d31-8ceb-4627-a21a-bd7adb54273d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内水灯.mesh"/>
+    <Property name="position" value="-2785 381.5 5600"/>
+    <Property name="orientation" value="0.390282 0 0.920696 0"/>
+    <Property name="uuid" value="3a5a8b2d-fe1c-4d80-b452-3a51860b4a73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="5400 1380.14 6500"/>
+    <Property name="orientation" value="0.83627 0 0.548319 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="uuid" value="d404a96a-762a-4c63-8b64-6b1c260ea6d4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-8100 1752.21 -7600"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="uuid" value="ef524f6d-a57e-4158-a0ac-f4f40ee353c2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="4561.89 265.293 -1518.83"/>
+    <Property name="orientation" value="0.922688 -0.0610354 -0.379779 0.0258837"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="797534bc-31f3-4a2d-8389-32ab92952ec8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="-5000 325.273 5500"/>
+    <Property name="uuid" value="dad475c3-bec2-4400-b00c-15489efc6c6e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="-3500.4 370 5000"/>
+    <Property name="uuid" value="1cf7414e-0bce-4b78-af90-3d91ba5481f1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="-3394.04 370 4784.28"/>
+    <Property name="orientation" value="0.981277 0 0.1926 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="uuid" value="60460f61-10ce-46d2-93d0-d345e3481843"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="2500 702.101 2000"/>
+    <Property name="uuid" value="5f7d8654-93eb-4780-932d-6ab799119591"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_茶桌.mesh"/>
+    <Property name="position" value="3885.52 1613.14 4600"/>
+    <Property name="orientation" value="0.998765 0 -0.0496771 0"/>
+    <Property name="uuid" value="57808275-6815-44b5-8417-8bfbead4da8b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_观景亭.mesh"/>
+    <Property name="position" value="-4222.12 1827.87 380.001"/>
+    <Property name="orientation" value="-0.965939 0 0.258774 0"/>
+    <Property name="scale" value="0.699301 0.699301 0.699301"/>
+    <Property name="uuid" value="334a1ddd-52d1-4ace-b6d6-56e8ddb4738d"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_野外亭子.mesh"/>
+    <Property name="position" value="4100 1603.03 5200"/>
+    <Property name="orientation" value="0.059971 0 0.9982 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="uuid" value="87f1343d-43e2-4fdc-b3ab-c852007fcfc7"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_茶椅.mesh"/>
+    <Property name="position" value="-4400 2033.31 238"/>
+    <Property name="orientation" value="0.864703 0 0.502284 0"/>
+    <Property name="uuid" value="c79ec475-2b73-4ba2-9dc3-df522cfdc710"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树02.mesh"/>
+    <Property name="position" value="-4000 1508.2 773"/>
+    <Property name="orientation" value="-0.0480383 -0.106823 -0.952614 -0.280718"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="b486032f-a31a-4df5-98ac-fc8126d46987"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_观景亭_垂帘.mesh"/>
+    <Property name="position" value="-4250 1827.87 380"/>
+    <Property name="orientation" value="-0.939593 0 0.342296 0"/>
+    <Property name="scale" value="0.699301 0.699301 0.699301"/>
+    <Property name="uuid" value="edb2f2f2-d670-4585-9b5b-e2e9eca8393b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场中心.mesh"/>
+    <Property name="position" value="0 1628.42 -2900"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="5928f184-6f59-48d4-b91f-4d17142711a7"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆04.mesh"/>
+    <Property name="position" value="371.053 602.18 5264.81"/>
+    <Property name="orientation" value="0.918805 0 0.394718 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="239d750d-1b52-4ffd-b5f5-fe8d0f815d1a"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="900 2077.97 -607"/>
+    <Property name="orientation" value="0.269887 0 0.962891 0"/>
+    <Property name="uuid" value="a12cf186-99ae-47ef-bc42-df4cdca287ba"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="900 1118.77 -602"/>
+    <Property name="orientation" value="0.458953 0 0.888462 0"/>
+    <Property name="uuid" value="3691bd75-ed18-4bc2-b4c1-afcf8aa9f0b2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆01.mesh"/>
+    <Property name="position" value="-900 1118.77 -602"/>
+    <Property name="orientation" value="0.929414 0 0.369038 0"/>
+    <Property name="uuid" value="0de644a6-30f6-4c15-a687-51ceb0042986"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_天论台.mesh"/>
+    <Property name="position" value="0 251.885 4900"/>
+    <Property name="orientation" value="-5.21541e-008 0 -1 0"/>
+    <Property name="uuid" value="9ab91c95-d1f3-4540-9991-d772f30b7537"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_刀架.mesh"/>
+    <Property name="position" value="4783.41 1607.87 4751.92"/>
+    <Property name="orientation" value="0.407071 0 -0.913397 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="uuid" value="79807f12-abb7-45fe-8832-51aca217fd30"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_刀架.mesh"/>
+    <Property name="position" value="0 1773.42 -5800"/>
+    <Property name="orientation" value="7.45058e-008 0 -1 0"/>
+    <Property name="scale" value="3.2 3.2 3.2"/>
+    <Property name="uuid" value="c0f28fe9-389c-4e4c-800d-bb533759ea4f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风03.mesh"/>
+    <Property name="position" value="1541.1 1766.42 -5482.39"/>
+    <Property name="orientation" value="1.22935e-007 0 1 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="uuid" value="d579cf6e-1a71-40b9-bcf6-68b3b35a2d1e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风05.mesh"/>
+    <Property name="position" value="1845.34 1763.42 -5643.45"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="d8fd3e95-e21a-4073-b034-f9059134a94f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_香炉.mesh"/>
+    <Property name="position" value="-4400 1969.78 -300"/>
+    <Property name="orientation" value="0.964973 0 -0.262342 0"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+    <Property name="uuid" value="86045e21-f8db-452a-a7b6-dc247c17a67e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4200 1981.3 -300"/>
+    <Property name="uuid" value="e88d5206-bf54-47ac-91fb-7f4eab9dc2ea"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4100 1981.19 -400"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="f2b4f6f0-0289-4dab-a83b-df4b0ad495e4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4200 1981.19 -200"/>
+    <Property name="uuid" value="a6940090-e89b-4b77-b36e-e5e13c2e07a9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4100 1981.19 -300"/>
+    <Property name="uuid" value="80ca5b44-7fda-4143-ac32-1aa1a0f6c502"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4000 1980.38 -200"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="6d7a7207-6dfb-4f64-9566-d057ab25bfdb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4200 1987.46 -600"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="602d996e-df6e-4349-a4fe-970c4392445a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-3300 1969.78 -100"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="e597bcfa-25d5-44f4-9d0a-2dac88db70e6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="1200 973.962 1900"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="788cccb9-d60e-49e9-b7d7-fec49e066811"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="1979.43 1672.91 -2222.87"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="26564338-4cca-4cfa-b69e-fe65802f8422"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-200 1673.42 -3400"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="45e75879-9f48-45f1-95da-43bfcfe7a008"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-200 1673.42 -3300"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="70d8f1f2-ce68-41d7-9078-52c6ea6b9ec6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-700 1681.42 -2300"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="7221318f-7642-4cc4-b079-f08322764e44"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="200 1676.42 -2000"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="0fb1c24f-14ae-4e04-a37a-f43ba1d2f534"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-600 1681.42 -2500"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="9f967f0a-a1d5-4361-b81c-454b73ded0cb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-1317.07 1681.42 -4994.42"/>
+    <Property name="orientation" value="0.916988 0 0.398912 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="4fe4b168-8ae2-4d9b-9a03-61019c87c9c2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-1295.91 1689.69 -5217.53"/>
+    <Property name="orientation" value="0.916708 0.0232551 0.398426 0.0188528"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="19a284dc-ef65-4a83-8636-2b3c701fe11e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-1536.55 1681.42 -5198.94"/>
+    <Property name="orientation" value="0.916988 0 0.398912 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="c16397f4-a2cf-4479-9a0c-17e4a47bdac4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4200 1576.05 -4300"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="dbda0f94-34ac-4744-b8e3-b8b409f65fa7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4400 1562.54 -4400"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="2479c321-1a50-4417-afc0-72654aec57c0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-4500 1580.36 -4600"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="bd3bb564-6928-483b-a801-ade82abf5546"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-9000 -1537.78 -3663.86"/>
+    <Property name="orientation" value="0.0695137 0 0.997582 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="uuid" value="67c3fec2-0208-4ee1-a3f7-11eb2fd073b6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-6800 706.27 7400"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+    <Property name="uuid" value="aa87e419-fa10-4d01-acd4-832cd2322c3c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-9000 -2430.63 4100"/>
+    <Property name="orientation" value="0.0475827 0 0.998869 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="uuid" value="a01c21b6-97c6-4c98-a15a-6f8e94ae23d7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-8100 -3693.27 2400"/>
+    <Property name="orientation" value="0.737485 0 0.675366 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="uuid" value="f62ff3db-3b3d-4540-8800-3a131b89f1d9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-6679.43 -1522.23 2671.69"/>
+    <Property name="orientation" value="0.665439 0.00657716 0.742111 0.0800925"/>
+    <Property name="uuid" value="770c8654-50cc-4472-8c03-5f6def3272e9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-8600 -2691.31 2600"/>
+    <Property name="orientation" value="0.920545 -0.0499645 0.366546 0.125481"/>
+    <Property name="uuid" value="fb06bedb-af6f-4e59-893b-86066708ede9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-9000 -1612.61 3400"/>
+    <Property name="orientation" value="0.929058 0 0.369936 0"/>
+    <Property name="uuid" value="8e46d71e-0bb8-4c09-8726-39df5d7d80f8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-8000 -28.067 4400"/>
+    <Property name="orientation" value="0.929058 0 0.369936 0"/>
+    <Property name="uuid" value="4d0c86e9-8682-4adb-bc5f-0ca5433c0c4f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-6600 29.778 7000"/>
+    <Property name="orientation" value="0.967405 0.0609251 -0.234719 0.0729645"/>
+    <Property name="uuid" value="a3ba4c0b-0d52-47e2-934b-adaef49124dc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-7900 -3461.06 1600"/>
+    <Property name="orientation" value="0.920545 -0.0499645 0.366546 0.125481"/>
+    <Property name="uuid" value="8daca4dc-7329-4cf0-9e76-2725dc673847"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-7900 -1875.7 -3770.92"/>
+    <Property name="orientation" value="0.216547 0.0864056 -0.969888 -0.0703803"/>
+    <Property name="uuid" value="28829413-9c2a-43ce-b9a5-57d3983f075a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="-4500 969.289 -3600"/>
+    <Property name="orientation" value="-0.820926 -0.133298 -0.526553 -0.176231"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="62445e04-fb40-4d5f-a0ab-7abc147e2aa7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-7900 2115.02 -6700"/>
+    <Property name="orientation" value="-0.630203 0.0684673 0.772251 -0.0422741"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+    <Property name="uuid" value="e768e8a4-3dfe-46fe-997b-3172232926ac"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-8400 1490.02 -5200"/>
+    <Property name="orientation" value="0.116996 0.251131 0.954814 -0.107609"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+    <Property name="uuid" value="b5419474-f96b-465c-ab5a-d498576a6e80"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="6900 -46.85 -5800"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+    <Property name="uuid" value="861ef7a4-27f8-4d2e-9ea0-2b7a5956c63e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="7600 -18.806 -4900"/>
+    <Property name="orientation" value="0.0384374 0 0.999262 0"/>
+    <Property name="scale" value="0.297619 0.297619 0.297619"/>
+    <Property name="uuid" value="8f6ae526-7884-4ad1-af21-14a914c7deff"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="4900 170.43 -8900"/>
+    <Property name="orientation" value="-0.765926 0.107576 -0.628891 -0.0792021"/>
+    <Property name="scale" value="1.30769 1.30769 1.30769"/>
+    <Property name="uuid" value="28153b21-9e38-4c2b-a85e-f85e0697dd48"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="6400 734.36 -8700"/>
+    <Property name="orientation" value="-0.765926 0.107576 -0.628891 -0.0792021"/>
+    <Property name="scale" value="1.30769 1.30769 1.30769"/>
+    <Property name="uuid" value="7afcca6a-8da8-45e3-a1c8-515da4f1f419"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内小石灯.mesh"/>
+    <Property name="position" value="-4512 1522.68 -4571"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="uuid" value="9770b021-84a8-4147-b0e7-62885a248af1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶04.mesh"/>
+    <Property name="position" value="-4742.85 704.323 -2404.68"/>
+    <Property name="orientation" value="0.659506 0.045457 -0.74695 0.0710686"/>
+    <Property name="scale" value="1 1.2 1"/>
+    <Property name="uuid" value="f03f8d1d-6cd2-44d9-a95e-ed1b07125e95"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶01.mesh"/>
+    <Property name="position" value="-4068 1097.2 -2600"/>
+    <Property name="orientation" value="0.987798 0 -0.155742 0"/>
+    <Property name="scale" value="0.833333 1.5 0.833333"/>
+    <Property name="uuid" value="f7a17af8-db7b-4bf4-869c-d36e353167d2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_铁链.mesh"/>
+    <Property name="position" value="-6821 853.893 -4000"/>
+    <Property name="orientation" value="0.986003 0.0124902 0.0868709 0.141766"/>
+    <Property name="uuid" value="4760efcb-01fd-41d8-8fcc-229cdb526e79"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_铁链.mesh"/>
+    <Property name="position" value="-5800 903.2 -5500"/>
+    <Property name="orientation" value="0.899013 -0.0463611 -0.427471 -0.0830669"/>
+    <Property name="uuid" value="9e92006b-84a7-43a7-a871-57c5f03e5b77"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-6800 684.77 -6600"/>
+    <Property name="orientation" value="-0.774241 0.0584255 0.627757 -0.0553293"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+    <Property name="uuid" value="2947b9d3-f0fe-4074-b4f0-9586bd9ca168"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-6600 -2164.6 -7500"/>
+    <Property name="orientation" value="-0.524788 0.0733692 0.847422 -0.0330428"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+    <Property name="uuid" value="a0f4a3a7-f1fe-421e-9253-48983e69e016"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-7500 744.65 -7300"/>
+    <Property name="orientation" value="-0.524788 0.0733692 0.847422 -0.0330428"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="02b81b96-31c0-4f72-8a71-bdcb04c322a2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_灵乌赋垂挂01.mesh"/>
+    <Property name="position" value="5070 1607.87 4907"/>
+    <Property name="orientation" value="-0.946193 0 0.323606 0"/>
+    <Property name="scale" value="1.00592 1.00592 1.00592"/>
+    <Property name="uuid" value="6f57613c-7708-47cc-9eef-9957c82e7d68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="5667 2189.87 4915"/>
+    <Property name="orientation" value="-0.107323 -0.19651 0.948816 -0.222732"/>
+    <Property name="uuid" value="9b964781-8c84-4f14-a09a-a9fddfc55c2b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="3767 1276.4 3727"/>
+    <Property name="orientation" value="0.786918 -0.101338 0.60206 0.0895472"/>
+    <Property name="scale" value="0.757576 0.757576 0.757576"/>
+    <Property name="uuid" value="3ef8d4e6-aafc-44b7-87a1-09d517473f24"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_灵乌赋垂挂02.mesh"/>
+    <Property name="position" value="4873 1608.87 5100"/>
+    <Property name="orientation" value="0.9783 0 -0.207195 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+    <Property name="uuid" value="c5c55e59-9a62-4ea8-93a0-264ee172e593"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="2737.1 1173.17 -1574.3"/>
+    <Property name="orientation" value="0.512965 0.0878002 0.852977 0.039881"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="b973bed9-c48f-42e5-b876-a6a1b266fdd4"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="4000 1010.12 1300"/>
+    <Property name="orientation" value="-0.660961 -0.00191446 -0.745961 -0.0816703"/>
+    <Property name="scale" value="0.591716 0.591716 0.591716"/>
+    <Property name="uuid" value="fe3aa705-63db-4cb8-8d0e-2af8a96dff5a"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="6000 1373.13 7000"/>
+    <Property name="orientation" value="-0.752081 0.0230235 0.652929 0.0867862"/>
+    <Property name="uuid" value="750da90b-7630-4be6-bfca-f8b5b30e46a1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="3300 1331.85 5600"/>
+    <Property name="orientation" value="0.440209 0.00679042 0.89389 0.084484"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="uuid" value="d7a739db-a052-4cd8-952c-9d6a8cdabb1a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="4600 883.23 6400"/>
+    <Property name="orientation" value="0.759334 0 -0.6507 0"/>
+    <Property name="uuid" value="35fb6319-af1c-486d-b0e1-9afe817ad190"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-5000 3.93994 7800"/>
+    <Property name="orientation" value="0.999808 0 0.0196331 0"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+    <Property name="uuid" value="09d876a7-8785-444c-b2ed-fc97ba26023d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-4300 -1378.34 9000"/>
+    <Property name="orientation" value="0.999808 0 0.0196331 0"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+    <Property name="uuid" value="1e5b4ce1-f221-48f7-a09e-3128ceebc4e3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="400 396.8 5500"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="uuid" value="fd10eea8-c2d2-42d3-a7f4-aa4e8a45c172"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="-100 392.981 5500"/>
+    <Property name="orientation" value="0.797321 0 -0.603556 0"/>
+    <Property name="uuid" value="4cecf1b1-897d-48e7-ac7f-effb205e96c2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="600 404.791 5300"/>
+    <Property name="orientation" value="0.797321 0 -0.603556 0"/>
+    <Property name="uuid" value="716aad3e-7c9d-4b10-a40b-cb4d4229a3be"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="-600 408.775 5200"/>
+    <Property name="orientation" value="0.797321 0 -0.603556 0"/>
+    <Property name="uuid" value="f288bb93-d329-4c3f-b66f-c194b0f43a10"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶02.mesh"/>
+    <Property name="position" value="-4477.86 920.403 -2370.9"/>
+    <Property name="orientation" value="0.630692 0.120815 -0.751641 0.150561"/>
+    <Property name="uuid" value="8231f3f9-46f7-47e2-882f-ff6342713c77"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-17400 -4865.32 2200"/>
+    <Property name="orientation" value="0.544663 0 -0.838641 0"/>
+    <Property name="scale" value="0.606061 0.666667 0.666667"/>
+    <Property name="uuid" value="288fe1ad-f115-4a49-b3e0-a9a963c95b03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-18200 -1552.39 1500"/>
+    <Property name="orientation" value="0.0695137 0 0.997582 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="uuid" value="6c7cc71c-3caf-4ce4-ad2a-1975de4a3573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-18800 -6335.24 10100"/>
+    <Property name="orientation" value="-0.503763 0 -0.863828 0"/>
+    <Property name="scale" value="0.505051 0.555556 0.555556"/>
+    <Property name="uuid" value="b204ab88-d732-4157-be1b-e27a74ebab8c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-9400 -5157.54 -900"/>
+    <Property name="orientation" value="-0.90452 0 -0.426403 0"/>
+    <Property name="scale" value="0.505051 0.555556 0.555556"/>
+    <Property name="uuid" value="fae5d3d7-3d61-45f0-8548-54d937d377e6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="6843.64 -14.4128 3700"/>
+    <Property name="orientation" value="-0.715915 0 -0.69817 0"/>
+    <Property name="scale" value="0.315657 0.347223 0.347223"/>
+    <Property name="uuid" value="ee3feec5-83cd-48dc-b57d-5e179ff88c57"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="2932.48 1116.55 -7600"/>
+    <Property name="orientation" value="-0.976154 -0.186902 0.0618572 -0.0913377"/>
+    <Property name="scale" value="1.38462 1.38462 1.38462"/>
+    <Property name="uuid" value="f0f09a08-08f3-4753-9b8c-ec58c3ce7d1c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_刀架.mesh"/>
+    <Property name="position" value="1677.82 1673.91 -5189.6"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="uuid" value="ca1c2172-c027-4ded-a6af-5ce16e2c446e"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="-8500 1014.87 -4200"/>
+    <Property name="uuid" value="707fa58d-e890-4b6e-8555-03130797334c"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="-5200 694.209 6000"/>
+    <Property name="uuid" value="f95cc563-cc72-4659-bcb6-647032c700c3"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="-2900 448.364 7900"/>
+    <Property name="uuid" value="1990ec14-e9cb-4bc2-9638-c015d865286d"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="2800 1101.33 5400"/>
+    <Property name="uuid" value="05bdbe8c-1910-412a-ba6a-ae4a3351663d"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="2800 1101.33 5400"/>
+    <Property name="uuid" value="619483a1-14a5-433b-bc35-d8b1daa5d4db"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="6500 1139.35 -5100"/>
+    <Property name="uuid" value="f546cdbe-9838-4c85-a430-a6649e0e3d7e"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="7100 180.734 -5000"/>
+    <Property name="uuid" value="26eaddda-0f67-45a9-ad2b-3d387b0e506e"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="3100 1673.42 -4300"/>
+    <Property name="uuid" value="7b536165-c7ae-4d45-aaed-a1408632ccf9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-4300 -2190.59 8900"/>
+    <Property name="orientation" value="0.874202 0.298178 0.382607 -0.0217772"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="uuid" value="e464d8af-9570-42f2-9e56-ca3077400bcb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="1700 417.885 7200"/>
+    <Property name="orientation" value="0.662902 0.0805258 -0.720132 0.188385"/>
+    <Property name="scale" value="0.933333 0.933333 0.933333"/>
+    <Property name="uuid" value="052b773d-cb98-4afc-be7b-f21a1f81fd96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="667 417.885 8138"/>
+    <Property name="orientation" value="1 0 -1.49012e-007 0"/>
+    <Property name="scale" value="0.88 0.88 0.88"/>
+    <Property name="uuid" value="290e485c-f5bd-493f-ad09-51b10499d4d6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="-661 417.885 8138"/>
+    <Property name="orientation" value="1 0 -1.49012e-007 0"/>
+    <Property name="scale" value="0.88 0.88 0.88"/>
+    <Property name="uuid" value="ed46634e-b61a-49a0-b27b-f506a83e1674"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石01.mesh"/>
+    <Property name="position" value="-1100 633.993 3700"/>
+    <Property name="orientation" value="0.91697 -0.174991 0.353389 0.060538"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="a7aba0d6-20a2-46f5-ab7d-22988cadc433"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石02.mesh"/>
+    <Property name="position" value="-1152 671.34 4000"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="4abc5b16-5af7-471a-9319-215d235e9dd0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石03.mesh"/>
+    <Property name="position" value="-1100 680.993 4260"/>
+    <Property name="orientation" value="0.740804 -0.166637 0.638816 -0.123928"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="uuid" value="aa0b4ae3-c53e-4a76-bfe3-08bd230db91b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石04.mesh"/>
+    <Property name="position" value="-902 707.993 3942"/>
+    <Property name="orientation" value="0.682088 0 -0.731271 0"/>
+    <Property name="uuid" value="c947a68a-9531-4f24-a2a0-a72347440414"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石05.mesh"/>
+    <Property name="position" value="-900 733.993 4100"/>
+    <Property name="orientation" value="-0.471195 0 0.882029 0"/>
+    <Property name="uuid" value="84341450-09b4-466f-93e5-db40e02e14f6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="绝情谷宗门/绝情谷宗门_宗门屏风.mesh"/>
+    <Property name="position" value="0 371.885 5237"/>
+    <Property name="scale" value="1.125 1.125 1.125"/>
+    <Property name="uuid" value="3189457b-8b6d-42da-a0cd-79bfda8170ce"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_少林封边石01.mesh"/>
+    <Property name="position" value="3200 1158.6 -3462.06"/>
+    <Property name="orientation" value="0.999252 0.0025942 0.0384839 0.00287035"/>
+    <Property name="scale" value="0.583333 0.583333 0.583333"/>
+    <Property name="uuid" value="c56042e9-799d-4474-b8b6-f39235dad7b5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_少林封边石03.mesh"/>
+    <Property name="position" value="3639.38 1113.13 -4678.17"/>
+    <Property name="orientation" value="0.381404 4.16177e-008 0.924409 -9.39626e-008"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="f260e6a2-59bb-42a2-8763-f8ec1f2ac3e9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="2668.45 316.477 -379.75"/>
+    <Property name="orientation" value="-0.0749086 0 -0.997189 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="2c46f915-930d-4b2e-bade-65a65d0c1daf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="3847.73 434.464 1300"/>
+    <Property name="orientation" value="0.805507 0 -0.592584 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="9d7add3a-5f95-452f-b8b0-b6804acf35e0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="4179.14 525.95 2353.18"/>
+    <Property name="orientation" value="0.670252 -0.058689 -0.737884 0.0533106"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="40d73133-0487-4f18-815a-5a1a6c22589a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="4050.74 510.237 3132.4"/>
+    <Property name="orientation" value="0.670252 -0.058689 -0.737884 0.0533106"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="02ff22ba-7882-4593-a314-dddc195fa334"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="1242.18 343.533 2844.95"/>
+    <Property name="orientation" value="0.97622 0 0.216772 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="128311cb-df03-4976-9e1d-1def5a2c69fc"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="1971.19 505.335 2300"/>
+    <Property name="orientation" value="0.902374 0 0.430947 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="00ad9dc5-f4a9-474e-987c-d7b7bcb316c5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="2477.27 403.518 1800"/>
+    <Property name="orientation" value="0.93825 0 0.34595 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="dc8bd8e0-c180-4425-97f2-8ae3ad901667"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="3122.55 312.512 1164.29"/>
+    <Property name="orientation" value="0.81869 0 0.574232 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="dacb7715-2fa4-4fc2-b50d-73d0087d3367"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="1500 179.73 3700"/>
+    <Property name="orientation" value="0.482239 0 0.876037 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="b9d49874-8242-453e-8af4-1e71f75ce160"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="1546 284.38 4300"/>
+    <Property name="orientation" value="0.602941 0 0.797782 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="7173d831-cbe2-48b8-9ad6-c86b95a8320c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="1800 267.679 4757.39"/>
+    <Property name="orientation" value="0.998964 0 -0.04543 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="0065d769-e916-4d8a-b38a-f461a7233e08"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="1536.05 32.7381 4915.27"/>
+    <Property name="orientation" value="0.742118 0.0866278 0.65452 0.115495"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="faf9b736-38e5-48cb-a175-9cd0e5d5d188"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="1700 -217.822 5800"/>
+    <Property name="orientation" value="0.523709 0 0.851893 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="f6335936-0c62-4654-abe7-e26a59f82bef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="2430.76 -214.176 6350.72"/>
+    <Property name="orientation" value="0.412656 -0.0186248 0.91064 -0.00979319"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="6db4b740-f1e6-484d-b34c-ddab203c1788"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="1904.87 709.845 4682.98"/>
+    <Property name="orientation" value="0.998861 0 -0.0477031 0"/>
+    <Property name="scale" value="0.512821 0.512821 0.512821"/>
+    <Property name="uuid" value="f5d883d6-bbc9-4ca5-afe0-07709355f524"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="1900 717.084 4654.52"/>
+    <Property name="orientation" value="0.997146 0 -0.0754862 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="90df29e1-6f8c-4279-b45a-a30f3bc253ec"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="1766.09 169.054 4999.51"/>
+    <Property name="orientation" value="0.97717 -6.41308e-005 -0.212471 -1.44739e-005"/>
+    <Property name="scale" value="0.615384 0.615384 0.615384"/>
+    <Property name="uuid" value="702635f7-67cb-4184-aff4-31151a12f291"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="1900 169.262 4992.48"/>
+    <Property name="orientation" value="0.999618 -6.57309e-005 0.027697 1.30352e-006"/>
+    <Property name="scale" value="1.10769 0.615384 0.615384"/>
+    <Property name="uuid" value="932be62e-24f4-4859-85d3-ab1e010fa9f6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="2062.25 168.641 4961.25"/>
+    <Property name="orientation" value="0.974336 -6.4171e-005 0.225104 1.42945e-005"/>
+    <Property name="scale" value="0.73846 0.615384 0.615384"/>
+    <Property name="uuid" value="fdc5c9af-587a-41ca-95e2-f40ef695e123"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="2200 -241.769 5700"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.27451 0.45098 0.52549 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="400"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+    <Property name="uuid" value="b1151f6b-70a8-4399-a1a8-935b0a30283c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-1930.59 -214.596 6135.65"/>
+    <Property name="orientation" value="-0.0177575 0 -0.99984 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="3896da96-1025-44be-a9de-80387c62d4f3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-1405.45 -78.2351 5777.94"/>
+    <Property name="orientation" value="0.670836 0 -0.741602 0"/>
+    <Property name="scale" value="0.77 0.77 0.77"/>
+    <Property name="uuid" value="f63ff854-7b8c-4a80-97e7-579f0065b7c3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-1576.46 -70.3672 5100"/>
+    <Property name="orientation" value="0.89735 0 -0.441315 0"/>
+    <Property name="scale" value="0.77 0.77 0.77"/>
+    <Property name="uuid" value="ffaf77cd-4796-4e7c-b576-e2ea8dc11c9a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="-2100 -158.309 5108.58"/>
+    <Property name="orientation" value="0.997221 0 0.0744635 0"/>
+    <Property name="scale" value="0.77 0.77 0.77"/>
+    <Property name="uuid" value="67048198-9718-4bc3-915e-07a0f9b935a8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-3500 23.2072 4400"/>
+    <Property name="orientation" value="-0.909409 0 -0.415898 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="97be12c0-533b-408d-8cf9-7e7074c3e2b2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-4777.04 12.7991 4362.7"/>
+    <Property name="orientation" value="-0.934859 0 0.355012 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="9addcdd5-3de4-4a70-a3ee-d39bd3f2fe5a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="-5534.87 -192.513 5000"/>
+    <Property name="orientation" value="0.712692 -0.00101138 -0.700714 -0.0326286"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="7115f6d8-8a16-4ea7-9c80-6ec489f3330c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-5456.62 -63.7603 5580.91"/>
+    <Property name="orientation" value="0.856492 0.00650769 -0.516109 0.00219231"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="065fdcbc-79b3-477b-942b-86ebc41f1ffb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="-5363.35 -174.15 4400"/>
+    <Property name="orientation" value="-0.400733 0 0.916192 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="fbeede7d-b28f-4216-ad89-05e071583feb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="-5399.6 378.463 5012.24"/>
+    <Property name="orientation" value="0.64961 0 -0.760268 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="9399c5fc-8f5d-4ea1-928b-454c9b7a538e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="-5400 388.229 5300"/>
+    <Property name="orientation" value="0.72586 0 -0.687843 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="d74166fa-df3f-44ef-817e-0af9507f56b5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="-5791.66 -351.256 5376.33"/>
+    <Property name="orientation" value="0.764528 -4.99278e-005 -0.644592 -4.27723e-005"/>
+    <Property name="scale" value="1.44 0.799999 0.799999"/>
+    <Property name="uuid" value="a27c1103-d48c-4dcd-a354-9ca42e3310ff"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="-5770.85 -312.29 5100"/>
+    <Property name="orientation" value="0.613026 -3.98925e-005 -0.790064 -5.22575e-005"/>
+    <Property name="scale" value="1.44 0.799999 0.799999"/>
+    <Property name="uuid" value="5f756a3b-175c-420c-878d-d7057a4fdabc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-5334.69 41.8768 6200"/>
+    <Property name="orientation" value="-0.57725 0 0.816564 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="71ced60e-a7ab-4e72-9082-45fec18f64d9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="-3672.05 109.732 5619.78"/>
+    <Property name="orientation" value="0.404522 0 0.914525 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="a3d95eca-af70-4811-83db-dcec04003370"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-3909.22 56.9394 7192.47"/>
+    <Property name="orientation" value="-0.961721 0 -0.274022 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="1554b996-4780-4660-869d-2979038c3c6b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-2670.51 -214.746 6953.5"/>
+    <Property name="orientation" value="-0.999777 0 -0.0210022 0"/>
+    <Property name="scale" value="0.98 0.98 0.98"/>
+    <Property name="uuid" value="0868ba2e-4388-454a-b3a7-893bb37d49ed"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-2880.5 -210.204 5790.78"/>
+    <Property name="orientation" value="-0.447928 0 -0.894067 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="4843180f-29cf-4611-ae62-c4add4b9f7eb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-3780.49 -130.285 5423.91"/>
+    <Property name="orientation" value="-0.0398978 0 -0.999201 0"/>
+    <Property name="scale" value="0.98 0.98 0.98"/>
+    <Property name="uuid" value="8175861e-30bc-4076-8d10-6f0c98c229dc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="-3093.22 -73.0878 3300"/>
+    <Property name="orientation" value="-0.762284 0 -0.647239 0"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="bb4ad7d1-c0d7-4be3-82d4-ea163bdff679"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-2000 314.087 2358.3"/>
+    <Property name="orientation" value="-0.968828 0 0.247725 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="2152b4a5-3b7e-4ada-bef5-3c1b9bc897c1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-1000 376.355 2600"/>
+    <Property name="orientation" value="-0.998791 0 0.0491175 0"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="7a1fe629-e798-455c-9de3-93593c7dcbef"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-6342.13 -295.295 1500"/>
+    <Property name="orientation" value="-0.823207 0.105416 0.553344 -0.0708585"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="65ea2893-3ad3-4977-934f-e4e26d0ee798"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-5814.15 -91.4279 2195.66"/>
+    <Property name="orientation" value="-0.865731 0.110226 0.485072 -0.0553145"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="5e32f799-189f-437e-91ad-236295710ad5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-5170.4 82.8505 3421.33"/>
+    <Property name="orientation" value="-0.849955 0 0.526851 0"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="205afc2f-f1cf-4cdc-85fb-d3317a5e6ec6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="-5486.56 -104.099 2800"/>
+    <Property name="orientation" value="-0.877691 -0.0145819 0.478936 0.00795701"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="30fb50ef-cd4d-4e0f-88fc-ab092f352e69"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-6750.51 -467.467 300"/>
+    <Property name="orientation" value="-0.76912 0 0.639101 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="5885c8d4-77f5-4583-bc82-84b456867f52"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-6606.32 -426.293 -649.546"/>
+    <Property name="orientation" value="-0.52666 7.58895e-007 0.850074 9.24254e-007"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="33cd4d57-90b6-4bc6-b5d3-326bf86c1344"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-6500 -503.61 -1500"/>
+    <Property name="orientation" value="-0.76912 0 0.639101 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="abfbf294-a23a-4a25-aa9e-e940d9be6780"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-5700 19.63 -3400"/>
+    <Property name="orientation" value="-0.404113 0 0.914707 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="d3025b52-826a-471e-863b-a3fab83b7c73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="-6061.63 60.2227 -2400"/>
+    <Property name="orientation" value="-0.76912 0 0.639101 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="d3d67f2e-faed-4e39-80e0-d8e4328d9520"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="1173.45 968.918 -1327.05"/>
+    <Property name="orientation" value="-0.999646 0 -0.0265377 0"/>
+    <Property name="scale" value="1.12 1.12 1.12"/>
+    <Property name="uuid" value="3a22a8de-283b-412d-a021-cb305cfbb777"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-2899.15 1344.66 -305.042"/>
+    <Property name="orientation" value="0.73663 0 0.676293 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="5c345674-210f-4fd0-ab97-8eb9b3a4f364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-3348.57 1314.88 700.729"/>
+    <Property name="orientation" value="-0.901578 0 -0.432612 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="96353c65-6419-4f70-aa12-ce5fe0995e4e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="-4327.65 1161.85 -992.699"/>
+    <Property name="orientation" value="-0.310382 0.00853136 0.948483 0.0629383"/>
+    <Property name="scale" value="0.98 0.98 0.98"/>
+    <Property name="uuid" value="3ca09c8c-7b3f-4736-a696-19d03baf75f3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-5100 1307.74 -100"/>
+    <Property name="orientation" value="-0.526471 0 0.85019 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="279ac12f-f1dd-4415-88be-ea73458586c9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-5070.25 1323.09 881.7"/>
+    <Property name="orientation" value="-0.871549 0 0.490304 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="364c8a40-b6cb-4800-82b1-50cbdc143a7a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-3620.24 998.952 -1800"/>
+    <Property name="orientation" value="-0.680597 0.0389867 0.73042 -0.0418407"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="f72774fc-3933-485d-b411-decead950973"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-3510.83 918.431 -2900"/>
+    <Property name="orientation" value="-0.693772 0 0.720191 0"/>
+    <Property name="scale" value="0.98 0.98 0.98"/>
+    <Property name="uuid" value="b485b29e-b608-461d-b123-9e4b9c902437"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-2584.99 1114.05 -1327.87"/>
+    <Property name="orientation" value="0.998319 0 0.0578872 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="64289c0c-4348-4f3b-920b-fe17dabf40ad"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-1626.68 1025.05 -1107.11"/>
+    <Property name="orientation" value="-0.998964 0 0.0454307 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="a706552c-81f2-4838-95b9-3899e7c14554"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="5200 432.107 -800"/>
+    <Property name="orientation" value="0.242357 0 0.970184 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="b5029445-c856-4871-839d-306e71f0ebe2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="5600 479.148 160.04"/>
+    <Property name="orientation" value="0.769109 -0.0213 0.638509 -0.0176832"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="4fa71766-d229-408f-85ae-8c8cb99a2ace"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="3600 560.169 622.618"/>
+    <Property name="orientation" value="0.99659 0.00305471 -0.0434794 0.070017"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="0bec789c-8aa5-44d6-8c9f-cab45c27c35a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="3647.18 578.724 -98.9221"/>
+    <Property name="orientation" value="-0.121479 -0.0770299 0.989165 -0.0291912"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="82ea7861-78d4-4eb7-a811-35c96870f4fe"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="4914.55 534.805 2181.49"/>
+    <Property name="orientation" value="-0.710323 0.0966945 -0.6953 0.0514097"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="066c11a8-b181-4d71-8f89-5246dbc79538"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="4837.58 794.901 2920.11"/>
+    <Property name="orientation" value="-0.671693 0.100844 -0.722426 0.129443"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="d6180df1-cd24-464e-9f07-305aa14903af"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="6376.05 -1840.09 -313.313"/>
+    <Property name="orientation" value="0.746997 0 0.664814 0"/>
+    <Property name="scale" value="0.358127 0.39394 0.39394"/>
+    <Property name="uuid" value="9533f9e5-e705-4746-945b-a98a6931db87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="6932.6 471.749 2128.42"/>
+    <Property name="orientation" value="0.999439 -0.0332184 -2.20415e-006 7.32595e-008"/>
+    <Property name="scale" value="0.358127 0.520001 0.39394"/>
+    <Property name="uuid" value="b4c7f834-028b-44f4-9f54-bae62b17f9f0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="5789.12 2089.22 2431.4"/>
+    <Property name="orientation" value="0.802367 -5.24401e-005 -0.596835 -3.96521e-005"/>
+    <Property name="scale" value="1.53846 1.28205 1.53846"/>
+    <Property name="uuid" value="85f3779e-a2e7-4ec7-84dc-f02609aa6062"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="5810.74 1395.29 4203.56"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.27451 0.45098 0.52549 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="400"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+    <Property name="uuid" value="42bebb72-ec24-4ed0-9631-73e973815c29"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="5866.36 964.316 3669.26"/>
+    <Property name="orientation" value="0.0930281 -1.31061e-007 -0.995661 -1.3827e-005"/>
+    <Property name="scale" value="0.7 0.7 0.538462"/>
+    <Property name="uuid" value="c97ecb47-274e-4350-b474-fff42f8ed07f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="5758.57 1408.42 3700"/>
+    <Property name="orientation" value="0.00211609 0 -0.999997 0"/>
+    <Property name="scale" value="0.512821 0.512821 0.512821"/>
+    <Property name="uuid" value="2228e3dd-9e0c-435a-b325-a48b72d5504f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="5900 1404.09 3653.26"/>
+    <Property name="orientation" value="0.00211609 0 -0.999997 0"/>
+    <Property name="scale" value="0.512821 0.512821 0.512821"/>
+    <Property name="uuid" value="e2c8c489-881b-45f4-8cb5-0819851f03b8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuA"/>
+    <Property name="position" value="5831.25 1364.16 3617.55"/>
+    <Property name="orientation" value="-0.670704 3.05065e-007 -0.741716 -3.09694e-007"/>
+    <Property name="scale" value="0.245098 0.4 0.438143"/>
+    <Property name="uuid" value="d0f25d09-9c3c-4779-b9e9-df8f002caca6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="5225.04 952.938 3442.31"/>
+    <Property name="orientation" value="-0.235187 0 -0.971948 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="7314945d-1497-4489-979e-af3297ba089d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="5026.02 800.08 3127.9"/>
+    <Property name="orientation" value="-0.459443 0 -0.888206 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="1fac4edd-e366-4494-b43a-e59e5cec74f9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="3420.26 956.621 3715.98"/>
+    <Property name="orientation" value="0.261573 0 -0.965182 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="6c784738-f460-4e2e-a93e-8a1526340bd4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="3231.43 946.044 5700"/>
+    <Property name="orientation" value="0.888206 0 -0.459443 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="64bb2a24-7274-4f1e-9deb-c52974ca9d54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石03.mesh"/>
+    <Property name="position" value="3900 812.097 5946.1"/>
+    <Property name="orientation" value="0.98327 -0.012747 -0.178746 -0.0326094"/>
+    <Property name="scale" value="1.05 1.05 1.05"/>
+    <Property name="uuid" value="f6466e1c-c0ed-41e7-b5a6-b4041be67472"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="3038.94 1027.94 4371.12"/>
+    <Property name="orientation" value="0.805507 0 -0.592584 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="1bc3e6a2-6572-4813-aa3a-5ff358ac237e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="2858.94 724.19 4185.7"/>
+    <Property name="orientation" value="0.641594 0 -0.767043 0"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="f94ed1e5-2f47-4e09-a3ed-2e8603a18406"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="3263.13 914.441 3329.98"/>
+    <Property name="orientation" value="0.023532 -0.10402 -0.983307 -0.147433"/>
+    <Property name="scale" value="0.779673 0.512821 0.8284"/>
+    <Property name="uuid" value="8520f740-3db7-4797-b600-424c87597a76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="3170.51 874.994 3399.89"/>
+    <Property name="orientation" value="0.335509 -0.0677239 -0.931269 -0.12485"/>
+    <Property name="scale" value="0.779673 0.512821 0.8284"/>
+    <Property name="uuid" value="2af0eb19-33c6-4e8a-869f-4ca0054c01fb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="3087.02 835.305 3460.22"/>
+    <Property name="orientation" value="0.484336 -0.103218 -0.864682 -0.0842185"/>
+    <Property name="scale" value="0.779673 0.591716 0.8284"/>
+    <Property name="uuid" value="127a0cec-1738-4b70-951d-023bb9dce21a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙2创建场景/选人场景灌木01.mesh"/>
+    <Property name="position" value="3305.66 1170.29 3684.39"/>
+    <Property name="orientation" value="-0.391457 0.069596 0.889409 -0.225559"/>
+    <Property name="scale" value="1.08 1.08 1.08"/>
+    <Property name="uuid" value="4877a6d7-4e06-4790-955b-1b0a2df4e5c0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙2创建场景/选人场景灌木01.mesh"/>
+    <Property name="position" value="2900 1151.34 4700"/>
+    <Property name="orientation" value="-0.229894 -0.281143 0.931488 -0.0210849"/>
+    <Property name="scale" value="1.17 1.17 1.17"/>
+    <Property name="uuid" value="a89af73c-988a-4726-a4af-ff36261ed111"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="3115.4 1574.35 4300"/>
+    <Property name="orientation" value="-0.189224 -5.18656e-007 0.981935 2.41549e-007"/>
+    <Property name="scale" value="0.784311 0.784311 0.784311"/>
+    <Property name="uuid" value="d5ed809b-57b6-42f5-8ad8-20ad3c4f4977"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-1677.78 -175.405 7994.6"/>
+    <Property name="orientation" value="-0.679015 -0.0162556 0.733818 0.0133621"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="0ccdd039-5623-421f-a320-a14565b064b5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石02.mesh"/>
+    <Property name="position" value="-1428.28 -152.924 8900"/>
+    <Property name="orientation" value="-0.928145 1.15484e-007 0.372211 9.08971e-007"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="cb8fa6f4-d1b8-4876-a70f-a86354524998"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-900 -19.1556 9093.23"/>
+    <Property name="orientation" value="-0.999996 -8.64972e-007 1.08848e-006 -1.01514e-007"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="66cbf3e1-f111-4228-a4e0-43b3391e528a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="1181.9 -212.414 9124.92"/>
+    <Property name="orientation" value="-0.995393 -2.15405e-006 -0.095836 -6.6087e-007"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="e628869f-314f-4e50-875e-8e8146299ca1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu1.mesh"/>
+    <Property name="position" value="5838.55 2048.22 4659.3"/>
+    <Property name="orientation" value="0.0886411 -5.31201e-006 -0.996064 -6.55287e-005"/>
+    <Property name="scale" value="1.18343 1.18343 1.18343"/>
+    <Property name="uuid" value="317ccd2d-da16-47f6-a2c9-11d4cdaace37"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_程式瀑布_水面"/>
+    <Property name="position" value="5617.37 1036.71 2514.05"/>
+    <Property name="orientation" value="0.652801 -0.0224154 0.756763 -0.0255341"/>
+    <Property name="scale" value="0.926852 0.926852 0.926852"/>
+    <Property name="uuid" value="0f582ac3-dfd9-41e7-a3a5-a14a29dfe9d5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_程式瀑布_水面"/>
+    <Property name="position" value="5817.38 1400.69 4548.44"/>
+    <Property name="orientation" value="0.106647 -0.0329584 0.993713 -0.00825728"/>
+    <Property name="scale" value="0.926852 0.926852 0.926852"/>
+    <Property name="uuid" value="91c1da7a-0158-4e18-bd8e-28cd78dee327"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-4300 888.415 -3477.45"/>
+    <Property name="orientation" value="-0.677833 -0.147855 0.703646 0.153485"/>
+    <Property name="scale" value="0.98 0.98 0.98"/>
+    <Property name="uuid" value="8f57be38-d0d6-4682-9162-dc56b61e18f0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-4547.79 913.082 -3702.95"/>
+    <Property name="orientation" value="-0.993344 0 0.115158 0"/>
+    <Property name="scale" value="0.98 0.98 0.98"/>
+    <Property name="uuid" value="dbf32f30-7487-434e-bbec-227212da7050"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-4701.3 944.011 -5214.36"/>
+    <Property name="orientation" value="-0.537883 0 0.843016 0"/>
+    <Property name="scale" value="0.98 0.98 0.98"/>
+    <Property name="uuid" value="871bbf1b-400a-44a1-809d-14a1b26def0f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石02.mesh"/>
+    <Property name="position" value="-4402.45 1456.84 -3790.56"/>
+    <Property name="orientation" value="0.98491 0 -0.173065 0"/>
+    <Property name="scale" value="0.761905 0.761905 0.761905"/>
+    <Property name="uuid" value="612199f4-4297-4318-8241-c321c1c0317e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="-4200 1493.9 -3700"/>
+    <Property name="orientation" value="0.369115 0 0.929385 0"/>
+    <Property name="scale" value="0.761905 0.761905 0.761905"/>
+    <Property name="uuid" value="65ad1e30-c1c6-49cc-b6a8-ab822b7937bc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石01.mesh"/>
+    <Property name="position" value="-3472 1165.81 -5000"/>
+    <Property name="orientation" value="0.920271 2.46515e-007 0.391276 -5.16743e-007"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="09f997f8-29ee-4707-b234-587348b764fe"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="400 166.429 4743.28"/>
+    <Property name="orientation" value="0.999963 0 -0.00817255 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="a0428b35-d7b9-4e24-8c12-c87903155a69"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_山体封边石04.mesh"/>
+    <Property name="position" value="-300 175.968 4780.49"/>
+    <Property name="orientation" value="0.996461 0 0.0840233 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="6363deb8-7ea9-413f-9224-a23d92a6a49d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_圆台枫树02.mesh"/>
+    <Property name="position" value="774.525 378.31 5073.73"/>
+    <Property name="orientation" value="0.986188 -0.026842 0.163152 0.0092279"/>
+    <Property name="scale" value="1.32 1.2 1.32"/>
+    <Property name="uuid" value="6abee4dc-25a8-4d5a-a2d9-038353dab7c8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-825.446 358.601 5219.33"/>
+    <Property name="orientation" value="0.563356 -0.0474394 0.822181 -0.0662033"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="aa546a59-8d22-4eb6-812e-95576b63124d"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶01.mesh"/>
+    <Property name="position" value="1059.72 345.681 5490.69"/>
+    <Property name="orientation" value="0.994084 0.0267193 -0.102636 -0.022872"/>
+    <Property name="scale" value="0.666667 1 0.833333"/>
+    <Property name="uuid" value="fdaf5775-2d29-4931-83a1-787c3ced03f0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶04.mesh"/>
+    <Property name="position" value="-1090.18 384.431 5326.32"/>
+    <Property name="orientation" value="0.997915 -0.0108483 0.063624 -0.000691655"/>
+    <Property name="scale" value="0.666667 1 0.833333"/>
+    <Property name="uuid" value="e0b96669-7344-41e0-a7b5-49e2494c6f4b"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶04.mesh"/>
+    <Property name="position" value="-1100.99 514.546 4863.86"/>
+    <Property name="orientation" value="0.996959 0.0529402 -0.0560505 -0.0113336"/>
+    <Property name="scale" value="0.666667 1 0.833333"/>
+    <Property name="uuid" value="8fb0dee6-8302-4e37-a858-7f1784fc90f4"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-5537.21 -3881.55 -9493.49"/>
+    <Property name="orientation" value="0.111891 0 0.993709 0"/>
+    <Property name="scale" value="0.644629 0.709092 0.709092"/>
+    <Property name="uuid" value="9393607d-ba03-4664-84fe-c4c76a4a5e37"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="3441.62 -557.226 -5717.47"/>
+    <Property name="orientation" value="3.72529e-006 0 0.999991 0"/>
+    <Property name="scale" value="0.727273 0.727273 0.727273"/>
+    <Property name="uuid" value="c964cedd-27a7-4bd2-aaa9-ea53814471aa"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/阵营PVP_少林封边石04.mesh"/>
+    <Property name="position" value="3304 1234.56 -5147.2"/>
+    <Property name="orientation" value="0.593148 6.30565e-008 0.805094 -8.11473e-008"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="a1461832-1f37-4f60-84a1-acc88d82f99d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石02.mesh"/>
+    <Property name="position" value="2868.92 1315.97 -5117.28"/>
+    <Property name="orientation" value="0.422284 0.464865 0.776451 0.0522649"/>
+    <Property name="scale" value="1.55128 1.55128 1.55128"/>
+    <Property name="uuid" value="4f5251ab-3914-4e2c-baaf-fbeb9dc737c7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石04.mesh"/>
+    <Property name="position" value="2622.11 1596.82 -5285.76"/>
+    <Property name="orientation" value="0.970686 -0.0480096 -0.2345 -0.0216233"/>
+    <Property name="scale" value="2.22222 2.22222 2.22222"/>
+    <Property name="uuid" value="e6d26ebf-6d71-443c-93fc-b43754c41f0f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石01.mesh"/>
+    <Property name="position" value="2740.06 1392.97 -5315.88"/>
+    <Property name="orientation" value="-0.780147 -0.52613 -0.335373 -0.0455083"/>
+    <Property name="scale" value="1.45455 1.45455 1.45455"/>
+    <Property name="uuid" value="07989aa0-8567-4032-8cc5-ce5b95fc4468"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_新鬼谷山石02.mesh"/>
+    <Property name="position" value="3845.85 -4113.28 -4743.4"/>
+    <Property name="orientation" value="0.91512 0.0191756 0.402029 -0.0234145"/>
+    <Property name="scale" value="2.86 2.2 2.2"/>
+    <Property name="uuid" value="9bf43858-0523-4e0d-9a72-4b30fb62d6e4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-4953.41 -166.511 -7724"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+    <Property name="uuid" value="b7da73d1-f7cb-4d8e-94b2-2f2caf519edd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_野外亭子.mesh"/>
+    <Property name="position" value="-3921.16 1729.41 -5846.84"/>
+    <Property name="orientation" value="0.999985 0 0.00499909 0"/>
+    <Property name="scale" value="0.636364 0.636364 0.636364"/>
+    <Property name="uuid" value="cdfffb26-92da-4f03-a038-5bfebcfc162c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-3225.82 1807.96 -5858.16"/>
+    <Property name="orientation" value="0.99474 0 -0.102402 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="b5f21a2e-554c-4d85-842a-e13fd8caea54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-3286.94 1807.96 -5564.45"/>
+    <Property name="orientation" value="0.99474 0 -0.102402 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="212c57c1-1a16-433f-8bd8-f5243cc795bb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-3168.66 1807.96 -5641.98"/>
+    <Property name="orientation" value="0.99474 0 -0.102402 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="0459a357-f8d4-4790-80cd-f8d40a584fb4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-2119.68 1806.24 -5575.3"/>
+    <Property name="orientation" value="0.934532 0 0.355872 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="7433e264-1157-4570-ad9b-2d8cfe38bfa5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-2111.52 1807.68 -5716.49"/>
+    <Property name="orientation" value="0.934532 0 0.355872 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="6c1f4834-83fa-4b3c-b021-a185465c672e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-2319.22 1807.68 -5799.32"/>
+    <Property name="orientation" value="0.934532 0 0.355872 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="64fed609-5bb4-4a9f-8c3e-5e145bcf74c8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆04.mesh"/>
+    <Property name="position" value="-378.101 602.18 5265.42"/>
+    <Property name="orientation" value="0.918805 0 0.394718 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="88574631-0b64-432a-9059-aa88e4431452"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_01.mesh"/>
+    <Property name="position" value="2686.27 1214.03 -1717.48"/>
+    <Property name="orientation" value="-0.266596 0.094054 0.958649 -0.0326029"/>
+    <Property name="uuid" value="df56d3c8-a962-47a7-9df8-591b245c78e5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_02.mesh"/>
+    <Property name="position" value="2833.46 1201.52 -1852.06"/>
+    <Property name="orientation" value="-0.292026 -0.0601644 -0.953286 -0.0483899"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="uuid" value="b7d05ec4-c7c0-47e6-98a8-43b8b2d43370"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-6830.74 -909.739 -488.091"/>
+    <Property name="orientation" value="-0.824742 0.0597587 -0.551185 -0.111455"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="f7a6e009-5c48-4bb1-95c1-0ae9afaa33e1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-6355.23 -428.775 -3392.46"/>
+    <Property name="orientation" value="0.767226 0.0372715 0.627051 0.129553"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="fefd9d53-202d-4f13-b809-a6ddfc241510"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风04.mesh"/>
+    <Property name="position" value="2497.57 1797.42 -6253.81"/>
+    <Property name="uuid" value="da1b58a7-a412-4f65-b9f9-6d8981ae5071"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风05.mesh"/>
+    <Property name="position" value="2750.95 1797.42 -6218.76"/>
+    <Property name="uuid" value="86ba50fa-afd3-4af0-b2c4-71ba8735f494"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风06.mesh"/>
+    <Property name="position" value="2626.9 1797.42 -6137.23"/>
+    <Property name="uuid" value="6255ad22-45a2-45ec-b776-8935ec97f9de"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风06.mesh"/>
+    <Property name="position" value="-2877.67 1798.42 -6076.42"/>
+    <Property name="uuid" value="d3ee75bc-27e5-48d7-97f3-32c2ea8c03af"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风02.mesh"/>
+    <Property name="position" value="-3167.65 1798.42 -6221.36"/>
+    <Property name="uuid" value="6a0ddc47-66a1-43b3-84e4-d5b4e01bcc8f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风05.mesh"/>
+    <Property name="position" value="-2767.62 1798.42 -6197.95"/>
+    <Property name="uuid" value="d4c2cf29-d800-4a87-94a1-5d1868c8cfd3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫叶屏风04.mesh"/>
+    <Property name="position" value="-2945 1798.42 -6251"/>
+    <Property name="uuid" value="6fa6a0de-acf9-48f4-a6e2-f6f53dce7fc2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内回廊_单独垂帘.mesh"/>
+    <Property name="position" value="792.595 794.008 -574.332"/>
+    <Property name="orientation" value="0.89532 0 -0.445429 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="2951035b-75b2-4d40-b008-7a1273b81f79"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内回廊_单独垂帘.mesh"/>
+    <Property name="position" value="-796.237 794.008 -555.332"/>
+    <Property name="orientation" value="0.924587 0 0.380981 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="571ce9b1-bd53-43d7-b6a0-fccbcc4a5928"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="npc_zm_2023绝情谷外门弟子演武.obj"/>
+    <Property name="position" value="1794.64 967.043 1837.2"/>
+    <Property name="orientation" value="0.902017 0 -0.431704 0"/>
+    <Property name="uuid" value="df56a660-f659-48b3-8434-230b2e4b0cfb"/>
+    <Property name="actor cull" value="cull"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="npc_zm_2023绝情谷外门弟子演武.obj"/>
+    <Property name="position" value="1482.58 982.17 2067.26"/>
+    <Property name="orientation" value="0.306674 0 0.951815 0"/>
+    <Property name="uuid" value="d7cd37d5-8bd7-46a7-aa71-24f696680703"/>
+    <Property name="actor cull" value="cull"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="npc_zm_2023绝情谷外门弟子演武.obj"/>
+    <Property name="position" value="-5719.21 647.333 -3270.54"/>
+    <Property name="orientation" value="0.306674 0 0.951815 0"/>
+    <Property name="uuid" value="18312e64-a330-40df-a030-c9416cd39e64"/>
+    <Property name="actor cull" value="cull"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="npc_zm_2023绝情谷外门弟子演武.obj"/>
+    <Property name="position" value="-5407.16 647.333 -3500.6"/>
+    <Property name="orientation" value="0.902017 0 -0.431704 0"/>
+    <Property name="uuid" value="f135536b-7366-4abc-9d67-035616ed78c6"/>
+    <Property name="actor cull" value="cull"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="jueqinggu_ZM_sl.EnScene"/>
+    <Property name="enabled" value="true"/>
+    <Property name="uuid" value="b573360e-2a1c-4492-9295-a71168b7c430"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-8989.08 -1770.73 -1443.39"/>
+    <Property name="orientation" value="0.989876 -0.0271844 0.0830619 0.111828"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="b521b5b4-29f5-47a1-8dd8-7c06c52193b6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-8294.66 -2403.16 -424.346"/>
+    <Property name="orientation" value="-0.922981 -0.0287782 -0.37633 -0.0752328"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="5ce10ccd-5bc7-4c8d-9ad9-53558eb680ef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="-16755.9 -593.031 2312.22"/>
+    <Property name="orientation" value="0.510698 0 0.859762 0"/>
+    <Property name="uuid" value="fd0dfaf7-a070-4d79-91a8-266261ebbadf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="741.779 413.487 5598.06"/>
+    <Property name="orientation" value="1.49012e-007 0 -1 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="b606b988-6694-4176-98d2-e831dbf98877"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_站姿.model"/>
+    <Property name="position" value="791.584 333.487 5584.99"/>
+    <Property name="orientation" value="0.834053 0 0.551684 0"/>
+    <Property name="uuid" value="82dd5f8d-e97f-4bf7-952f-e04fd5a54b47"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="-749.865 413.487 5598.06"/>
+    <Property name="orientation" value="1 0 -7.45058e-008 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="e7cabbc5-df8c-4969-84bf-b20e8f7a0b33"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内走廊阻挡.mesh"/>
+    <Property name="position" value="-803.647 419.317 5345.02"/>
+    <Property name="orientation" value="0.78624 0 -0.617923 0"/>
+    <Property name="uuid" value="44e7f4e8-78b4-4a52-8497-5751708de06e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_石灯柱.mesh"/>
+    <Property name="position" value="-300 -271.229 6000"/>
+    <Property name="orientation" value="0.924513 0 -0.381152 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="21187c5e-db39-428f-a9c3-8ba3d7b45041"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_石灯柱.mesh"/>
+    <Property name="position" value="300 -271.229 6000"/>
+    <Property name="orientation" value="0.924513 0 -0.381152 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="063d593b-e176-473c-a3d5-8b811f981781"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内走廊阻挡.mesh"/>
+    <Property name="position" value="0 417.885 6000"/>
+    <Property name="uuid" value="f96f1fe3-b209-4911-a2cc-cc435b260413"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内走廊阻挡.mesh"/>
+    <Property name="position" value="522.381 417.885 5800.99"/>
+    <Property name="orientation" value="0.931306 0 0.364239 0"/>
+    <Property name="uuid" value="2783bc5c-5df0-4409-a3f0-e3288949fb93"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内走廊阻挡.mesh"/>
+    <Property name="position" value="-512.104 417.877 5816.07"/>
+    <Property name="orientation" value="0.934291 0 -0.356511 0"/>
+    <Property name="uuid" value="96a77239-28eb-4d02-b395-502d911a6efc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内走廊阻挡.mesh"/>
+    <Property name="position" value="778.723 420.438 5344.49"/>
+    <Property name="orientation" value="0.752386 0 0.658723 0"/>
+    <Property name="uuid" value="52c2a72b-7b7b-44bc-bf80-3e4d0fa769b0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京小树灌木.mesh"/>
+    <Property name="position" value="-809.522 297.301 5114.51"/>
+    <Property name="orientation" value="0.342721 0 -0.93944 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="8eca9f37-2267-4001-b75a-8b4977eabfe6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石04.mesh"/>
+    <Property name="position" value="-711.734 336.027 5587.25"/>
+    <Property name="orientation" value="0.563125 0 0.826374 0"/>
+    <Property name="uuid" value="45f61a66-3477-484a-8cb3-04e7bc3ce6dd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石05.mesh"/>
+    <Property name="position" value="695.234 363.07 5572.04"/>
+    <Property name="orientation" value="0.515701 0 -0.856769 0"/>
+    <Property name="uuid" value="80b5d44e-7ad2-434f-997f-0daf145fb495"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_三生石02.mesh"/>
+    <Property name="position" value="336.61 374.814 4751.83"/>
+    <Property name="orientation" value="0.76681 0.0908129 0.111312 0.625601"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="248b6977-5d7b-4534-95e9-614ef90943e9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="796.747 696.853 3170.49"/>
+    <Property name="orientation" value="0.847228 0 0.53123 0"/>
+    <Property name="uuid" value="7292ac50-d2ca-4a1f-a111-a215f76d0948"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="2012.73 695.712 2594.34"/>
+    <Property name="orientation" value="0.973971 0 0.226673 0"/>
+    <Property name="uuid" value="f5144632-0479-4ec0-b7a7-2ef799efe6dd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="1935.7 698.95 2835.16"/>
+    <Property name="uuid" value="e69d5cbe-a5e0-4b79-b24f-23c424e00dea"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="2023.06 699.117 3175.08"/>
+    <Property name="uuid" value="66ac0ead-5986-4bb3-9bd3-abe3c27383d0"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="744.534 589.276 5600.81"/>
+    <Property name="scale" value="10.241 7.87769 10.241"/>
+    <Property name="diffuse" value="1 0.733333 0.27451 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="10"/>
+    <Property name="uuid" value="c6ff773d-60ae-4d30-bb5c-0cb96da2bf29"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-752.643 596.812 5611.36"/>
+    <Property name="scale" value="10.241 7.87769 10.241"/>
+    <Property name="diffuse" value="1 0.729412 0.27451 1"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="10"/>
+    <Property name="uuid" value="dbfa2603-e363-44e8-93f3-200c64630cbc"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="12.8878 791.378 5161.48"/>
+    <Property name="scale" value="7.39628 10.241 2.55769"/>
+    <Property name="diffuse" value="0.96 0.81232 0.2784 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="10"/>
+    <Property name="uuid" value="cb3dbbd3-dded-490b-b85f-625284adfe05"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-2330.6 1672.42 -3100"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="aff8165b-5af4-4ef4-8e8a-07538e9383d6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-2489.11 1672.15 -3300"/>
+    <Property name="orientation" value="0.943391 -0.00157707 0.33165 0.00448603"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="a47b0bc6-29d8-455e-b267-21d093673c32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-2600 1670.22 -2000"/>
+    <Property name="orientation" value="0.999853 0.0142641 0.000165824 0.00950911"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="1d61ae0d-012d-4acc-8a4f-0748e5d23e4c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木01.mesh"/>
+    <Property name="position" value="-3053.64 1713.64 -5291.31"/>
+    <Property name="orientation" value="0.846376 0 0.532591 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="uuid" value="47c2cd86-fd98-482c-b314-3071b7ce12a8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木01.mesh"/>
+    <Property name="position" value="-3783.61 1644.56 -4591.75"/>
+    <Property name="uuid" value="e2d6c00e-202c-4a8f-9e1e-13b9cff25ba7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="-3924.41 1630.24 -4568.03"/>
+    <Property name="orientation" value="0.994497 0 -0.104764 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+    <Property name="uuid" value="d4dd1771-7c52-4daf-bb21-da7984946804"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木03.mesh"/>
+    <Property name="position" value="-2869.52 1708.17 -5290.24"/>
+    <Property name="uuid" value="c4ff9cc3-e636-4932-99d0-65a09dc9c852"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木03.mesh"/>
+    <Property name="position" value="-4041.89 1653.05 -4609.38"/>
+    <Property name="uuid" value="e5766afd-63cb-4ffc-9a26-6c7c90bb80e2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木03.mesh"/>
+    <Property name="position" value="-2450.94 1702.66 -5314.3"/>
+    <Property name="uuid" value="c2cc5895-19af-4fab-a745-d4e59ba42742"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_1_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_1_1.mesh"/>
+    <Property name="position" value="-4421.74 643.481 -4225.38"/>
+    <Property name="uuid" value="668ff6de-5951-46a1-878f-071e78eef3aa"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_2_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_2_1.mesh"/>
+    <Property name="position" value="-1936.43 1600.47 -4313.17"/>
+    <Property name="uuid" value="d2ebd2d2-5fa2-417d-9272-cb3bafaa802f"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_3_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_3_1.mesh"/>
+    <Property name="position" value="1747.72 1653.07 -4354.94"/>
+    <Property name="uuid" value="f96d3b26-c2aa-4599-a13d-6b81832836a0"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_4_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_4_1.mesh"/>
+    <Property name="position" value="3484.74 1645.89 -4109.29"/>
+    <Property name="uuid" value="074d09e9-b3a8-46d8-851e-f8b602eef354"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_0_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_0_2.mesh"/>
+    <Property name="position" value="-6504.42 146.474 -413.63"/>
+    <Property name="uuid" value="a0c98a41-4b37-4bbd-9090-85557a1e5d29"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_1_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_1_2.mesh"/>
+    <Property name="position" value="-4816.44 106.02 -1653.24"/>
+    <Property name="uuid" value="57d478ad-d4ea-4b7b-b2b9-6d5c41135607"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_2_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_2_2.mesh"/>
+    <Property name="position" value="-1817.39 971.403 -1588.26"/>
+    <Property name="uuid" value="44d4eaf3-e417-4254-a3c2-5d8fa0a0eaf9"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_3_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_3_2.mesh"/>
+    <Property name="position" value="1710 910.728 -1605.79"/>
+    <Property name="uuid" value="f6dbc5fa-5b7b-4c03-8f40-3bb4426758d5"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_4_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_4_2.mesh"/>
+    <Property name="position" value="4403.74 980.088 -1128.33"/>
+    <Property name="uuid" value="1b6f3a2a-5221-4235-8ffd-52a39ac35948"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_0_3.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_0_3.mesh"/>
+    <Property name="position" value="-6492.84 148.064 310.675"/>
+    <Property name="uuid" value="5a12df94-cdc6-444f-9390-42ac77bf73c7"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_1_3.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_1_3.mesh"/>
+    <Property name="position" value="-4786.47 137.215 1577.84"/>
+    <Property name="uuid" value="76662542-085e-4352-818b-1d0a4faab830"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_2_3.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_2_3.mesh"/>
+    <Property name="position" value="-1826.44 670.14 1412.77"/>
+    <Property name="uuid" value="319969cb-9dbb-4987-98b6-13c6098fcf3f"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_3_3.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_3_3.mesh"/>
+    <Property name="position" value="1876.94 914.374 1365.21"/>
+    <Property name="uuid" value="81a4509b-d436-4da8-b98a-e4a3dc665866"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_4_3.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_4_3.mesh"/>
+    <Property name="position" value="4423.76 959.649 1587.86"/>
+    <Property name="uuid" value="6bff0d3b-a619-463e-87ac-83c59a8ec3bb"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_1_4.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_1_4.mesh"/>
+    <Property name="position" value="-4171.16 393.315 4557.53"/>
+    <Property name="uuid" value="5fdb4ce1-b0e9-45ec-a575-258328b643f1"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_2_4.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_2_4.mesh"/>
+    <Property name="position" value="-1581.89 367.003 4793.59"/>
+    <Property name="uuid" value="911bc934-f05c-441a-a465-75de221bcde2"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_3_4.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_3_4.mesh"/>
+    <Property name="position" value="1060.66 387.734 4811.28"/>
+    <Property name="uuid" value="7d46dfc9-0185-426f-9d61-81b2f69c502c"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_4_4.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_4_4.mesh"/>
+    <Property name="position" value="4301.61 1302.65 4506.88"/>
+    <Property name="uuid" value="85a032e9-cd99-4d4b-b391-e54095ff6a9b"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_1_5.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_1_5.mesh"/>
+    <Property name="position" value="-4096.76 403.509 7036.64"/>
+    <Property name="uuid" value="dbd383b5-4087-4cc1-b6e6-1ab01fd51ff7"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_2_5.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_2_5.mesh"/>
+    <Property name="position" value="-1839.93 353.521 7682.47"/>
+    <Property name="uuid" value="02d8d0c3-4f77-4852-a6c8-3239a2af73b2"/>
+  </Object>
+
+  <Object name="jueqinggu_ZM_sl_merge_3_5.mesh" type="StaticEntity">
+    <Property name="mesh name" value="jueqinggu_ZM_sl/jueqinggu_ZM_sl_merge_3_5.mesh"/>
+    <Property name="position" value="1581.39 401.476 7627.9"/>
+    <Property name="uuid" value="b639c7b6-2b03-475d-85ef-d7a43002b609"/>
+  </Object>
+
+  <Object name="Enviroment" type="HierarchyNode">
+    <Property name="uuid" value="464a38b6-ab65-4ac7-9f3b-f76d4dc3700c"/>
+    <Property name="attached objects" value="d289edf8-c0bd-4ffc-9f35-a16703b3915d;b573360e-2a1c-4492-9295-a71168b7c430"/>
+  </Object>
+
+  <Object name="Light" type="HierarchyNode">
+    <Property name="uuid" value="2b3208c0-15d3-4e9c-b03f-3c26b60e4d73"/>
+    <Property name="attached objects" value="f049bee1-0717-4f97-9e1e-f03e8929d607;d5e69826-694c-4d8c-a592-402a3b83cae1"/>
+  </Object>
+
+  <Object name="SceneConfig" type="HierarchyNode">
+    <Property name="uuid" value="4085300b-456e-4740-ba6e-1c3f07c88c0a"/>
+    <Property name="attached objects" value="c847a140-48e7-4289-9cdd-bdd38d6d2cd5"/>
+  </Object>
+
+  <Object name="EffectObject" type="HierarchyNode">
+    <Property name="uuid" value="9940b49b-aa05-486d-9739-5a690814ad38"/>
+    <Property name="attached objects" value="82bc961d-8134-4e25-85a4-d7a238deb2be;fdd3b431-c5d2-47fd-b1c3-468dc9083710;e8fc14bc-fe5f-4284-b8f6-bf2e7d8c1461;1b90b567-02c3-434b-89fb-433db5ae86e2;b5ae6921-d8bb-41e0-a928-02b4221c405f;02d37b5f-affb-4c31-9dc8-44a1b4bec1d0;b1faca77-3cc4-4830-9782-4a5ee5ee700c;5a853cff-6539-4e6f-8764-7a66e7a15070;141a73a1-4361-44d7-9482-9caf352083b9;262b91a9-0bc0-4e3f-9bf4-2e1618a8f738;50f648b4-a677-4af9-99a6-11e756310e98;d0f25d09-9c3c-4779-b9e9-df8f002caca6;0f582ac3-dfd9-41e7-a3a5-a14a29dfe9d5;91c1da7a-0158-4e18-bd8e-28cd78dee327"/>
+  </Object>
+
+  <Object name="StaticObject" type="HierarchyNode">
+    <Property name="uuid" value="19e158e1-f337-4ae8-b6a8-bc7743329c54"/>
+    <Property name="attached objects" value="7d5a40fd-d548-499a-8643-78d8973bf475;9401db30-35e7-4e4f-ac6b-8bb141607ed1;65f21135-1729-4b1a-a2de-a2097067312a;f1790112-b623-45dc-8b34-c468df943edc;7a876a72-225a-4bb8-8a1e-86db80aea8e8;e1543ffb-2a49-45c7-9910-f3e3be966ab6;8e667e51-fb92-424d-8a78-524b0ec699ee;79b1ea5c-6db7-4986-86cf-e4bda6763f7d;982ba1c8-b13b-4819-9b2d-fc0db6c145e2;1f28b2e3-ce88-49d2-a95c-1e3b4e2dcff2;923c3e54-50ff-449d-9cb6-c6ceb43d2512;2d3b9a9c-e722-4434-bee3-5825cf8a4f4b;14e0c9ae-a723-43e2-9a4a-16afbc62929f;51baa949-7d2e-492c-a8b8-e61d6a093a73;26dfb808-382c-4724-be1c-42f99763b674;e1e10e6a-318c-4d1e-a6ec-3497d307f774;20658862-b3cc-4641-b8ef-58dac6553378;c7b16087-7193-4d66-88a3-50b5aa62669e;8eff7d5b-504c-4cf9-b7c0-1da2f9cc1ee5;0d59ffb6-1cdb-4198-8738-0c16c3a6becb;208f2bf8-24ec-45fa-adbd-082e8bef8beb;4eaba236-268c-4c74-bbe4-597f02bb51bd;721a2577-a5d0-4840-92e7-9f8c5aa6a619;9ae86f5e-5b8d-4ea4-abfa-9e2c037b3304;544ea63d-3ce3-460f-b7b7-9dbefc9f3f9b;da975280-ff7a-4241-80b9-b838fd6c63a9;4ce73b78-72a2-4e33-b98d-ab7656171d16;84ad8d3c-272f-40cb-afac-4ac1a68c46cf;7e64d3d7-d95e-4498-b9c4-5b9a63027720;e3af3294-0c66-4a38-a5fd-0849db7758f3;c1960609-7f60-4f74-923a-05bb26159ea8;9c4ad714-bf0d-4ada-90c9-8f1f601fff19;6875fb08-ea88-4033-804a-8bb85f0d4f4b;6a3a19d3-a69d-4d4d-8f12-6957d7b37ad8;308e57db-429d-4245-ba01-814c1fe9c161;d50d0096-dacc-46b3-92fa-5b4b8e82f05d;870a06b9-6023-4c82-8227-20f97ed996af;0d4f889b-0597-4e5b-b49c-f0b91a7c6101;95ffc6e0-760b-4c72-8fc7-0a64b01a6250;fe8cf33b-5b31-487b-ade4-b8f6738f1ce2;b7696fcf-3ce4-4196-bbe4-a2da671e5ce2;d70c8f0f-053e-4a58-b3fa-40fe75a07146;53d03426-cb48-4d54-b2e1-95c93208e6b1;d05aa056-f540-438d-a4a1-f13e1682e351;9c68d35c-e142-4ff5-bd35-05ae7066992f;ee23c5c2-cc39-4978-9fb4-fccec5c01245;e3d3ea17-fd50-4374-8f9a-eff9fba29584;20fe139a-3574-4466-a1d2-a5f3d132821a;9b1062aa-3e72-4c5c-a653-819c91bf37dd;5ba53182-05ea-40b5-843c-0e0b060c6b3d;d4428405-ac7b-425b-95bc-0d67d1b6adbb;6065b550-b8ca-4d22-8a4d-38d9b6f1a30e;98d070a3-0c38-47d9-b50f-4dba7afd423c;8245eba8-9584-4973-82b0-63872ac50cc6;20c631e1-3de9-4332-b30f-0c704c5698c5;87bf76c2-fbfc-447f-a86d-12604e0e45aa;3af0aacc-825e-4d12-801b-f09d35493890;062e1b75-b372-4d51-a8d5-b5d0ee130e64;4311e852-82b5-4c63-980f-41f9ab03a89c;1fa0ad0c-49c0-4276-a2e2-6135a895a862;e33135b9-3c6b-444d-965f-869cdfefa64e;42b52c07-1d0a-464f-895a-079efdedd3f4;d9eb51f0-d433-473f-a5f4-c7b4398c7fdb;ab20a87b-1b60-4560-a1f7-27a1f7137c79;0a765b6f-7721-4e25-959c-83b255c274c0;271ee83a-6b52-48c9-95a6-fc31523bff89;8ba480a2-4065-476b-a999-6569778cf073;95bfb9d2-b5e3-484e-a227-1e568c1c1fe3;a1afb574-b64a-4ff5-9744-82ec335a5708;4b1c8fa6-6800-4f45-8d2c-1fcb9298ba60;e597b592-6ff3-4ef9-8ff9-51307c8daf4f;f4f31613-dc62-4311-af50-3ce089832758;e8232ba5-2dca-4a87-a1fc-57f79f8a1584;7226240e-9c39-4b57-a946-f92f278e7605;51950d31-6de2-482b-bd1e-590b63f22c04;6b56daa3-a821-4691-94ea-779de7a16ed9;15a6780a-815c-4a66-8652-179ef8c742dd;4bf7a5e1-02d1-401d-b1ef-83b20989ff2b;c21f7bfd-ba7d-4666-baf7-784d75827c07;ce17bcf0-2b97-44cf-add7-a6f0b239a914;76b9ab44-ca6f-454d-9531-469b9edd136a;78bee340-2213-4f48-ae86-3c2f99599003;78139126-e308-4018-a6de-9c65d7ed2b63;e1f40df1-c94e-4fd6-ac2f-8ced9907dd57;5363308d-a268-415f-8b13-323aa52ff3fa;16181800-f309-4389-a56e-16c8042ae284;16c83707-f4f9-4fac-8fc0-11b71498a195;4a7ed2b8-812b-46e4-aa8f-a9c9b19d1661;7e5bc216-f546-4148-afc7-e2f9ba62bbf5;3662372d-fe7a-4624-8b63-54e0d71d7a74;f7ec4c3f-7eb6-459a-a88e-0e185416de2b;6943ec02-0a0a-4a6b-b9f1-e239361f1fac;df693ade-b8f6-49ad-94fd-6ffbecd5650b;a17cb342-f0c8-45da-b65c-15f22c3f8986;dc670dbc-f406-4451-9f65-2e1125e8a2ff;46e95fbc-f971-4f99-a5ad-b7cc55ae51e9;1d3d0d59-3c42-4163-a94b-1e6e3aa7f097;0b112501-7fb1-4641-8daa-0a7914cfbf7e;70dfa264-a314-416e-9999-af0a2068f1eb;6af50f77-fc3a-44d7-88e0-783b1e1dabf4;305a35e5-c12a-4e11-9b67-f8348321ca7a;b65ad45f-a005-4b1d-befe-18e8ccfe979c;6a0b25a3-6055-4bd7-90b8-b7b43f8d5ecd;bbb1391d-fa4c-46e3-a6d6-148ecfa0950c;a738336e-613f-4c62-98cc-3c84663a124c;c2ab23bd-35bd-465e-b2dd-c0ba122ccedc;19e2da17-c121-4235-93d4-1af39370a8a2;94decb97-2469-4ae0-b051-76dd7cf5f7f5;796ee81a-07a0-4fc1-8173-680b29e0bf8f;393e2255-6921-4861-adee-87ada854693a;49767af1-c3af-481c-bd63-b7c69fe2b5f2;ada682ed-47b2-4325-9d36-2d8fb1f67962;06703d10-7bd0-4f72-89fa-e454ad11263f;f695de34-9932-44f1-b85e-cdfce60c5ab3;bdbd24ed-8700-49af-912e-0dda080a618a;8ded34a1-55ce-4d1c-b4e1-0b549ac202de;608a2a5e-43d5-4e00-8537-be4b8461cf93;2a9651b9-f786-4b0c-9491-d3a2849e0fa0;3554d0fe-33e2-4b28-b481-32f6323cdb48;a9f13c0f-1e53-4a48-af76-e2e005fe4a9f;86428adf-c7c6-4676-bd87-2b4d51b0c470;59fccb71-e69c-41cf-ac3c-4da55a5a1863;b9c25fcc-cf44-412a-9c18-354a4fcd4a7e;fd211a9c-ec64-4f01-8ce9-77a5beac1783;522c18c5-e083-4dd9-83cc-3e7ec40abaac;1386e940-8959-4e5a-a501-c5e4c44fb0cc;b57457d1-4efb-474e-8d75-5703fe14c5cd;2ab440c3-24b8-4164-812e-4bd93c8d437a;507074fb-9ac8-470a-a019-5add8085d0b8;68259bbc-f179-4548-8b68-143de64e5d85;694187a2-5191-43a1-9f08-134f83f9f6b9;ca212292-c0e6-48d3-85bf-03c02b8c88d5;29176b43-c859-4bc4-9dce-80f77edc23d6;cc4ba2c5-1fa3-438c-a8a0-5b07f366c504;1aaa00a4-1ebb-4bdb-a85e-b67db6ad47f7;0fcb79c8-8e83-45d9-b181-41d1771c27a4;cbf254a9-8b31-4fbc-a453-026b4ed23999;5da54901-caf3-4d6e-8ba6-526b26cf2c1c;831fe8ed-a48a-43fd-8a7b-f79488056c2e;e9e0143e-9751-469b-bb4d-1cce82123492;dbd9a716-3ec7-4794-905b-77b437e64a06;2ce5af1c-e7b9-4908-8a4e-3f0554ae7669;6f978e1f-cc97-4555-96b7-b2165cfa97f8;08c68cc1-b43e-4a57-a5a2-db4be8aaa528;62057d2c-a036-4e05-a9fd-d82499cb8ad2;ca76f2f8-3c02-4daf-97a0-9a23d7742282;87997236-d616-44f5-bf3e-3041288ba02f;5a9dcefe-228c-4f7d-a8e0-5870a85bad2d;c297f126-3c9d-4b84-94d8-2955fe59b064;56c103c3-6950-42c8-8012-8fb6c626940c;ebcb56b5-bc63-4680-b6f5-75d8e7cb16d6;60af7103-e41d-4aca-85b9-bae1fd9c1580;cb256bac-3c00-4fb7-af47-e66bc8ff8e57;96e6d9dc-334f-4f85-bf8d-b38626f5a911;dc4fb639-8b95-4c03-880a-dc44dc5a6f3b;9d6d44db-cf2c-4da5-a2aa-93b634ce413c;588b47b9-f7af-4aad-b780-a8e2e23d94e3;2ecd35b1-5e61-4503-88b9-8eed15376122;7e578aeb-831f-48c0-bae6-7f48d1fa5ce2;509b9e14-0ad0-4abf-8806-a6f80da540e6;1f94917e-f81c-48ce-99e9-7dba9361c2fc;47bdf3bc-e872-4b10-ac69-ee8ad62cf092;608e9488-1150-4a0e-ba3c-f19898e9c5e1;3c6c91cc-c644-4fcc-840f-d7d9cd9b41ad;1d20c5ca-bd44-4602-bfe3-9e3ad66ea73a;911be234-e169-4d64-a917-30e0b84687f5;3bc97895-6cbe-4ca6-aa58-8c215d650084;b9338d31-8ceb-4627-a21a-bd7adb54273d;3a5a8b2d-fe1c-4d80-b452-3a51860b4a73;d404a96a-762a-4c63-8b64-6b1c260ea6d4;ef524f6d-a57e-4158-a0ac-f4f40ee353c2;797534bc-31f3-4a2d-8389-32ab92952ec8;dad475c3-bec2-4400-b00c-15489efc6c6e;1cf7414e-0bce-4b78-af90-3d91ba5481f1;60460f61-10ce-46d2-93d0-d345e3481843;5f7d8654-93eb-4780-932d-6ab799119591;57808275-6815-44b5-8417-8bfbead4da8b;334a1ddd-52d1-4ace-b6d6-56e8ddb4738d;87f1343d-43e2-4fdc-b3ab-c852007fcfc7;c79ec475-2b73-4ba2-9dc3-df522cfdc710;b486032f-a31a-4df5-98ac-fc8126d46987;edb2f2f2-d670-4585-9b5b-e2e9eca8393b;5928f184-6f59-48d4-b91f-4d17142711a7;239d750d-1b52-4ffd-b5f5-fe8d0f815d1a;a12cf186-99ae-47ef-bc42-df4cdca287ba;3691bd75-ed18-4bc2-b4c1-afcf8aa9f0b2;0de644a6-30f6-4c15-a687-51ceb0042986;9ab91c95-d1f3-4540-9991-d772f30b7537;79807f12-abb7-45fe-8832-51aca217fd30;c0f28fe9-389c-4e4c-800d-bb533759ea4f;d579cf6e-1a71-40b9-bcf6-68b3b35a2d1e;d8fd3e95-e21a-4073-b034-f9059134a94f;86045e21-f8db-452a-a7b6-dc247c17a67e;e88d5206-bf54-47ac-91fb-7f4eab9dc2ea;f2b4f6f0-0289-4dab-a83b-df4b0ad495e4;a6940090-e89b-4b77-b36e-e5e13c2e07a9;80ca5b44-7fda-4143-ac32-1aa1a0f6c502;6d7a7207-6dfb-4f64-9566-d057ab25bfdb;602d996e-df6e-4349-a4fe-970c4392445a;e597bcfa-25d5-44f4-9d0a-2dac88db70e6;788cccb9-d60e-49e9-b7d7-fec49e066811;26564338-4cca-4cfa-b69e-fe65802f8422;45e75879-9f48-45f1-95da-43bfcfe7a008;70d8f1f2-ce68-41d7-9078-52c6ea6b9ec6;7221318f-7642-4cc4-b079-f08322764e44;0fb1c24f-14ae-4e04-a37a-f43ba1d2f534;9f967f0a-a1d5-4361-b81c-454b73ded0cb;4fe4b168-8ae2-4d9b-9a03-61019c87c9c2;19a284dc-ef65-4a83-8636-2b3c701fe11e;c16397f4-a2cf-4479-9a0c-17e4a47bdac4;dbda0f94-34ac-4744-b8e3-b8b409f65fa7;2479c321-1a50-4417-afc0-72654aec57c0;bd3bb564-6928-483b-a801-ade82abf5546;67c3fec2-0208-4ee1-a3f7-11eb2fd073b6;aa87e419-fa10-4d01-acd4-832cd2322c3c;a01c21b6-97c6-4c98-a15a-6f8e94ae23d7;f62ff3db-3b3d-4540-8800-3a131b89f1d9;770c8654-50cc-4472-8c03-5f6def3272e9;fb06bedb-af6f-4e59-893b-86066708ede9;8e46d71e-0bb8-4c09-8726-39df5d7d80f8;4d0c86e9-8682-4adb-bc5f-0ca5433c0c4f;a3ba4c0b-0d52-47e2-934b-adaef49124dc;8daca4dc-7329-4cf0-9e76-2725dc673847;28829413-9c2a-43ce-b9a5-57d3983f075a;62445e04-fb40-4d5f-a0ab-7abc147e2aa7;e768e8a4-3dfe-46fe-997b-3172232926ac;b5419474-f96b-465c-ab5a-d498576a6e80;861ef7a4-27f8-4d2e-9ea0-2b7a5956c63e;8f6ae526-7884-4ad1-af21-14a914c7deff;28153b21-9e38-4c2b-a85e-f85e0697dd48;7afcca6a-8da8-45e3-a1c8-515da4f1f419;9770b021-84a8-4147-b0e7-62885a248af1;f03f8d1d-6cd2-44d9-a95e-ed1b07125e95;f7a17af8-db7b-4bf4-869c-d36e353167d2;4760efcb-01fd-41d8-8fcc-229cdb526e79;9e92006b-84a7-43a7-a871-57c5f03e5b77;2947b9d3-f0fe-4074-b4f0-9586bd9ca168;a0f4a3a7-f1fe-421e-9253-48983e69e016;02b81b96-31c0-4f72-8a71-bdcb04c322a2;6f57613c-7708-47cc-9eef-9957c82e7d68;9b964781-8c84-4f14-a09a-a9fddfc55c2b;3ef8d4e6-aafc-44b7-87a1-09d517473f24;c5c55e59-9a62-4ea8-93a0-264ee172e593;b973bed9-c48f-42e5-b876-a6a1b266fdd4;fe3aa705-63db-4cb8-8d0e-2af8a96dff5a;750da90b-7630-4be6-bfca-f8b5b30e46a1;d7a739db-a052-4cd8-952c-9d6a8cdabb1a;35fb6319-af1c-486d-b0e1-9afe817ad190;09d876a7-8785-444c-b2ed-fc97ba26023d;1e5b4ce1-f221-48f7-a09e-3128ceebc4e3;fd10eea8-c2d2-42d3-a7f4-aa4e8a45c172;4cecf1b1-897d-48e7-ac7f-effb205e96c2;716aad3e-7c9d-4b10-a40b-cb4d4229a3be;f288bb93-d329-4c3f-b66f-c194b0f43a10;8231f3f9-46f7-47e2-882f-ff6342713c77;288fe1ad-f115-4a49-b3e0-a9a963c95b03;6c7cc71c-3caf-4ce4-ad2a-1975de4a3573;b204ab88-d732-4157-be1b-e27a74ebab8c;fae5d3d7-3d61-45f0-8548-54d937d377e6;ee3feec5-83cd-48dc-b57d-5e179ff88c57;f0f09a08-08f3-4753-9b8c-ec58c3ce7d1c;ca1c2172-c027-4ded-a6af-5ce16e2c446e;e464d8af-9570-42f2-9e56-ca3077400bcb;052b773d-cb98-4afc-be7b-f21a1f81fd96;290e485c-f5bd-493f-ad09-51b10499d4d6;ed46634e-b61a-49a0-b27b-f506a83e1674;a7aba0d6-20a2-46f5-ab7d-22988cadc433;4abc5b16-5af7-471a-9319-215d235e9dd0;aa0b4ae3-c53e-4a76-bfe3-08bd230db91b;c947a68a-9531-4f24-a2a0-a72347440414;84341450-09b4-466f-93e5-db40e02e14f6;3189457b-8b6d-42da-a0cd-79bfda8170ce;c56042e9-799d-4474-b8b6-f39235dad7b5;f260e6a2-59bb-42a2-8763-f8ec1f2ac3e9;2c46f915-930d-4b2e-bade-65a65d0c1daf;9d7add3a-5f95-452f-b8b0-b6804acf35e0;40d73133-0487-4f18-815a-5a1a6c22589a;02ff22ba-7882-4593-a314-dddc195fa334;128311cb-df03-4976-9e1d-1def5a2c69fc;00ad9dc5-f4a9-474e-987c-d7b7bcb316c5;dc8bd8e0-c180-4425-97f2-8ae3ad901667;dacb7715-2fa4-4fc2-b50d-73d0087d3367;b9d49874-8242-453e-8af4-1e71f75ce160;7173d831-cbe2-48b8-9ad6-c86b95a8320c;0065d769-e916-4d8a-b38a-f461a7233e08;faf9b736-38e5-48cb-a175-9cd0e5d5d188;f6335936-0c62-4654-abe7-e26a59f82bef;6db4b740-f1e6-484d-b34c-ddab203c1788;f5d883d6-bbc9-4ca5-afe0-07709355f524;90df29e1-6f8c-4279-b45a-a30f3bc253ec;702635f7-67cb-4184-aff4-31151a12f291;932be62e-24f4-4859-85d3-ab1e010fa9f6;fdc5c9af-587a-41ca-95e2-f40ef695e123;b1151f6b-70a8-4399-a1a8-935b0a30283c;3896da96-1025-44be-a9de-80387c62d4f3;f63ff854-7b8c-4a80-97e7-579f0065b7c3;ffaf77cd-4796-4e7c-b576-e2ea8dc11c9a;67048198-9718-4bc3-915e-07a0f9b935a8;97be12c0-533b-408d-8cf9-7e7074c3e2b2;9addcdd5-3de4-4a70-a3ee-d39bd3f2fe5a;7115f6d8-8a16-4ea7-9c80-6ec489f3330c;065fdcbc-79b3-477b-942b-86ebc41f1ffb;fbeede7d-b28f-4216-ad89-05e071583feb;9399c5fc-8f5d-4ea1-928b-454c9b7a538e;d74166fa-df3f-44ef-817e-0af9507f56b5;a27c1103-d48c-4dcd-a354-9ca42e3310ff;5f756a3b-175c-420c-878d-d7057a4fdabc;71ced60e-a7ab-4e72-9082-45fec18f64d9;a3d95eca-af70-4811-83db-dcec04003370;1554b996-4780-4660-869d-2979038c3c6b;0868ba2e-4388-454a-b3a7-893bb37d49ed;4843180f-29cf-4611-ae62-c4add4b9f7eb;8175861e-30bc-4076-8d10-6f0c98c229dc;bb4ad7d1-c0d7-4be3-82d4-ea163bdff679;2152b4a5-3b7e-4ada-bef5-3c1b9bc897c1;7a1fe629-e798-455c-9de3-93593c7dcbef;65ea2893-3ad3-4977-934f-e4e26d0ee798;5e32f799-189f-437e-91ad-236295710ad5;205afc2f-f1cf-4cdc-85fb-d3317a5e6ec6;30fb50ef-cd4d-4e0f-88fc-ab092f352e69;5885c8d4-77f5-4583-bc82-84b456867f52;33cd4d57-90b6-4bc6-b5d3-326bf86c1344;abfbf294-a23a-4a25-aa9e-e940d9be6780;d3025b52-826a-471e-863b-a3fab83b7c73;d3d67f2e-faed-4e39-80e0-d8e4328d9520;3a22a8de-283b-412d-a021-cb305cfbb777;5c345674-210f-4fd0-ab97-8eb9b3a4f364;96353c65-6419-4f70-aa12-ce5fe0995e4e;3ca09c8c-7b3f-4736-a696-19d03baf75f3;279ac12f-f1dd-4415-88be-ea73458586c9;364c8a40-b6cb-4800-82b1-50cbdc143a7a;f72774fc-3933-485d-b411-decead950973;b485b29e-b608-461d-b123-9e4b9c902437;64289c0c-4348-4f3b-920b-fe17dabf40ad;a706552c-81f2-4838-95b9-3899e7c14554;b5029445-c856-4871-839d-306e71f0ebe2;4fa71766-d229-408f-85ae-8c8cb99a2ace;0bec789c-8aa5-44d6-8c9f-cab45c27c35a;82ea7861-78d4-4eb7-a811-35c96870f4fe;066c11a8-b181-4d71-8f89-5246dbc79538;d6180df1-cd24-464e-9f07-305aa14903af;9533f9e5-e705-4746-945b-a98a6931db87;b4c7f834-028b-44f4-9f54-bae62b17f9f0;85f3779e-a2e7-4ec7-84dc-f02609aa6062;42bebb72-ec24-4ed0-9631-73e973815c29;c97ecb47-274e-4350-b474-fff42f8ed07f;2228e3dd-9e0c-435a-b325-a48b72d5504f;e2c8c489-881b-45f4-8cb5-0819851f03b8;7314945d-1497-4489-979e-af3297ba089d;1fac4edd-e366-4494-b43a-e59e5cec74f9;6c784738-f460-4e2e-a93e-8a1526340bd4;64bb2a24-7274-4f1e-9deb-c52974ca9d54;f6466e1c-c0ed-41e7-b5a6-b4041be67472;1bc3e6a2-6572-4813-aa3a-5ff358ac237e;f94ed1e5-2f47-4e09-a3ed-2e8603a18406;8520f740-3db7-4797-b600-424c87597a76;2af0eb19-33c6-4e8a-869f-4ca0054c01fb;127a0cec-1738-4b70-951d-023bb9dce21a;4877a6d7-4e06-4790-955b-1b0a2df4e5c0;a89af73c-988a-4726-a4af-ff36261ed111;d5ed809b-57b6-42f5-8ad8-20ad3c4f4977;0ccdd039-5623-421f-a320-a14565b064b5;cb8fa6f4-d1b8-4876-a70f-a86354524998;66cbf3e1-f111-4228-a4e0-43b3391e528a;e628869f-314f-4e50-875e-8e8146299ca1;317ccd2d-da16-47f6-a2c9-11d4cdaace37;8f57be38-d0d6-4682-9162-dc56b61e18f0;dbf32f30-7487-434e-bbec-227212da7050;871bbf1b-400a-44a1-809d-14a1b26def0f;612199f4-4297-4318-8241-c321c1c0317e;65ad1e30-c1c6-49cc-b6a8-ab822b7937bc;09f997f8-29ee-4707-b234-587348b764fe;a0428b35-d7b9-4e24-8c12-c87903155a69;6363deb8-7ea9-413f-9224-a23d92a6a49d;6abee4dc-25a8-4d5a-a2d9-038353dab7c8;aa546a59-8d22-4eb6-812e-95576b63124d;fdaf5775-2d29-4931-83a1-787c3ced03f0;e0b96669-7344-41e0-a7b5-49e2494c6f4b;8fb0dee6-8302-4e37-a858-7f1784fc90f4;9393607d-ba03-4664-84fe-c4c76a4a5e37;c964cedd-27a7-4bd2-aaa9-ea53814471aa;a1461832-1f37-4f60-84a1-acc88d82f99d;4f5251ab-3914-4e2c-baaf-fbeb9dc737c7;e6d26ebf-6d71-443c-93fc-b43754c41f0f;07989aa0-8567-4032-8cc5-ce5b95fc4468;9bf43858-0523-4e0d-9a72-4b30fb62d6e4;b7da73d1-f7cb-4d8e-94b2-2f2caf519edd;cdfffb26-92da-4f03-a038-5bfebcfc162c;b5f21a2e-554c-4d85-842a-e13fd8caea54;212c57c1-1a16-433f-8bd8-f5243cc795bb;0459a357-f8d4-4790-80cd-f8d40a584fb4;7433e264-1157-4570-ad9b-2d8cfe38bfa5;6c1f4834-83fa-4b3c-b021-a185465c672e;64fed609-5bb4-4a9f-8c3e-5e145bcf74c8;88574631-0b64-432a-9059-aa88e4431452;df56d3c8-a962-47a7-9df8-591b245c78e5;b7d05ec4-c7c0-47e6-98a8-43b8b2d43370;f7a6e009-5c48-4bb1-95c1-0ae9afaa33e1;fefd9d53-202d-4f13-b809-a6ddfc241510;da1b58a7-a412-4f65-b9f9-6d8981ae5071;86ba50fa-afd3-4af0-b2c4-71ba8735f494;6255ad22-45a2-45ec-b776-8935ec97f9de;d3ee75bc-27e5-48d7-97f3-32c2ea8c03af;6a0ddc47-66a1-43b3-84e4-d5b4e01bcc8f;d4c2cf29-d800-4a87-94a1-5d1868c8cfd3;6fa6a0de-acf9-48f4-a6e2-f6f53dce7fc2;2951035b-75b2-4d40-b008-7a1273b81f79;571ce9b1-bd53-43d7-b6a0-fccbcc4a5928;b521b5b4-29f5-47a1-8dd8-7c06c52193b6;5ce10ccd-5bc7-4c8d-9ad9-53558eb680ef;fd0dfaf7-a070-4d79-91a8-266261ebbadf;b606b988-6694-4176-98d2-e831dbf98877;e7cabbc5-df8c-4969-84bf-b20e8f7a0b33;44e7f4e8-78b4-4a52-8497-5751708de06e;21187c5e-db39-428f-a9c3-8ba3d7b45041;063d593b-e176-473c-a3d5-8b811f981781;f96f1fe3-b209-4911-a2cc-cc435b260413;2783bc5c-5df0-4409-a3f0-e3288949fb93;96a77239-28eb-4d02-b395-502d911a6efc;52c2a72b-7b7b-44bc-bf80-3e4d0fa769b0;8eca9f37-2267-4001-b75a-8b4977eabfe6;45f61a66-3477-484a-8cb3-04e7bc3ce6dd;80b5d44e-7ad2-434f-997f-0daf145fb495;248b6977-5d7b-4534-95e9-614ef90943e9;7292ac50-d2ca-4a1f-a111-a215f76d0948;f5144632-0479-4ec0-b7a7-2ef799efe6dd;e69d5cbe-a5e0-4b79-b24f-23c424e00dea;66ac0ead-5986-4bb3-9bd3-abe3c27383d0;aff8165b-5af4-4ef4-8e8a-07538e9383d6;a47b0bc6-29d8-455e-b267-21d093673c32;1d61ae0d-012d-4acc-8a4f-0748e5d23e4c;47c2cd86-fd98-482c-b314-3071b7ce12a8;e2d6c00e-202c-4a8f-9e1e-13b9cff25ba7;d4dd1771-7c52-4daf-bb21-da7984946804;c4ff9cc3-e636-4932-99d0-65a09dc9c852;e5766afd-63cb-4ffc-9a26-6c7c90bb80e2;c2cc5895-19af-4fab-a745-d4e59ba42742;668ff6de-5951-46a1-878f-071e78eef3aa;d2ebd2d2-5fa2-417d-9272-cb3bafaa802f;f96d3b26-c2aa-4599-a13d-6b81832836a0;074d09e9-b3a8-46d8-851e-f8b602eef354;a0c98a41-4b37-4bbd-9090-85557a1e5d29;57d478ad-d4ea-4b7b-b2b9-6d5c41135607;44d4eaf3-e417-4254-a3c2-5d8fa0a0eaf9;f6dbc5fa-5b7b-4c03-8f40-3bb4426758d5;1b6f3a2a-5221-4235-8ffd-52a39ac35948;5a12df94-cdc6-444f-9390-42ac77bf73c7;76662542-085e-4352-818b-1d0a4faab830;319969cb-9dbb-4987-98b6-13c6098fcf3f;81a4509b-d436-4da8-b98a-e4a3dc665866;6bff0d3b-a619-463e-87ac-83c59a8ec3bb;5fdb4ce1-b0e9-45ec-a575-258328b643f1;911bc934-f05c-441a-a465-75de221bcde2;7d46dfc9-0185-426f-9d61-81b2f69c502c;85a032e9-cd99-4d4b-b391-e54095ff6a9b;dbd383b5-4087-4cc1-b6e6-1ab01fd51ff7;02d8d0c3-4f77-4852-a6c8-3239a2af73b2;b639c7b6-2b03-475d-85ef-d7a43002b609"/>
+  </Object>
+
+  <Object name="Model" type="HierarchyNode">
+    <Property name="uuid" value="cbddfdad-d059-476a-a56a-446de667bbe3"/>
+    <Property name="attached objects" value="d5cabaf1-67d6-4bc7-8e36-de55b6535122;edfe5858-4293-469f-a169-c3903fa23aba;707fa58d-e890-4b6e-8555-03130797334c;f95cc563-cc72-4659-bcb6-647032c700c3;1990ec14-e9cb-4bc2-9638-c015d865286d;05bdbe8c-1910-412a-ba6a-ae4a3351663d;619483a1-14a5-433b-bc35-d8b1daa5d4db;f546cdbe-9838-4c85-a430-a6649e0e3d7e;26eaddda-0f67-45a9-ad2b-3d387b0e506e;7b536165-c7ae-4d45-aaed-a1408632ccf9;82dd5f8d-e97f-4bf7-952f-e04fd5a54b47"/>
+  </Object>
+
+  <Object name="Actor" type="HierarchyNode">
+    <Property name="uuid" value="1fc6615b-84c4-47c4-8d7c-bab4a6833623"/>
+    <Property name="attached objects" value="df56a660-f659-48b3-8434-230b2e4b0cfb;d7cd37d5-8bd7-46a7-aa71-24f696680703;18312e64-a330-40df-a030-c9416cd39e64;f135536b-7366-4abc-9d67-035616ed78c6"/>
+  </Object>
+
+  <Object name="FakeLight" type="HierarchyNode">
+    <Property name="uuid" value="98cecc9f-1e4b-4b6e-b5dd-28e10e016da8"/>
+    <Property name="attached objects" value="c6ff773d-60ae-4d30-bb5c-0cb96da2bf29;dbfa2603-e363-44e8-93f3-200c64630cbc;cb3dbbd3-dded-490b-b85f-625284adfe05"/>
+  </Object>
+
+</Scene>

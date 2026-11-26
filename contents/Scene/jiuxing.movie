@@ -1,0 +1,35 @@
+<MovieData>
+    <Scene name="jiuxing" />
+    <Segment name="Fuxichuchang">
+        <Node name="Node_ÉãÏñ»ú" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-1385.42 730.53 -1695.59" quat="-0.342219 0.0394335 0.932622 0.107466" />
+                <Key time="3.04" create_tweens="false" vector3="-1112.85 455.203 -706.1" quat="-0.469498 0.0636566 0.872652 0.118318" out_tangent_gen_type="0" />
+                <Key time="3.08" vector3="-187.223 247.339 368.788" quat="0.953099 -0.150689 -0.259109 -0.0418689" in_tangent_gen_type="0" />
+                <Key time="4.68" create_tweens="false" vector3="-137.104 232.339 420.211" quat="0.97578 -0.121768 -0.18017 -0.0236734" out_tangent_gen_type="0" />
+                <Key time="5.48" create_tweens="false" vector3="-28.4579 208.752 111.082" quat="0.928878 -0.149931 -0.334234 -0.0548757" in_tangent_gen_type="0" />
+                <Key time="5.84" vector3="-85.9723 175.866 168.256" quat="0.93417 0.0385894 -0.354495 0.013725" />
+                <Key time="6.04" vector3="-144.814 145.766 380.806" quat="0.971835 0.124026 -0.198885 0.0244953" />
+                <Key time="8.12" create_tweens="false" vector3="-26.9391 136.407 401.165" quat="0.988588 0.145964 -0.0370382 0.00459724" />
+                <Key time="8.2" vector3="-233.117 345.69 273.639" quat="0.894609 -0.17383 -0.395818 -0.113156" />
+                <Key time="8.4" create_tweens="false" vector3="-433.777 465.869 461.505" quat="0.894609 -0.17383 -0.395818 -0.113156" />
+                <Key time="9.32" create_tweens="false" vector3="-68.677 478.361 180.889" quat="0.857317 -0.428695 -0.254518 -0.128277" />
+                <Key time="9.4" vector3="-160.11 456.629 242.826" quat="0.891279 -0.301353 -0.330917 -0.0728438" />
+                <Key time="11" vector3="-115.853 79.0169 475.596" quat="0.993176 0.067082 -0.0952692 0.00556732" />
+                <Key time="13" vector3="-115.853 79.0169 475.596" quat="0.993176 0.067082 -0.0952692 0.00556732" />
+            </Track>
+        </Node>
+        <Node name="·üôË" type="1" object_res_name="boss170920·üôË.obj" clone_mainplayer="false" clone_mounts="false">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="·üôË¿ª³¡¶¯»­" speed="0.3" blend="false" start_time="0" />
+                <Key time="3.08" anim_name="boss_·üôË¿ª³¡¶¯»­_A" blend="false" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="12.7832 -0.00012207 62.4764" quat="0.932513 0 -0.361136 0" />
+                <Key time="9.2" vector3="12.7832 -0.00012207 62.4764" quat="0.932513 0 -0.361136 0" />
+                <Key time="10.52" vector3="12.7832 -0.00012207 62.4764" quat="0.999197 0 -0.0400499 0" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

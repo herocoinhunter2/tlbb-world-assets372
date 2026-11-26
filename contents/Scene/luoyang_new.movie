@@ -1,0 +1,53 @@
+<MovieData>
+    <Scene name="luoyang_new" />
+    <Segment name="luoyang_new_">
+        <Node name="Node_AutoGen_Cam_0_4" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="30.4292 2204.45 -1663.76" quat="0.997427 -0.0716816 0 0" />
+                <Key time="4" vector3="30.4292 2204.45 -1663.76" quat="1 0 0 0" />
+                <Key time="8" vector3="30.4292 2204.45 -1663.76" quat="1 0 0 0" />
+            </Track>
+        </Node>
+        <Node name="Node_大话西游_五百年前_新字体_0" type="2" object_res_name="大话西游_五百年前_新字体">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="30.4292 2238.44 -2900.84" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="2.6" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_大话西游_转场_翠云山渲染图_0" type="2" object_res_name="大话西游_转场_翠云山渲染图">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="30.4292 2204.45 -3019.4" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="0.48" bool_value="true" />
+            </Track>
+        </Node>
+    </Segment>
+    <Segment name="luoyang_new_2">
+        <Node name="Node_AutoGen_Cam_0_2" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="30.4292 2204.45 -1663.76" quat="0.997427 -0.0716816 0 0" />
+                <Key time="4" vector3="30.4292 2204.45 -1663.76" quat="1 0 0 0" />
+                <Key time="8" vector3="30.4292 2204.45 -1663.76" quat="1 0 0 0" />
+            </Track>
+        </Node>
+        <Node name="Node_大话西游_五百年前_新字体_1" type="2" object_res_name="大话西游_五百年前_新字体">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="30.4292 2238.44 -2900.84" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="2.6" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_大话西游_转场_水帘洞渲染图_1" type="2" object_res_name="大话西游_转场_水帘洞渲染图">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="30.4292 2204.45 -3019.4" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="0.48" bool_value="true" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

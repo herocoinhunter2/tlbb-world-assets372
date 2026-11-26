@@ -1,0 +1,948 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="tongquetai">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="tongquetai.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.501961 0.501961 0.466667"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.439216 0.501961 0.756863"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="28000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.968628 0.929412 0.882353"/>
+    <Property name="specular" value="0.27451 0.313726 0.639216"/>
+    <Property name="direction" value="-0.375975 -0.33664 -0.40393"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.2 0.513726 0.647059"/>
+    <Property name="specular" value="0.0666667 0.101961 0.219608"/>
+    <Property name="direction" value="0.51014 -0.255894 0.209607"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="tongquetai.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_主建.mesh"/>
+    <Property name="position" value="53.9756 -3814.51 110.96"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_主殿纱帘.mesh"/>
+    <Property name="position" value="63.833 415.25 -5472.45"/>
+    <Property name="transparency" value="0.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="-1883.52 -839.942 2715.83"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="-1154.64 -839.942 2715.58"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="1278.12 -839.942 2714.25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="2002 -839.942 2714"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_屏风01.mesh"/>
+    <Property name="position" value="-688.003 382.058 -3742.92"/>
+    <Property name="orientation" value="0.950125 0 -0.311869 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_屏风02.mesh"/>
+    <Property name="position" value="796.353 382.058 -3743.91"/>
+    <Property name="orientation" value="0.950126 0 0.311869 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="-3636.6 -603.942 -1808.29"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_路灯.mesh"/>
+    <Property name="position" value="-4855.41 -603.942 -1878.99"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_铜雀灯架.mesh"/>
+    <Property name="position" value="-441.479 -15.9417 -1625.51"/>
+    <Property name="orientation" value="-0.150085 0 0.988672 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_雕塑石雀.mesh"/>
+    <Property name="position" value="-2969.3 -722.942 -3765.39"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_雕塑雀.mesh"/>
+    <Property name="position" value="63.9326 904.983 -5116.15"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_地板花纹.mesh"/>
+    <Property name="position" value="-4458.18 -598.942 -820.719"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_铜雀灯架.mesh"/>
+    <Property name="position" value="549.87 -15.9417 -1627.79"/>
+    <Property name="orientation" value="0.987303 0 -0.158841 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_雕塑石雀.mesh"/>
+    <Property name="position" value="3078 -724.942 -3732"/>
+    <Property name="orientation" value="7.45058e-009 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_旗子.mesh"/>
+    <Property name="position" value="-4254.05 522.058 -6644.17"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_旗子.mesh"/>
+    <Property name="position" value="4200 518.058 -6628"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="-3621.67 -603.942 80.9384"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="-5292.78 -603.942 88.2454"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="-5301.36 -603.942 -1807.89"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_路灯.mesh"/>
+    <Property name="position" value="4981.19 -604.942 -1870.7"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="3743.82 -596.942 96.54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="5400 -596.942 -1800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_地板花纹.mesh"/>
+    <Property name="position" value="4578.42 -596.942 -812.429"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="5414.93 -596.942 89.23"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_广场地灯.mesh"/>
+    <Property name="position" value="3735.24 -596.942 -1799.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_02.mesh"/>
+    <Property name="position" value="-1916.95 -494.942 2378.85"/>
+    <Property name="orientation" value="0.586057 0 0.810273 0"/>
+    <Property name="scale" value="2.304 2.304 2.304"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_01.mesh"/>
+    <Property name="position" value="-2453.19 -489.942 -685.418"/>
+    <Property name="orientation" value="0.870602 0 -0.491982 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_02.mesh"/>
+    <Property name="position" value="1966.15 -483.942 -1700.72"/>
+    <Property name="orientation" value="0.965276 0 -0.261227 0"/>
+    <Property name="scale" value="2.7648 2.7648 2.7648"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_01.mesh"/>
+    <Property name="position" value="2657.64 -465.942 -59.0789"/>
+    <Property name="orientation" value="-0.837516 0 0.546406 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼01.mesh"/>
+    <Property name="position" value="-8916.8 -5315.94 557.851"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼02.mesh"/>
+    <Property name="position" value="8468.85 -4315.94 -9741.74"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台01.mesh"/>
+    <Property name="position" value="-7100 -3215.94 -11300"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑02.mesh"/>
+    <Property name="position" value="-4931.08 -3157.94 10124.3"/>
+    <Property name="scale" value="1.83333 1.83333 1.83333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台01.mesh"/>
+    <Property name="position" value="-4966.31 -5215.94 10185.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑01.mesh"/>
+    <Property name="position" value="-11662.3 -2791.94 3757.16"/>
+    <Property name="orientation" value="-1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台02.mesh"/>
+    <Property name="position" value="-11255.4 -6015.94 3530.73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台01.mesh"/>
+    <Property name="position" value="5764.77 -5315.94 10186.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑02.mesh"/>
+    <Property name="position" value="5800 -3274.94 10125"/>
+    <Property name="scale" value="1.83333 1.83333 1.83333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑01.mesh"/>
+    <Property name="position" value="12100 -3215.94 3408"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼01.mesh"/>
+    <Property name="position" value="8453.86 -5315.94 604.123"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼02.mesh"/>
+    <Property name="position" value="2100 -4515.94 5100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼02.mesh"/>
+    <Property name="position" value="-1868.09 -4515.94 5109.18"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="3019.61 -2815.94 -2880.75"/>
+    <Property name="orientation" value="4.46539e-008 2.10391e-009 0.998891 0.0470637"/>
+    <Property name="scale" value="1.08 1.92 0.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="-2942 -2818.94 -2881"/>
+    <Property name="orientation" value="4.46539e-008 2.10391e-009 0.998891 0.0470637"/>
+    <Property name="scale" value="1.08 1.92 0.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="-1886 -2164.94 2807"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="-1155 -2157.94 2800"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="1276 -2157.94 2800"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="2000 -2157.94 2800"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="1776.52 -515.942 -3940.83"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="-903.12 -515.942 -3939.25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="952.64 -515.942 -3940.58"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_吐水兽头.mesh"/>
+    <Property name="position" value="-1732 -515.942 -3939"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="1780 -1829.94 -3843"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="-900 -1829.94 -3843"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="-1731 -1829.94 -3836"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="955 -1829.94 -3843"/>
+    <Property name="orientation" value="-2.80142e-006 -6.6706e-007 0.999565 0.0298737"/>
+    <Property name="scale" value="0.28125 1.296 0.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="3000 -767.942 -3957"/>
+    <Property name="orientation" value="-4.47035e-008 0 1 0"/>
+    <Property name="scale" value="1.512 0.5 0.347223"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="3033 -980.94 -3283"/>
+    <Property name="orientation" value="-4.47035e-008 0 1 0"/>
+    <Property name="scale" value="0.84 0.306122 0.192902"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="-2934 -981.94 -3281"/>
+    <Property name="orientation" value="-4.47035e-008 0 1 0"/>
+    <Property name="scale" value="0.84 0.306122 0.192902"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu2.mesh"/>
+    <Property name="position" value="-2933 -771.942 -3955"/>
+    <Property name="orientation" value="-4.47035e-008 0 1 0"/>
+    <Property name="scale" value="1.512 0.5 0.347223"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑02.mesh"/>
+    <Property name="position" value="-7142 -1092.43 -11500"/>
+    <Property name="scale" value="1.83333 1.83333 1.83333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山01.mesh"/>
+    <Property name="position" value="17720.8 -3515.94 -4674.84"/>
+    <Property name="orientation" value="0.879923 0 -0.475113 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山02.mesh"/>
+    <Property name="position" value="22799.3 -4515.94 -451.305"/>
+    <Property name="orientation" value="0.676232 0 -0.736684 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山03.mesh"/>
+    <Property name="position" value="22527.3 -4915.94 870.943"/>
+    <Property name="orientation" value="0.75762 0 -0.652692 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山04.mesh"/>
+    <Property name="position" value="17555 -4515.94 -2055.91"/>
+    <Property name="orientation" value="0.799921 0 -0.600091 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山05.mesh"/>
+    <Property name="position" value="14108.8 -3515.94 -15417"/>
+    <Property name="orientation" value="0.945043 0 -0.326939 0"/>
+    <Property name="scale" value="1.92 1.92 1.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山06.mesh"/>
+    <Property name="position" value="15475.3 -3015.94 -11668"/>
+    <Property name="orientation" value="0.932663 0 -0.360748 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山02.mesh"/>
+    <Property name="position" value="-10713.9 -4398.61 15756.5"/>
+    <Property name="orientation" value="-0.343897 0 -0.939001 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山03.mesh"/>
+    <Property name="position" value="-11635.2 -4398.61 14770.1"/>
+    <Property name="orientation" value="-0.231911 0 -0.972731 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山04.mesh"/>
+    <Property name="position" value="-10503.3 -3998.61 18283.7"/>
+    <Property name="orientation" value="-0.0225007 0 -0.999733 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山06.mesh"/>
+    <Property name="position" value="18800 -2815.94 -8400"/>
+    <Property name="orientation" value="0.841031 0 -0.540984 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼01.mesh"/>
+    <Property name="position" value="12762.8 -6492.43 -8122.78"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山06.mesh"/>
+    <Property name="position" value="-21130.1 -3792.43 5190.43"/>
+    <Property name="orientation" value="0.52958 0 0.848258 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山02.mesh"/>
+    <Property name="position" value="-19645 -4192.43 -8828.63"/>
+    <Property name="orientation" value="0.852989 0 0.52192 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山01.mesh"/>
+    <Property name="position" value="-21162 -4392.43 -4152.9"/>
+    <Property name="orientation" value="0.736683 0 0.676232 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山04.mesh"/>
+    <Property name="position" value="-19351.6 -5092.43 -6187.82"/>
+    <Property name="orientation" value="0.828637 0 0.559767 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山05.mesh"/>
+    <Property name="position" value="-18444.1 -5092.43 1878.81"/>
+    <Property name="orientation" value="0.631996 0 0.774967 0"/>
+    <Property name="scale" value="1.92 1.92 1.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山06.mesh"/>
+    <Property name="position" value="-23513.7 -4292.43 -974"/>
+    <Property name="orientation" value="0.689386 0 0.724391 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山03.mesh"/>
+    <Property name="position" value="-19694 -4692.43 -10645.8"/>
+    <Property name="orientation" value="0.786218 0 0.617941 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山06.mesh"/>
+    <Property name="position" value="-12600 -1915.94 -15100"/>
+    <Property name="orientation" value="0.888333 0 0.459195 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑01.mesh"/>
+    <Property name="position" value="-12335.4 -3449.94 -2469.59"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台02.mesh"/>
+    <Property name="position" value="9485.2 -6492.43 8174.99"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台02.mesh"/>
+    <Property name="position" value="-8400 -6292.43 8600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台02.mesh"/>
+    <Property name="position" value="11900 -6658.43 -2400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山06.mesh"/>
+    <Property name="position" value="1037.67 -3515.94 17788.7"/>
+    <Property name="orientation" value="-0.00900177 0 -0.999959 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山06.mesh"/>
+    <Property name="position" value="-4516.73 -3315.94 17224.6"/>
+    <Property name="orientation" value="-0.209965 0 -0.977707 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山05.mesh"/>
+    <Property name="position" value="5737.26 -3615.94 19805.7"/>
+    <Property name="orientation" value="0.112283 0 -0.993673 0"/>
+    <Property name="scale" value="1.92 1.92 1.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山05.mesh"/>
+    <Property name="position" value="-1500 -3315.94 23800"/>
+    <Property name="orientation" value="0.0270012 0 -0.999633 0"/>
+    <Property name="scale" value="1.92 1.92 1.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台01.mesh"/>
+    <Property name="position" value="9060.2 -4245.43 8007.31"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="haihuwaterlv"/>
+    <Property name="showNewWaterEnabled" value="true"/>
+    <Property name="position" value="-2604.13 -3392.43 2987.59"/>
+    <Property name="subdivision" value="20"/>
+    <Property name="texture rotate" value="35"/>
+    <Property name="texture scale" value="0.25"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.004"/>
+    <Property name="depth texture layer.height adjust" value="0.002"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.513726 0.639216 0.694118 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="100"/>
+    <Property name="ShaderParams.uvScale" value="0.03 0.03"/>
+    <Property name="ShaderParams.Wave Speed" value="15"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.6"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="100"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.15"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="haihuwaterlv"/>
+    <Property name="position" value="2395.87 -3392.43 2987.59"/>
+    <Property name="subdivision" value="20"/>
+    <Property name="texture rotate" value="35"/>
+    <Property name="texture scale" value="0.25"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.004"/>
+    <Property name="depth texture layer.height adjust" value="0.002"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.513726 0.639216 0.694118 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="100"/>
+    <Property name="ShaderParams.uvScale" value="0.03 0.03"/>
+    <Property name="ShaderParams.Wave Speed" value="15"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.6"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="100"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.15"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台01.mesh"/>
+    <Property name="position" value="-8264.98 -4033.43 8408.58"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台02.mesh"/>
+    <Property name="position" value="-9763.37 -7585.43 -9215.21"/>
+    <Property name="orientation" value="1 0 1.49012e-008 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼01.mesh"/>
+    <Property name="position" value="-14930.8 -6392.43 -7808.23"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_城市王陵_蜡烛"/>
+    <Property name="position" value="-546.141 356.058 -1577.05"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_城市王陵_蜡烛"/>
+    <Property name="position" value="663 356.058 -1605"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="-3639.69 -372.942 -4686.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="2377 -486.942 893"/>
+    <Property name="orientation" value="0.512159 0 -0.858892 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="2600 -483.942 -600"/>
+    <Property name="orientation" value="0.976441 0 -0.215784 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="1954 -494.942 1713"/>
+    <Property name="orientation" value="-0.534467 0 -0.845192 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="-1573 -493.942 2102"/>
+    <Property name="orientation" value="0.960518 0 -0.278217 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="-2351 -492.942 528"/>
+    <Property name="orientation" value="0.297503 0 0.954721 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="-1400 -488.942 -1657"/>
+    <Property name="orientation" value="0.908565 0 0.417745 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_02.mesh"/>
+    <Property name="position" value="-2900 -376.942 -4943"/>
+    <Property name="orientation" value="0.991862 0 0.127303 0"/>
+    <Property name="scale" value="3.2256 3.2256 3.2256"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_01.mesh"/>
+    <Property name="position" value="3029 -356.942 -4900"/>
+    <Property name="orientation" value="-0.938788 0 0.344488 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="4800 -377.942 -4599"/>
+    <Property name="orientation" value="0.984441 0 -0.175719 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台02.mesh"/>
+    <Property name="position" value="10279 -6592.43 -6800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_楼梯02.mesh"/>
+    <Property name="position" value="10718.4 -2753.43 -5941.48"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台01.mesh"/>
+    <Property name="position" value="10230.9 -4971.43 -11001.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_旗子.mesh"/>
+    <Property name="position" value="10900 -1758.43 -10400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台02.mesh"/>
+    <Property name="position" value="11885 -6452.43 3000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山04.mesh"/>
+    <Property name="position" value="18218.4 -3992.43 13778.7"/>
+    <Property name="orientation" value="0.508018 0 -0.861327 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山03.mesh"/>
+    <Property name="position" value="15523.6 -4792.43 18015.6"/>
+    <Property name="orientation" value="0.383353 0 -0.923592 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山02.mesh"/>
+    <Property name="position" value="16547 -4392.43 16846.4"/>
+    <Property name="orientation" value="0.272897 0 -0.962037 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_主殿圆台.mesh"/>
+    <Property name="position" value="-9182.2 -3716.43 -2521.77"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_楼梯01.mesh"/>
+    <Property name="position" value="-9192.92 -3326.43 -4739.57"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_黑瓷雀.mesh"/>
+    <Property name="position" value="5277.87 -602.942 -814.326"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_黑瓷雀.mesh"/>
+    <Property name="position" value="-5158.73 -603.942 -822.616"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑01.mesh"/>
+    <Property name="position" value="-9199.32 -2992.43 -8155.25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台03.mesh"/>
+    <Property name="position" value="-11352.3 -6872.43 -2295.89"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑03.mesh"/>
+    <Property name="position" value="12190.5 -3467.94 -3612.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_鼓.mesh"/>
+    <Property name="position" value="-7465.81 -819.43 8356.82"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_鼓.mesh"/>
+    <Property name="position" value="-9054 -819.43 8350"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_鼓.mesh"/>
+    <Property name="position" value="-8296 -819.43 7499"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_鼓.mesh"/>
+    <Property name="position" value="-8299 -819.43 9300"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="-5200 -388.43 -4800"/>
+    <Property name="orientation" value="0.982931 0 -0.183993 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_荷花_03.mesh"/>
+    <Property name="position" value="5400 -385.43 -5300"/>
+    <Property name="orientation" value="0.679073 0 -0.734076 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_白玉石栏杆_B.mesh"/>
+    <Property name="position" value="-2.28534 -3615.94 -3236.2"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="9.792 2.88 19.968"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_石台03.mesh"/>
+    <Property name="position" value="200 -6688.68 11200"/>
+    <Property name="orientation" value="1 0 -1.19209e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑01.mesh"/>
+    <Property name="position" value="99 -3270.43 11700"/>
+    <Property name="orientation" value="1.49012e-007 0 -1 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_鼓.mesh"/>
+    <Property name="position" value="1747.53 -3206.19 9207.01"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_鼓.mesh"/>
+    <Property name="position" value="-1496.72 -3207.4 9207.45"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼02.mesh"/>
+    <Property name="position" value="4600 -6281.81 13700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_角楼02.mesh"/>
+    <Property name="position" value="-4000 -6302.84 13800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_建筑02.mesh"/>
+    <Property name="position" value="9147 -1131.43 7885"/>
+    <Property name="scale" value="1.52778 1.52778 1.52778"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_旗子.mesh"/>
+    <Property name="position" value="8194 -1043.43 8814"/>
+    <Property name="orientation" value="0.487491 0 -0.873128 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pbr_pubushuihua_01"/>
+    <Property name="position" value="-2924 -751.43 -3800"/>
+    <Property name="orientation" value="0.999999 0 2.5332e-007 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pbr_pubushuihua_01"/>
+    <Property name="position" value="-2923.55 -856.43 -2876.57"/>
+    <Property name="orientation" value="0.999999 0 2.5332e-007 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pbr_pubushuihua_01"/>
+    <Property name="position" value="3033 -751.43 -3800"/>
+    <Property name="orientation" value="0.999999 0 2.5332e-007 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pbr_pubushuihua_01"/>
+    <Property name="position" value="3036.56 -851.43 -2849.26"/>
+    <Property name="orientation" value="0.999999 0 2.5332e-007 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_主建碰撞用.mesh"/>
+    <Property name="position" value="53.9756 -3814.51 110.96"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="PBRScene_Water2"/>
+    <Property name="replaceMaterial" value="haihuwaterlv"/>
+    <Property name="mesh name" value="PBR/铜雀台/铜雀台_潭水.mesh"/>
+    <Property name="showNewWaterEnabled" value="true"/>
+    <Property name="position" value="53.9756 -3814.51 110.96"/>
+    <Property name="subdivision" value="20"/>
+    <Property name="texture rotate" value="35"/>
+    <Property name="texture scale" value="0.25"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.004"/>
+    <Property name="depth texture layer.height adjust" value="0.002"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.223529 0.45098 0.533333 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="800"/>
+    <Property name="ShaderParams.uvScale" value="0.5 0.5"/>
+    <Property name="ShaderParams.Wave Speed" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.1"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.1"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.6"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="100"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.15"/>
+  </Object>
+
+</Scene>

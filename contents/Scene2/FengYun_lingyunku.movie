@@ -1,0 +1,51 @@
+<MovieData>
+    <Scene name="FengYun_lingyunku" />
+    <Segment name="FengYun_lingyunku_">
+        <Node name="Node_AutoGen_Cam_0_0" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" create_tweens="false" vector3="763.77 195.463 6398.84" quat="-0.158091 0.0180892 0.980859 0.112231" />
+                <Key time="2.6" create_tweens="false" vector3="861.885 110.676 6741.38" quat="0.993282 0.0686913 0.092902 -0.00642482" />
+                <Key time="3.6" vector3="861.885 110.676 6741.38" quat="0.993282 0.0686913 0.092902 -0.00642482" />
+                <Key time="6.2" create_tweens="false" vector3="831.962 184.847 6546.73" quat="0.995206 0.0487851 0.0846498 -0.00437666" />
+                <Key time="6.24" vector3="408.578 1791.93 6534.18" quat="0.974227 -0.222362 0.0369205 0.00842702" />
+                <Key time="9.32" create_tweens="false" vector3="485.385 2274.14 6189.31" quat="0.970745 -0.2369 0.0380317 0.00929805" />
+                <Key time="9.36" vector3="5350.24 6792.52 2900.53" quat="0.762778 -0.400337 0.449669 0.236005" />
+                <Key time="16" create_tweens="false" vector3="5790.12 8259.41 2060.05" quat="0.763771 -0.357035 0.487825 0.226281" />
+                <Key time="25" create_tweens="false" vector3="5790.12 8259.41 2060.05" quat="0.763771 -0.357035 0.487825 0.226281" />
+            </Track>
+        </Node>
+        <Node name="Node_cj_风云字幕_风云际会_0" type="2" object_res_name="cj_风云字幕_风云际会">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="3716.39 5683.54 1226.08" quat="0.799182 0.220528 0.530994 -0.175272" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="14" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_npc_2026风云预热聂风.obj_1" type="1" object_res_name="npc_2026风云预热聂风.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="站立" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="792.576 -3.38207 6538.27" quat="-0.165674 0 0.986182 0" />
+            </Track>
+        </Node>
+        <Node name="Node_过场字幕_凌云洞_A_0" type="2" object_res_name="过场字幕_凌云洞_A">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="4690.54 6815.56 1435.42" quat="0.685787 -0.441902 0.52682 0.238501" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="16.6" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_过场字幕_凌云洞_B_1" type="2" object_res_name="过场字幕_凌云洞_B">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="4690.54 6766.68 1602.06" quat="0.685787 -0.441902 0.52682 0.238501" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="19" bool_value="true" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

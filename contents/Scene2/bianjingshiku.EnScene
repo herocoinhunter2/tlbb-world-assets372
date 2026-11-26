@@ -1,0 +1,346 @@
+<EnScene version="1.0">
+    <EnRegionComposite>
+        <EnRegion name="backgroud" maxAffectDistance="0">
+            <RegionGroups />
+            <EnSky>
+                <SkyDome>
+                    <texture>SLBJ_dicengBJ01.jpg</texture>
+                    <hight>927</hight>
+                    <mieAmount>0.01</mieAmount>
+                    <vertexHeightEffect>1</vertexHeightEffect>
+                    <sunHeightEffect>1</sunHeightEffect>
+                    <power>1</power>
+                </SkyDome>
+                <SkyClouds>
+                    <SkyCloudsLayer>
+                        <name>bottom</name>
+                        <layer>12</layer>
+                        <turnoverMesh>false</turnoverMesh>
+                        <skyCloudHeight>-46</skyCloudHeight>
+                        <meshname>enskycloud.mesh</meshname>
+                        <texturename>Normal_yin001_top001.tga</texturename>
+                        <rotangle>0.767945</rotangle>
+                        <textureTile>4 4 0 0</textureTile>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>12.95</scatteringPower>
+                        <rimStrength>0.12</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fog="-1" alpha="1" cloudspeed="0.1" ambientBlend="0" />
+                        </TimeNodesInfo>
+                    </SkyCloudsLayer>
+                    <SkyCloudsLayer>
+                        <name>cloud1</name>
+                        <layer>5</layer>
+                        <turnoverMesh>false</turnoverMesh>
+                        <skyCloudHeight>-8</skyCloudHeight>
+                        <meshname>enskycloud.mesh</meshname>
+                        <texturename>Xyanmenguan_yun02.png</texturename>
+                        <rotangle>-1.95477</rotangle>
+                        <textureTile>5 5 0 0</textureTile>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>12.95</scatteringPower>
+                        <rimStrength>0.12</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fog="-0.3" alpha="0.51" cloudspeed="-0.2" ambientBlend="0" />
+                        </TimeNodesInfo>
+                    </SkyCloudsLayer>
+                </SkyClouds>
+                <SkyRingClouds>
+                    <RingCloudsLayer>
+                        <name>yunhai</name>
+                        <layer>1</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>HJ_华山论剑_背景云海01.png</texturename>
+                        <CloudHeight>-168</CloudHeight>
+                        <CloudScale>1.9</CloudScale>
+                        <TextureRepeat>3</TextureRepeat>
+                        <CloudOffset>0</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-0.5" ambientBlend="0" alpha="0.71" rollspeed="-0.2" verticalSpeed="0" fadeRange="0.31" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                    <RingCloudsLayer>
+                        <name>yunhai2</name>
+                        <layer>3</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>HJ_华山论剑_背景云海01.png</texturename>
+                        <CloudHeight>-65</CloudHeight>
+                        <CloudScale>1</CloudScale>
+                        <TextureRepeat>5</TextureRepeat>
+                        <CloudOffset>0</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="0.14" ambientBlend="0" alpha="0.59" rollspeed="-0.3" verticalSpeed="0" fadeRange="0.59" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                    <RingCloudsLayer>
+                        <name>yunhai3</name>
+                        <layer>6</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>HJ_华山论剑_背景云海01.png</texturename>
+                        <CloudHeight>-87</CloudHeight>
+                        <CloudScale>1</CloudScale>
+                        <TextureRepeat>4</TextureRepeat>
+                        <CloudOffset>64</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-0.06" ambientBlend="0" alpha="0.89" rollspeed="-0.4" verticalSpeed="0" fadeRange="0.67" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                    <RingCloudsLayer>
+                        <name>tiankong1</name>
+                        <layer>2</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>MTSZ_baitian01.jpg</texturename>
+                        <CloudHeight>-59</CloudHeight>
+                        <CloudScale>1</CloudScale>
+                        <TextureRepeat>2</TextureRepeat>
+                        <CloudOffset>336</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-0.58" ambientBlend="1" alpha="0.3" rollspeed="0" verticalSpeed="0" fadeRange="0.7" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                </SkyRingClouds>
+                <Star Enable="false" StarCount="2000" Radius="10000" Intensity="1" Size="10" FlickerSpeed="0.2" StartColour="0.5 0.5 0.5 0.5" EndColour="1 1 1 1" starfix="false" />
+                <Moon Enable="false" moon_tex_name="png_moon_03.dds" scale="5" moonOrient="0" moonAngle="30" moonUpTime="18" moonDownTime="6" moonfix="false" layer="25" />
+                <Sun Enable="false" sun_tex_name="sun.dds" useSunFlare="true" sunflare_tex_name="fx_flare_trees.dds" scale="10" sunOrient="0" sunAngle="50" sunUpTime="6" sunDownTime="18" intensityStep="0.1" sunfix="false" lensFlare_settings_name="LensFlare.lensflare" useLensFlare="false" layer="5" />
+                <Ocean Enable="false" OceanVisible="0" />
+                <LightAndFog>
+                    <EnvKey time="0" ambient="0.247059 0.329412 0.376471" pbr_ambient="0.494118 0.494118 0.494118" shadow_strength="0.6" pbr_shadow_strength="1" fog="0.384314 0.494118 0.6" fog_near_distance="7500" fog_far_distance="20000" light_one="0.839216 0.709804 0.537255" light_one_specular="0.466667 0.372549 0.278431" light_one_direction="0 0 0" light_one_intensity="1" light_two="0.192157 0.337255 0.537255" light_two_specular="0.14902 0.203922 0.27451" light_two_direction="0 0 0" light_two_intensity="1" fake_point_light_intensity="1" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" actor_light_one="0.666667 0.666667 0.666667" actor_light_one_intensity="1" actor_light_two="0.54902 0.482353 0.466667" actor_light_two_intensity="1" actor_light_ambient="0.439216 0.419608 0.509804" selectactor_light="0.5 0.5 0.5" height_fog_enabled="false" height_fog_param="0.645 0.777584 0.86 1|0.929412 0.905247 0.817882 1|1|-959|0.165|23.6|0|0.023|0|1.7" skyDomeAmbientColor="1 1 1" skyDomeAmbientColorStrength="1" />
+                </LightAndFog>
+            </EnSky>
+        </EnRegion>
+        <EnRegion name="dongnei" maxAffectDistance="100">
+            <RegionGroups>
+                <polygon>
+                    <Point>-12600 -12700</Point>
+                    <Point>-11200 -4700</Point>
+                    <Point>-3200 -3700</Point>
+                    <Point>1800 -3600</Point>
+                    <Point>12000 -6000</Point>
+                    <Point>12000 -12700</Point>
+                    <Point>-8300 -12700</Point>
+                </polygon>
+            </RegionGroups>
+            <EnSky>
+                <SkyDome>
+                    <texture>SLBJ_dicengBJ01.jpg</texture>
+                    <hight>-4316</hight>
+                    <mieAmount>0.01</mieAmount>
+                    <vertexHeightEffect>1</vertexHeightEffect>
+                    <sunHeightEffect>1</sunHeightEffect>
+                    <power>1</power>
+                </SkyDome>
+                <SkyClouds>
+                    <SkyCloudsLayer>
+                        <name>bottom</name>
+                        <layer>12</layer>
+                        <turnoverMesh>false</turnoverMesh>
+                        <skyCloudHeight>-46</skyCloudHeight>
+                        <meshname>enskycloud.mesh</meshname>
+                        <texturename>Normal_yin001_top001.tga</texturename>
+                        <rotangle>0.767945</rotangle>
+                        <textureTile>4 4 0 0</textureTile>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>12.95</scatteringPower>
+                        <rimStrength>0.12</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fog="-1" alpha="0" cloudspeed="0.1" ambientBlend="0" />
+                        </TimeNodesInfo>
+                    </SkyCloudsLayer>
+                    <SkyCloudsLayer>
+                        <name>cloud1</name>
+                        <layer>5</layer>
+                        <turnoverMesh>false</turnoverMesh>
+                        <skyCloudHeight>-8</skyCloudHeight>
+                        <meshname>enskycloud.mesh</meshname>
+                        <texturename>Xyanmenguan_yun02.png</texturename>
+                        <rotangle>-1.95477</rotangle>
+                        <textureTile>5 5 0 0</textureTile>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>12.95</scatteringPower>
+                        <rimStrength>0.12</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fog="-0.42" alpha="0" cloudspeed="-0.2" ambientBlend="0" />
+                        </TimeNodesInfo>
+                    </SkyCloudsLayer>
+                    <SkyCloudsLayer>
+                        <name>dongtop</name>
+                        <layer>0</layer>
+                        <turnoverMesh>false</turnoverMesh>
+                        <skyCloudHeight>0</skyCloudHeight>
+                        <meshname>enskycloud.mesh</meshname>
+                        <texturename>x8_bt_beijing_.jpg</texturename>
+                        <rotangle>0</rotangle>
+                        <textureTile>5 5 0 0</textureTile>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>12.95</scatteringPower>
+                        <rimStrength>0.12</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fog="0" alpha="1" cloudspeed="0.1" ambientBlend="0" />
+                        </TimeNodesInfo>
+                    </SkyCloudsLayer>
+                </SkyClouds>
+                <SkyRingClouds>
+                    <RingCloudsLayer>
+                        <name>yunhai</name>
+                        <layer>1</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>HJ_华山论剑_背景云海01.png</texturename>
+                        <CloudHeight>-168</CloudHeight>
+                        <CloudScale>1.9</CloudScale>
+                        <TextureRepeat>3</TextureRepeat>
+                        <CloudOffset>0</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-0.5" ambientBlend="0" alpha="0" rollspeed="-0.2" verticalSpeed="0" fadeRange="0.31" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                    <RingCloudsLayer>
+                        <name>yunhai2</name>
+                        <layer>3</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>HJ_华山论剑_背景云海01.png</texturename>
+                        <CloudHeight>-65</CloudHeight>
+                        <CloudScale>1</CloudScale>
+                        <TextureRepeat>5</TextureRepeat>
+                        <CloudOffset>0</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="0.14" ambientBlend="0" alpha="0" rollspeed="-0.3" verticalSpeed="0" fadeRange="0.59" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                    <RingCloudsLayer>
+                        <name>yunhai3</name>
+                        <layer>6</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>HJ_华山论剑_背景云海01.png</texturename>
+                        <CloudHeight>-87</CloudHeight>
+                        <CloudScale>1</CloudScale>
+                        <TextureRepeat>4</TextureRepeat>
+                        <CloudOffset>64</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-0.06" ambientBlend="0" alpha="0" rollspeed="-0.4" verticalSpeed="0" fadeRange="0.67" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                    <RingCloudsLayer>
+                        <name>tiankong1</name>
+                        <layer>2</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>MTSZ_baitian01.jpg</texturename>
+                        <CloudHeight>-59</CloudHeight>
+                        <CloudScale>1</CloudScale>
+                        <TextureRepeat>2</TextureRepeat>
+                        <CloudOffset>336</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-0.58" ambientBlend="1" alpha="0.13" rollspeed="0" verticalSpeed="0" fadeRange="0.7" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                    <RingCloudsLayer>
+                        <name>dongnei</name>
+                        <layer>8</layer>
+                        <meshname>ZMcloud.mesh</meshname>
+                        <turnoverMesh>false</turnoverMesh>
+                        <texturename>hanbinghaiyu001.tga</texturename>
+                        <CloudHeight>-68</CloudHeight>
+                        <CloudScale>1.9</CloudScale>
+                        <TextureRepeat>3</TextureRepeat>
+                        <CloudOffset>29</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>0.12</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-0.28" ambientBlend="1" alpha="1" rollspeed="0" verticalSpeed="0" fadeRange="0.58" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                </SkyRingClouds>
+                <Star Enable="false" StarCount="2000" Radius="10000" Intensity="1" Size="10" FlickerSpeed="0.2" StartColour="0.5 0.5 0.5 0.5" EndColour="1 1 1 1" starfix="false" />
+                <Moon Enable="false" moon_tex_name="png_moon_03.dds" scale="5" moonOrient="0" moonAngle="30" moonUpTime="18" moonDownTime="6" moonfix="false" layer="25" />
+                <Sun Enable="false" sun_tex_name="sun.dds" useSunFlare="true" sunflare_tex_name="fx_flare_trees.dds" scale="10" sunOrient="0" sunAngle="50" sunUpTime="6" sunDownTime="18" intensityStep="0.1" sunfix="false" lensFlare_settings_name="LensFlare.lensflare" useLensFlare="false" layer="5" />
+                <Ocean Enable="false" OceanVisible="0" />
+                <LightAndFog>
+                    <EnvKey time="0" ambient="0.219608 0.286275 0.329412" pbr_ambient="0.494118 0.494118 0.494118" shadow_strength="0.7" pbr_shadow_strength="1" fog="0.0392157 0.101961 0.129412" fog_near_distance="3000" fog_far_distance="15000" light_one="0.411765 0.592157 0.639216" light_one_specular="0.0666667 0.0666667 0.0666667" light_one_direction="-0.23775 -0.342332 -0.501623" light_one_intensity="1" light_two="0.176471 0.137255 0.247059" light_two_specular="0.0156863 0.0431373 0.0666667" light_two_direction="0.5 -0.3 0.2" light_two_intensity="1" fake_point_light_intensity="1" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" actor_light_one="0.431373 0.627451 0.819608" actor_light_one_intensity="1" actor_light_two="0.54902 0.482353 0.466667" actor_light_two_intensity="1" actor_light_ambient="0.439216 0.419608 0.509804" selectactor_light="0.5 0.5 0.5" height_fog_enabled="false" height_fog_param="0.645 0.777584 0.86 1|0.929412 0.905247 0.817882 1|1|-959|0.165|23.6|0|0.023|0|1.7" skyDomeAmbientColor="1 1 1" skyDomeAmbientColorStrength="1" />
+                </LightAndFog>
+            </EnSky>
+        </EnRegion>
+    </EnRegionComposite>
+</EnScene>

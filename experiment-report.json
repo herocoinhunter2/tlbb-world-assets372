@@ -1,0 +1,74 @@
+{
+  "Brushes.axp": {
+    "resource": "周年庆/怀旧_周年庆地毯03.jpg",
+    "record": 1373,
+    "storage_form": "raw",
+    "algorithm": null,
+    "folder_changed_records": 1,
+    "unchanged": 1570,
+    "metadata": 1,
+    "unmatched": 0,
+    "skipped": 0,
+    "appended": [
+      1373
+    ],
+    "edited_sha256": "ac4bd4cd0f5a4f395ec6184ecfd080a788899c41cd8e7442fb4031c67afbc68b",
+    "verification": "PASS sampled repack checks, client C++ named lookup and byte-for-byte comparison; edited asset not validated by its renderer/player"
+  },
+  "Effect.axp": {
+    "resource": "all.particle",
+    "record": 5,
+    "storage_form": "raw",
+    "algorithm": null,
+    "folder_changed_records": 1,
+    "unchanged": 5,
+    "metadata": 1,
+    "unmatched": 0,
+    "skipped": 0,
+    "appended": [],
+    "edited_sha256": "41d0d9a7dea07d2e72c1a23f0e23e4e09d059dd79b4f3ad9c826944fa0654729",
+    "verification": "PASS sampled repack checks, client C++ named lookup and byte-for-byte comparison; edited asset not validated by its renderer/player"
+  },
+  "Scene.axp": {
+    "resource": "yuliu1.Scene",
+    "record": 11416,
+    "storage_form": "raw",
+    "algorithm": null,
+    "folder_changed_records": 1,
+    "unchanged": 11727,
+    "metadata": 1,
+    "unmatched": 0,
+    "skipped": 0,
+    "appended": [],
+    "edited_sha256": "27a6831b0c821da3ffb1067b117ab88720f67c8450cb540308e89e0e8c5e9715",
+    "verification": "PASS sampled repack checks, client C++ named lookup and byte-for-byte comparison; edited asset not validated by its renderer/player"
+  },
+  "Scene2.axp": {
+    "resource": "NewShaXing.Scene",
+    "record": 2396,
+    "storage_form": "plain",
+    "algorithm": 25,
+    "folder_changed_records": 1,
+    "unchanged": 2955,
+    "metadata": 2,
+    "unmatched": 0,
+    "skipped": 0,
+    "appended": [],
+    "edited_sha256": "755cf8a678736d62551eb6c1910d0df834480ebd87e30e572d40039d2e68cf77",
+    "verification": "PASS sampled repack checks, client C++ named lookup and byte-for-byte comparison; edited asset not validated by its renderer/player"
+  },
+  "Sound.axp": {
+    "resource": "ambience/nature/animal/dog_6.wav",
+    "record": 27,
+    "storage_form": "raw",
+    "algorithm": null,
+    "folder_changed_records": 1,
+    "unchanged": 2082,
+    "metadata": 2,
+    "unmatched": 0,
+    "skipped": 0,
+    "appended": [],
+    "edited_sha256": "97cc970ad5452d3d7e9e4c5c974521120b242ba7d5878816c1b8cc1a8cbf3bc1",
+    "verification": "PASS sampled repack checks, client C++ named lookup and byte-for-byte comparison; edited asset not validated by its renderer/player"
+  }
+}

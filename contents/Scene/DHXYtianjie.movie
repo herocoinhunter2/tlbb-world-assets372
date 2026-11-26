@@ -1,0 +1,24 @@
+<MovieData>
+    <Scene name="DHXYtianjie" />
+    <Segment name="DHXYtianjie_">
+        <Node name="Node_AutoGen_Cam_0_0" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="4091 -169.227 -2799.61" quat="0.100445 0.00647942 0.992838 -0.0640885" out_tangent_gen_type="2" />
+                <Key time="2.4" vector3="3214.69 -144.089 -2569.2" quat="0.365422 0.0147288 0.929952 -0.0374957" in_tangent_gen_type="2" out_tangent_gen_type="2" />
+                <Key time="5" vector3="2351.82 -189.096 -2272.76" quat="0.663608 0.0459131 0.745044 -0.0492281" in_tangent_gen_type="2" out_tangent_gen_type="2" />
+                <Key time="8" create_tweens="false" vector3="2351.82 -189.096 -2272.76" quat="0.872162 0.0414543 0.486989 -0.0213822" in_tangent_gen_type="2" />
+                <Key time="8.04" vector3="575.978 -427.078 -3305.37" quat="-0.884941 -0.34538 -0.309233 0.0443457" />
+                <Key time="11" create_tweens="false" vector3="434.746 -281.66 -3440.48" quat="-0.876258 -0.357449 -0.314363 0.0746957" />
+                <Key time="11.04" vector3="-301.48 -899.21 1274.46" quat="0.0688979 0.0208177 -0.954765 0.288493" />
+                <Key time="12.96" create_tweens="false" vector3="-341.291 -777.479 1442.04" quat="0.0888042 0.0268326 -0.95312 0.287996" />
+                <Key time="13" vector3="1980.4 -905.321 683.565" quat="-0.767154 -0.213319 0.560152 -0.228469" />
+                <Key time="15" create_tweens="false" vector3="2120.83 -719.317 621.32" quat="-0.767613 -0.21707 0.561771 -0.219236" />
+                <Key time="15.04" vector3="-3133.42 -53.6283 467.782" quat="0.727205 0.194239 0.607947 -0.252676" />
+                <Key time="17" create_tweens="false" vector3="-3230.98 135.562 434.866" quat="0.732846 0.189959 0.610171 -0.233547" />
+                <Key time="17.04" vector3="-815.803 1089.4 -772.769" quat="0.64301 0.0236953 0.764952 -0.0282011" />
+                <Key time="17.04" vector3="443.926 568.581 -2106.32" quat="0.571878 0.0224477 0.819385 -0.0323237" />
+                <Key time="20" vector3="910.492 375.685 -2600.23" quat="0.549978 0.0259715 0.83383 -0.0393905" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

@@ -1,0 +1,3123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="congren_DL">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="congren_DL.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.521569 0.647059 0.784314"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.486275 0.682353 0.858824"/>
+    <Property name="fog.linear start" value="14000"/>
+    <Property name="fog.linear end" value="45000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.894118 0.847059 0.784314"/>
+    <Property name="specular" value="0.301961 0.254902 0.203922"/>
+    <Property name="direction" value="0.6 -1 -0.6"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.137255 0.211765 0.313726"/>
+    <Property name="specular" value="0.164706 0.156863 0.239216"/>
+    <Property name="position" value="0 0 -1"/>
+    <Property name="direction" value="0.5 -0.5 -0.8"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water_mirror"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="showMirrorReflectWaterEnabled" value="true"/>
+    <Property name="position" value="7217.92 1829.76 7550.02"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.215686 0.372549 0.482353 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="80"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="8700 2520.77 -401"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.215686 0.372549 0.482353 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="200"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院01.mesh"/>
+    <Property name="position" value="-16010.1 3875.22 -330.751"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院01_花帘.mesh"/>
+    <Property name="position" value="-16010.1 3875.22 -330.751"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院02.mesh"/>
+    <Property name="position" value="-3261.14 1873.48 4196.96"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-6269.74 2588.96 -5149.37"/>
+    <Property name="orientation" value="0.91569 0 -0.401887 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑03.mesh"/>
+    <Property name="position" value="-7509.14 2979.65 -7741.29"/>
+    <Property name="orientation" value="0.815512 0 -0.578741 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院02.mesh"/>
+    <Property name="position" value="3455.31 1873.48 4196.97"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="964.943 2669.88 -1351.11"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="-970.507 2669.79 -1351.05"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶01.mesh"/>
+    <Property name="position" value="6054.79 2665.06 -2671.23"/>
+    <Property name="orientation" value="0.774399 -0.00706897 -0.632493 0.0139326"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="3336.89 2407.8 4278.86"/>
+    <Property name="scale" value="40 25 25"/>
+    <Property name="diffuse" value="0.945098 0.470588 0.188235 1"/>
+    <Property name="intensity" value="0.8"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶01.mesh"/>
+    <Property name="position" value="7100.62 2923.28 -2979.52"/>
+    <Property name="orientation" value="0.825266 0.0160756 -0.56445 0.00742302"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="-4615.83 3595.24 -4821.85"/>
+    <Property name="orientation" value="0.0485244 0 0.998812 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="4556.3 2652.59 -4570.81"/>
+    <Property name="orientation" value="-0.0559308 0 0.998434 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑01.mesh"/>
+    <Property name="position" value="4029.27 5286.82 -8982.89"/>
+    <Property name="orientation" value="-0.710029 0 -0.704162 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑02.mesh"/>
+    <Property name="position" value="3381.22 5735.49 -6701.17"/>
+    <Property name="orientation" value="0.727109 0 -0.686513 0"/>
+    <Property name="scale" value="0.583333 0.583333 0.583333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-16593.8 3383.53 1663.67"/>
+    <Property name="orientation" value="0.962604 0.17964 -0.04247 0.198309"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_书坊书桌01.mesh"/>
+    <Property name="position" value="-2555.38 2031.22 3808.13"/>
+    <Property name="orientation" value="-1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_书坊书堆.mesh"/>
+    <Property name="position" value="3716.84 2032.26 4494.75"/>
+    <Property name="orientation" value="0.73274 0 0.680509 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_书坊书桌02.mesh"/>
+    <Property name="position" value="3459.78 2032.6 4451.53"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_书坊卷轴.mesh"/>
+    <Property name="position" value="3690.37 2032.26 4372.76"/>
+    <Property name="orientation" value="0.562561 0 0.826755 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_书坊花瓶.mesh"/>
+    <Property name="position" value="3064.38 2030.16 5006.97"/>
+    <Property name="orientation" value="0.992945 0 -0.118574 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_书架.mesh"/>
+    <Property name="position" value="3957.4 2031.3 3656.31"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_千里江山图屏风01.mesh"/>
+    <Property name="position" value="-3254.07 2029.24 3714.07"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_地毯01.mesh"/>
+    <Property name="position" value="-3272.77 2024.94 4292.74"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石01.mesh"/>
+    <Property name="position" value="5418.72 2041.45 -236.369"/>
+    <Property name="orientation" value="0.680825 0 -0.732458 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="6014.86 2435.41 1503.71"/>
+    <Property name="orientation" value="0.997441 0 0.071528 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_地毯02.mesh"/>
+    <Property name="position" value="3463.37 2033.02 4311.86"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_字画摊01.mesh"/>
+    <Property name="position" value="-4047.34 2032.4 3642.97"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_字画摊04.mesh"/>
+    <Property name="position" value="-2123.55 2029.85 4806.36"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_字画摊06.mesh"/>
+    <Property name="position" value="-2225.29 2029.85 4809.23"/>
+    <Property name="orientation" value="-0.202567 0 -0.979267 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_字画摊03.mesh"/>
+    <Property name="position" value="-2144.83 2031.94 3624.92"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_字画摊05.mesh"/>
+    <Property name="position" value="-2221.19 2031.03 3574.03"/>
+    <Property name="orientation" value="1 0 -1.78814e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_书坊花瓶.mesh"/>
+    <Property name="position" value="3864.35 2030.16 5008.87"/>
+    <Property name="orientation" value="0.693345 0 -0.7206 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_榻榻米.mesh"/>
+    <Property name="position" value="3466.08 2023.86 4206.27"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_02.mesh"/>
+    <Property name="position" value="-3615.24 1870.03 5550.18"/>
+    <Property name="orientation" value="0.97482 0 0.222994 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_02.mesh"/>
+    <Property name="position" value="-837.803 1881.8 3736.89"/>
+    <Property name="orientation" value="-0.334666 0 0.942336 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="-1504.79 1870.03 4276.16"/>
+    <Property name="orientation" value="0.999204 0 0.0398831 0"/>
+    <Property name="scale" value="0.888887 0.888887 0.888887"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="1777.05 1865.9 8458.71"/>
+    <Property name="orientation" value="0.197215 0 0.980361 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-2503.45 1850.15 7100.23"/>
+    <Property name="orientation" value="0.954629 0.000473937 0.297794 -0.00151928"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="1582.3 1856.9 8375.97"/>
+    <Property name="orientation" value="0.981282 0 -0.192579 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="2896.31 1856.91 7328.61"/>
+    <Property name="orientation" value="0.84426 0 0.535933 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="-2976.6 1763.15 7306.77"/>
+    <Property name="orientation" value="0.999204 0 0.0398831 0"/>
+    <Property name="scale" value="0.888887 0.888887 0.888887"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-2875.83 1855.03 5735.43"/>
+    <Property name="orientation" value="0.975615 0 0.219486 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-2257.78 1858.03 7080.79"/>
+    <Property name="orientation" value="0.999676 0 -0.0254611 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-2053.31 1862.99 7049.29"/>
+    <Property name="orientation" value="0.979644 0 0.200745 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-1886.08 1857.72 7011.85"/>
+    <Property name="orientation" value="0.983838 0 0.179059 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-1651.56 1854.78 6932.26"/>
+    <Property name="orientation" value="-0.338538 0 0.940954 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-1445.44 1867.57 6820.33"/>
+    <Property name="orientation" value="0.999663 0 0.0259473 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-1166.96 1858.03 6683.16"/>
+    <Property name="orientation" value="0.974332 0 0.225118 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-937.951 1862.03 6618.54"/>
+    <Property name="orientation" value="0.0482266 0 0.998835 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-581.071 1869.8 6803.93"/>
+    <Property name="orientation" value="0.247682 0 0.968838 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-2702.32 1870.03 5795.52"/>
+    <Property name="orientation" value="0.198967 0 0.980006 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-751.729 1861.03 6671.38"/>
+    <Property name="orientation" value="-0.0987849 0 -0.995102 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-2430.37 1859.03 5796.84"/>
+    <Property name="orientation" value="0.0251369 0 0.999683 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-2159.6 1858.03 5802.74"/>
+    <Property name="orientation" value="-0.187827 0 0.982201 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-1953.53 1870.03 5737.47"/>
+    <Property name="orientation" value="0.998568 0 0.0534967 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-1751.14 1870.03 5645.96"/>
+    <Property name="orientation" value="0.977514 0 0.210872 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-1572.86 1861.03 5455.83"/>
+    <Property name="orientation" value="0.551942 0 -0.833884 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-1508.94 1870.03 5213.14"/>
+    <Property name="orientation" value="-0.844033 0 -0.536293 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-1444.04 1856.03 5010.13"/>
+    <Property name="orientation" value="0.622765 0 -0.782409 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-1364.1 1856.03 4805.52"/>
+    <Property name="orientation" value="-0.686979 0 0.72668 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-1223.09 1858.03 4572.35"/>
+    <Property name="orientation" value="0.925807 0 0.377996 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-1026.09 1870.03 4360.8"/>
+    <Property name="orientation" value="0.991169 0 0.132603 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-822.076 1861.03 4271.39"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-634.719 1860.03 4201.7"/>
+    <Property name="orientation" value="-0.914749 0 -0.404028 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="1517.13 1861.08 6642.75"/>
+    <Property name="orientation" value="0.987249 0 -0.159175 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="1603.24 1869.9 6778.12"/>
+    <Property name="orientation" value="0.478311 0 0.878191 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_02.mesh"/>
+    <Property name="position" value="-2734.35 1880.71 5562.9"/>
+    <Property name="orientation" value="-0.910461 0 0.413592 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_01.mesh"/>
+    <Property name="position" value="-2135.58 1872.38 5682.16"/>
+    <Property name="orientation" value="-0.996505 0 -0.0835459 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="1236.75 1861.85 6551.35"/>
+    <Property name="orientation" value="0.996312 0 -0.0858242 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="927.429 1870.03 6553.31"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="546.267 1858.03 6822.25"/>
+    <Property name="orientation" value="-0.141953 0 0.989872 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="723.647 1852.31 6693.18"/>
+    <Property name="orientation" value="-0.471499 -0.0245224 0.881413 -0.0141981"/>
+    <Property name="scale" value="1.1 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="1551.38 1855.9 6945.58"/>
+    <Property name="orientation" value="-0.593864 0 0.804567 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="1369.9 1865.9 7087.76"/>
+    <Property name="orientation" value="0.973892 0 0.227014 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="1205.58 1859.9 7318.84"/>
+    <Property name="orientation" value="0.857114 0 0.515131 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="1137.6 1861.9 7529.73"/>
+    <Property name="orientation" value="0.808836 0 0.588034 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="1118.46 1849.9 7756.24"/>
+    <Property name="orientation" value="0.536026 -0.0227514 0.843681 -0.0189263"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="1190.66 1860.9 7971.98"/>
+    <Property name="orientation" value="0.766517 0 -0.642225 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="1362.48 1857.9 8203.49"/>
+    <Property name="orientation" value="0.371406 0 0.928472 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="2528.91 1856.91 8238.74"/>
+    <Property name="orientation" value="0.359612 0 -0.933105 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石05.mesh"/>
+    <Property name="position" value="2508.29 1830.03 5673.46"/>
+    <Property name="orientation" value="0.899707 0 0.436496 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="2020.31 1852.9 8446.3"/>
+    <Property name="orientation" value="0.973321 -0.00300641 0.227525 -0.0294413"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="2274.72 1859.9 8398.93"/>
+    <Property name="orientation" value="0.997916 0 0.0645511 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="2704.07 1856.92 8050.58"/>
+    <Property name="orientation" value="-0.4454 0 0.895332 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="2779.29 1854.91 7837.28"/>
+    <Property name="orientation" value="0.79508 0.0207912 -0.605779 -0.0210608"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="-2469.63 1704.07 5601.49"/>
+    <Property name="orientation" value="0.988263 -0.00847236 -0.133737 0.073353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="2809.58 1869.92 7599.12"/>
+    <Property name="orientation" value="0.589315 0 -0.807906 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="3012.49 1862.91 7089.87"/>
+    <Property name="orientation" value="0.967605 0 0.252473 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="3143.17 1869.8 6955.48"/>
+    <Property name="orientation" value="-0.983914 0 -0.178645 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="3393.22 1860.02 6875.13"/>
+    <Property name="orientation" value="0.999623 0 0.0275347 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="3647.74 1861.03 6881.25"/>
+    <Property name="orientation" value="0.201854 0 0.979416 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="1258.72 1847.42 6881.89"/>
+    <Property name="orientation" value="0.966154 0 -0.257965 0"/>
+    <Property name="scale" value="0.888887 0.888887 0.888887"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_01.mesh"/>
+    <Property name="position" value="3325.22 1745.84 7561.15"/>
+    <Property name="orientation" value="-0.97393 0 -0.226852 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="1059.99 1861.03 4410.13"/>
+    <Property name="orientation" value="0.903679 0 -0.428218 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="1351.17 1864.88 4835.76"/>
+    <Property name="orientation" value="0.733785 0 -0.679384 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="1243.66 1857.09 4625.21"/>
+    <Property name="orientation" value="0.318606 0 0.947891 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="669.862 1879.88 4207.01"/>
+    <Property name="orientation" value="0.971755 0 -0.236006 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="866.619 1870.09 4281.87"/>
+    <Property name="orientation" value="0.25307 0 0.967449 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="1407.66 1866.03 5039.32"/>
+    <Property name="orientation" value="0.459536 0 0.88816 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="1470.1 1859.03 5266.04"/>
+    <Property name="orientation" value="0.584603 0 0.811319 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="1588.93 1870.03 5541.57"/>
+    <Property name="orientation" value="-0.552764 0 -0.83334 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="1773.33 1853.03 5684.22"/>
+    <Property name="orientation" value="0.9902 0 -0.139658 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="1962.77 1863.03 5787.34"/>
+    <Property name="orientation" value="0.988748 0 -0.149618 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="2219.8 1859.03 5883.99"/>
+    <Property name="orientation" value="0.995177 0 -0.0981034 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="2508.8 1867.03 5888.41"/>
+    <Property name="orientation" value="-0.998365 0 0.057232 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="2752.25 1859.03 5856.68"/>
+    <Property name="orientation" value="0.323885 0 -0.946098 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="3025.46 1858.03 5770.2"/>
+    <Property name="orientation" value="0.15165 0 -0.988438 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="4011.41 1854.26 5779.72"/>
+    <Property name="orientation" value="0.998483 0 -0.0550569 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="3810.93 1862.26 5751.84"/>
+    <Property name="orientation" value="-0.0107177 0 0.999943 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="4182.31 1870.03 5884.75"/>
+    <Property name="orientation" value="0.305485 0 0.952198 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="4376.76 1854.36 6000.59"/>
+    <Property name="orientation" value="0.917595 0 -0.397525 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_松树02.mesh"/>
+    <Property name="position" value="-1588.25 1704.87 3347.54"/>
+    <Property name="orientation" value="-0.320081 0 0.947389 0"/>
+    <Property name="scale" value="4.608 4.608 4.608"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_01.mesh"/>
+    <Property name="position" value="-853.12 1890.69 3317.49"/>
+    <Property name="orientation" value="-0.978469 0 0.2064 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="-7577.62 2599.07 715.423"/>
+    <Property name="orientation" value="0.833308 -0.0501295 0.550201 -0.0191296"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="-1601.13 1870.04 4652.82"/>
+    <Property name="orientation" value="0.818625 0.0276645 0.572488 0.0367211"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-4333.44 1862.92 5768.72"/>
+    <Property name="orientation" value="-0.291476 0 -0.956578 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-4096.63 1855.02 5798.59"/>
+    <Property name="orientation" value="0.991106 0 0.133084 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-3842.61 1854.67 5768.41"/>
+    <Property name="orientation" value="0.0481313 0 -0.998842 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-3607.83 1861.21 5731.68"/>
+    <Property name="orientation" value="0.173019 0 -0.984917 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-4869.99 1862.04 5403.49"/>
+    <Property name="orientation" value="0.750779 0 -0.660551 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-4738.62 1854.72 5605.26"/>
+    <Property name="orientation" value="0.137954 0 0.990439 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-4544.6 1864.17 5708.01"/>
+    <Property name="orientation" value="0.980637 0 -0.195826 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="金陵/金陵_石灯01.mesh"/>
+    <Property name="position" value="-968.723 1871.05 3950.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-4881.52 1860.63 4926.84"/>
+    <Property name="orientation" value="0.544574 0 -0.83871 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-4909.26 1862.3 5122.02"/>
+    <Property name="orientation" value="0.659941 0 -0.751315 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-4796.02 1852.58 4460.57"/>
+    <Property name="orientation" value="0.618425 0 0.785844 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-4832.9 1863.48 4696.39"/>
+    <Property name="orientation" value="0.457169 0 -0.889378 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-4763.87 1862.39 4248.02"/>
+    <Property name="orientation" value="0.697382 0 0.716695 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-4778.53 1856.66 4013.34"/>
+    <Property name="orientation" value="0.832821 0 -0.553537 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-4932.31 1861.95 3776.09"/>
+    <Property name="orientation" value="0.47503 0 0.879966 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-5802.46 1892.51 3462.38"/>
+    <Property name="orientation" value="0.999886 0 0.0152184 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-5519.63 1888.2 3463.65"/>
+    <Property name="orientation" value="-0.105294 0 0.994443 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-5289.95 1877.08 3519.67"/>
+    <Property name="orientation" value="0.949265 0.0012125 -0.312106 -0.0385119"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-5091.78 1865.19 3617.56"/>
+    <Property name="orientation" value="0.250835 0 0.968028 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-6030.51 1889.22 3516.14"/>
+    <Property name="orientation" value="-0.0108853 -0.0163981 0.999802 -0.00147852"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-6667.35 1890.06 4021.58"/>
+    <Property name="orientation" value="-0.616036 -0.0214762 0.787384 0.00854357"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-6778.91 1910.01 4212.15"/>
+    <Property name="orientation" value="0.869871 0 0.493281 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-6871.92 1917.11 4410.51"/>
+    <Property name="orientation" value="-0.895519 0 -0.445031 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-6477.68 1887.38 3791.6"/>
+    <Property name="orientation" value="0.940726 0 0.339167 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-6237.88 1896.51 3589.41"/>
+    <Property name="orientation" value="0.99733 0 0.0730264 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-7009.91 1922.81 4795.97"/>
+    <Property name="orientation" value="0.826205 0.0462727 0.559269 -0.0496269"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块02.mesh"/>
+    <Property name="position" value="-6951.62 1911.72 4608.22"/>
+    <Property name="orientation" value="-0.718144 -0.0400575 -0.692285 0.0583607"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块04.mesh"/>
+    <Property name="position" value="-7091.29 1892.88 5282.14"/>
+    <Property name="orientation" value="0.783073 0.0204183 0.62104 0.026272"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块01.mesh"/>
+    <Property name="position" value="-7059.99 1909.25 5018.1"/>
+    <Property name="orientation" value="0.859071 0 0.511853 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="-4944.65 1834.89 3430.4"/>
+    <Property name="orientation" value="0.937939 -0.0243119 -0.344541 -0.0312507"/>
+    <Property name="scale" value="1 0.769231 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院02_垂帘.mesh"/>
+    <Property name="position" value="-3261.14 1873.48 4196.96"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院03.mesh"/>
+    <Property name="position" value="-12655.1 5646.29 -5175.83"/>
+    <Property name="orientation" value="0.99991 0 -0.0132993 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院02_垂帘.mesh"/>
+    <Property name="position" value="3455.31 1873.48 4196.97"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院03_垂帘.mesh"/>
+    <Property name="position" value="-12655.1 5646.29 -5175.83"/>
+    <Property name="orientation" value="0.99991 0 -0.0132993 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院地灯.mesh"/>
+    <Property name="position" value="-14427.7 3855.24 305.155"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内回廊.mesh"/>
+    <Property name="position" value="3304.48 2757.33 -8675.59"/>
+    <Property name="orientation" value="0.70611 0 -0.7081 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外回廊.mesh"/>
+    <Property name="position" value="8894.95 1817.61 9954.68"/>
+    <Property name="orientation" value="0.171091 0 0.985258 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外回廊_挂件.mesh"/>
+    <Property name="position" value="8894.95 1817.61 9954.68"/>
+    <Property name="orientation" value="0.171091 0 0.985258 0"/>
+    <Property name="transparency" value="0.02"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外石灯.mesh"/>
+    <Property name="position" value="3043.88 1870.37 5595.57"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石台阶.mesh"/>
+    <Property name="position" value="-0.73779 1831.55 3575.46"/>
+    <Property name="scale" value="1.075 0.95 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶04.mesh"/>
+    <Property name="position" value="8228.05 3242.52 -3500.97"/>
+    <Property name="orientation" value="0.873376 0.0393473 -0.484741 0.0263496"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_门派主建.mesh"/>
+    <Property name="position" value="5.458 2666.67 -3575.74"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_花坛.mesh"/>
+    <Property name="position" value="-1153.46 2612.43 2393.5"/>
+    <Property name="scale" value="1.452 1.452 1.452"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_花坛.mesh"/>
+    <Property name="position" value="953.631 2612.43 2388.83"/>
+    <Property name="scale" value="1.452 1.452 1.452"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_小枫树02.mesh"/>
+    <Property name="position" value="2190.26 1835.92 7650"/>
+    <Property name="orientation" value="0.964507 0 -0.264072 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_野外亭子.mesh"/>
+    <Property name="position" value="-9179.05 1724.69 6355.78"/>
+    <Property name="orientation" value="0.962186 0 0.272395 0"/>
+    <Property name="scale" value="0.95 0.95 0.95"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_观景亭.mesh"/>
+    <Property name="position" value="-4903.75 2619.67 762.48"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_装饰墙.mesh"/>
+    <Property name="position" value="-11714.4 1792.33 4431.08"/>
+    <Property name="orientation" value="0.877882 0 0.478872 0"/>
+    <Property name="scale" value="0.757576 0.757576 0.757576"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_装饰墙.mesh"/>
+    <Property name="position" value="-13762.5 2466.42 3432.6"/>
+    <Property name="orientation" value="0.521628 0 0.853172 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="2089 2757.67 -9411"/>
+    <Property name="orientation" value="1 0 5.96046e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="2089 2757.67 -8834"/>
+    <Property name="orientation" value="-4.47035e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内拼接地砖.mesh"/>
+    <Property name="position" value="8 2742.67 -3286"/>
+    <Property name="scale" value="2 2 2.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="2087.52 2970.77 -8858.21"/>
+    <Property name="scale" value="7 7 7"/>
+    <Property name="diffuse" value="0.941176 0.486275 0.215686 1"/>
+    <Property name="intensity" value="0.5"/>
+    <Property name="size" value="1.5"/>
+    <Property name="begin brightness" value="0.5"/>
+    <Property name="end brightness" value="4"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="2089 2968.65 -9387"/>
+    <Property name="scale" value="7 7 7"/>
+    <Property name="diffuse" value="0.941176 0.486275 0.215686 1"/>
+    <Property name="intensity" value="0.5"/>
+    <Property name="size" value="1.5"/>
+    <Property name="begin brightness" value="0.5"/>
+    <Property name="end brightness" value="4"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-2081 2968.65 -8857"/>
+    <Property name="scale" value="7 7 7"/>
+    <Property name="diffuse" value="0.941176 0.486275 0.215686 1"/>
+    <Property name="intensity" value="0.5"/>
+    <Property name="size" value="1.5"/>
+    <Property name="begin brightness" value="0.5"/>
+    <Property name="end brightness" value="4"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-2079.52 2966.53 -9385.79"/>
+    <Property name="scale" value="7 7 7"/>
+    <Property name="diffuse" value="0.941176 0.486275 0.215686 1"/>
+    <Property name="intensity" value="0.5"/>
+    <Property name="size" value="1.5"/>
+    <Property name="begin brightness" value="0.5"/>
+    <Property name="end brightness" value="4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台.mesh"/>
+    <Property name="position" value="11819.8 1403.9 6886.42"/>
+    <Property name="orientation" value="0.763528 0 -0.645779 0"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台_垂帘.mesh"/>
+    <Property name="position" value="11821.2 1404.37 6889.81"/>
+    <Property name="orientation" value="0.763528 0 -0.645779 0"/>
+    <Property name="scale" value="1.36364 1.36364 1.36364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="11621 1780.2 5349.03"/>
+    <Property name="orientation" value="-0.975608 0 0.219516 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="12971.6 1692.99 8106.88"/>
+    <Property name="orientation" value="0.45955 0 0.888151 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02.mesh"/>
+    <Property name="position" value="13924.7 1657.73 5116.82"/>
+    <Property name="orientation" value="-0.664207 -0.00339113 -0.736307 0.129122"/>
+    <Property name="scale" value="1.18182 1.18182 1.18182"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石台阶01.mesh"/>
+    <Property name="position" value="8565.32 3402.65 -3750.67"/>
+    <Property name="orientation" value="0.875705 0.0283234 -0.481725 0.0161232"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="7627.7 2789.25 -2310.59"/>
+    <Property name="orientation" value="0.966116 0.0347701 0.254647 0.0237487"/>
+    <Property name="scale" value="0.833333 0.757576 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="6584.54 2773.31 -3235.34"/>
+    <Property name="orientation" value="0.809201 0.0229539 -0.584673 -0.0531444"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树03.mesh"/>
+    <Property name="position" value="9201.96 3816.43 -3402.86"/>
+    <Property name="orientation" value="0.968504 -0.0260193 -0.247521 0.00690453"/>
+    <Property name="scale" value="1.87 1.87 1.87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="8720.7 4344.9 -5195.58"/>
+    <Property name="orientation" value="-0.111841 0 0.993726 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_灯笼.mesh"/>
+    <Property name="position" value="5.458 2632.89 -3575.74"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-4826.22 2905.84 -2882.25"/>
+    <Property name="orientation" value="1.00001 0 -3.57628e-006 0"/>
+    <Property name="scale" value="1.87 0.833333 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-5877.97 2687.67 -3003.42"/>
+    <Property name="orientation" value="1.00001 0 -3.57628e-006 0"/>
+    <Property name="scale" value="1.7 0.833333 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="4810.82 2557.71 -2952.12"/>
+    <Property name="orientation" value="1.00001 0 -3.57628e-006 0"/>
+    <Property name="scale" value="1.87 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="5925.66 2536.95 -3002.59"/>
+    <Property name="orientation" value="1.00001 0 -3.57628e-006 0"/>
+    <Property name="scale" value="1.7 0.916666 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="4946.27 2499.51 -1554.07"/>
+    <Property name="orientation" value="0.997015 0 0.0772896 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="6016.87 2521.37 -1728.15"/>
+    <Property name="orientation" value="0.980031 0 0.19888 0"/>
+    <Property name="scale" value="0.803479 0.803479 0.803479"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="5570.2 2353.68 -1480.98"/>
+    <Property name="orientation" value="0.991145 0 0.13283 0"/>
+    <Property name="scale" value="1.573 1.21 1.21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="-5986.15 2576.37 -1700.11"/>
+    <Property name="orientation" value="0.994842 0 -0.101505 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="-5427.41 2432.03 -1412.97"/>
+    <Property name="orientation" value="0.998957 0 -0.0458073 0"/>
+    <Property name="scale" value="1.573 1.21 1.21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="-4922.45 2599.72 -1487.91"/>
+    <Property name="orientation" value="0.999784 0 0.0211662 0"/>
+    <Property name="scale" value="0.803479 0.803479 0.803479"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_程式瀑布_水面"/>
+    <Property name="position" value="-5845.58 2552.54 -2001.35"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_程式瀑布_水面"/>
+    <Property name="position" value="-4801.41 2562.81 -1900"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_程式瀑布_水面"/>
+    <Property name="position" value="4802.42 2568.67 -1968.9"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_程式瀑布_水面"/>
+    <Property name="position" value="5939.92 2538.04 -2005.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_祈门.mesh"/>
+    <Property name="position" value="-137.245 4386.99 -37082.4"/>
+    <Property name="orientation" value="1.2666e-007 0 1 0"/>
+    <Property name="scale" value="0.8 0.7 0.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石板路.mesh"/>
+    <Property name="position" value="0 2673.46 -302"/>
+    <Property name="scale" value="1 0.25641 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石板路.mesh"/>
+    <Property name="position" value="0 2673.46 902"/>
+    <Property name="scale" value="1 0.25641 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石板路.mesh"/>
+    <Property name="position" value="0 2673.46 2106"/>
+    <Property name="scale" value="1 0.25641 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石板路.mesh"/>
+    <Property name="position" value="0 2673.46 -1504"/>
+    <Property name="scale" value="1 0.25641 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/至尊战场_小战场石桥02.mesh"/>
+    <Property name="position" value="2000 5047.21 -4464.41"/>
+    <Property name="orientation" value="-0.236765 0 0.97156 0"/>
+    <Property name="scale" value="1.2 4.2 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/至尊战场_小战场石桥02.mesh"/>
+    <Property name="position" value="-2106.96 4883.82 -4657.34"/>
+    <Property name="orientation" value="0.973545 0 0.228458 0"/>
+    <Property name="scale" value="1.2 4.2 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="6002.38 5584.65 -10700"/>
+    <Property name="orientation" value="0.113841 0 0.993495 0"/>
+    <Property name="scale" value="0.606061 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="8110.23 4088.85 -3501.32"/>
+    <Property name="scale" value="30 30 30"/>
+    <Property name="diffuse" value="0.415686 0.709804 0.560784 1"/>
+    <Property name="intensity" value="0.8"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花01.mesh"/>
+    <Property name="position" value="13169.7 1843.14 9832.84"/>
+    <Property name="orientation" value="0.436313 0 -0.899796 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花01.mesh"/>
+    <Property name="position" value="9614.29 1827.05 6544.92"/>
+    <Property name="orientation" value="-0.619525 0 0.784977 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花04.mesh"/>
+    <Property name="position" value="5902.54 1822.53 6155.97"/>
+    <Property name="orientation" value="-0.726144 0.00337487 0.687516 0.00356448"/>
+    <Property name="scale" value="0.442105 0.442105 0.442105"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="1450.76 1870.03 3687.72"/>
+    <Property name="orientation" value="0.590836 0 0.806791 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_松树01.mesh"/>
+    <Property name="position" value="1324.79 1856.32 3072.49"/>
+    <Property name="orientation" value="-0.979464 0 0.201621 0"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树03.mesh"/>
+    <Property name="position" value="1518.74 1870.03 4232.38"/>
+    <Property name="orientation" value="0.938327 0 -0.34575 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="1771.62 1826.08 4915.77"/>
+    <Property name="orientation" value="0.895924 0 -0.444208 0"/>
+    <Property name="scale" value="0.87 0.87 0.87"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="10232.9 1844.56 4218.54"/>
+    <Property name="orientation" value="0.863763 -0.0380867 0.501068 -0.0371321"/>
+    <Property name="scale" value="0.878906 0.878906 0.878906"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花01.mesh"/>
+    <Property name="position" value="6819.14 1839.21 5326.52"/>
+    <Property name="orientation" value="0.94189 0 0.33592 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外木地灯.mesh"/>
+    <Property name="position" value="-971 1863.07 6751"/>
+    <Property name="orientation" value="0.707106 0 -0.707107 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外木地灯.mesh"/>
+    <Property name="position" value="964.447 1869.16 6750.94"/>
+    <Property name="orientation" value="0.707105 0 0.707107 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="9347.06 4360.67 -6154.28"/>
+    <Property name="orientation" value="0.984347 0.0393825 0.00220028 -0.171747"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="2900 4302.18 -8700"/>
+    <Property name="scale" value="30 30 30"/>
+    <Property name="diffuse" value="0.933333 0.776471 0.6 1"/>
+    <Property name="size" value="0.7"/>
+    <Property name="end brightness" value="8"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-2896.76 4302.18 -8700"/>
+    <Property name="scale" value="30 30 30"/>
+    <Property name="diffuse" value="0.933333 0.776471 0.6 1"/>
+    <Property name="size" value="0.7"/>
+    <Property name="end brightness" value="8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-6617.49 1729.6 1037.95"/>
+    <Property name="orientation" value="0.992092 0 -0.125594 0"/>
+    <Property name="scale" value="2.1727 0.434783 0.728"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头01.mesh"/>
+    <Property name="position" value="-3917.67 2004.75 1913.08"/>
+    <Property name="orientation" value="0.995439 0.0528443 0.073387 -0.030386"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头02.mesh"/>
+    <Property name="position" value="-3880.89 1684.2 -1292.81"/>
+    <Property name="orientation" value="0.696886 -0.0215357 -0.716446 0.0244112"/>
+    <Property name="scale" value="1 1.4 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头03.mesh"/>
+    <Property name="position" value="-1465.86 1939.53 2351.05"/>
+    <Property name="orientation" value="0.0324392 -0.0147757 0.996988 -0.0688956"/>
+    <Property name="scale" value="1 1.1 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头02.mesh"/>
+    <Property name="position" value="1512.9 1654.01 2277.96"/>
+    <Property name="orientation" value="0.997902 -0.00162044 -0.0276211 0.0585438"/>
+    <Property name="scale" value="0.909091 1.4 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头01.mesh"/>
+    <Property name="position" value="2825.18 1977.79 2756.7"/>
+    <Property name="orientation" value="0.720689 0.0123037 0.69307 -0.0106564"/>
+    <Property name="scale" value="0.555556 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头02.mesh"/>
+    <Property name="position" value="3475.44 1718.45 1860.01"/>
+    <Property name="orientation" value="0.690788 0.0275549 0.721822 0.0321017"/>
+    <Property name="scale" value="1 1.4 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头01.mesh"/>
+    <Property name="position" value="4000.65 2074.83 -1338.33"/>
+    <Property name="orientation" value="0.062521 0.00262075 0.996326 -0.0585076"/>
+    <Property name="scale" value="0.625 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头02.mesh"/>
+    <Property name="position" value="-4231.76 956.147 6598"/>
+    <Property name="orientation" value="0.997839 -0.00174368 -0.0297218 0.05854"/>
+    <Property name="scale" value="0.606061 1.4 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头03.mesh"/>
+    <Property name="position" value="-5172.24 1219.18 6602.19"/>
+    <Property name="orientation" value="0.238299 0.0229057 0.967933 -0.0761343"/>
+    <Property name="scale" value="0.526316 1.1 0.591716"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花05.mesh"/>
+    <Property name="position" value="5485.38 1834.27 6362.69"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头02.mesh"/>
+    <Property name="position" value="-3308.13 937.894 6625.07"/>
+    <Property name="orientation" value="0.991208 0.0139318 -0.0764002 0.107039"/>
+    <Property name="scale" value="0.550965 1.4 0.694444"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_01.mesh"/>
+    <Property name="position" value="-3207.71 1758.69 7336.87"/>
+    <Property name="orientation" value="-0.15901 -0.188526 0.96695 0.0646487"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花05.mesh"/>
+    <Property name="position" value="7249.1 1838.8 5748.85"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花05.mesh"/>
+    <Property name="position" value="9015.12 1835.97 6344.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花05.mesh"/>
+    <Property name="position" value="10120.2 1870.96 6385.71"/>
+    <Property name="orientation" value="0.993315 0.00245779 -0.101243 0.055258"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-9347.1 2867.01 -769.548"/>
+    <Property name="orientation" value="0.911986 0 0.410217 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="-12220.2 3789.39 -1265.86"/>
+    <Property name="orientation" value="0.268794 0.0294528 -0.961769 -0.0433577"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-12505.7 2969.55 2345.08"/>
+    <Property name="orientation" value="-0.18407 0 0.982905 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="-13254.9 2593.9 3797.47"/>
+    <Property name="orientation" value="-0.629349 -0.0581782 -0.773606 -0.045472"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="-13526.1 2739.45 3401.36"/>
+    <Property name="orientation" value="0.860384 -0.0182747 -0.50811 -0.0351242"/>
+    <Property name="scale" value="1 0.769231 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="-13965 2566.34 3391.34"/>
+    <Property name="orientation" value="0.937939 -0.0243119 -0.344541 -0.0312507"/>
+    <Property name="scale" value="1 0.769231 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="6000.25 2481.21 -450.041"/>
+    <Property name="orientation" value="0.802197 -0.0527628 0.590825 -0.0678796"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石05.mesh"/>
+    <Property name="position" value="9774.46 2497.35 2208.56"/>
+    <Property name="orientation" value="0.871341 0 -0.490676 0"/>
+    <Property name="scale" value="2.2 1.57143 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01.mesh"/>
+    <Property name="position" value="-12207 5160.05 -7119.53"/>
+    <Property name="orientation" value="0.765936 0.265005 0.584594 0.0370047"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="-4910.54 1937.33 3311.5"/>
+    <Property name="orientation" value="0.85723 0 -0.514933 0"/>
+    <Property name="scale" value="0.888887 0.888887 0.888887"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="-5111.56 1872.84 5481.01"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="10747.6 2103.15 6201.85"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶03.mesh"/>
+    <Property name="position" value="10461 1897.56 6403.91"/>
+    <Property name="orientation" value="-0.703198 0 -0.710995 0"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="10654.2 1827.18 5617.42"/>
+    <Property name="orientation" value="0.728649 0 -0.684887 0"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="11394.4 2036.58 6105.5"/>
+    <Property name="orientation" value="0.768225 0 -0.640181 0"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台01.mesh"/>
+    <Property name="position" value="8936.78 1823.41 8174.97"/>
+    <Property name="orientation" value="0.132143 1.91305e-006 -0.991221 6.59647e-007"/>
+    <Property name="scale" value="0.826446 0.826446 0.826446"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台01.mesh"/>
+    <Property name="position" value="8336.37 1815.66 8059.83"/>
+    <Property name="orientation" value="0.355533 1.48874e-006 -0.934657 8.72435e-008"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台01.mesh"/>
+    <Property name="position" value="7738.76 1822.92 8354.04"/>
+    <Property name="orientation" value="0.43592 2.48849e-006 -0.899976 9.42498e-007"/>
+    <Property name="scale" value="0.826446 0.826446 0.826446"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台01.mesh"/>
+    <Property name="position" value="6785 1822.6 8557.12"/>
+    <Property name="orientation" value="0.550296 4.73857e-006 -0.834957 2.98396e-006"/>
+    <Property name="scale" value="0.757576 0.757576 0.757576"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水上露台01.mesh"/>
+    <Property name="position" value="9407.25 1809.48 7881.49"/>
+    <Property name="orientation" value="0.22446 1.3387e-006 -0.974473 -2.57168e-007"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_荷花03.mesh"/>
+    <Property name="position" value="8999.95 1821.04 7802.87"/>
+    <Property name="orientation" value="0.760133 2.42151e-006 -0.649749 -1.03623e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_荷花03.mesh"/>
+    <Property name="position" value="8147.09 1825.29 8445.73"/>
+    <Property name="orientation" value="0.989641 1.49411e-006 -0.143488 -2.16913e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_荷花03.mesh"/>
+    <Property name="position" value="7010.27 1826.54 8470.08"/>
+    <Property name="orientation" value="0.359047 -2.95788e-006 0.933309 1.57952e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="桃花岛/桃花岛_荷花03.mesh"/>
+    <Property name="position" value="11958.2 1818.76 10856.6"/>
+    <Property name="orientation" value="0.781756 0 0.623582 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="8315.84 2579.07 -5461.97"/>
+    <Property name="orientation" value="-0.21964 -0.0182817 0.975373 0.00839543"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="12050.8 1101.59 -938.168"/>
+    <Property name="orientation" value="0.657355 0 0.753572 0"/>
+    <Property name="scale" value="0.578704 0.478267 0.578704"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="8752.92 2931.55 -6736.22"/>
+    <Property name="orientation" value="-0.893759 0.0125512 -0.448079 0.0157215"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_榆树02.mesh"/>
+    <Property name="position" value="-13730.6 2967.49 2721.13"/>
+    <Property name="orientation" value="0.758072 -0.114839 -0.64108 0.0337879"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石05.mesh"/>
+    <Property name="position" value="-12811.3 3057.64 2249.7"/>
+    <Property name="orientation" value="0.50058 0 0.865689 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石01.mesh"/>
+    <Property name="position" value="-12311.6 2942.36 2592.2"/>
+    <Property name="orientation" value="-0.99432 0 -0.106439 0"/>
+    <Property name="scale" value="0.641025 0.641024 0.641025"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石05.mesh"/>
+    <Property name="position" value="9519.72 4235.41 -6232.37"/>
+    <Property name="orientation" value="-0.77093 0 -0.636914 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_文房桌.mesh"/>
+    <Property name="position" value="-16629.4 4070.1 -269.087"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_画缸.mesh"/>
+    <Property name="position" value="-3732.29 2029.42 3707.37"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_画窗.mesh"/>
+    <Property name="position" value="-3553.24 2029.42 3673.14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_衣架.mesh"/>
+    <Property name="position" value="-16197.7 4072.31 -1281.97"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_簸箕01.mesh"/>
+    <Property name="position" value="-15290.9 3616.03 2043.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_簸箕03.mesh"/>
+    <Property name="position" value="-15030.6 3614.52 2090.59"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_簸箕02.mesh"/>
+    <Property name="position" value="2391.48 2031.88 5284.79"/>
+    <Property name="orientation" value="0.960368 0 -0.278736 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="10857.8 1110.57 -2165.96"/>
+    <Property name="orientation" value="0.998055 0.0347035 -0.0400966 -0.0328022"/>
+    <Property name="scale" value="0.714286 0.420168 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="10117.8 751.15 -2723.14"/>
+    <Property name="orientation" value="0.99775 0.0349299 -0.0470133 -0.0325608"/>
+    <Property name="scale" value="0.714286 0.420168 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="9862.72 1826.97 -3305.42"/>
+    <Property name="orientation" value="0.498171 0.0462532 -0.865762 0.0118724"/>
+    <Property name="scale" value="0.463822 0.272836 0.463822"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="7390.69 1875.78 716.241"/>
+    <Property name="orientation" value="0.600131 0 -0.799904 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石01.mesh"/>
+    <Property name="position" value="7951.62 1511 1148.05"/>
+    <Property name="orientation" value="0.752774 0 -0.658292 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="10989.1 1064.44 -1438.53"/>
+    <Property name="orientation" value="0.892599 0.0111278 -0.450541 -0.0122283"/>
+    <Property name="scale" value="0.714286 0.420168 0.510204"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="7340.29 5536.29 -6305.28"/>
+    <Property name="orientation" value="-0.245747 0 0.969328 0"/>
+    <Property name="scale" value="1.76 1.76 1.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="9746.4 2417 2208.98"/>
+    <Property name="orientation" value="0.660096 -0.0393704 -0.748816 0.0446619"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石05.mesh"/>
+    <Property name="position" value="9663.12 2367.79 -1251.47"/>
+    <Property name="orientation" value="0.871341 0 -0.490676 0"/>
+    <Property name="scale" value="2.2 1.57143 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="4467.79 2421 -108.339"/>
+    <Property name="orientation" value="0.530812 0 -0.847488 0"/>
+    <Property name="scale" value="0.833333 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石01.mesh"/>
+    <Property name="position" value="4005.38 2210.25 -202.184"/>
+    <Property name="orientation" value="0.601947 -0.00540489 -0.797697 -0.0363335"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_01.mesh"/>
+    <Property name="position" value="5731.23 2473.7 1798.87"/>
+    <Property name="orientation" value="-0.947218 0 0.320596 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="11545 4721.15 -1791.42"/>
+    <Property name="orientation" value="0.864488 -0.0784128 0.488633 -0.0880381"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-2875.16 5192.99 -4092.63"/>
+    <Property name="orientation" value="-0.224905 0 -0.974384 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-8799.86 5728.68 -9519.16"/>
+    <Property name="orientation" value="-0.149765 0 0.988723 0"/>
+    <Property name="scale" value="1.70455 1.70455 1.70455"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天下会武_云"/>
+    <Property name="position" value="12291.1 2820.59 3239"/>
+    <Property name="orientation" value="0.936868 0 -0.349673 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天下会武_云"/>
+    <Property name="position" value="9101.96 2778.67 -817.884"/>
+    <Property name="orientation" value="0.956045 0 -0.2932 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="11974.1 4910.28 -1484.11"/>
+    <Property name="orientation" value="-0.989419 0.0150415 0.0845459 0.116931"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_天下_树枝透光_光点2A"/>
+    <Property name="position" value="11464.5 5746.09 -9400"/>
+    <Property name="orientation" value="0.626876 0.772146 -0.0672353 0.079454"/>
+    <Property name="scale" value="5 5 5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_从刃_通用枫树落叶A"/>
+    <Property name="position" value="9238.42 3722.56 -5022.06"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥03.mesh"/>
+    <Property name="position" value="-4777.43 2612.07 -2558.06"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥04.mesh"/>
+    <Property name="position" value="4914.12 2341.19 -2458.26"/>
+    <Property name="scale" value="1.2 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥02.mesh"/>
+    <Property name="position" value="-5943.9 2609.92 -2762.19"/>
+    <Property name="orientation" value="0.990667 0 -0.136305 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥02.mesh"/>
+    <Property name="position" value="-7259.15 2609.69 -3535.36"/>
+    <Property name="orientation" value="0.922722 0 -0.385468 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥01.mesh"/>
+    <Property name="position" value="-7035.9 2596.26 -2015.09"/>
+    <Property name="orientation" value="0.22228 0 0.974983 0"/>
+    <Property name="scale" value="1.2 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石01.mesh"/>
+    <Property name="position" value="-1285.42 1735.03 3957.55"/>
+    <Property name="orientation" value="0.0106447 0 0.999944 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥04.mesh"/>
+    <Property name="position" value="-7868.53 2309.57 -4078.72"/>
+    <Property name="orientation" value="0.87413 0 -0.485692 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥04.mesh"/>
+    <Property name="position" value="-7351.36 2320.3 -3415.15"/>
+    <Property name="orientation" value="0.908551 0 -0.417775 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥04.mesh"/>
+    <Property name="position" value="-6674.89 2303.93 -2753.15"/>
+    <Property name="orientation" value="0.532609 0 -0.846362 0"/>
+    <Property name="scale" value="1 1 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥04.mesh"/>
+    <Property name="position" value="-7043.68 2301.81 -2009.01"/>
+    <Property name="orientation" value="0.532609 0 -0.846362 0"/>
+    <Property name="scale" value="1 1 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥04.mesh"/>
+    <Property name="position" value="-5984.75 2314.21 -2617.83"/>
+    <Property name="orientation" value="-0.128594 0 -0.991697 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥04.mesh"/>
+    <Property name="position" value="-5160.14 2314.51 -2500"/>
+    <Property name="orientation" value="-0.0803989 0 -0.996762 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_石板桥01镜像.mesh"/>
+    <Property name="position" value="4933.55 2635.47 -2582.93"/>
+    <Property name="orientation" value="0.698178 0 0.715925 0"/>
+    <Property name="scale" value="1.3 1.1 1.15"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石台阶.mesh"/>
+    <Property name="position" value="-5.0271 1027.17 7761.6"/>
+    <Property name="scale" value="0.977273 0.95 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_观景亭楼梯.mesh"/>
+    <Property name="position" value="-3544.87 2677.67 756.183"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_小木桥.mesh"/>
+    <Property name="position" value="5720.07 2544.89 610.829"/>
+    <Property name="orientation" value="0.802408 0 -0.596776 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03变色02.mesh"/>
+    <Property name="position" value="-10638.6 1760.83 6624.74"/>
+    <Property name="orientation" value="0.356918 0 0.934135 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色01.mesh"/>
+    <Property name="position" value="-8454.11 1879.47 5508.67"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树02变色01.mesh"/>
+    <Property name="position" value="-17780.2 2945.61 1292.75"/>
+    <Property name="orientation" value="0.767056 -0.0385785 0.611087 0.191587"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_01.mesh"/>
+    <Property name="position" value="-1874.37 1872.38 5367.07"/>
+    <Property name="orientation" value="-0.413116 0 -0.910679 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-11307.1 2766.83 -3216.36"/>
+    <Property name="orientation" value="-0.893759 0.0125512 -0.448079 0.0157215"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-11104.7 2785.97 -5026.06"/>
+    <Property name="orientation" value="-0.446678 -0.0157412 0.894464 0.0125265"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-11244.9 2555.78 -6517.49"/>
+    <Property name="orientation" value="-0.626051 -0.0127298 0.779515 0.0155773"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-12473.5 2440.71 -7554.94"/>
+    <Property name="orientation" value="-0.937065 -0.00294868 0.348561 0.0199"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-13769.6 2474.16 -7345.29"/>
+    <Property name="orientation" value="-0.989672 0.00692502 -0.141899 0.0188879"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-14953.2 2753.67 -6630.84"/>
+    <Property name="orientation" value="-0.997167 0.00558863 -0.072416 0.0193255"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-15330 2422.68 -5329.32"/>
+    <Property name="orientation" value="0.383758 0.0165699 -0.923207 -0.0114082"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-16295.5 631.291 -4676.38"/>
+    <Property name="orientation" value="-0.876873 0.0131149 -0.480292 0.0152548"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-14625.5 2705.81 -4331.33"/>
+    <Property name="orientation" value="-0.363468 0.0198505 -0.931381 0.00326584"/>
+    <Property name="scale" value="4.8 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-13208.2 2746.95 -3297.12"/>
+    <Property name="orientation" value="-0.521193 0.01897 -0.853195 0.00669688"/>
+    <Property name="scale" value="5.28 5.28 4.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="-5214.99 1873.03 4067.47"/>
+    <Property name="orientation" value="0.854889 0 -0.518812 0"/>
+    <Property name="scale" value="3.287 3.287 3.287"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-3556.11 2493.67 4311.96"/>
+    <Property name="scale" value="40 25 25"/>
+    <Property name="diffuse" value="0.945098 0.470588 0.188235 1"/>
+    <Property name="intensity" value="0.8"/>
+    <Property name="size" value="1.5"/>
+    <Property name="end brightness" value="8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="-7145.94 2508.02 146.677"/>
+    <Property name="orientation" value="-0.411859 0 -0.911247 0"/>
+    <Property name="scale" value="0.833333 1.1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="-7366.95 2343.7 965.157"/>
+    <Property name="orientation" value="0.98267 0 -0.185365 0"/>
+    <Property name="scale" value="0.833333 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="-7263.23 2745.76 4.74438"/>
+    <Property name="orientation" value="-0.991492 0 0.130161 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="-7022.77 2593.74 -239.968"/>
+    <Property name="orientation" value="-0.988719 -0.0300261 0.036255 0.142196"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石01.mesh"/>
+    <Property name="position" value="-7551.75 1196.98 1063.26"/>
+    <Property name="orientation" value="0.966389 -0.0442316 0.246939 -0.0563487"/>
+    <Property name="scale" value="1 1.9 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石05.mesh"/>
+    <Property name="position" value="-12054.7 3630.14 -2006.85"/>
+    <Property name="orientation" value="-0.706753 0 0.707471 0"/>
+    <Property name="scale" value="2.91667 4.08333 2.91667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="-12904.8 3347.73 -1797.37"/>
+    <Property name="orientation" value="-0.124925 -0.0734257 -0.989418 -0.00781834"/>
+    <Property name="scale" value="3.12 3.12 2.83636"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="-13428.5 3553.95 -2500"/>
+    <Property name="orientation" value="0.92136 -0.0269212 -0.381643 0.0687585"/>
+    <Property name="scale" value="3.12 3.12 2.83636"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="-11096.9 3270.84 -2074.21"/>
+    <Property name="orientation" value="-0.93972 -0.0260754 -0.333892 -0.0690837"/>
+    <Property name="scale" value="3.12 3.12 2.83636"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_观景亭_垂帘.mesh"/>
+    <Property name="position" value="-4903.75 2619.67 762.48"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_别院地灯.mesh"/>
+    <Property name="position" value="-14399.7 3873.94 -998.558"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="2200 1874.91 8000"/>
+    <Property name="orientation" value="0.971353 0 -0.237643 0"/>
+    <Property name="scale" value="2.24852 2.24852 2.24852"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="1500 1871.9 7600"/>
+    <Property name="orientation" value="0.87026 0 -0.492594 0"/>
+    <Property name="scale" value="3.64098 3.64098 3.64098"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="1484.01 1873.06 7922.69"/>
+    <Property name="orientation" value="-0.00797983 0 -0.999968 0"/>
+    <Property name="scale" value="2.86078 2.86078 2.86078"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="2446.15 1871.92 7205.44"/>
+    <Property name="orientation" value="0.87026 0 -0.492594 0"/>
+    <Property name="scale" value="3.64098 3.64098 3.64098"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶.mesh"/>
+    <Property name="position" value="2397.05 1873.08 7432.82"/>
+    <Property name="orientation" value="-0.00797983 0 -0.999968 0"/>
+    <Property name="scale" value="2.86078 2.86078 2.86078"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="2010.91 1874.9 7100.11"/>
+    <Property name="orientation" value="0.231326 0 -0.972876 0"/>
+    <Property name="scale" value="2.24852 2.24852 2.24852"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="2500 1874.92 7700"/>
+    <Property name="orientation" value="0.451545 0 0.892249 0"/>
+    <Property name="scale" value="2.24852 2.24852 2.24852"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树落叶01.mesh"/>
+    <Property name="position" value="2100 1874.9 7300"/>
+    <Property name="orientation" value="0.971353 0 -0.237643 0"/>
+    <Property name="scale" value="2.24852 2.24852 2.24852"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆05.mesh"/>
+    <Property name="position" value="3312.72 4401.38 -8284.98"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内灯笼灯杆05.mesh"/>
+    <Property name="position" value="3306.59 4405.33 -9062.47"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色02.mesh"/>
+    <Property name="position" value="12561.3 3848.62 58.7855"/>
+    <Property name="orientation" value="0.826587 -0.0134842 -0.542065 0.150682"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树01变色01.mesh"/>
+    <Property name="position" value="9959.2 3332.33 -2661.79"/>
+    <Property name="orientation" value="0.950219 0.244687 -0.192121 -0.0155619"/>
+    <Property name="scale" value="0.641026 0.641026 0.641026"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="10758.7 4443.53 -2696.56"/>
+    <Property name="orientation" value="0.864488 -0.0784128 0.488633 -0.0880381"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_枫树03变色02.mesh"/>
+    <Property name="position" value="10498.9 2626.97 -1818.53"/>
+    <Property name="orientation" value="0.821092 -0.077458 0.529662 0.198054"/>
+    <Property name="scale" value="0.757576 0.757576 0.757576"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_榆树01.mesh"/>
+    <Property name="position" value="11306.4 2474.64 322.75"/>
+    <Property name="orientation" value="-0.859682 -0.0241154 0.47419 -0.188348"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="10625.7 4266.48 -2456.31"/>
+    <Property name="orientation" value="0.713802 0 -0.700349 0"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="10011 4004.28 -3253.21"/>
+    <Property name="orientation" value="0.244438 0 -0.969664 0"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="13340.1 2231.12 2500"/>
+    <Property name="orientation" value="0.353577 -0.116556 0.927944 -0.0177198"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树01.mesh"/>
+    <Property name="position" value="6035.32 5289.09 -4965.96"/>
+    <Property name="orientation" value="0.84474 0.120277 -0.481618 -0.199935"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="3109.02 8527.44 -7235.24"/>
+    <Property name="orientation" value="-0.0111087 0 -0.999919 0"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石01.mesh"/>
+    <Property name="position" value="-5740.28 1260.18 1018.48"/>
+    <Property name="orientation" value="0.551818 -0.0705914 0.830887 -0.0121839"/>
+    <Property name="scale" value="1 1.9 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_装饰墙.mesh"/>
+    <Property name="position" value="7790.27 1925.93 958.798"/>
+    <Property name="orientation" value="0.622676 0 -0.78248 0"/>
+    <Property name="scale" value="0.757575 0.757575 0.757575"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石01.mesh"/>
+    <Property name="position" value="9245.17 1880.57 1500"/>
+    <Property name="orientation" value="-0.682105 0 0.731264 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_装饰墙.mesh"/>
+    <Property name="position" value="9768.87 2266.47 1653.76"/>
+    <Property name="orientation" value="0.73785 0 -0.674965 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-5773.81 1840.38 4654.02"/>
+    <Property name="orientation" value="-0.190227 0 -0.981744 0"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="congren_DL.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_天下_树枝透光_光束"/>
+    <Property name="position" value="3192.96 2986.68 6981.82"/>
+    <Property name="orientation" value="-0.241695 -0.18215 -0.353928 0.884956"/>
+    <Property name="scale" value="2.51383 2.51383 2.51383"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="8700 2163.57 3300"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.27451 0.470588 0.52549 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="200"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="6"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.02"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.06"/>
+    <Property name="ShaderParams.Big Waves Scale" value="2"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="9299.48 1868.38 2288.86"/>
+    <Property name="orientation" value="0.0965682 -0.0733402 -0.992586 0.00858309"/>
+    <Property name="scale" value="2.31 2.31 2.31"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="5522.23 1733.92 3204.04"/>
+    <Property name="orientation" value="0.932598 0 0.360926 0"/>
+    <Property name="scale" value="1.9 1.52 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="7380.38 1921.34 2568.81"/>
+    <Property name="orientation" value="-0.884276 0.0199757 0.465294 0.0341855"/>
+    <Property name="scale" value="1.56 1.80001 1.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石01.mesh"/>
+    <Property name="position" value="7470.7 2359.44 2380.01"/>
+    <Property name="orientation" value="0.548823 0 0.83594 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石01.mesh"/>
+    <Property name="position" value="7621.59 2391.92 2286.88"/>
+    <Property name="orientation" value="-0.099991 0 0.99499 0"/>
+    <Property name="scale" value="1 1 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="7357.75 2366.92 2504.04"/>
+    <Property name="orientation" value="0.877167 0 -0.480191 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石01.mesh"/>
+    <Property name="position" value="5077.52 2295.08 2764.21"/>
+    <Property name="orientation" value="0.980798 0 0.195038 0"/>
+    <Property name="scale" value="1 1.2 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="5124.14 2197.25 2984.08"/>
+    <Property name="orientation" value="0.98738 0 0.15839 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="9190.38 2466.51 2436.51"/>
+    <Property name="orientation" value="-0.113385 0 -0.993549 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="4888.91 1808.8 3385.58"/>
+    <Property name="orientation" value="0.185403 0 0.98265 0"/>
+    <Property name="scale" value="0.975 0.975 0.975"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="8419.77 2397.55 2581.65"/>
+    <Property name="orientation" value="0.995668 0 0.0929545 0"/>
+    <Property name="scale" value="1.73078 0.25 0.928571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="9792.48 2389.27 3166.23"/>
+    <Property name="orientation" value="0.907805 0 -0.419388 0"/>
+    <Property name="scale" value="1.73078 0.25 0.928571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="6848.99 2318.6 2604.04"/>
+    <Property name="orientation" value="0.995141 0 -0.0984356 0"/>
+    <Property name="scale" value="1.57344 0.325 0.928571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="5927.82 2257.64 2759.1"/>
+    <Property name="orientation" value="0.911484 0 0.411328 0"/>
+    <Property name="scale" value="1.15385 0.40625 0.928571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="8468.22 1996.65 4541.9"/>
+    <Property name="orientation" value="0.993714 0 -0.111931 0"/>
+    <Property name="scale" value="2.04547 0.25 0.928571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/WM_pubu3.mesh"/>
+    <Property name="position" value="7781.92 2071.72 4140.28"/>
+    <Property name="orientation" value="0.922821 0 -0.385224 0"/>
+    <Property name="scale" value="1.04896 0.203125 0.928571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石05.mesh"/>
+    <Property name="position" value="7486.69 1827.21 3691.1"/>
+    <Property name="orientation" value="0.944426 0.047018 0.278693 0.167837"/>
+    <Property name="scale" value="2.16 2.16 2.16"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="9230.48 1729.72 4406.6"/>
+    <Property name="orientation" value="0.96703 0.0194401 0.243727 0.0712357"/>
+    <Property name="scale" value="1.54 1.54 1.54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="5115.56 1794.49 2937.47"/>
+    <Property name="orientation" value="-0.9754 0.0282485 0.216864 0.0277433"/>
+    <Property name="scale" value="1.56 1.80001 1.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="4575.42 1686.83 3635.57"/>
+    <Property name="orientation" value="0.999989 0 -0.00499785 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="9644.08 1825.57 4203.69"/>
+    <Property name="orientation" value="0.934547 -0.038837 0.353638 -0.00770491"/>
+    <Property name="scale" value="1 1.15385 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_01.mesh"/>
+    <Property name="position" value="9758.88 1810.72 4399.9"/>
+    <Property name="orientation" value="-0.962658 0 -0.270703 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_01.mesh"/>
+    <Property name="position" value="7222.68 1810.55 3819.5"/>
+    <Property name="orientation" value="-0.864638 0 0.502388 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="4422.67 1673.99 4271.46"/>
+    <Property name="orientation" value="-0.0316622 0 -0.999495 0"/>
+    <Property name="scale" value="0.833333 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="8764.95 1754.84 4301.28"/>
+    <Property name="orientation" value="0.0564211 -6.1064e-007 -0.998406 -6.05047e-007"/>
+    <Property name="scale" value="1.54 1.30308 1.54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="8200 1788.21 4200.51"/>
+    <Property name="orientation" value="0.972115 -0.0278388 -0.231136 -0.0281544"/>
+    <Property name="scale" value="1.2 1.38462 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="8200 1878.78 4044.18"/>
+    <Property name="orientation" value="0.974881 -0.0281823 -0.219189 -0.0278107"/>
+    <Property name="scale" value="1 1.15385 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="8600 1867.18 4281.81"/>
+    <Property name="orientation" value="0.996925 -0.0321008 -0.0676566 -0.0231779"/>
+    <Property name="scale" value="1 1.15385 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石04.mesh"/>
+    <Property name="position" value="9000 1851.44 4246.11"/>
+    <Property name="orientation" value="-0.1065 0.0732503 0.991567 -0.00931682"/>
+    <Property name="scale" value="1.54 1.18462 1.54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="6800 1699.95 2225.19"/>
+    <Property name="orientation" value="-0.999163 0.0333708 0.0106747 0.0213089"/>
+    <Property name="scale" value="2.6208 3.02402 2.6208"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="5623.55 1705.01 2360.39"/>
+    <Property name="orientation" value="-0.468101 -0.00277115 0.882792 0.0394968"/>
+    <Property name="scale" value="2.6208 3.02402 2.6208"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-2800 1565.76 8484.95"/>
+    <Property name="orientation" value="0.474792 0 0.880087 0"/>
+    <Property name="scale" value="0.3125 0.3125 0.3125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="6747.91 1121.46 9487.55"/>
+    <Property name="orientation" value="-0.456589 0.0339877 -0.888799 -0.0203103"/>
+    <Property name="scale" value="2.6208 3.02402 2.6208"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="4565.12 1126.18 7303.75"/>
+    <Property name="orientation" value="0.779957 -0.0131285 -0.624576 -0.0373537"/>
+    <Property name="scale" value="2.5 2.88462 2.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-4700 1528.83 9200"/>
+    <Property name="orientation" value="-0.202507 0 0.97928 0"/>
+    <Property name="scale" value="0.892857 0.892857 0.892857"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-15566.5 4255.96 -3755.19"/>
+    <Property name="orientation" value="0.251672 0 -0.967816 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_青苔石03.mesh"/>
+    <Property name="position" value="4720.26 1219.21 5146.9"/>
+    <Property name="orientation" value="0.753247 -0.0390923 0.656542 0.00628104"/>
+    <Property name="scale" value="2.05882 2.37557 2.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="5100 1638.93 3600"/>
+    <Property name="orientation" value="-0.0316622 0 -0.999495 0"/>
+    <Property name="scale" value="0.833333 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_大山石05.mesh"/>
+    <Property name="position" value="5300 1442.01 3800"/>
+    <Property name="orientation" value="-0.598891 0 -0.800825 0"/>
+    <Property name="scale" value="0.833333 1.44 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="6070 1830.89 3168.7"/>
+    <Property name="orientation" value="0.948282 0 0.317449 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="6380.33 1849.04 3100"/>
+    <Property name="orientation" value="0.916179 0 0.400785 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="8047.22 1830.67 4539.08"/>
+    <Property name="orientation" value="0.954658 0 -0.297723 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu5.mesh"/>
+    <Property name="position" value="8700 1828.42 4700"/>
+    <Property name="orientation" value="0.998961 0 0.0457115 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="1700 2670.61 9600"/>
+    <Property name="orientation" value="0.687797 0 -0.725906 0"/>
+    <Property name="scale" value="1.32 1.32 1.32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外木地灯.mesh"/>
+    <Property name="position" value="1304.69 1870.03 5326.26"/>
+    <Property name="orientation" value="0.999999 0 -3.72529e-007 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/小动物_汴京锦鲤03.model"/>
+    <Property name="position" value="9138.31 1694.19 7324.67"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/小动物_汴京锦鲤03.model"/>
+    <Property name="position" value="6757.53 1577.9 7660.51"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.27551 1.27551 1.27551"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/小动物_汴京锦鲤02.model"/>
+    <Property name="position" value="9877.65 1765.82 6117.06"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_heshuiB"/>
+    <Property name="position" value="6812.23 1818.97 4691.07"/>
+    <Property name="orientation" value="0.647576 0 0.761995 0"/>
+    <Property name="scale" value="0.552288 0.552288 0.552288"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_heshuiB"/>
+    <Property name="position" value="8800 2154.88 2986.45"/>
+    <Property name="orientation" value="0.647576 0 0.761995 0"/>
+    <Property name="scale" value="0.424837 0.424837 0.424837"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuB"/>
+    <Property name="position" value="8400 1796.72 4685"/>
+    <Property name="scale" value="1 0.615385 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuA"/>
+    <Property name="position" value="8343.22 2421.92 2190.02"/>
+    <Property name="orientation" value="0.692266 -0.212783 -0.659116 0.202593"/>
+    <Property name="scale" value="0.416667 0.625 1.04278"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuB"/>
+    <Property name="position" value="8400 2150.57 2500"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuB"/>
+    <Property name="position" value="5900 1828.34 2800"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuA"/>
+    <Property name="position" value="5942.4 2461.98 2585.77"/>
+    <Property name="orientation" value="0.930303 -4.07597e-007 -0.366768 -1.72359e-007"/>
+    <Property name="scale" value="0.0968993 0.738636 0.386215"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuB"/>
+    <Property name="position" value="6100 1834.93 2700"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuB"/>
+    <Property name="position" value="6902.45 1833.78 2782.76"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="9887.93 1681.72 4300"/>
+    <Property name="orientation" value="0.265624 0 -0.964076 0"/>
+    <Property name="scale" value="1.4652 1.4652 1.4652"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="10324 1768.03 4318.6"/>
+    <Property name="orientation" value="0.998109 0 0.0614179 0"/>
+    <Property name="scale" value="1.05311 1.26374 1.05311"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_焚香器具03.mesh"/>
+    <Property name="position" value="4394.83 2111.52 5296.09"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_焚香器具01.mesh"/>
+    <Property name="position" value="4674.79 2032.41 5356.89"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_焚香器具04.mesh"/>
+    <Property name="position" value="4329.83 2105.99 5328.99"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼酒桌02.mesh"/>
+    <Property name="position" value="4392.83 2031.96 5204.09"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_焚香器具04.mesh"/>
+    <Property name="position" value="4293.83 2110.54 5287.09"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯谜灯笼串02.mesh"/>
+    <Property name="position" value="4306.4 2000.09 6704.68"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_孔雀纱帘架子.mesh"/>
+    <Property name="position" value="4297.29 1870.03 6882.61"/>
+    <Property name="orientation" value="0.689541 0 -0.724247 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="5792.81 1857.35 8541.54"/>
+    <Property name="orientation" value="0.621525 0 0.783396 0"/>
+    <Property name="scale" value="0.88 0.88 0.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木03.mesh"/>
+    <Property name="position" value="5885.56 1857.35 8531.34"/>
+    <Property name="scale" value="0.947368 0.947368 0.947368"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/汴京_牡丹02.mesh"/>
+    <Property name="position" value="5280.04 1862.16 8258.34"/>
+    <Property name="orientation" value="0.762527 0 0.646956 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/汴京_牡丹02.mesh"/>
+    <Property name="position" value="5170.79 1845.55 8202.46"/>
+    <Property name="orientation" value="-0.35875 0 0.933433 0"/>
+    <Property name="scale" value="0.461538 0.461538 0.461538"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/汴京_牡丹02.mesh"/>
+    <Property name="position" value="4766.37 1823.56 7757.52"/>
+    <Property name="orientation" value="0.983326 0 -0.181832 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京小树灌木.mesh"/>
+    <Property name="position" value="4200 1834.03 5700"/>
+    <Property name="orientation" value="0.918146 0 -0.396242 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="4594.94 1839.43 7224.49"/>
+    <Property name="orientation" value="0.621525 0 0.783396 0"/>
+    <Property name="scale" value="0.676923 0.676923 0.676923"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室外木地灯.mesh"/>
+    <Property name="position" value="-700 1870.03 4500"/>
+    <Property name="orientation" value="0.999999 0 -3.72529e-007 0"/>
+    <Property name="scale" value="1 0.8 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="1200.53 1952.94 9730.11"/>
+    <Property name="orientation" value="0.0598606 -0.0135193 -0.973595 0.219883"/>
+    <Property name="scale" value="1.32 1.32 1.32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="1891.17 5433.06 -6895.78"/>
+    <Property name="orientation" value="-0.990892 0 -0.134619 0"/>
+    <Property name="scale" value="0.318979 0.350877 0.350877"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="1071.5 5395.48 -6451.26"/>
+    <Property name="orientation" value="-0.264307 0 -0.964432 0"/>
+    <Property name="scale" value="0.318979 0.350877 0.350877"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-100.477 5955.65 -6403.28"/>
+    <Property name="orientation" value="-0.990892 0 -0.134619 0"/>
+    <Property name="scale" value="0.318979 0.350877 0.350877"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_站姿.model"/>
+    <Property name="position" value="4167.76 2934.89 6976.82"/>
+    <Property name="orientation" value="0.347137 0 0.937813 0"/>
+    <Property name="scale" value="1.82 1.82 1.82"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_飞姿.model"/>
+    <Property name="position" value="-15752.4 6069.16 8063.21"/>
+    <Property name="orientation" value="-1.04308e-007 0 -1 0"/>
+    <Property name="scale" value="3.4496 3.4496 3.4496"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_站姿.model"/>
+    <Property name="position" value="4236.17 2894.98 7431.34"/>
+    <Property name="orientation" value="0.347137 0 0.937813 0"/>
+    <Property name="scale" value="1.51667 1.51667 1.51667"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="从刃/从刃_乌鸦_站姿.model"/>
+    <Property name="position" value="4164.36 2792.52 7382.13"/>
+    <Property name="orientation" value="0.656774 0 0.754081 0"/>
+    <Property name="scale" value="1.82 1.82 1.82"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_heshuiB"/>
+    <Property name="position" value="8742.76 1813.26 5184.48"/>
+    <Property name="orientation" value="0.647576 0 0.761995 0"/>
+    <Property name="scale" value="0.552288 0.552288 0.552288"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_天下_树枝透光_光束"/>
+    <Property name="position" value="4400 4385.61 8249.86"/>
+    <Property name="orientation" value="-0.241695 -0.18215 -0.353928 0.884956"/>
+    <Property name="scale" value="2.51383 2.51383 2.51383"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="5967.32 3438.11 10287.4"/>
+    <Property name="orientation" value="0.0747392 0 0.997182 0"/>
+    <Property name="scale" value="0.696429 0.696429 0.696429"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/蝴蝶.model"/>
+    <Property name="position" value="4601.91 1935.02 7191.57"/>
+    <Property name="orientation" value="0.861464 0 -0.507819 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/鱼群01.model"/>
+    <Property name="position" value="8603.75 1355.66 6221.02"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/蝴蝶.model"/>
+    <Property name="position" value="4637.38 1962.98 7297.83"/>
+    <Property name="orientation" value="0.924632 0 0.380862 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/wm_小动物松鼠01.model"/>
+    <Property name="position" value="4424.56 1870.96 5804.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花03.mesh"/>
+    <Property name="position" value="7923.98 1832.35 6532.52"/>
+    <Property name="orientation" value="-0.0324088 0 0.999473 0"/>
+    <Property name="scale" value="0.490196 0.490196 0.490196"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_水中落叶.mesh"/>
+    <Property name="position" value="10902 1824.93 4700"/>
+    <Property name="orientation" value="0.728649 0 -0.684887 0"/>
+    <Property name="scale" value="2.73 2.73 2.73"/>
+    <Property name="cast shadows" value="false"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_门派主建01.mesh"/>
+    <Property name="position" value="5.458 2632.89 -3575.74"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_门派主建02.mesh"/>
+    <Property name="position" value="5.458 2632.89 -3575.74"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_门派主建03.mesh"/>
+    <Property name="position" value="5.458 2632.89 -3575.74"/>
+  </Object>
+
+</Scene>

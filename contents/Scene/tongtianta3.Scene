@@ -1,0 +1,1958 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="tongtianta3">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="tongtianta3.Terrain"/>
+
+  <SkySphere enabled="true" filename="tongtianta3.skysphere" objectname="#FairySkySphere"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="background" value="0.101961 0.137255 0.109804"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.101961 0.137255 0.109804"/>
+    <Property name="fog.linear start" value="5000"/>
+    <Property name="fog.linear end" value="15000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.329412 0.376471 0.247059"/>
+    <Property name="specular" value="0 0.192157 0.282353"/>
+    <Property name="direction" value="0.1 -0.4 0.7"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.254902 0.254902 0.254902"/>
+    <Property name="direction" value="0.0407303 -0.292968 -0.704036"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层封边墙.mesh"/>
+    <Property name="position" value="-1900 1600 1700"/>
+    <Property name="orientation" value="0.505835 0 -0.862637 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层封边墙.mesh"/>
+    <Property name="position" value="-1118.72 1500 -396.637"/>
+    <Property name="orientation" value="0.0121452 0 0.999927 0"/>
+    <Property name="scale" value="0.9 1 0.9"/>
+  </Object>
+
+  <Object name="#FairySkySphere" type="SkySphere">
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="0 5600 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层封边墙.mesh"/>
+    <Property name="position" value="2900 1570 600"/>
+    <Property name="orientation" value="0.999969 0 -0.00781536 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔第二层前屏风.mesh"/>
+    <Property name="position" value="42 850 0"/>
+    <Property name="scale" value="1.03 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="4200 1876 6000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="0 4100 7300"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-2300 2244 -2700"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="3380.48 2246 -2789.61"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/宝藏洞供桌.mesh"/>
+    <Property name="position" value="0 1869.32 4768.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="0 2051.05 4769.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/蒲团.mesh"/>
+    <Property name="position" value="35.817 1869 4958.13"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/蒲团.mesh"/>
+    <Property name="position" value="-199.062 1869 4960.29"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/蒲团.mesh"/>
+    <Property name="position" value="232.919 1869.33 4966"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-700 2243 -2700"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="1300 2244 -2700"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="2400 2244 -2700"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-1600 2244 -2700"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="3132.03 2244 3596.63"/>
+    <Property name="orientation" value="2.23517e-008 0 1 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="2332.04 2244 3596.63"/>
+    <Property name="orientation" value="2.23517e-008 0 1 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="3932.04 2244 3596.63"/>
+    <Property name="orientation" value="2.23517e-008 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-1966.67 2226 3673"/>
+    <Property name="orientation" value="5.96046e-008 0 1 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-2766.66 2243.91 3700"/>
+    <Property name="orientation" value="5.96046e-008 0 1 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-3866.67 2245 3700"/>
+    <Property name="orientation" value="5.96046e-008 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-4500 1870 4900"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-4200 1860 7100"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="4200 1870 8000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="2100 1868 6400"/>
+    <Property name="orientation" value="1 0 1.78814e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="-4200 2246.53 7100"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="2100 2068 6400"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="4200 2300 6000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-2400 1867 6400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="1000 1497.8 10100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-900 1501 10100"/>
+    <Property name="orientation" value="0.0717337 0 -0.997424 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="989 1672.72 10079"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="-900 1700 10100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层屏封02.mesh"/>
+    <Property name="position" value="0 850 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层屏封01.mesh"/>
+    <Property name="position" value="0 750 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层封边墙.mesh"/>
+    <Property name="position" value="100 1600 0"/>
+    <Property name="orientation" value="0.866025 0 0.5 0"/>
+    <Property name="scale" value="0.8 1 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层封边墙柱子.mesh"/>
+    <Property name="position" value="-6700 1500 10700"/>
+    <Property name="orientation" value="0.877752 0 0.479112 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层封边墙柱子.mesh"/>
+    <Property name="position" value="12800 1600 500"/>
+    <Property name="orientation" value="0.680086 0 -0.733133 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层石像.mesh"/>
+    <Property name="position" value="100 900 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔飞天雕像.mesh"/>
+    <Property name="position" value="0 700 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层封边墙柱子.mesh"/>
+    <Property name="position" value="6561.61 1500 10977.4"/>
+    <Property name="orientation" value="0.958852 0 0.283907 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层地形.mesh"/>
+    <Property name="position" value="0 850 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="jia_liliang_dz"/>
+    <Property name="position" value="0 2115 4772"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="146 3148 -3900"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="jia_liliang_dz"/>
+    <Property name="position" value="146 3205 -3897.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/宝藏洞供桌.mesh"/>
+    <Property name="position" value="146 2966 -3901.36"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/蒲团.mesh"/>
+    <Property name="position" value="355.981 2948 -4094.29"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/蒲团.mesh"/>
+    <Property name="position" value="-76 2948 -4100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/蒲团.mesh"/>
+    <Property name="position" value="158.879 2948 -4102.16"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层装饰佛像.mesh"/>
+    <Property name="position" value="-7.53784 1869.62 4462.44"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="9193.84 3300 2576.76"/>
+    <Property name="orientation" value="-0.273758 -0.546027 -0.773401 0.169636"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="9200 3500 5500"/>
+    <Property name="orientation" value="-0.570462 -0.272691 -0.773 -0.0517951"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="6000 2300 8500"/>
+    <Property name="orientation" value="-0.569604 -0.418254 -0.704944 0.0604915"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="4300 3000 10300"/>
+    <Property name="orientation" value="-0.692343 -0.422156 -0.584855 -0.0194833"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="-4600 3100 10600"/>
+    <Property name="orientation" value="-0.830198 -0.39914 -0.363546 -0.138863"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="-8200 2600 4800"/>
+    <Property name="orientation" value="-0.895856 -0.262835 0.137251 -0.330929"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="-7700 3400 -5500"/>
+    <Property name="orientation" value="-0.651386 0.0293479 0.502059 -0.568118"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="-9900 3200 -1600"/>
+    <Property name="orientation" value="-0.670294 0.00737986 0.476522 -0.568828"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-900 1869 4500"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="1100 1869 4500"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="1500 2201 3600"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-1100 2224.5 3625"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/宝藏洞供桌.mesh"/>
+    <Property name="position" value="-100 1500 6800"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="jia_liliang_dz"/>
+    <Property name="position" value="-100 1749.97 6803.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="300 1504 6800"/>
+    <Property name="orientation" value="0.995086 0 -0.0990242 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="300 1772 6800"/>
+    <Property name="orientation" value="0.995086 0 -0.0990244 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-500 1503 6800"/>
+    <Property name="orientation" value="1 0 1.78814e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="-500 1771 6800"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-300 2971 -3300"/>
+    <Property name="orientation" value="1 0 1.78814e-007 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="-300 3171 -3300"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="500 3166 -3399"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="500 2966 -3399"/>
+    <Property name="orientation" value="1 0 1.78814e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="-5314.6 2960 -3817.86"/>
+    <Property name="orientation" value="0.702801 0 -0.711388 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-1705.53 2962 -6774.88"/>
+    <Property name="orientation" value="0.707108 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-4900.3 2960 -7396.89"/>
+    <Property name="orientation" value="0.704239 0 -0.709965 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-1085.65 2962 -3673.88"/>
+    <Property name="orientation" value="1 0 4.47035e-008 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-5094.33 2964 -3156.97"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-1246.86 2961 -6482.48"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-897.497 2959 -3550.46"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-4564.29 2958 -7859.44"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="6064.52 2963 -5076.08"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="5213.53 2967 -4990.01"/>
+    <Property name="orientation" value="0.999998 0 0.00221447 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="4959.26 2962 -5072.3"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="5133.16 2961 -5176.71"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-1155.55 2960 -6861.07"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="4071.45 2961 -3722.4"/>
+    <Property name="orientation" value="1 0 -2.79397e-009 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="3155.77 2972 -5903.02"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="5159.87 2965 -5447.4"/>
+    <Property name="orientation" value="0.707108 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-792.698 2962 -4014.44"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="3442.37 2964 -5790.93"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="3080.37 2963 -4302.23"/>
+    <Property name="orientation" value="0.923562 0 0.383451 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="1969.03 3409 -7634.68"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-2305.65 1496 7533.66"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="368.363 1493 10892"/>
+    <Property name="orientation" value="-1.19209e-007 0 1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="1531.08 1492 7616.65"/>
+    <Property name="orientation" value="1 0 -1.86265e-007 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-3028.46 1493 7478.74"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="1472.03 1493 7750.89"/>
+    <Property name="orientation" value="7.45058e-009 0 1 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-1051.52 1492 10298"/>
+    <Property name="orientation" value="1 0 4.47035e-008 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="1349.08 1495 8320.72"/>
+    <Property name="orientation" value="1 0 -7.91624e-009 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-116.5 1495.97 7099.47"/>
+    <Property name="orientation" value="-1.04308e-007 0 -1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="-8583.2 2683 -140.165"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-4955.02 2686 -317.981"/>
+    <Property name="orientation" value="0.707108 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-4979.09 2685 47.8487"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-11145.5 2700 1773.52"/>
+    <Property name="orientation" value="1 0 4.47035e-008 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-6457.92 2685 4460.43"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-6353.12 2688 3996.45"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-5130.77 2687 -321.956"/>
+    <Property name="orientation" value="0.999998 0 0.00221447 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-5293.75 2685 -1588.83"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="8869.26 2688 -139.353"/>
+    <Property name="orientation" value="1 0 -1.86265e-009 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="5199.01 2685 -749.503"/>
+    <Property name="orientation" value="-3.72529e-009 0 -1 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="5558.13 2687 -964.005"/>
+    <Property name="orientation" value="1 0 -5.96046e-008 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="8397.1 2685 301.706"/>
+    <Property name="orientation" value="1 0 2.45869e-007 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="6877.34 2685 3570.75"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="9017.22 2688 -14.689"/>
+    <Property name="orientation" value="1 0 5.96046e-008 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转01.mesh"/>
+    <Property name="position" value="6440.5 2685 3444.41"/>
+    <Property name="orientation" value="1 0 -4.61936e-007 0"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.133333 0.588235"/>
+    <Property name="position" value="3200 3000 1700"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔飞天雕像01.mesh"/>
+    <Property name="position" value="0 800 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层屏封04.mesh"/>
+    <Property name="position" value="0 900 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层屏封03.mesh"/>
+    <Property name="position" value="0 800 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫顶面.mesh"/>
+    <Property name="position" value="0 3000 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="宋辽大战副本宋帅台背景_03"/>
+    <Property name="position" value="129.063 4200 -7615.5"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="宋辽大战副本宋帅台背景_03"/>
+    <Property name="position" value="0 2800 12300"/>
+    <Property name="orientation" value="-0.0949953 0 0.995479 0"/>
+    <Property name="scale" value="6.9 6.9 6.9"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.32549 0.156863"/>
+    <Property name="position" value="100 5669 400"/>
+    <Property name="range" value="2150"/>
+    <Property name="attenuation.linear" value="0.0006"/>
+    <Property name="attenuation.quadric" value="2e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-6504.46 2690 -3404.88"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-6500 2857 -3400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-4704.46 2693 2295.12"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-4700 2900 2300"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-6496.54 2061 5104.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-6501 1872 5100"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-4695.54 1670 8104.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-4700 2689 3700"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-4695.54 2900 3704.88"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="3907.46 3156 -8195.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="3900 2970 -8200"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="3900 2970 -6100"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="3904.46 3155 -6095.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-800 3417 -7300"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-795.54 3600 -7295.12"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="1104.46 3612 -7195.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="1100 3412 -7200"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-5595.54 3159 -4795.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-5600 2972 -4800"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-4700 1500 8100"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-100 1683 6801.36"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="6200 2688 -3765"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="6204.46 2888 -3760.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="3665.12 1865 5491.6"/>
+    <Property name="orientation" value="1 0 5.96046e-008 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="3032 1865 4533"/>
+    <Property name="orientation" value="1 0 2.45869e-007 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="3517.16 1865 5366.94"/>
+    <Property name="orientation" value="1 0 -1.86265e-009 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-3805.88 1864 5545.6"/>
+    <Property name="orientation" value="1 0 5.96046e-008 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-3959.84 1864 5420.94"/>
+    <Property name="orientation" value="1 0 -1.86265e-009 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-4450 1864 5878"/>
+    <Property name="orientation" value="0.999943 0 0.0106405 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-9200 2691 -100"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-9195.54 2900 -95.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-6666 2695 4754"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-6661.54 2865 4758.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-7231 2695 -3916"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-7204.54 2895 -3928.12"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-4595.54 2900 -1995.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-4600 2700 -2000"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-4300 2966 -2500"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-4295.54 3129 -2495.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-1500 1500 8200"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-1495.54 1700 8204.88"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="1450.46 1700 8158.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="1455.81 1500 8159.32"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="3630.46 2072 5195.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="3626 1872 5191"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="3600 1872 4300"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="3604.46 2072 4304.88"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-4919.54 2073 6068.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-4924 1873 6064"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="6404.46 2887 -2695.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="6400 2687 -2700"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="5800 2687 1600"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="5804.46 2876 1504.88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="5000 2687 -2100"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="5004.46 2860 -2095.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="5235.87 2682 5527.41"/>
+    <Property name="orientation" value="0.00202419 0 -0.999999 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="5682.82 2684 5606.18"/>
+    <Property name="orientation" value="0.999999 0 0.00202419 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-6114.27 1864 5058.77"/>
+    <Property name="orientation" value="0.711391 0 -0.702803 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-6127.47 1866 5237.28"/>
+    <Property name="orientation" value="0.00809667 0 -0.999969 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-407.667 1493 6862.25"/>
+    <Property name="orientation" value="0.999969 0 0.00809671 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-680.644 1493 6889.34"/>
+    <Property name="orientation" value="0.00202412 0 -1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-799.46 1497 11696.1"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-800 1697 11700"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="800 1700 11700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="800.54 1500 11696.1"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-4700 3171 -8100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-4699.46 2971 -8103.88"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="-599.46 2972 -3477.88"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="-600 3172 -3474"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="藏经阁佛灯_灯光红"/>
+    <Property name="position" value="900 3170 -3467"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔法器.mesh"/>
+    <Property name="position" value="900.54 2970 -3470.88"/>
+    <Property name="orientation" value="0.94751 0 0.319727 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔一层装饰佛像.mesh"/>
+    <Property name="position" value="100 2912 -3486"/>
+    <Property name="orientation" value="-2.23517e-008 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-3448.12 2236 2239.31"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-3996.01 2234 2543.38"/>
+    <Property name="orientation" value="0.707106 0 -0.707107 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-3572.78 2235 2393.27"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="4238.14 2237 2374.36"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="4175.02 2237 3022.85"/>
+    <Property name="orientation" value="0.707106 0 0.707107 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="3870.73 2236 2400.22"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="7090.88 2683 -3099.6"/>
+    <Property name="orientation" value="1 0 2.09548e-009 0"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="6371.96 2683 -3649.41"/>
+    <Property name="orientation" value="1 0 -1.86265e-009 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="6885 2683 -3630"/>
+    <Property name="orientation" value="1 0 5.96046e-008 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-6560.3 2684 -3039.25"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-7302.36 2687 -3724.99"/>
+    <Property name="orientation" value="0.999869 0 0.016193 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-6673.28 2684 -2569.73"/>
+    <Property name="orientation" value="0.701358 0 0.712809 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="-6117.35 2690 3074.5"/>
+    <Property name="orientation" value="0.704239 0 0.709965 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转02.mesh"/>
+    <Property name="position" value="-5770.34 2690 3769.27"/>
+    <Property name="orientation" value="0.709597 0 0.704608 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="-6261.42 2690 3327.82"/>
+    <Property name="orientation" value="0.709965 0 0.70424 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="7900 2300 -3700"/>
+    <Property name="orientation" value="-0.0792596 -0.313311 -0.902838 0.283606"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="10300 3400 200"/>
+    <Property name="orientation" value="-0.139676 -0.45456 -0.837346 0.269657"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.905882 0.066667 0.047059"/>
+    <Property name="position" value="-4700 1700 8100"/>
+    <Property name="range" value="750"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转04.mesh"/>
+    <Property name="position" value="1017.74 1500 10376"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地转03.mesh"/>
+    <Property name="position" value="653 1500 10532"/>
+    <Property name="orientation" value="-4.47035e-008 0 -1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="9610.93 0 -35.4155"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="7230.18 100 -4368.14"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="4805.64 0 -8434.63"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="-4922.87 0 -8415.86"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="-9715.42 0 -94.448"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="4857.11 0 8362.65"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="-2961.83 2300 -3146.22"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="3505.27 2296 -3158.22"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="-6360.33 0 -3674.34"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="-6943.56 0 4990.84"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="-4922.74 0 8339.56"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="-1711.78 0 8408.52"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层柱子01.mesh"/>
+    <Property name="position" value="1714.92 0 8381.29"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 1 0.258824"/>
+    <Property name="position" value="-6000 2900 300"/>
+    <Property name="range" value="1300"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="5e-006"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.443137 0.454902"/>
+    <Property name="position" value="5200 2900 1600"/>
+    <Property name="range" value="900"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.0004"/>
+    <Property name="attenuation.quadric" value="2e-006"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="-7000 2600 6200"/>
+    <Property name="orientation" value="-0.895856 -0.262835 0.137251 -0.330929"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_场景光柱"/>
+    <Property name="position" value="-6300 2500 7900"/>
+    <Property name="orientation" value="-0.895856 -0.262835 0.137251 -0.330929"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.192157 0.929412 0.152941"/>
+    <Property name="position" value="7400 2100 -6700"/>
+    <Property name="range" value="900"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.0004"/>
+    <Property name="attenuation.quadric" value="2e-006"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="0 4700 7300"/>
+    <Property name="orientation" value="0.996462 0 0.0840506 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="0 5863 0"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.992157 0.886275 0.168627"/>
+    <Property name="position" value="0 2900 4600"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕04"/>
+    <Property name="position" value="166.148 4300 -9286.1"/>
+    <Property name="scale" value="6.86 6.86 6.86"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4688.27 3300 -8075.1"/>
+    <Property name="scale" value="4 4 4"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="6300 3300 -2900"/>
+    <Property name="scale" value="10 10 10"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕05"/>
+    <Property name="position" value="-4.30457 3200 15772"/>
+    <Property name="scale" value="20 20 20"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="3396.11 1300 9503.42"/>
+    <Property name="scale" value="11.96 11.96 11.96"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="骑乘巨齿兽_灯笼"/>
+    <Property name="position" value="700 3700 -4500"/>
+    <Property name="scale" value="0.0471698 0.0471698 0.0471698"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.827451 0.262745"/>
+    <Property name="position" value="100 3700 -3700"/>
+    <Property name="range" value="1350"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-5573.8 3300 -4799.79"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-7209 2971 -3800"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-9188 3000 -73"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4700 2900 2300"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6500 2100 5130"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4920 2100 6059"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="1444 1800 8175"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-3500 2700 8500"/>
+    <Property name="scale" value="11.6183 11.6183 11.6183"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="3900 3300 -8200"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="3900 3300 -6100"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-581 3300 -3465"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="900 3300 -3500"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-1500 1800 8200"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-100 3900 8500"/>
+    <Property name="scale" value="22.8 22.8 22.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="67.9541 6300 9.80371"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_01"/>
+    <Property name="position" value="77.9845 6100 -513.919"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_01"/>
+    <Property name="position" value="300 6100 400"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_01"/>
+    <Property name="position" value="400 6100 -100"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_01"/>
+    <Property name="position" value="-400 6100 -100"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_01"/>
+    <Property name="position" value="-300 6100 400"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="6400 3700 7000"/>
+    <Property name="scale" value="19.136 19.136 19.136"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="8600 3500 2800"/>
+    <Property name="scale" value="20 20 20"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="100 6100 0"/>
+    <Property name="scale" value="22.8 22.8 22.8"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="9300 4300 -1100"/>
+    <Property name="scale" value="19.136 19.136 19.136"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="3500 5100 6900"/>
+    <Property name="scale" value="19.136 19.136 19.136"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-6609 3000 -3253"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-4700 2900 3700"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-7400 3800 -5400"/>
+    <Property name="scale" value="20 20 20"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-9500 4000 -2400"/>
+    <Property name="scale" value="20 20 20"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-7400 2800 4400"/>
+    <Property name="scale" value="19.136 19.136 19.136"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕01"/>
+    <Property name="position" value="-6900 2600 7000"/>
+    <Property name="scale" value="19.136 19.136 19.136"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕02"/>
+    <Property name="position" value="200 4400 -6900"/>
+    <Property name="scale" value="12 12 12"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="0 2100 4800"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕"/>
+    <Property name="position" value="-102 1801 6800"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="圣兵奇阵林boss台_cj_01"/>
+    <Property name="position" value="200 2200 400"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.988235 0.443137 0.145098"/>
+    <Property name="position" value="-3200 3200 1500"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.141176 0.984314 0.309804"/>
+    <Property name="position" value="-3100 2900 -1300"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+</Scene>

@@ -1,0 +1,742 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="HJ_xianshoutan">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="HJ_xianshoutan.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.345098 0.415686 0.886275"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.403922 0.627451 0.956863"/>
+    <Property name="fog.linear start" value="5000"/>
+    <Property name="fog.linear end" value="12000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.984314 0.803922 0.54902"/>
+    <Property name="specular" value="0.0627451 0.611765 0.847059"/>
+    <Property name="direction" value="-0.244186 -0.390782 -0.524017"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.219608 0.313726 0.521569"/>
+    <Property name="specular" value="0.0901961 0.258824 0.509804"/>
+    <Property name="direction" value="1 -1 -1"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="HJ_xianshoutan.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_台子.mesh"/>
+    <Property name="position" value="210 1990 133"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="receive shadows" value="true"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_大树.mesh"/>
+    <Property name="position" value="-82 2000 -771"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="receive shadows" value="true"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_浮塔.mesh"/>
+    <Property name="position" value="-1100 2200 2000"/>
+    <Property name="orientation" value="0.948537 0 -0.316668 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_浮塔.mesh"/>
+    <Property name="position" value="1700 2188.91 -743.526"/>
+    <Property name="orientation" value="0.938335 0 -0.345728 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_卷轴01.mesh"/>
+    <Property name="position" value="200 1986 -1072"/>
+    <Property name="orientation" value="0.993906 0 -0.110222 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="receive shadows" value="true"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_卷轴02.mesh"/>
+    <Property name="position" value="781 2000 -738"/>
+    <Property name="orientation" value="0.955504 0 -0.294978 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="receive shadows" value="true"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_卷轴03.mesh"/>
+    <Property name="position" value="-227 2100 -1155"/>
+    <Property name="orientation" value="0.989533 0 0.144302 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_卷轴04.mesh"/>
+    <Property name="position" value="67 2065 -763"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="receive shadows" value="true"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_浮塔.mesh"/>
+    <Property name="position" value="1618.14 1501 1700"/>
+    <Property name="orientation" value="0.391967 0 -0.91998 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="870.229 2265.59 430.952"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="-444 2264.95 671.599"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛水片.mesh"/>
+    <Property name="position" value="217.113 1995.86 139.871"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="transparency" value="0.6"/>
+    <Property name="receive shadows" value="true"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_浮塔.mesh"/>
+    <Property name="position" value="-1693.42 1499.12 -301"/>
+    <Property name="orientation" value="0.926354 0 0.376657 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="HJ_仙兽岛/HJ_仙兽岛_灯笼.obj"/>
+    <Property name="position" value="1562.28 2177.26 -217.026"/>
+    <Property name="orientation" value="0.735017 0 0.678048 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="HJ_仙兽岛/HJ_仙兽岛_灯笼.obj"/>
+    <Property name="position" value="-1100 2552.51 -500"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="HJ_仙兽岛/HJ_仙兽岛_灯笼.obj"/>
+    <Property name="position" value="1102.48 2710.73 -700"/>
+    <Property name="orientation" value="0.933312 0 -0.359067 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="HJ_仙兽岛/HJ_仙兽岛_灯笼.obj"/>
+    <Property name="position" value="1562.83 2041.67 1401"/>
+    <Property name="orientation" value="0.910876 0 -0.412682 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Actor">
+    <Property name="actor name" value="HJ_仙兽岛/HJ_仙兽岛_灯笼.obj"/>
+    <Property name="position" value="-1470.65 2103.25 600"/>
+    <Property name="orientation" value="0.688658 0 0.725086 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="HJ_仙兽岛/HJ_仙兽岛_大卷轴.mesh"/>
+    <Property name="position" value="200 1998 200"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石01.mesh"/>
+    <Property name="position" value="2565.37 2090.27 334.59"/>
+    <Property name="orientation" value="0.879953 0 -0.475061 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石02.mesh"/>
+    <Property name="position" value="-2469.42 2004.52 858.816"/>
+    <Property name="orientation" value="0.98609 0 -0.166213 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石03.mesh"/>
+    <Property name="position" value="-1628.72 625.833 2637.6"/>
+    <Property name="orientation" value="0.805337 0 0.592817 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石03.mesh"/>
+    <Property name="position" value="4551.78 -6026.27 -350.341"/>
+    <Property name="orientation" value="0.869174 -0.00461342 -0.491992 0.0494945"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="-1430.59 -4057.15 -3400"/>
+    <Property name="orientation" value="0.99426 0 0.106978 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="1508.52 -2912.98 4000"/>
+    <Property name="orientation" value="0.182254 -0.0408676 -0.98199 0.028299"/>
+    <Property name="scale" value="2.6 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="400 -5605.81 3800"/>
+    <Property name="orientation" value="0.182254 -0.0408676 -0.98199 0.028299"/>
+    <Property name="scale" value="3.38 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="3000 -5357.79 3400"/>
+    <Property name="orientation" value="-0.910833 -0.0371772 -0.409762 -0.0329977"/>
+    <Property name="scale" value="3.38 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="-3903.15 -2273.76 -2842.11"/>
+    <Property name="orientation" value="0.181573 -0.0408873 -0.982117 0.0282707"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="-4525.07 -5584.42 -1783.59"/>
+    <Property name="orientation" value="0.694221 -0.0184439 -0.718037 0.0461608"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="-2382.32 -5731.96 -1878.77"/>
+    <Property name="orientation" value="0.918542 0.0365358 0.392171 0.0337065"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/云浮云层.mesh"/>
+    <Property name="position" value="2500 743.242 700"/>
+    <Property name="orientation" value="-0.147118 0 -0.989115 0"/>
+    <Property name="scale" value="3.315 3.315 3.315"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="transparency" value="0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/云浮云层.mesh"/>
+    <Property name="position" value="-1337.74 651.87 -1358.58"/>
+    <Property name="orientation" value="-0.143243 -0.225524 -0.963062 0.0335437"/>
+    <Property name="scale" value="3.315 3.315 3.315"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="transparency" value="0.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/云浮云层.mesh"/>
+    <Property name="position" value="-314.007 779.011 4300"/>
+    <Property name="orientation" value="-0.256844 0 -0.966449 0"/>
+    <Property name="scale" value="2.21 2.21 2.21"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="transparency" value="0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石03.mesh"/>
+    <Property name="position" value="-1445.92 1141.07 -1510.88"/>
+    <Property name="orientation" value="0.788277 0 0.615319 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="-1752.56 -5252.84 -440.778"/>
+    <Property name="orientation" value="0.973115 0 0.23032 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="2009.34 -4880.23 -2010.99"/>
+    <Property name="orientation" value="0.199614 0 0.979875 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树03.mesh"/>
+    <Property name="position" value="3556.73 -6330.56 107.532"/>
+    <Property name="orientation" value="0.930659 0 -0.365886 0"/>
+    <Property name="scale" value="1.68 1.68 1.68"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石03.mesh"/>
+    <Property name="position" value="1262.62 1700.15 5726.77"/>
+    <Property name="orientation" value="-0.780627 0 0.624997 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石03.mesh"/>
+    <Property name="position" value="4349.21 2742.77 -2639.55"/>
+    <Property name="orientation" value="0.0694474 0 0.997585 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="4575.74 -2008.29 -5481.66"/>
+    <Property name="orientation" value="0.587135 0.0438271 -0.808279 0.00510803"/>
+    <Property name="scale" value="2.6 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="3817.88 -4709.18 -6077.28"/>
+    <Property name="orientation" value="-0.206768 0.00469673 -0.977122 -0.0494866"/>
+    <Property name="scale" value="3.38 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="4441.17 -4959.37 -3963.06"/>
+    <Property name="orientation" value="0.900293 -0.0469642 -0.432424 -0.0162896"/>
+    <Property name="scale" value="3.38 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树02.mesh"/>
+    <Property name="position" value="1833.41 5839.02 -2516.81"/>
+    <Property name="orientation" value="0.810508 0.461323 -0.205745 -0.296531"/>
+    <Property name="scale" value="1.1375 1.1375 1.1375"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="-5060.57 -4490.78 2184.98"/>
+    <Property name="orientation" value="0.998341 0.0216697 0.0288956 0.0447372"/>
+    <Property name="scale" value="2.66494 2.25495 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="-8059.67 -4334.94 6161.54"/>
+    <Property name="orientation" value="0.879684 -0.00353435 -0.472944 0.0495833"/>
+    <Property name="scale" value="3.73092 2.86993 3.73092"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_07"/>
+    <Property name="position" value="4283.15 1739.25 -3902"/>
+    <Property name="orientation" value="0.870083 -0.0932195 -0.480384 -0.0591351"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石01.mesh"/>
+    <Property name="position" value="-575.138 -2023.36 900"/>
+    <Property name="orientation" value="0.891334 0 -0.453343 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="816.112 -4685.58 8208"/>
+    <Property name="orientation" value="0.879684 -0.00353435 -0.472944 0.0495833"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="4994.01 -5712.26 5713.41"/>
+    <Property name="orientation" value="0.879684 -0.00353435 -0.472944 0.0495833"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石03.mesh"/>
+    <Property name="position" value="-4600 -4431.97 5200"/>
+    <Property name="orientation" value="0.869174 -0.00461342 -0.491992 0.0494945"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石03.mesh"/>
+    <Property name="position" value="-1543.5 -5678.45 -5791.12"/>
+    <Property name="orientation" value="0.869174 -0.00461342 -0.491992 0.0494945"/>
+    <Property name="scale" value="2.66494 2.04995 2.66494"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="8831.29 -2994.11 1665.41"/>
+    <Property name="orientation" value="-0.774537 -0.0274222 -0.630566 -0.041461"/>
+    <Property name="scale" value="3.38 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="6648.51 -3017.88 3265.64"/>
+    <Property name="orientation" value="0.429067 -0.0467783 -0.901899 0.0168163"/>
+    <Property name="scale" value="3.38 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石02.mesh"/>
+    <Property name="position" value="7824 871.875 2885.04"/>
+    <Property name="orientation" value="0.429067 -0.0467783 -0.901899 0.0168163"/>
+    <Property name="scale" value="2.6 2.6 2.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="-3612.43 -5249.58 9758.74"/>
+    <Property name="orientation" value="0.999995 -4.50324e-007 -1.35601e-006 1.06055e-006"/>
+    <Property name="scale" value="3.73092 2.86993 3.73092"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="6284.52 -3113.57 1846.32"/>
+    <Property name="orientation" value="0.83526 -0.1746 0.518082 0.0587058"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="1271.25 -5001.8 1617.51"/>
+    <Property name="orientation" value="0.95497 0 0.296703 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石01.mesh"/>
+    <Property name="position" value="5342.26 2522.99 2200"/>
+    <Property name="orientation" value="-0.857412 0 -0.514631 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树02.mesh"/>
+    <Property name="position" value="5871.08 3231.04 1890.91"/>
+    <Property name="orientation" value="0.461061 0.540785 -0.697623 0.0911116"/>
+    <Property name="scale" value="0.729167 0.729167 0.729167"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="-9500 -5947.6 0"/>
+    <Property name="orientation" value="0.999995 -4.50324e-007 -1.35601e-006 1.06055e-006"/>
+    <Property name="scale" value="3.73092 2.86993 3.73092"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="鬼谷门派/新鬼谷山石01.mesh"/>
+    <Property name="position" value="800 -9006.55 200"/>
+    <Property name="orientation" value="0.999995 -4.50324e-007 -1.35601e-006 1.06055e-006"/>
+    <Property name="scale" value="3.73092 2.86993 3.73092"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="-542.168 -5255.64 -3210.09"/>
+    <Property name="orientation" value="0.571321 0 -0.820727 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="-2855.57 -5139.76 2822.83"/>
+    <Property name="orientation" value="0.879325 0 -0.476221 0"/>
+    <Property name="scale" value="2.24 1.6 2.08"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="-139.731 -4749.44 6837.23"/>
+    <Property name="orientation" value="-0.941122 -0.137343 -0.305683 -0.0446101"/>
+    <Property name="scale" value="3.888 3.888 3.888"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新红叶树01.mesh"/>
+    <Property name="position" value="-66.567 -4743.32 6396.14"/>
+    <Property name="orientation" value="0.859821 -0.0515831 -0.506324 0.041078"/>
+    <Property name="scale" value="2.38017 2.38017 2.38017"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树02.mesh"/>
+    <Property name="position" value="-2410.86 -5434.94 6565.69"/>
+    <Property name="orientation" value="0.879325 0 -0.476221 0"/>
+    <Property name="scale" value="3.808 2.72 3.536"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="5062.94 -4366.31 3897.74"/>
+    <Property name="orientation" value="0.95129 -0.184155 0.247216 0.00431354"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="3229.86 -3651.45 -3361.63"/>
+    <Property name="orientation" value="0.959975 0.112872 -0.240076 0.0898424"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="1945.21 -5079.17 -5769.49"/>
+    <Property name="orientation" value="0.496889 -0.127015 0.848039 0.133412"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石01.mesh"/>
+    <Property name="position" value="2376.99 4546.99 -2193.29"/>
+    <Property name="orientation" value="0.983926 0 -0.178575 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="6731.45 376.565 2670.76"/>
+    <Property name="orientation" value="0.860727 -0.190428 0.4472 0.151319"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/云浮云层.mesh"/>
+    <Property name="position" value="2394.09 1981.62 628.758"/>
+    <Property name="orientation" value="-0.103217 0.0770355 -0.991434 -0.0214735"/>
+    <Property name="scale" value="3.315 3.315 3.315"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="transparency" value="0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="8156.41 392.974 4846.09"/>
+    <Property name="orientation" value="0.592724 -0.109099 0.7678 0.217388"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_07"/>
+    <Property name="position" value="-1697.57 3243.04 -1299.31"/>
+    <Property name="orientation" value="0.993806 -0.110267 0.0127626 -0.00529678"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.545098 0.301961"/>
+    <Property name="specular" value="0.254902 0.427451 0.019608"/>
+    <Property name="position" value="197.458 2740.06 110.661"/>
+    <Property name="range" value="1600"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="-5868.65 -4976.86 -4.3374"/>
+    <Property name="orientation" value="0.970688 0 0.240344 0"/>
+    <Property name="scale" value="2.24 1.6 2.08"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="-1218.69 -6778.28 2866.55"/>
+    <Property name="orientation" value="0.769778 0 -0.638311 0"/>
+    <Property name="scale" value="2.24 1.6 2.08"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="4432.93 441.853 -4445.59"/>
+    <Property name="orientation" value="0.828562 0.544278 -0.0931793 0.0925584"/>
+    <Property name="scale" value="0.695652 0.695652 0.695652"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="-4716.01 -174.849 3594.57"/>
+    <Property name="orientation" value="0.522694 -0.0560859 -0.829164 0.1901"/>
+    <Property name="scale" value="0.820513 0.820513 0.820513"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨树01.mesh"/>
+    <Property name="position" value="-3287.27 760.637 -1898.76"/>
+    <Property name="orientation" value="0.590719 0.469434 0.645599 -0.117853"/>
+    <Property name="scale" value="0.784314 0.784314 0.784314"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_07"/>
+    <Property name="position" value="-6158.9 2623.17 4897.89"/>
+    <Property name="orientation" value="0.430768 -0.0538072 0.895686 0.0963932"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔三层_06"/>
+    <Property name="position" value="-855.296 1091.97 410.607"/>
+    <Property name="orientation" value="0.993258 0 -0.115932 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/场景小动物鹰.model"/>
+    <Property name="position" value="2045.44 3055.02 -2263.26"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/蝴蝶.model"/>
+    <Property name="position" value="-431.947 2182.66 668.115"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-14.6321 2034.64 -539.618"/>
+    <Property name="orientation" value="-0.968675 0 -0.248334 0"/>
+    <Property name="scale" value="0.51511 0.51511 0.51511"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="271.028 2020.63 -552.884"/>
+    <Property name="orientation" value="-0.962265 0 0.272117 0"/>
+    <Property name="scale" value="0.330199 0.330199 0.330199"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-225.767 2028 -439.642"/>
+    <Property name="orientation" value="-0.976322 0 -0.216327 0"/>
+    <Property name="scale" value="0.396238 0.396238 0.396238"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="34.7543 2023.75 -461.573"/>
+    <Property name="orientation" value="0.243992 0 0.969778 0"/>
+    <Property name="scale" value="0.247649 0.247649 0.247649"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/KVK野吊桥01.mesh"/>
+    <Property name="position" value="6300.36 -1217.31 1315.23"/>
+    <Property name="orientation" value="0.953452 0 0.301544 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/小青蛙20110708.mesh"/>
+    <Property name="position" value="766 2048.75 526.215"/>
+    <Property name="orientation" value="0.836879 0 -0.547387 0"/>
+    <Property name="lockHeight" value="false"/>
+  </Object>
+
+</Scene>

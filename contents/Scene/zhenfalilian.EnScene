@@ -1,0 +1,124 @@
+<EnScene version="1.0">
+    <EnSky>
+        <SkyDome>
+            <texture>x1_yw_beijing.jpg</texture>
+            <hight>-533</hight>
+            <mieAmount>0.01</mieAmount>
+            <vertexHeightEffect>1</vertexHeightEffect>
+            <sunHeightEffect>1</sunHeightEffect>
+            <power>1</power>
+        </SkyDome>
+        <SkyClouds>
+            <SkyCloudsLayer>
+                <name>tangmen_down001</name>
+                <layer>1</layer>
+                <turnoverMesh>true</turnoverMesh>
+                <skyCloudHeight>0</skyCloudHeight>
+                <meshname>enskycloud.mesh</meshname>
+                <texturename>jd_zhenfalilian_side002.png</texturename>
+                <rotangle>0.10472</rotangle>
+                <textureTile>4 4 0 0</textureTile>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>12.95</scatteringPower>
+                <rimStrength>0.12</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fog="-1" alpha="0.83" cloudspeed="0" ambientBlend="0.01" />
+                </TimeNodesInfo>
+            </SkyCloudsLayer>
+            <SkyCloudsLayer>
+                <name>tangmen_down002</name>
+                <layer>2</layer>
+                <turnoverMesh>true</turnoverMesh>
+                <skyCloudHeight>19</skyCloudHeight>
+                <meshname>enskycloud.mesh</meshname>
+                <texturename>tangmen_top03.png</texturename>
+                <rotangle>-1.67552</rotangle>
+                <textureTile>4 4 0 0</textureTile>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>12.95</scatteringPower>
+                <rimStrength>0.12</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fog="0.2" alpha="0.47" cloudspeed="-0.1" ambientBlend="0" />
+                </TimeNodesInfo>
+            </SkyCloudsLayer>
+        </SkyClouds>
+        <SkyRingClouds>
+            <RingCloudsLayer>
+                <name>tangmen_side001</name>
+                <layer>2</layer>
+                <meshname>ringcloud.mesh</meshname>
+                <turnoverMesh>false</turnoverMesh>
+                <texturename>cb_ybt_jinyun.png</texturename>
+                <CloudHeight>-94</CloudHeight>
+                <CloudScale>1.3</CloudScale>
+                <TextureRepeat>4</TextureRepeat>
+                <CloudOffset>66</CloudOffset>
+                <parallax>0</parallax>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>1</scatteringPower>
+                <rimStrength>0.38</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fogblend="-0.42" ambientBlend="0" alpha="0.79" rollspeed="0.2" verticalSpeed="0" fadeRange="0.87" />
+                </TimeNodesInfo>
+            </RingCloudsLayer>
+            <RingCloudsLayer>
+                <name>tangmen_side002</name>
+                <layer>1</layer>
+                <meshname>ringcloud.mesh</meshname>
+                <turnoverMesh>false</turnoverMesh>
+                <texturename>jd_zhenfalilian_side001.png</texturename>
+                <CloudHeight>-37</CloudHeight>
+                <CloudScale>1.5</CloudScale>
+                <TextureRepeat>4</TextureRepeat>
+                <CloudOffset>0</CloudOffset>
+                <parallax>0.005</parallax>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>1</scatteringPower>
+                <rimStrength>0.38</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fogblend="-1" ambientBlend="0" alpha="1" rollspeed="0" verticalSpeed="0" fadeRange="0.14" />
+                </TimeNodesInfo>
+            </RingCloudsLayer>
+            <RingCloudsLayer>
+                <name>003</name>
+                <layer>2</layer>
+                <meshname>ringcloud.mesh</meshname>
+                <turnoverMesh>false</turnoverMesh>
+                <texturename>FogJianbian.tga</texturename>
+                <CloudHeight>-94</CloudHeight>
+                <CloudScale>1.6</CloudScale>
+                <TextureRepeat>3</TextureRepeat>
+                <CloudOffset>0</CloudOffset>
+                <parallax>0.005</parallax>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>1</scatteringPower>
+                <rimStrength>0.38</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fogblend="-0.12" ambientBlend="0" alpha="0.47" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                </TimeNodesInfo>
+            </RingCloudsLayer>
+        </SkyRingClouds>
+        <Star Enable="false" StarCount="2000" Radius="10000" Intensity="1" Size="10" FlickerSpeed="0.2" StartColour="0.5 0.5 0.5 0.5" EndColour="1 1 1 1" />
+        <Moon Enable="false" moon_tex_name="png_moon_03.dds" scale="5" moonOrient="0" moonAngle="30" moonUpTime="18" moonDownTime="6" />
+        <Sun Enable="false" sun_tex_name="sun.dds" useSunFlare="true" sunflare_tex_name="fx_flare_trees.dds" scale="10" sunOrient="0" sunAngle="50" sunUpTime="6" sunDownTime="18" intensityStep="0.1" />
+        <Ocean Enable="false" OceanVisible="0" />
+        <LightAndFog>
+            <EnvKey time="0" ambient="0.392157 0.184314 0.54902" fog="0.248466 0.0773006 0.9" fog_near_distance="3500" fog_far_distance="11000" light_one="0.313726 0.203922 0.74902" light_one_specular="0.27451 0.313726 0.639216" light_one_direction="0 0 0" light_two="0.156863 0.603922 0.792157" light_two_specular="0.0666667 0.101961 0.219608" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+        </LightAndFog>
+    </EnSky>
+</EnScene>

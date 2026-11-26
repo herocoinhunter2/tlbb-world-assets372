@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="tongtianta5">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="tongtianta5.Terrain"/>
+
+  <SkySphere enabled="true" filename="tongtianta5.skysphere" objectname="#FairySkySphere"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.121569 0.0666667 0.121569"/>
+    <Property name="background" value="0.0784314 0.109804 0.392157"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.0784314 0.109804 0.392157"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="8000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0 0.337255 0.529412"/>
+    <Property name="specular" value="0 0.6 0.74902"/>
+    <Property name="direction" value="-1 -1 -1"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.203922 0.403922 1"/>
+    <Property name="direction" value="0.353333 -0.327773 0.475336"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object name="#FairySkySphere" type="SkySphere">
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="7025.15 3808.26 2575.74"/>
+    <Property name="orientation" value="0.888977 0 0.457955 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-6836.14 4349.23 2918.61"/>
+    <Property name="orientation" value="0.74603 0 0.665917 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="6937.96 4032.02 -3396.2"/>
+    <Property name="orientation" value="0.950556 0 0.310557 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="5550.23 3800 2082.83"/>
+    <Property name="orientation" value="0.888977 0 0.457955 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-1837.3 3966.74 7195.04"/>
+    <Property name="orientation" value="0.630475 0 0.776214 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-1412.73 4031.54 7775.43"/>
+    <Property name="orientation" value="0.630475 0 0.776214 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-866.163 4413.65 -7052.1"/>
+    <Property name="orientation" value="0.888977 0 0.457955 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="5835.63 3800 2863.83"/>
+    <Property name="orientation" value="0.888977 0 0.457955 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="5529.3 3822.63 3059.4"/>
+    <Property name="orientation" value="0.888977 0 0.457955 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-5091.22 5125.91 -3275.28"/>
+    <Property name="orientation" value="0.975759 0 0.218855 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-5128.91 5177.59 -3114.48"/>
+    <Property name="orientation" value="0.975759 0 0.218855 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏01.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏02.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏03.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏04.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏05.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏06.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏角01.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏角02.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏角03.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏角04.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="orientation" value="-0.501274 0 0.865289 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏角05.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔副本塔顶围栏角06.mesh"/>
+    <Property name="position" value="0 3400 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="dave_云雾_光"/>
+    <Property name="position" value="349.761 4795.34 4909.9"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="dave_云雾_光"/>
+    <Property name="position" value="6100 4442.68 4000"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="dave_云雾_光"/>
+    <Property name="position" value="4800 4495.93 -1800"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="dave_云雾_光"/>
+    <Property name="position" value="900 3761 -6100"/>
+    <Property name="scale" value="3 3 3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔塔顶传送门_01"/>
+    <Property name="position" value="-15 5300 2276"/>
+  </Object>
+
+</Scene>

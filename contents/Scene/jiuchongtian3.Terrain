@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Terrain name="jiuchongtian3" tileSize="32" xsize="128" zsize="128">
+
+  <scale x="100" y="100" z="100"/>
+
+  <heightmap filename="jiuchongtian3.Heightmap" type="standard"/>
+
+  <gridInfo filename="jiuchongtian3.GridInfo" type="standard"/>
+
+  <useColorMap useColorMap="true"/>
+
+  <colorMap filename="jiuchongtianColor.tga"/>
+
+  <useColorMapAlphaBlend useColorMapAlphaBlend="true"/>
+
+  <materials>
+    <template material="Terrain/OneLayerColorMap" name="OneLayer"/>
+    <template material="Terrain/OneLayerLightmapColorMap" name="OneLayerLightmap"/>
+    <template material="Terrain/TwoLayerColorMapAlphaBlend" name="TwoLayer"/>
+    <template material="Terrain/TwoLayerLightmapColorMapAlphaBlend" name="TwoLayerLightmap"/>
+    <fog_replacement exp="Terrain/OneLayer_ps%fog_exp" exp2="Terrain/OneLayer_ps%fog_exp2" linear="Terrain/OneLayer_ps%fog_linear" none="Terrain/OneLayer_ps"/>
+    <fog_replacement exp="Terrain/TwoLayer_ps%fog_exp" exp2="Terrain/TwoLayer_ps%fog_exp2" linear="Terrain/TwoLayer_ps%fog_linear" none="Terrain/TwoLayer_ps"/>
+    <fog_replacement exp="Terrain/OneLayerLightmap_ps%fog_exp" exp2="Terrain/OneLayerLightmap_ps%fog_exp2" linear="Terrain/OneLayerLightmap_ps%fog_linear" none="Terrain/OneLayerLightmap_ps"/>
+    <fog_replacement exp="Terrain/TwoLayerLightmap_ps%fog_exp" exp2="Terrain/TwoLayerLightmap_ps%fog_exp2" linear="Terrain/TwoLayerLightmap_ps%fog_linear" none="Terrain/TwoLayerLightmap_ps"/>
+  </materials>
+
+</Terrain>

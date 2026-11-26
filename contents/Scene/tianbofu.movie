@@ -1,0 +1,30 @@
+<MovieData>
+    <Scene name="tianbofu" />
+    <Segment name="tianbofu_1">
+        <Node name="Node_boss_2022duanyanqing.obj_1" type="1" object_res_name="boss_2022duanyanqing.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="站立" loop="true" start_time="0" />
+                <Key time="0.44" anim_name="CG_转场动画_段延庆" blend="false" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-3011.47 2332.82 -15019.4" quat="0.775833 0 0.630937 0" />
+            </Track>
+        </Node>
+        <Node name="摄像机" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-883.51 2715.02 -13618.7" quat="-0.86238 0.0446059 -0.50362 -0.0260574" />
+                <Key time="0.88" vector3="-883.51 2715.02 -13618.7" quat="-0.86238 0.0446059 -0.50362 -0.0260574" />
+                <Key time="1.08" vector3="-883.51 2715.02 -13618.7" quat="-0.857811 -0.0889586 -0.503508 0.0522079" />
+                <Key time="1.52" vector3="-883.51 2715.02 -13618.7" quat="-0.857811 -0.0889586 -0.503508 0.0522079" />
+                <Key time="4.16" create_tweens="false" vector3="-1650.27 2905.07 -14049.8" quat="-0.859831 -0.101161 -0.497029 0.0584685" />
+                <Key time="4.2" vector3="-2050.25 3549.51 -14978.8" quat="0.708982 -0.0274707 0.704156 0.0274262" />
+                <Key time="4.68" vector3="-2123.18 3560.96 -14975.2" quat="0.700726 -0.0385497 0.711335 0.0386964" />
+                <Key time="5.48" vector3="-2244.74 3580.05 -14969.1" quat="0.696002 -0.0379639 0.716013 0.0382486" />
+                <Key time="6.16" vector3="-2348.06 3596.27 -14963.9" quat="0.683872 0.015927 0.729232 -0.0168355" />
+                <Key time="6.2" vector3="-3008.74 3922.49 -15008.9" quat="0.450982 -0.367726 0.630037 0.514241" />
+                <Key time="7.68" vector3="-2050.43 6463.09 -14878.6" quat="0.579604 -0.415665 0.569394 0.408744" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

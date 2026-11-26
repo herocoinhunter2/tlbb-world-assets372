@@ -1,0 +1,1606 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="denglu">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="denglu.Terrain"/>
+
+  <Group name="111"/>
+
+  <Group name="cangku1"/>
+
+  <Group name="citang1">
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城小仓库拼接廊子头02.mesh"/>
+      <Property name="position" value="-4900 7389.04 -17900"/>
+      <Property name="uuid" value="e3cbad5c-44b7-445f-9ae4-4f24c0504f65"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城小仓库拼接廊子直.mesh"/>
+      <Property name="position" value="-5100 7389.04 -17900"/>
+      <Property name="uuid" value="b4c14f9a-6fc8-4006-8a50-9563938aa801"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城小仓库拼接廊子直.mesh"/>
+      <Property name="position" value="-5500 7389.04 -17900"/>
+      <Property name="uuid" value="f887a223-07be-44c3-a075-21750c1aa063"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+  </Group>
+
+  <Group name="citang2"/>
+
+  <Group name="citang3">
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城祠堂大门01.mesh"/>
+      <Property name="position" value="-2085.5 6997.7 -17137.8"/>
+      <Property name="orientation" value="0.999995 0 -0.00208819 0"/>
+      <Property name="uuid" value="cb7bae63-3ae8-4e15-8338-cf11d4be5f52"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城祠堂大门墙壁02.mesh"/>
+      <Property name="position" value="-3526.93 6951.46 -16879.3"/>
+      <Property name="orientation" value="0.999995 0 -0.00208875 0"/>
+      <Property name="uuid" value="8218397e-944e-474a-9cf7-7c3454d06074"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城祠堂大门墙壁01.mesh"/>
+      <Property name="position" value="-4505 6948.04 -17258"/>
+      <Property name="orientation" value="0.0825037 0 0.996585 0"/>
+      <Property name="uuid" value="d03de448-f2b4-4026-ae71-888807f2f01a"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+  </Group>
+
+  <Group name="ranbufang1"/>
+
+  <Group name="ranbufang2"/>
+
+  <Group name="xiafang1"/>
+
+  <Group name="xiafang2"/>
+
+  <Group name="xiaxiafang1"/>
+
+  <Group name="xiaxiafang4444"/>
+
+  <Group name="xifang3"/>
+
+  <Group name="xixiafang2333"/>
+
+  <Group name="yao1">
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊03.mesh"/>
+      <Property name="position" value="15900 5400 -21100"/>
+      <Property name="orientation" value="0.707107 0 0.707107 0"/>
+      <Property name="uuid" value="be5152bc-acd1-4f20-876d-36a654b5a229"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="15300 5400 -20500"/>
+      <Property name="uuid" value="400cc59b-941d-4d93-b311-763640e3191a"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="14900 5400 -20500"/>
+      <Property name="uuid" value="5727f5fc-38fc-4b11-9409-33f7a2728fd0"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="14500 5400 -20500"/>
+      <Property name="uuid" value="5bcde566-428f-4895-a4ea-4ada26a1ffc6"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊外拐.mesh"/>
+      <Property name="position" value="13900 5191.29 -20500"/>
+      <Property name="uuid" value="1db46699-09ed-492d-8077-8c73420f516b"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="13900 5400.05 -21100"/>
+      <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+      <Property name="uuid" value="75c6fbf1-2164-4663-803e-92f9f7397267"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="13900 5400 -21500"/>
+      <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+      <Property name="uuid" value="fc838292-0e96-4bd4-a166-547f7b59f310"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="13900 5400 -21900"/>
+      <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+      <Property name="uuid" value="98359cc9-1189-4cac-bf96-5c3acd65037f"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="13900 5400 -22300"/>
+      <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+      <Property name="uuid" value="f94aa95f-a304-48ed-a362-b3fce49fdd75"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊内拐.mesh"/>
+      <Property name="position" value="13900 5400 -23100"/>
+      <Property name="uuid" value="ae23d575-2d77-4ad0-bd3d-8c0b03770cac"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊02.mesh"/>
+      <Property name="position" value="13100 5400 -23100"/>
+      <Property name="uuid" value="bab8baf8-11af-402d-82b8-c69ba3e00fec"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/kvk城拼接长廊01.mesh"/>
+      <Property name="position" value="12600 5400 -23100"/>
+      <Property name="orientation" value="1 0 1.04308e-007 0"/>
+      <Property name="uuid" value="15ff6140-9114-4734-9767-8286a6563c20"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群02.mesh"/>
+      <Property name="position" value="11900 5294.56 -22900"/>
+      <Property name="uuid" value="8e1016ed-e92a-488e-b03f-3ae3179e7509"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群03.mesh"/>
+      <Property name="position" value="12000 5303.72 -22300"/>
+      <Property name="orientation" value="0.707107 0 0.707107 0"/>
+      <Property name="uuid" value="0d0f0c8c-237d-46f1-85d0-4ae0108e7306"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.6"/>
+    </Object>
+  </Group>
+
+  <Group name="yao2"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.513726 0.34902 0.231373"/>
+    <Property name="background" value="0.101961 0.494118 0.639216"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.576471 0.231373 0.203922"/>
+    <Property name="fog.linear start" value="4000"/>
+    <Property name="fog.linear end" value="30000"/>
+    <Property name="uuid" value="91b68775-302e-47c0-a61b-176e42d0120f"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.619608 0.454902 0.439216"/>
+    <Property name="specular" value="0.639216 0.356863 0.784314"/>
+    <Property name="direction" value="-0.5 -0.9 -1"/>
+    <Property name="cast shadows" value="true"/>
+    <Property name="uuid" value="9e749555-a98f-415a-9973-df979cc9e387"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.156863 0.109804 0.266667"/>
+    <Property name="specular" value="0.619608 0.356863 0.784314"/>
+    <Property name="direction" value="0.1 -0.8 0.7"/>
+    <Property name="uuid" value="e7d1c90f-abfd-43a8-a5ff-33960c8a3163"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="4000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+    <Property name="uuid" value="8f78ca19-21b3-4a70-8219-b993cd54c6a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城祠堂大门墙壁01.mesh"/>
+    <Property name="position" value="-409.84 6965.29 -16798"/>
+    <Property name="orientation" value="-0.999995 0 0.00208915 0"/>
+    <Property name="uuid" value="f3c89be1-db5f-4e2c-b330-c174d00918c3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK峡谷石牌05.mesh"/>
+    <Property name="position" value="-6544.23 7084.66 -18944"/>
+    <Property name="uuid" value="c478a0ce-9b6d-4104-b14b-cce2fa2badce"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK下城拼接走廊04.mesh"/>
+    <Property name="position" value="14458.5 6156.35 -23606.4"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="97651a00-2caf-4fc2-b5f2-e9e666b1fcab"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新榕树06.mesh"/>
+    <Property name="position" value="14100 5566.5 -24600"/>
+    <Property name="orientation" value="-0.502092 0.0268346 -0.864392 -0.00293621"/>
+    <Property name="scale" value="1.78571 1.78571 1.78571"/>
+    <Property name="uuid" value="6c7b6692-c238-4629-a5e9-d35334c87480"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新榕树06.mesh"/>
+    <Property name="position" value="15500 5732.9 -24439.3"/>
+    <Property name="orientation" value="0.915131 0 -0.403159 0"/>
+    <Property name="scale" value="1.78571 1.78571 1.78571"/>
+    <Property name="uuid" value="f0570124-d23f-459d-8380-86ca3d6c1f33"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_油松01.mesh"/>
+    <Property name="position" value="-7172.53 181.916 -16800.3"/>
+    <Property name="orientation" value="0.917368 0.127488 -0.377044 -0.00500316"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="uuid" value="36b854dd-5526-4981-8337-4a85a84854a5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉03.mesh"/>
+    <Property name="position" value="-3132.72 7389.04 -20857.6"/>
+    <Property name="uuid" value="896566eb-a425-45fe-b182-33a09f176157"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/kvk主城桥鼎01.mesh"/>
+    <Property name="position" value="-3300 6989.04 -17000"/>
+    <Property name="uuid" value="f8787a18-6935-404c-a9a9-a895abc0878a"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-3300 7189.04 -17000"/>
+    <Property name="uuid" value="9123ef1b-953c-403c-b444-886d2e0da7cc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城拼接长廊外拐.mesh"/>
+    <Property name="position" value="15900 5399.72 -20501"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="5ad22627-7545-4947-a064-873ee63f22dc"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="12622.7 5578 -22963.3"/>
+    <Property name="uuid" value="71c21ec0-b623-4d64-ac85-a9fe0c33a0e8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城角楼03.mesh"/>
+    <Property name="position" value="15400 5500 -23500"/>
+    <Property name="uuid" value="9fb41e55-af79-4138-91e7-c7d4eeb81e5c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="13901 5652 -21601"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="uuid" value="72b424a5-edec-45f0-8d61-9048d30a9d41"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="13768 5539 -21400"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="uuid" value="1be747e2-a24b-4cd7-8e56-b40919f4702b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="13770 5531.28 -22080"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="uuid" value="732a1865-5612-4fe9-bf63-64d44ab8866b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4256.24 7389.04 -18864"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="03cb5e58-ed2e-4af4-a395-f3e8916bbc83"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4256.24 7389.04 -18464"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="5f00e3ef-26b0-4220-9edb-8e67ffcef8a7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4256.24 7389.04 -17864"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="d0464e30-fbb1-4f89-be5f-2c4b0358ff82"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4558 7389.04 -17770"/>
+    <Property name="orientation" value="-1 0 1.67638e-008 0"/>
+    <Property name="uuid" value="189a7b36-d0d3-4b48-989c-00746fbb602c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4256.24 7389.04 -18664"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="3b7981a9-0cc9-4604-8c32-9f0194833bd7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4358 7389.04 -17770"/>
+    <Property name="orientation" value="-1 0 1.67638e-008 0"/>
+    <Property name="uuid" value="3b006a97-d078-4788-a504-bd30e14b3168"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4256.24 7389.04 -18064"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="ebd99b0c-a704-493d-9948-f67c615a6abd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4256.24 7389.04 -18264"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="55eff6d4-a370-4d1a-b105-f167183a6147"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4089 7389.04 -21115"/>
+    <Property name="orientation" value="-1 0 5.21541e-008 0"/>
+    <Property name="uuid" value="2bf7461c-38d6-4bf5-9814-cf7c70ef6038"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-3689 7389.04 -21115"/>
+    <Property name="orientation" value="-1 0 5.21541e-008 0"/>
+    <Property name="uuid" value="1017a039-58a4-4ab8-a18e-3849742b4bcf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-3889 7389.04 -21115"/>
+    <Property name="orientation" value="-1 0 5.21541e-008 0"/>
+    <Property name="uuid" value="87514c2d-f1cd-454a-8937-3bc11d7ecf71"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-3289 7389.04 -20715"/>
+    <Property name="orientation" value="-1 0 5.21541e-008 0"/>
+    <Property name="uuid" value="024d3b95-2ec5-45c0-940d-e53733794b83"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-2889 7389.04 -20715"/>
+    <Property name="orientation" value="-1 0 5.21541e-008 0"/>
+    <Property name="uuid" value="3e75815d-b5c9-4521-97de-068eb3fcf096"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-3489 7389.04 -20915"/>
+    <Property name="orientation" value="-1 0 5.21541e-008 0"/>
+    <Property name="uuid" value="f42bf96b-9b4a-481d-9823-a14cfb567c49"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-3089 7389.04 -20715"/>
+    <Property name="orientation" value="-1 0 5.21541e-008 0"/>
+    <Property name="uuid" value="96a23374-7694-439a-9d3e-1ee9f72cab75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4214.91 7389.04 -21020.1"/>
+    <Property name="orientation" value="-0.777238 0 -0.629208 0"/>
+    <Property name="uuid" value="86b35a11-da7a-4a19-89ce-ee09456424f6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆03.mesh"/>
+    <Property name="position" value="-4665.19 7365.66 -17741.8"/>
+    <Property name="uuid" value="ff8713f3-b368-4122-ae8f-d68b775fcc69"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新水井.mesh"/>
+    <Property name="position" value="12495.5 5400 -22588.8"/>
+    <Property name="uuid" value="de06bb76-48a3-4a0f-8397-cc3fb5aa8997"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="13767 5487.33 -20751"/>
+    <Property name="orientation" value="0.707108 0 0.707107 0"/>
+    <Property name="uuid" value="8b0310c6-a73f-40d9-9870-7ea5e4caa184"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="15374.6 5531 -20402.2"/>
+    <Property name="uuid" value="3da55db4-f432-4aae-a9d9-1e8ac8ccd75b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="14731.6 5545.04 -20398.1"/>
+    <Property name="uuid" value="e09903c6-90bc-497c-b21a-3fc7280535d0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新灯笼12.mesh"/>
+    <Property name="position" value="14139.2 5336.28 -20395.1"/>
+    <Property name="uuid" value="0755689a-9be3-4c71-aba2-f2ccffe7113f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk阶梯封边01.mesh"/>
+    <Property name="position" value="-2658 6996.79 -20300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="048d3ce8-7a7f-42bb-8f0a-b36ff2740683"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk阶梯封边01.mesh"/>
+    <Property name="position" value="-200 6989.04 -19218"/>
+    <Property name="orientation" value="-1.49012e-007 0 -1 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="79c7634f-e4fa-468d-a512-851ba8e70ac3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-3387 7389.04 -20823"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="1aa6f227-26fc-4078-9fea-8d1ce113441e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-3600 7389.04 -21022"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="6019bc44-7a65-4c35-aade-70141fda2577"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk阶梯封边01.mesh"/>
+    <Property name="position" value="-1314 6989.04 -20300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="13b018c2-7c19-4634-b2f8-2767e11cef71"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk阶梯封边01.mesh"/>
+    <Property name="position" value="-3800 7001.61 -19252"/>
+    <Property name="orientation" value="1 0 -1.49012e-007 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="4cf920a3-52ab-40e1-8aae-4634f1f202e9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk阶梯封边01.mesh"/>
+    <Property name="position" value="-3800 6989.04 -20046"/>
+    <Property name="orientation" value="1 0 -1.49012e-007 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="uuid" value="437a29cd-a71c-42d1-96b2-e13d50a26b5c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4238 7389.04 -20826"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="3532acb7-5116-48b4-9329-b2c5d05dd5df"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4238 7389.04 -20626"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="8a25e84f-e4aa-4ff6-8a2e-d16d5aebede6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆02.mesh"/>
+    <Property name="position" value="-4238 7389.04 -20426"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="28fc2842-d0ca-41fd-87bb-df6de1fb7ad4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城石栏杆03.mesh"/>
+    <Property name="position" value="-4238 7389.04 -20326"/>
+    <Property name="uuid" value="6bbf6ec4-939c-493c-a3ce-fca5af1392cd"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan_01"/>
+    <Property name="position" value="-3127.08 7650.04 -20872.2"/>
+    <Property name="uuid" value="686f01cd-341e-4e85-adc8-d87ff23d913b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK下城拆分10.mesh"/>
+    <Property name="position" value="14682 6278.01 -24100"/>
+    <Property name="orientation" value="1 0 -1.22935e-007 0"/>
+    <Property name="uuid" value="f8c80f30-81f9-441d-bd51-75a342b1dc2a"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-3045.57 5191.02 -7982.51"/>
+    <Property name="uuid" value="a55b501c-4cc8-4ca9-961d-25673d79e861"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新榕树01.mesh"/>
+    <Property name="position" value="13200 5400 -22300"/>
+    <Property name="orientation" value="-0.997874 0 0.0652248 0"/>
+    <Property name="uuid" value="a5ee6259-21a3-4727-a706-b003f8442379"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/kvk城区低级小摊02.mesh"/>
+    <Property name="position" value="13300 5400 -20900"/>
+    <Property name="orientation" value="0.705846 0 0.708365 0"/>
+    <Property name="uuid" value="a1d02426-de81-4802-a4fd-20d73d751703"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.709804 0.27451"/>
+    <Property name="position" value="11500 5400 -13400"/>
+    <Property name="range" value="850"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="b5233c7d-4b4d-45ce-84d9-645121e794ec"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.709804 0.27451"/>
+    <Property name="position" value="11837.3 4983.17 -22081.7"/>
+    <Property name="range" value="1500"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="e7b90f8b-4351-4d9a-a3cd-f55539ef62f0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城花草05.mesh"/>
+    <Property name="position" value="-2000 4344.04 -11511"/>
+    <Property name="orientation" value="0.287428 0 0.957804 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="uuid" value="4fff9391-0a4f-4390-9720-73f0dc154e1c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城花草07.mesh"/>
+    <Property name="position" value="-4300 7419.16 -18583"/>
+    <Property name="orientation" value="-0.99375 0.111627 -2.98023e-008 -7.82311e-008"/>
+    <Property name="scale" value="1.2381 1.2381 1.2381"/>
+    <Property name="uuid" value="39feeb88-a48f-42f0-9628-fac4769f6c58"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK下城拆分01.mesh"/>
+    <Property name="position" value="14400 6326.06 -22600"/>
+    <Property name="orientation" value="0.696104 0 -0.717943 0"/>
+    <Property name="uuid" value="52d4f42b-f161-470a-bbf3-d26092e982ee"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/kvk城区高级小摊铜鼎03.mesh"/>
+    <Property name="position" value="13433.6 5400.01 -21107.8"/>
+    <Property name="orientation" value="1 0 3.72529e-008 0"/>
+    <Property name="uuid" value="edc599e9-ed8a-4283-beec-02adaed42a0f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/kvk城区高级小摊铜鼎01.mesh"/>
+    <Property name="position" value="13417.9 5400 -21174.9"/>
+    <Property name="orientation" value="1 0 -1.78814e-007 0"/>
+    <Property name="scale" value="0.357143 0.357143 0.357143"/>
+    <Property name="uuid" value="344fcfac-63d1-4357-84e7-30ad89cac787"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_银杏树04.mesh"/>
+    <Property name="position" value="15003.3 5012.74 -19064.7"/>
+    <Property name="orientation" value="-0.712173 0 -0.702006 0"/>
+    <Property name="scale" value="1.61538 1.61538 1.61538"/>
+    <Property name="uuid" value="fc853e36-0734-4f7d-8ed3-98502a6190cc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_树木松树01.mesh"/>
+    <Property name="position" value="3013.64 6156.4 -25505.1"/>
+    <Property name="orientation" value="0.937943 0 0.346792 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="uuid" value="66d4cf6e-5716-46c6-858a-5647e2fc1c89"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_油松02.mesh"/>
+    <Property name="position" value="-4860.95 7389.04 -18251.5"/>
+    <Property name="orientation" value="0.981883 -0.0739576 -0.163146 -0.0620289"/>
+    <Property name="scale" value="0.930769 0.930769 0.930769"/>
+    <Property name="uuid" value="d6424ea3-d2eb-4128-ae23-651f8ee29d69"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_油松02.mesh"/>
+    <Property name="position" value="532.31 7352.62 -24891.5"/>
+    <Property name="orientation" value="-0.98351 -0.0157785 -0.103338 0.147562"/>
+    <Property name="scale" value="1.452 1.452 1.452"/>
+    <Property name="uuid" value="7217ca85-a17d-40cd-9937-8226363840b0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-4000 5988.4 -15500"/>
+    <Property name="uuid" value="a38727ee-205f-4ff8-94ec-9a3277e56a5c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/kvk主城桥鼎01.mesh"/>
+    <Property name="position" value="-3964.86 6305.81 -9700"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="b3c13f8e-eb30-411c-ab5e-0dca7e636902"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk商区塔楼.mesh"/>
+    <Property name="position" value="14900 7803.13 -22000"/>
+    <Property name="orientation" value="1 0 1.78814e-007 0"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+    <Property name="uuid" value="a0dbdc9a-d6ff-4823-8d00-a6f7e7465964"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城祠堂大门02.mesh"/>
+    <Property name="position" value="-4287 5444.27 -9700"/>
+    <Property name="orientation" value="-0.00208893 0 -0.999995 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="uuid" value="4a9e561a-95f4-401f-99e1-925688c7de49"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_小枫树02.mesh"/>
+    <Property name="position" value="-5564.15 5448.85 -12970.4"/>
+    <Property name="orientation" value="0.959277 -0.0337289 -0.248342 -0.130285"/>
+    <Property name="uuid" value="dc60abec-2913-46cc-af3f-8c6be2fb7d79"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城角楼03.mesh"/>
+    <Property name="position" value="-5000 6462.33 -17400"/>
+    <Property name="uuid" value="8ac311c7-be4b-4192-8aef-a64fcd573f64"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新榕树04.mesh"/>
+    <Property name="position" value="15200 6397.27 -24500"/>
+    <Property name="orientation" value="-0.697055 -0.17564 0.695175 0.00239123"/>
+    <Property name="scale" value="1.41667 1.41667 1.41667"/>
+    <Property name="uuid" value="00418013-d42b-45cb-a3d0-f7f734a85a71"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="13320 7704.67 -20900"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+    <Property name="uuid" value="5d3607ac-39e2-4a74-8fab-dfecd683f3bb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群02.mesh"/>
+    <Property name="position" value="13348 7299.06 -21300"/>
+    <Property name="uuid" value="8098b909-5c3e-4bb4-b56f-797201a1d753"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城祠堂大门02.mesh"/>
+    <Property name="position" value="-4000 5626.86 -15900"/>
+    <Property name="orientation" value="0.0114098 0 -0.999932 0"/>
+    <Property name="scale" value="1.25 1.25 1.25"/>
+    <Property name="uuid" value="489c1d01-cf08-42d3-8089-6b81ed9b5a8c"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城祠堂大门02.mesh"/>
+    <Property name="position" value="182.06 5297.2 -15886.1"/>
+    <Property name="orientation" value="0.999995 0 -0.00208875 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="uuid" value="3ae89e54-b967-4690-96b0-335dd006315e"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/KVK野烽火台02.mesh"/>
+    <Property name="position" value="13299.5 7355.35 -13280"/>
+    <Property name="orientation" value="0.597783 0 0.801659 0"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+    <Property name="uuid" value="0665a77b-7cc0-43eb-a60d-9502c2e5bcfc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_城墙03.mesh"/>
+    <Property name="position" value="-5625.72 5854.67 -7328.2"/>
+    <Property name="scale" value="0.454887 0.454887 0.454887"/>
+    <Property name="uuid" value="a8fbcdec-ab8e-4ed9-ac35-fefe3ee2d67e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_城墙04.mesh"/>
+    <Property name="position" value="-2807.61 5855.67 -6982.43"/>
+    <Property name="orientation" value="0.710139 0 0.704062 0"/>
+    <Property name="scale" value="0.454887 0.454887 0.454887"/>
+    <Property name="uuid" value="71d9c702-9e0f-4eb4-95e7-d0a14f73b983"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="13764 8163.17 -13404"/>
+    <Property name="scale" value="3.15 3.15 3.15"/>
+    <Property name="uuid" value="03dd50e7-a890-4b21-b249-3d631c7538b9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_民居主建.mesh"/>
+    <Property name="position" value="-1970 4407.71 -16528.3"/>
+    <Property name="orientation" value="1 0 2.32831e-009 0"/>
+    <Property name="scale" value="1 1.1 1"/>
+    <Property name="uuid" value="789a094a-103c-4cef-b4a3-b536f84ea057"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_110923.mesh"/>
+    <Property name="position" value="-1968 5403.48 -15860.4"/>
+    <Property name="orientation" value="0.706656 -0.0251593 -0.706656 0.0251593"/>
+    <Property name="scale" value="1.30769 2.61538 1.30769"/>
+    <Property name="uuid" value="a8226847-edb3-4f8d-99dc-3e25bddfaf43"/>
+    <Property name="transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="10500 4764.77 -17300"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="7cf0ea9f-07ef-45d2-8f18-52995220b2a6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="13700 6440.95 -24400"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="f7fe1ad4-c7cc-4d2c-aa89-c6843c7d6a38"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="5500 2022.56 -15500"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="bea32107-72b4-4f96-9429-f1d30cc5270a"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="11600 4362.38 -24000"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="1ac5a533-de47-4353-ac98-7cce2451c8c8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="12200 5474.96 -22300"/>
+    <Property name="orientation" value="1 8.14907e-010 0 0"/>
+    <Property name="scale" value="0.763636 0.763636 0.763636"/>
+    <Property name="uuid" value="7b98e082-8b28-4711-b714-44dc3c4fe28a"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="11000 4696.56 -17800"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.763636 0.763636 0.763636"/>
+    <Property name="uuid" value="2d8d15d9-ec87-4d94-ad23-dbbe07c549ed"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="10900 4803.43 -21700"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.763636 0.763636 0.763636"/>
+    <Property name="uuid" value="68daddf8-f86b-444a-858a-ec18fd0a34f3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-2986.67 10285.3 -24000"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="2.94 2.94 2.94"/>
+    <Property name="uuid" value="edec643b-e6d1-4676-a5ce-d19305049bf7"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="huoba_digong"/>
+    <Property name="position" value="5091.02 5360.11 -10962.1"/>
+    <Property name="uuid" value="7703e5e2-0c9c-4c31-b010-e65482de8e88"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_旗幡.mesh"/>
+    <Property name="position" value="4935.99 5173.07 -11183.9"/>
+    <Property name="orientation" value="0.46525 0 0.88518 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="b33afb03-7ca3-4b2f-a4e5-0e1d7f065f0c"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="200 5993.13 -15551.9"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.777778 0.777778 0.777778"/>
+    <Property name="uuid" value="8a7cae9d-041d-41bf-acce-59d22ceb8130"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_旗幡.mesh"/>
+    <Property name="position" value="10500 4287.58 -18500"/>
+    <Property name="orientation" value="0.126438 0 0.991976 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="uuid" value="e4930725-43e3-4cb4-9784-a01b6991fbb5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_旗幡.mesh"/>
+    <Property name="position" value="10900 4618.73 -17900"/>
+    <Property name="orientation" value="0.1662 0 0.986094 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="uuid" value="67f15d65-8546-46f0-afd1-1b0946cb10ed"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_旗幡.mesh"/>
+    <Property name="position" value="6724.91 4645.06 -13415.7"/>
+    <Property name="orientation" value="0.39266 0 0.919685 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="91ec1c30-de23-46dc-8e82-eee00d9b7171"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_旗幡.mesh"/>
+    <Property name="position" value="3920.51 4424.54 -12680"/>
+    <Property name="orientation" value="0.39266 0 0.919685 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="a055d8d5-df2f-41b6-9f65-07bb36d74240"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_旗幡.mesh"/>
+    <Property name="position" value="13400 7712.54 -12400"/>
+    <Property name="orientation" value="0.39266 0 0.919685 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="uuid" value="14c325be-7644-4e4f-9606-27adf42a588b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_树木松树01.mesh"/>
+    <Property name="position" value="13400 7068.12 -13900"/>
+    <Property name="orientation" value="0.999498 0.0219961 0.0219962 0.00638939"/>
+    <Property name="scale" value="0.733333 0.733333 0.733333"/>
+    <Property name="uuid" value="847a4327-918e-49c8-b8d5-5e6c2a42acc5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_树木松树01.mesh"/>
+    <Property name="position" value="13300 6960.29 -13700"/>
+    <Property name="orientation" value="0.999498 0.0219961 0.0219962 0.00638939"/>
+    <Property name="scale" value="0.733333 0.733333 0.733333"/>
+    <Property name="uuid" value="b587be0d-26ba-45be-8b4a-dfa7eb6e9900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山04.mesh"/>
+    <Property name="position" value="50800 1000.67 -31400"/>
+    <Property name="orientation" value="0.985685 0 -0.168541 0"/>
+    <Property name="scale" value="2.74616 1.61539 2.74616"/>
+    <Property name="uuid" value="9806c22e-b346-42e0-a967-4efe6ee93598"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/kvk城武场战鼓.mesh"/>
+    <Property name="position" value="-2766.52 6913.98 -7384.04"/>
+    <Property name="orientation" value="0.915913 0 -0.401355 0"/>
+    <Property name="scale" value="0.591716 0.591716 0.591716"/>
+    <Property name="uuid" value="cac027e2-d752-4b69-a883-a95066b727ef"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="11126 6035.44 -15625"/>
+    <Property name="uuid" value="4290040d-10f0-40e0-af3f-19df3cdc1f6e"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="5035.27 5780.07 -18519.7"/>
+    <Property name="uuid" value="c2d5d228-da51-4fb8-a5fc-37d30297710b"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="1311.42 4983.47 -9739.86"/>
+    <Property name="uuid" value="0d9bd644-0d92-42e5-a590-113060a5aea2"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="13223.4 7948.37 -12063.9"/>
+    <Property name="uuid" value="0f822cd0-c676-4b08-b5af-367f5ac978d2"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="13422.1 8019.52 -12056.6"/>
+    <Property name="uuid" value="3551ba24-91e0-4698-af1d-479a39fdc1f7"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="4639.43 6345.17 -18587.4"/>
+    <Property name="uuid" value="e3e885af-27e9-46ae-9a48-d2a48922c8c3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="10601 4508.41 -18500"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.763636 0.763636 0.763636"/>
+    <Property name="uuid" value="33bf5906-2d66-4da1-88f5-ded2794ff376"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="13000 5310.18 -25500"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.844019 0.844019 0.844019"/>
+    <Property name="uuid" value="0e09a331-5adb-43c2-b7fe-04bbaa015c36"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_110923.mesh"/>
+    <Property name="position" value="11800 5810.35 -20900"/>
+    <Property name="orientation" value="1.19209e-007 0 -1 0"/>
+    <Property name="scale" value="0.769229 1 0.769229"/>
+    <Property name="uuid" value="020fd994-ddaa-49a4-81b3-15efab46271d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/KVK野烽火台02.mesh"/>
+    <Property name="position" value="15907 5716.37 -16801"/>
+    <Property name="orientation" value="-0.707108 0 0.707107 0"/>
+    <Property name="scale" value="0.284901 0.284901 0.284901"/>
+    <Property name="uuid" value="291926b6-7700-42cc-bb89-c5bf60b30ddf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/通用物件_辽军帐篷02.mesh"/>
+    <Property name="position" value="3830.19 5000 -10551.7"/>
+    <Property name="scale" value="0.434783 0.434783 0.434783"/>
+    <Property name="uuid" value="2c9ef4af-2754-4bda-be03-eb0f6121f257"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/通用物件_辽军帐篷02.mesh"/>
+    <Property name="position" value="4100 4614.31 -12600"/>
+    <Property name="orientation" value="0.98694 0 0.161086 0"/>
+    <Property name="scale" value="0.289855 0.289855 0.289855"/>
+    <Property name="uuid" value="087b2443-3805-4d13-b3ef-8ab0c2fa2771"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/通用物件_辽军帐篷02.mesh"/>
+    <Property name="position" value="6900 4739.74 -13300"/>
+    <Property name="orientation" value="0.999993 -0.00368155 0 0"/>
+    <Property name="scale" value="0.310559 0.310559 0.310559"/>
+    <Property name="uuid" value="98922a08-5a78-4c33-8d3a-e0262e673a91"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_主建筑.mesh"/>
+    <Property name="position" value="-2990.71 7170.27 -23994.7"/>
+    <Property name="orientation" value="0.993631 0 0.112661 0"/>
+    <Property name="scale" value="1 1.1 1"/>
+    <Property name="uuid" value="e3c651ab-ba52-4698-ac8f-d27b2636d995"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/通用物件_辽军帐篷02.mesh"/>
+    <Property name="position" value="4974 5375.19 -11000"/>
+    <Property name="orientation" value="0.98694 0 0.161086 0"/>
+    <Property name="scale" value="0.289855 0.289855 0.289855"/>
+    <Property name="uuid" value="1d83768a-94ee-4dd8-b5b4-757a9a1a1005"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群02.mesh"/>
+    <Property name="position" value="14000 6555.68 -19800"/>
+    <Property name="uuid" value="c26df2f8-d3d1-4a01-be04-ad96f2c26399"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="13998 6729.01 -19399"/>
+    <Property name="orientation" value="0.999999 0.00122718 0 0"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+    <Property name="uuid" value="73a4c467-0118-44d7-aada-dac7335a6af6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山04.mesh"/>
+    <Property name="position" value="57900 3809.96 -40700"/>
+    <Property name="orientation" value="-0.791339 0.0038845 0.611339 -0.00300093"/>
+    <Property name="scale" value="0.55478 0.326341 0.55478"/>
+    <Property name="uuid" value="43685b0e-e829-42a2-8702-e7012471addb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/黄山之巅/黄山之巅_远山04.mesh"/>
+    <Property name="position" value="50584.9 4499.5 -38832.1"/>
+    <Property name="orientation" value="0.847467 0 -0.530841 0"/>
+    <Property name="scale" value="1.07777 0.9 1.5"/>
+    <Property name="uuid" value="48407665-ae85-46f3-9c3f-2e1dab8b9a2e"/>
+    <Property name="transparency" value="0.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-3146.17 6938.67 -7276.55"/>
+    <Property name="orientation" value="0.896698 0 0.442643 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="uuid" value="af9e7fba-f84e-4efd-817f-d43f7a66bafd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-2906 6938.67 -7486"/>
+    <Property name="orientation" value="0.00378928 0 0.999993 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="uuid" value="33569822-f603-4c21-9e59-474dfe906edc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-3045 6938 -7466"/>
+    <Property name="orientation" value="0.40787 0 0.91304 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="uuid" value="a1aa6cf6-8a3c-417e-b978-03dcd397d286"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="新登陆_大火"/>
+    <Property name="position" value="647.499 8210.36 -7805.41"/>
+    <Property name="orientation" value="0.547593 -0.818365 0.139907 0.104146"/>
+    <Property name="uuid" value="2702751f-3d41-429a-bb69-05f1e5924556"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="新登陆_大火"/>
+    <Property name="position" value="-3933.01 6557.14 -9662.9"/>
+    <Property name="orientation" value="-0.452818 0.716507 0.26391 -0.460353"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+    <Property name="uuid" value="c651097f-e1b5-420b-8ef9-07d712857b28"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城祠堂大门02.mesh"/>
+    <Property name="position" value="200 4421.92 -15505.9"/>
+    <Property name="orientation" value="0.707102 0 -0.707107 0"/>
+    <Property name="scale" value="0.636364 0.636364 0.636364"/>
+    <Property name="uuid" value="d5cedc83-2ea4-469a-8e77-fa8998df2f5d"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk城祠堂大门02.mesh"/>
+    <Property name="position" value="-4000 4421.92 -15600"/>
+    <Property name="orientation" value="0.707102 0 -0.707107 0"/>
+    <Property name="scale" value="0.636364 0.636364 0.636364"/>
+    <Property name="uuid" value="d479ce3f-cd22-4b7b-988b-1a109adbbfa7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="37500 4699.46 2087"/>
+    <Property name="scale" value="65.88 65.88 65.88"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="uuid" value="97ecfc7c-1055-4cd7-a7a7-0af51e13fb19"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="denglu.EnScene"/>
+    <Property name="enabled" value="true"/>
+    <Property name="uuid" value="c4d77092-57a7-4bdd-a8a0-168c1fed666d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_长旗.mesh"/>
+    <Property name="position" value="-1559.72 6743.94 -7721.93"/>
+    <Property name="orientation" value="0.243067 -0.0134115 -0.957191 -0.156536"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="uuid" value="0c9eef9f-0e6d-4b78-bb7f-d9e34ae5bffe"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_远山.mesh"/>
+    <Property name="position" value="15539.1 756.797 -30345.5"/>
+    <Property name="orientation" value="0.398113 0 0.917337 0"/>
+    <Property name="scale" value="2.93333 2.25641 0.000621258"/>
+    <Property name="uuid" value="d68a6be0-b85a-481e-9013-fea293299b19"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_旱柳02.mesh"/>
+    <Property name="position" value="-2728.61 4314.61 -16100"/>
+    <Property name="orientation" value="0.321892 0.0744444 0.943766 -0.0120628"/>
+    <Property name="scale" value="0.769231 0.699301 0.769231"/>
+    <Property name="uuid" value="95c5a581-76e0-4837-81ea-705eb4ad6aca"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_旱柳02.mesh"/>
+    <Property name="position" value="-1075.37 3597.77 -15700"/>
+    <Property name="orientation" value="0.980836 0.0774386 -0.123659 0.129065"/>
+    <Property name="scale" value="0.769231 0.699301 0.769231"/>
+    <Property name="uuid" value="4e2f3fa3-e60f-4925-a95d-6eca6f7506e3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_旗幡.mesh"/>
+    <Property name="position" value="-2526.61 7021.38 -7002.6"/>
+    <Property name="orientation" value="0.45934 -0.0739084 0.873935 -0.140617"/>
+    <Property name="uuid" value="1f2af0a9-741c-4b8f-84b6-8416cd6b8038"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1810.29 7834.01 -20583.3"/>
+    <Property name="scale" value="131.76 24.4 65.88"/>
+    <Property name="diffuse" value="0.89 0.877802 0.4094 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="uuid" value="6ab62e00-e74e-4319-96d6-4e592dbf98d4"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-2705.37 7160.89 -7347.98"/>
+    <Property name="scale" value="2.8125 2.8125 2.8125"/>
+    <Property name="diffuse" value="0.89 0.877802 0.4094 1"/>
+    <Property name="intensity" value="0.5"/>
+    <Property name="size" value="1.5"/>
+    <Property name="uuid" value="92bcf136-2d3f-450f-9f34-c03b1e7443a5"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-3380.21 7048.74 -7545.7"/>
+    <Property name="scale" value="50.625 1.08173 0.969828"/>
+    <Property name="diffuse" value="0.89 0.877802 0.4094 1"/>
+    <Property name="intensity" value="0.5"/>
+    <Property name="size" value="1.5"/>
+    <Property name="uuid" value="497335fc-2487-4324-a271-711d6c818876"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_07"/>
+    <Property name="position" value="-1923.09 5488.54 -15857.9"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="ca542832-96ac-4e50-a78d-0276e209f463"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_07"/>
+    <Property name="position" value="-1800 4668.27 -15602.4"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="fbd7e470-02ba-4598-ac1a-2637bb61bfff"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_110923.mesh"/>
+    <Property name="position" value="-2201.05 5311.59 -15922.1"/>
+    <Property name="orientation" value="0.720614 -0.0246523 -0.692417 0.0256562"/>
+    <Property name="scale" value="1.30769 2.61538 0.726494"/>
+    <Property name="uuid" value="ae3b94ef-4d9e-4031-86f8-c1b8ef043295"/>
+    <Property name="transparency" value="0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群01.mesh"/>
+    <Property name="position" value="15149.8 5826 -18360.8"/>
+    <Property name="orientation" value="0.999908 0 -0.0136047 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="uuid" value="ba854271-1c7a-4633-89f1-d717297f3683"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK下城商业区主建.mesh"/>
+    <Property name="position" value="13144.7 5900.42 -20037"/>
+    <Property name="orientation" value="0.896603 0 -0.442837 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+    <Property name="uuid" value="646c36ec-fc99-49ee-a119-f0341cd1d125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk下城商业区公用建筑01.mesh"/>
+    <Property name="position" value="13543 4819.07 -18000.9"/>
+    <Property name="uuid" value="0a488669-bf18-4ba5-ba3d-b391d419f30a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk下城商业区公用建筑07.mesh"/>
+    <Property name="position" value="11720.5 4488.82 -21716.7"/>
+    <Property name="orientation" value="0.815865 0 -0.578244 0"/>
+    <Property name="uuid" value="71e7daed-950c-4317-a868-273af866d514"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.709804 0.27451"/>
+    <Property name="position" value="13157.3 5468.55 -18620.5"/>
+    <Property name="range" value="1500"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="beacae70-a58f-4e6b-945f-b7ca341c9072"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.709804 0.27451"/>
+    <Property name="position" value="12972.9 6411.33 -20200"/>
+    <Property name="range" value="1500"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="9c282c66-5c44-4fb2-8962-92d576de5789"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_油松02.mesh"/>
+    <Property name="position" value="-2100 5927 -16300"/>
+    <Property name="orientation" value="0.965331 0.194157 -0.140311 -0.103812"/>
+    <Property name="scale" value="0.547511 0.547511 0.547511"/>
+    <Property name="uuid" value="4752efd0-e23d-4f67-b616-b78aabe493e4"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-2621.61 7055.66 -7398.54"/>
+    <Property name="orientation" value="0.918833 0 -0.394649 0"/>
+    <Property name="scale" value="11.25 1.08173 0.969828"/>
+    <Property name="diffuse" value="0.89 0.877802 0.4094 1"/>
+    <Property name="intensity" value="0.5"/>
+    <Property name="size" value="1.5"/>
+    <Property name="uuid" value="bf217f90-91cc-4851-bb38-50169ce2caea"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群01.mesh"/>
+    <Property name="position" value="15315.4 7051.64 -19367.9"/>
+    <Property name="orientation" value="0.512087 0 0.858932 0"/>
+    <Property name="scale" value="0.785715 0.714286 0.714286"/>
+    <Property name="uuid" value="14defe04-1005-4825-996c-8f0c3ccdb474"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/kvk下城商业区公用建筑01.mesh"/>
+    <Property name="position" value="16264.9 8055.89 -19876.3"/>
+    <Property name="orientation" value="0.938712 0 0.344697 0"/>
+    <Property name="uuid" value="000ed455-d952-474f-887f-da978c5d6c63"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.709804 0.27451"/>
+    <Property name="position" value="14781 8872.56 -20077.7"/>
+    <Property name="range" value="3000"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="end brightness" value="0.5"/>
+    <Property name="uuid" value="2a929460-00a9-4d33-a99d-588189bca39e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群01.mesh"/>
+    <Property name="position" value="336.337 8223.1 -27264.4"/>
+    <Property name="orientation" value="0.70797 0 0.706237 0"/>
+    <Property name="scale" value="1.49286 1.35714 1.13095"/>
+    <Property name="uuid" value="31a6aa60-5284-4359-b9db-6d5526877da8"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通用物件/通用物件_辽军帐篷02.mesh"/>
+    <Property name="position" value="7533.49 5355.13 -15900"/>
+    <Property name="orientation" value="0.98694 0 0.161086 0"/>
+    <Property name="scale" value="0.289855 0.289855 0.289855"/>
+    <Property name="uuid" value="05cb968d-ffd4-4304-9034-7e61cd0eb138"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water_mirror"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="showNewWaterEnabled" value="true"/>
+    <Property name="showMirrorReflectWaterEnabled" value="true"/>
+    <Property name="position" value="-400 3635.01 -14900"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="5.5"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.384314 0.172549 0.109804 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="30"/>
+    <Property name="ShaderParams.uvScale" value="0.07 0.1"/>
+    <Property name="ShaderParams.Wave Speed" value="8"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.2"/>
+    <Property name="ShaderParams.Big Waves Scale" value="1"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.9"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="400"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.3"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.5"/>
+    <Property name="uuid" value="e41314ba-7c89-4c09-9335-bf38e34500f6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_pubuB"/>
+    <Property name="position" value="-1814.67 3679.39 -15400"/>
+    <Property name="scale" value="1.08333 1.08333 1.08333"/>
+    <Property name="uuid" value="0ada2d19-8d3e-4391-a5ac-90a5b0e8f9d6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_07"/>
+    <Property name="position" value="11900 5139.41 -20900"/>
+    <Property name="orientation" value="0.655028 0 -0.755602 0"/>
+    <Property name="scale" value="0.637255 0.637255 0.637255"/>
+    <Property name="uuid" value="112e84ff-ced2-4b3a-8155-96e56fc7aba2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_夙阳镇瀑布_07"/>
+    <Property name="position" value="11749 5359.82 -20700"/>
+    <Property name="orientation" value="0.655028 0 -0.755602 0"/>
+    <Property name="scale" value="0.637255 0.637255 0.637255"/>
+    <Property name="uuid" value="99212a6c-601a-4724-af90-19bd0b2fa228"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_太湖水寨大战船01.mesh"/>
+    <Property name="position" value="1132.57 3504.26 -14368"/>
+    <Property name="orientation" value="-0.137479 0 0.990503 0"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="f4d4b6aa-796f-426d-9bac-51df541f8080"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_太湖水寨大战船01.mesh"/>
+    <Property name="position" value="8518.87 3528.09 -22089.2"/>
+    <Property name="orientation" value="0.742108 0 -0.670277 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="uuid" value="4e3a0ad3-8e93-4023-bd4c-0c539b5121ef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_山顶建筑02.mesh"/>
+    <Property name="position" value="-5300 7389.04 -19600"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="uuid" value="07172427-ddd6-4022-8301-4428102ffd9e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="夙阳镇/KVK城商业区商铺群01.mesh"/>
+    <Property name="position" value="-54.4429 7051.02 -18640.7"/>
+    <Property name="orientation" value="0.70797 0 0.706237 0"/>
+    <Property name="scale" value="1.03671 0.942459 0.785382"/>
+    <Property name="uuid" value="48273368-cb9d-4c11-8e84-faa389cd273a"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_山顶建筑01.mesh"/>
+    <Property name="position" value="-2908.77 7389.04 -22317.2"/>
+    <Property name="orientation" value="0.993631 0 0.112661 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="uuid" value="4b4ea935-0d17-4946-96fa-3253f7cab8fe"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用物品/wm_太湖水寨大战船01.mesh"/>
+    <Property name="position" value="5389.88 3503.31 -16449.8"/>
+    <Property name="orientation" value="-0.564094 0 0.825707 0"/>
+    <Property name="scale" value="0.91 0.91 0.91"/>
+    <Property name="uuid" value="477ef32c-4b25-47eb-9577-f12fc63a395f"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-2808.42 5309.71 -15396.9"/>
+    <Property name="scale" value="7.53348 9.37499 4.57112"/>
+    <Property name="diffuse" value="0.905882 0.541176 0.388235 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="uuid" value="95f82530-6bf1-4f59-982a-001ed7ab9d46"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1134.22 5285.82 -15389.2"/>
+    <Property name="scale" value="7.53348 9.37499 4.57112"/>
+    <Property name="diffuse" value="0.905882 0.541176 0.388235 1"/>
+    <Property name="size" value="1.5"/>
+    <Property name="uuid" value="166f705e-8f23-4ea0-a2fe-e4b10a3b26e6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="凤鸣登录/凤鸣登录_远山.mesh"/>
+    <Property name="position" value="17372.4 16.9736 -47900"/>
+    <Property name="orientation" value="0.919661 0 -0.392715 0"/>
+    <Property name="scale" value="6.15999 3.42857 0.00140453"/>
+    <Property name="uuid" value="e8f5c531-8f4a-4e33-abfb-47010e2f3fe0"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1968 8251 -17078"/>
+    <Property name="scale" value="19.0957 8.48696 2.72795"/>
+    <Property name="diffuse" value="0.85098 0.752941 0.07451 1"/>
+    <Property name="intensity" value="1.2"/>
+    <Property name="size" value="1.5"/>
+    <Property name="uuid" value="f1c6a267-5809-4bb0-adb6-5a9221ceb482"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天波府/天波府_封边石02.mesh"/>
+    <Property name="position" value="-512.026 3015 -16839.5"/>
+    <Property name="orientation" value="0.558295 -0.00146155 0.827789 -0.0553447"/>
+    <Property name="scale" value="1.7424 1.8 1.7424"/>
+    <Property name="uuid" value="93d96214-e494-47b2-a55e-509715c2f2fa"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天波府/天波府_封边石02.mesh"/>
+    <Property name="position" value="-3489.21 2678.25 -16709.8"/>
+    <Property name="orientation" value="0.414676 0.00646242 0.909569 -0.0261679"/>
+    <Property name="scale" value="1.7424 1.8 1.7424"/>
+    <Property name="uuid" value="a7825bdf-3aaf-429f-a119-73290c73478a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天波府/天波府_封边石01.mesh"/>
+    <Property name="position" value="-3690.22 5122.6 -16888.1"/>
+    <Property name="uuid" value="75be6558-ac61-4339-a1ed-8c9c11515f8b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天波府/天波府_封边石01.mesh"/>
+    <Property name="position" value="-200 5090.55 -16920.4"/>
+    <Property name="orientation" value="-0.0392597 0 0.999229 0"/>
+    <Property name="uuid" value="8badcdf3-df9f-46c3-bf8b-edbeff41d1a8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天波府/天波府_封边石02.mesh"/>
+    <Property name="position" value="-4727.55 4271.47 -16965.2"/>
+    <Property name="orientation" value="0.542962 -0.00248001 0.837923 -0.0553083"/>
+    <Property name="scale" value="1.34031 1.38462 1.34031"/>
+    <Property name="uuid" value="c477d5b6-e4aa-4421-8eb5-3847df3161df"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_油松02.mesh"/>
+    <Property name="position" value="-222.636 6454.36 -16467.5"/>
+    <Property name="orientation" value="0.965331 0.194157 -0.140311 -0.103812"/>
+    <Property name="scale" value="0.547511 0.547511 0.547511"/>
+    <Property name="uuid" value="b8d38000-3653-412b-804b-7903713ab66e"/>
+  </Object>
+
+  <Object name="StaticObject" type="HierarchyNode">
+    <Property name="uuid" value="d1f44894-d690-4195-adb6-2a749e2fc70a"/>
+    <Property name="attached objects" value="e3cbad5c-44b7-445f-9ae4-4f24c0504f65;b4c14f9a-6fc8-4006-8a50-9563938aa801;f887a223-07be-44c3-a075-21750c1aa063;cb7bae63-3ae8-4e15-8338-cf11d4be5f52;8218397e-944e-474a-9cf7-7c3454d06074;d03de448-f2b4-4026-ae71-888807f2f01a;be5152bc-acd1-4f20-876d-36a654b5a229;400cc59b-941d-4d93-b311-763640e3191a;5727f5fc-38fc-4b11-9409-33f7a2728fd0;5bcde566-428f-4895-a4ea-4ada26a1ffc6;1db46699-09ed-492d-8077-8c73420f516b;75c6fbf1-2164-4663-803e-92f9f7397267;fc838292-0e96-4bd4-a166-547f7b59f310;98359cc9-1189-4cac-bf96-5c3acd65037f;f94aa95f-a304-48ed-a362-b3fce49fdd75;ae23d575-2d77-4ad0-bd3d-8c0b03770cac;bab8baf8-11af-402d-82b8-c69ba3e00fec;15ff6140-9114-4734-9767-8286a6563c20;8e1016ed-e92a-488e-b03f-3ae3179e7509;0d0f0c8c-237d-46f1-85d0-4ae0108e7306;f3c89be1-db5f-4e2c-b330-c174d00918c3;c478a0ce-9b6d-4104-b14b-cce2fa2badce;97651a00-2caf-4fc2-b5f2-e9e666b1fcab;6c7b6692-c238-4629-a5e9-d35334c87480;f0570124-d23f-459d-8380-86ca3d6c1f33;36b854dd-5526-4981-8337-4a85a84854a5;896566eb-a425-45fe-b182-33a09f176157;f8787a18-6935-404c-a9a9-a895abc0878a;5ad22627-7545-4947-a064-873ee63f22dc;71c21ec0-b623-4d64-ac85-a9fe0c33a0e8;9fb41e55-af79-4138-91e7-c7d4eeb81e5c;72b424a5-edec-45f0-8d61-9048d30a9d41;1be747e2-a24b-4cd7-8e56-b40919f4702b;732a1865-5612-4fe9-bf63-64d44ab8866b;03cb5e58-ed2e-4af4-a395-f3e8916bbc83;5f00e3ef-26b0-4220-9edb-8e67ffcef8a7;d0464e30-fbb1-4f89-be5f-2c4b0358ff82;189a7b36-d0d3-4b48-989c-00746fbb602c;3b7981a9-0cc9-4604-8c32-9f0194833bd7;3b006a97-d078-4788-a504-bd30e14b3168;ebd99b0c-a704-493d-9948-f67c615a6abd;55eff6d4-a370-4d1a-b105-f167183a6147;2bf7461c-38d6-4bf5-9814-cf7c70ef6038;1017a039-58a4-4ab8-a18e-3849742b4bcf;87514c2d-f1cd-454a-8937-3bc11d7ecf71;024d3b95-2ec5-45c0-940d-e53733794b83;3e75815d-b5c9-4521-97de-068eb3fcf096;f42bf96b-9b4a-481d-9823-a14cfb567c49;96a23374-7694-439a-9d3e-1ee9f72cab75;86b35a11-da7a-4a19-89ce-ee09456424f6;ff8713f3-b368-4122-ae8f-d68b775fcc69;de06bb76-48a3-4a0f-8397-cc3fb5aa8997;8b0310c6-a73f-40d9-9870-7ea5e4caa184;3da55db4-f432-4aae-a9d9-1e8ac8ccd75b;e09903c6-90bc-497c-b21a-3fc7280535d0;0755689a-9be3-4c71-aba2-f2ccffe7113f;048d3ce8-7a7f-42bb-8f0a-b36ff2740683;79c7634f-e4fa-468d-a512-851ba8e70ac3;1aa6f227-26fc-4078-9fea-8d1ce113441e;6019bc44-7a65-4c35-aade-70141fda2577;13b018c2-7c19-4634-b2f8-2767e11cef71;4cf920a3-52ab-40e1-8aae-4634f1f202e9;437a29cd-a71c-42d1-96b2-e13d50a26b5c;3532acb7-5116-48b4-9329-b2c5d05dd5df;8a25e84f-e4aa-4ff6-8a2e-d16d5aebede6;28fc2842-d0ca-41fd-87bb-df6de1fb7ad4;6bbf6ec4-939c-493c-a3ce-fca5af1392cd;f8c80f30-81f9-441d-bd51-75a342b1dc2a;a5ee6259-21a3-4727-a706-b003f8442379;a1d02426-de81-4802-a4fd-20d73d751703;4fff9391-0a4f-4390-9720-73f0dc154e1c;39feeb88-a48f-42f0-9628-fac4769f6c58;52d4f42b-f161-470a-bbf3-d26092e982ee;edc599e9-ed8a-4283-beec-02adaed42a0f;344fcfac-63d1-4357-84e7-30ad89cac787;fc853e36-0734-4f7d-8ed3-98502a6190cc;66d4cf6e-5716-46c6-858a-5647e2fc1c89;d6424ea3-d2eb-4128-ae23-651f8ee29d69;7217ca85-a17d-40cd-9937-8226363840b0;b3c13f8e-eb30-411c-ab5e-0dca7e636902;a0dbdc9a-d6ff-4823-8d00-a6f7e7465964;4a9e561a-95f4-401f-99e1-925688c7de49;dc60abec-2913-46cc-af3f-8c6be2fb7d79;8ac311c7-be4b-4192-8aef-a64fcd573f64;00418013-d42b-45cb-a3d0-f7f734a85a71;8098b909-5c3e-4bb4-b56f-797201a1d753;489c1d01-cf08-42d3-8089-6b81ed9b5a8c;3ae89e54-b967-4690-96b0-335dd006315e;0665a77b-7cc0-43eb-a60d-9502c2e5bcfc;a8fbcdec-ab8e-4ed9-ac35-fefe3ee2d67e;71d9c702-9e0f-4eb4-95e7-d0a14f73b983;789a094a-103c-4cef-b4a3-b536f84ea057;a8226847-edb3-4f8d-99dc-3e25bddfaf43;b33afb03-7ca3-4b2f-a4e5-0e1d7f065f0c;e4930725-43e3-4cb4-9784-a01b6991fbb5;67f15d65-8546-46f0-afd1-1b0946cb10ed;91ec1c30-de23-46dc-8e82-eee00d9b7171;a055d8d5-df2f-41b6-9f65-07bb36d74240;14c325be-7644-4e4f-9606-27adf42a588b;847a4327-918e-49c8-b8d5-5e6c2a42acc5;b587be0d-26ba-45be-8b4a-dfa7eb6e9900;9806c22e-b346-42e0-a967-4efe6ee93598;cac027e2-d752-4b69-a883-a95066b727ef;020fd994-ddaa-49a4-81b3-15efab46271d;291926b6-7700-42cc-bb89-c5bf60b30ddf;2c9ef4af-2754-4bda-be03-eb0f6121f257;087b2443-3805-4d13-b3ef-8ab0c2fa2771;98922a08-5a78-4c33-8d3a-e0262e673a91;e3c651ab-ba52-4698-ac8f-d27b2636d995;1d83768a-94ee-4dd8-b5b4-757a9a1a1005;c26df2f8-d3d1-4a01-be04-ad96f2c26399;43685b0e-e829-42a2-8702-e7012471addb;48407665-ae85-46f3-9c3f-2e1dab8b9a2e;af9e7fba-f84e-4efd-817f-d43f7a66bafd;33569822-f603-4c21-9e59-474dfe906edc;a1aa6cf6-8a3c-417e-b978-03dcd397d286;d5cedc83-2ea4-469a-8e77-fa8998df2f5d;d479ce3f-cd22-4b7b-988b-1a109adbbfa7;0c9eef9f-0e6d-4b78-bb7f-d9e34ae5bffe;d68a6be0-b85a-481e-9013-fea293299b19;95c5a581-76e0-4837-81ea-705eb4ad6aca;4e2f3fa3-e60f-4925-a95d-6eca6f7506e3;1f2af0a9-741c-4b8f-84b6-8416cd6b8038;ae3b94ef-4d9e-4031-86f8-c1b8ef043295;ba854271-1c7a-4633-89f1-d717297f3683;646c36ec-fc99-49ee-a119-f0341cd1d125;0a488669-bf18-4ba5-ba3d-b391d419f30a;71e7daed-950c-4317-a868-273af866d514;4752efd0-e23d-4f67-b616-b78aabe493e4;14defe04-1005-4825-996c-8f0c3ccdb474;000ed455-d952-474f-887f-da978c5d6c63;31a6aa60-5284-4359-b9db-6d5526877da8;05cb968d-ffd4-4304-9034-7e61cd0eb138;e41314ba-7c89-4c09-9335-bf38e34500f6;f4d4b6aa-796f-426d-9bac-51df541f8080;4e3a0ad3-8e93-4023-bd4c-0c539b5121ef;07172427-ddd6-4022-8301-4428102ffd9e;48273368-cb9d-4c11-8e84-faa389cd273a;4b4ea935-0d17-4946-96fa-3253f7cab8fe;477ef32c-4b25-47eb-9577-f12fc63a395f;e8f5c531-8f4a-4e33-abfb-47010e2f3fe0;93d96214-e494-47b2-a55e-509715c2f2fa;a7825bdf-3aaf-429f-a119-73290c73478a;75be6558-ac61-4339-a1ed-8c9c11515f8b;8badcdf3-df9f-46c3-bf8b-edbeff41d1a8;c477d5b6-e4aa-4421-8eb5-3847df3161df;b8d38000-3653-412b-804b-7903713ab66e"/>
+  </Object>
+
+  <Object name="Enviroment" type="HierarchyNode">
+    <Property name="uuid" value="c5f20a92-34d8-44ff-919c-cf6e995b6231"/>
+    <Property name="attached objects" value="91b68775-302e-47c0-a61b-176e42d0120f;c4d77092-57a7-4bdd-a8a0-168c1fed666d"/>
+  </Object>
+
+  <Object name="Light" type="HierarchyNode">
+    <Property name="uuid" value="d56a1482-1f4a-4616-acf9-dd24966486b2"/>
+    <Property name="attached objects" value="9e749555-a98f-415a-9973-df979cc9e387;e7d1c90f-abfd-43a8-a5ff-33960c8a3163;b5233c7d-4b4d-45ce-84d9-645121e794ec;e7b90f8b-4351-4d9a-a3cd-f55539ef62f0;beacae70-a58f-4e6b-945f-b7ca341c9072;9c282c66-5c44-4fb2-8962-92d576de5789;2a929460-00a9-4d33-a99d-588189bca39e"/>
+  </Object>
+
+  <Object name="SceneConfig" type="HierarchyNode">
+    <Property name="uuid" value="167169f2-72a9-4fa2-bde0-524f151b6de9"/>
+    <Property name="attached objects" value="8f78ca19-21b3-4a70-8219-b993cd54c6a4"/>
+  </Object>
+
+  <Object name="EffectObject" type="HierarchyNode">
+    <Property name="uuid" value="71751ace-212b-45ea-b5d0-adc5b6c1b2a4"/>
+    <Property name="attached objects" value="9123ef1b-953c-403c-b444-886d2e0da7cc;686f01cd-341e-4e85-adc8-d87ff23d913b;a55b501c-4cc8-4ca9-961d-25673d79e861;a38727ee-205f-4ff8-94ec-9a3277e56a5c;5d3607ac-39e2-4a74-8fab-dfecd683f3bb;03dd50e7-a890-4b21-b249-3d631c7538b9;7cf0ea9f-07ef-45d2-8f18-52995220b2a6;f7fe1ad4-c7cc-4d2c-aa89-c6843c7d6a38;bea32107-72b4-4f96-9429-f1d30cc5270a;1ac5a533-de47-4353-ac98-7cce2451c8c8;7b98e082-8b28-4711-b714-44dc3c4fe28a;2d8d15d9-ec87-4d94-ad23-dbbe07c549ed;68daddf8-f86b-444a-858a-ec18fd0a34f3;edec643b-e6d1-4676-a5ce-d19305049bf7;7703e5e2-0c9c-4c31-b010-e65482de8e88;8a7cae9d-041d-41bf-acce-59d22ceb8130;33bf5906-2d66-4da1-88f5-ded2794ff376;0e09a331-5adb-43c2-b7fe-04bbaa015c36;73a4c467-0118-44d7-aada-dac7335a6af6;2702751f-3d41-429a-bb69-05f1e5924556;c651097f-e1b5-420b-8ef9-07d712857b28;ca542832-96ac-4e50-a78d-0276e209f463;fbd7e470-02ba-4598-ac1a-2637bb61bfff;0ada2d19-8d3e-4391-a5ac-90a5b0e8f9d6;112e84ff-ced2-4b3a-8155-96e56fc7aba2;99212a6c-601a-4724-af90-19bd0b2fa228"/>
+  </Object>
+
+  <Object name="Model" type="HierarchyNode">
+    <Property name="uuid" value="17e52097-bc8a-4f80-bbae-e11e1bdd8b04"/>
+    <Property name="attached objects" value="4290040d-10f0-40e0-af3f-19df3cdc1f6e;c2d5d228-da51-4fb8-a5fc-37d30297710b;0d9bd644-0d92-42e5-a590-113060a5aea2;0f822cd0-c676-4b08-b5af-367f5ac978d2;3551ba24-91e0-4698-af1d-479a39fdc1f7;e3e885af-27e9-46ae-9a48-d2a48922c8c3"/>
+  </Object>
+
+  <Object name="FakeLight" type="HierarchyNode">
+    <Property name="uuid" value="a6340dec-0224-45c0-909f-b50c9e6c47cc"/>
+    <Property name="attached objects" value="97ecfc7c-1055-4cd7-a7a7-0af51e13fb19;6ab62e00-e74e-4319-96d6-4e592dbf98d4;92bcf136-2d3f-450f-9f34-c03b1e7443a5;497335fc-2487-4324-a271-711d6c818876;bf217f90-91cc-4851-bb38-50169ce2caea;95f82530-6bf1-4f59-982a-001ed7ab9d46;166f705e-8f23-4ea0-a2fe-e4b10a3b26e6;f1c6a267-5809-4bb0-adb6-5a9221ceb482"/>
+  </Object>
+
+</Scene>

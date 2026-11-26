@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="tlbb3_login">
+
+  <Terrain filename="tlbb3_login.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment"/>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.6 0.6 0.6"/>
+    <Property name="specular" value="0.3 0.3 0.3"/>
+    <Property name="direction" value="-1 -1 -1"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.1 0.1 0.1"/>
+    <Property name="direction" value="1 -1 -1"/>
+  </Object>
+
+  <Object name="#FairySkyDome" type="SkyDome">
+    <Property name="material" value="CloudySky"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙3登陆界面/TLBB3登陆界面_云.mesh"/>
+    <Property name="position" value="-100 18 378"/>
+    <Property name="scale" value="3.6 3.8 3.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙3登陆界面/TLBB3登陆界面_主体山.mesh"/>
+    <Property name="position" value="-77 14 411"/>
+    <Property name="scale" value="3.15 3.8 3.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙3登陆界面/TLBB3登陆界面_门.mesh"/>
+    <Property name="position" value="-878 -442 707"/>
+    <Property name="scale" value="0.83 0.83 0.83"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙3登陆界面/TLBB3登陆界面_中间建筑.mesh"/>
+    <Property name="position" value="105.653 -530 529.874"/>
+    <Property name="scale" value="1.55 1.55 1.55"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙3登陆界面/TLBB3登陆界面_云1.mesh"/>
+    <Property name="position" value="166 -427 509"/>
+    <Property name="scale" value="7 4 7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙3登陆界面/TLBB3登陆界面_云2.mesh"/>
+    <Property name="position" value="241 22 404"/>
+    <Property name="scale" value="7 4 7"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_水雾_01"/>
+    <Property name="position" value="-1200.94 0 431.788"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_水雾_02"/>
+    <Property name="position" value="-934 -795 400"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_水雾_03"/>
+    <Property name="position" value="-1108 -632 386"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_水雾_08"/>
+    <Property name="position" value="-933 -714 537"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_红叶_01"/>
+    <Property name="position" value="-201 -778 519"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_红叶_02"/>
+    <Property name="position" value="-625 -787 698"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_蝴蝶_01"/>
+    <Property name="position" value="-1109 -722 705"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_远处光_01"/>
+    <Property name="position" value="888 -861 400"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="1774.49 64 1148.79"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="天龙3登陆界面_水雾_04"/>
+    <Property name="position" value="-1062 -668 386"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/燕子20110708.mesh"/>
+    <Property name="position" value="1062.78 -1042 447.81"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙3登陆界面/TLBB3登陆界面_右上方山.mesh"/>
+    <Property name="position" value="-1024 271 679"/>
+    <Property name="scale" value="1.12 1.2 1.35"/>
+  </Object>
+
+</Scene>

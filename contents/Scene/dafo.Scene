@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="dafo">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="dafo.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.501961 0.501961 0.466667"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.537255 0.54902 0.67451"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="80000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.776471 0.768628 0.694118"/>
+    <Property name="specular" value="0.27451 0.313726 0.639216"/>
+    <Property name="direction" value="0.20202 -0.357758 -0.548117"/>
+    <Property name="intensity" value="1.1"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.466667 0.494118 0.556863"/>
+    <Property name="specular" value="0.0666667 0.101961 0.219608"/>
+    <Property name="direction" value="0.108491 -0.273522 0.703762"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="dafo.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/大佛/大佛_佛光.mesh"/>
+    <Property name="position" value="-10210 -8122 -35072.3"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/大佛/大佛_佛身.mesh"/>
+    <Property name="position" value="-10344.2 -68610 -17382.9"/>
+    <Property name="scale" value="1.05 1.05 1.05"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="PBR/大佛/大佛_手掌莲花台.mesh"/>
+    <Property name="position" value="-488.588 -125.529 -483.75"/>
+    <Property name="orientation" value="0.99366 0 -0.112412 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+</Scene>

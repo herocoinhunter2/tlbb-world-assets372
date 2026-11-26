@@ -1,0 +1,749 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="jiuchongtian2">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="jiuchongtian2.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.0627451 0.0745098 0.239216"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.239216 0.439216 0.901961"/>
+    <Property name="fog.linear start" value="2000"/>
+    <Property name="fog.linear end" value="20000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.984314 0.803922 0.54902"/>
+    <Property name="specular" value="0.419608 0.8 0.956863"/>
+    <Property name="direction" value="-1 -1 -1"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.219608 0.313726 0.521569"/>
+    <Property name="specular" value="0.0313726 0 0.0313726"/>
+    <Property name="direction" value="1 -1 -1"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_01.mesh"/>
+    <Property name="position" value="58.392 -46 38.426"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="-6401.03 -764 2465.66"/>
+    <Property name="orientation" value="0.16725 0 -0.985914 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="3326.63 -36.62 3308.18"/>
+    <Property name="orientation" value="0.386015 0 -0.922493 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="4666.8 -53.687 30.62"/>
+    <Property name="orientation" value="0.710202 0 -0.703997 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="6268.3 -391 2606.53"/>
+    <Property name="orientation" value="0.98378 0 -0.179383 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_地"/>
+    <Property name="position" value="-2574.99 159 2672.26"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_光面"/>
+    <Property name="position" value="58.862 109 3596.53"/>
+    <Property name="orientation" value="-1 0 -4.82658e-007 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_光面"/>
+    <Property name="position" value="3615.86 107 38.53"/>
+    <Property name="orientation" value="-0.708139 0 -0.706072 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_光面"/>
+    <Property name="position" value="-2455.14 109 -2475.47"/>
+    <Property name="orientation" value="0.382008 0 -0.924158 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_光面"/>
+    <Property name="position" value="-3501.14 106 36.53"/>
+    <Property name="orientation" value="0.706072 0 -0.708139 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="3316.83 -43.516 -3221.75"/>
+    <Property name="orientation" value="0.924159 0 -0.382008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="72.134 -48 -4591.16"/>
+    <Property name="orientation" value="1 0 -3.57628e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="-3211.14 -40.926 -3233.79"/>
+    <Property name="orientation" value="0.924159 0 0.382007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="-3213.5 -45.562 3310.97"/>
+    <Property name="orientation" value="0.382008 0 0.924158 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="59.862 -41 4646.74"/>
+    <Property name="orientation" value="2.38419e-007 0 0.999999 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi02_02.mesh"/>
+    <Property name="position" value="-4571.8 -41.102 37.056"/>
+    <Property name="orientation" value="0.707106 1.63913e-007 0.707107 -2.23517e-007"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="5753.39 -291 -2292.8"/>
+    <Property name="orientation" value="0.981422 0 0.191862 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="2592.86 -391 -5733.83"/>
+    <Property name="orientation" value="0.844829 0 0.535037 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="-2677.8 -491 -6517.2"/>
+    <Property name="orientation" value="0.552221 0 0.833698 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="-6317.38 -364 -2393.47"/>
+    <Property name="orientation" value="0.200552 0 0.979684 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="2547.61 -291 5847.32"/>
+    <Property name="orientation" value="0.837967 0 -0.545722 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/YF_fng_lv.mesh"/>
+    <Property name="position" value="-2424.75 -491 6191.19"/>
+    <Property name="orientation" value="0.568354 0 -0.822784 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="2267.28 709 5231.26"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="-5413.84 219 2097.34"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="-5307.14 419 -1993.47"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="-2279.14 492 -5775.47"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="2192.86 492 -4993.47"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="4892.86 492 -1993.47"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="5292.86 492 2206.53"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_fng"/>
+    <Property name="position" value="57.583 124 3149.17"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_fng"/>
+    <Property name="position" value="-3053.14 124 38.53"/>
+    <Property name="orientation" value="0.706115 0 -0.708095 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_fng"/>
+    <Property name="position" value="-2141.9 124 -2163.07"/>
+    <Property name="orientation" value="0.382036 0 -0.924146 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_fng"/>
+    <Property name="position" value="2258.13 124 -2162.72"/>
+    <Property name="orientation" value="-0.382036 0 -0.924146 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_fng"/>
+    <Property name="position" value="3168.55 124 38.032"/>
+    <Property name="orientation" value="-0.706115 0 -0.708095 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="-1617.04 118 -3781.59"/>
+    <Property name="orientation" value="0.980304 0 0.197493 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="-3784.68 118 -1565.52"/>
+    <Property name="orientation" value="0.832052 0 0.554697 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="-3806.12 118 1601.22"/>
+    <Property name="orientation" value="0.554696 0 0.832052 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="-1476.83 118 3914.49"/>
+    <Property name="orientation" value="0.191999 0 0.981394 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="1613.75 118 3902.88"/>
+    <Property name="orientation" value="-0.194747 0 0.980852 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="3903.09 118 1631.39"/>
+    <Property name="orientation" value="-0.554696 0 0.832051 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="3926.99 118 -1516.08"/>
+    <Property name="orientation" value="-0.830494 0 0.557024 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_03.mesh"/>
+    <Property name="position" value="1638.34 118 -3817.8"/>
+    <Property name="orientation" value="-0.980302 0 0.197493 0"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.494118 0.992157 0.407843"/>
+    <Property name="position" value="48.47 300 89.204"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.constant" value="0"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.611765 0.352941"/>
+    <Property name="position" value="2800 500 2800"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.254902 0.254902 0.988235"/>
+    <Property name="position" value="100 500 -3700"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.254902 0.94902 0.05098"/>
+    <Property name="position" value="1600 200 -1700"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0 0.92549 1"/>
+    <Property name="position" value="-1500 200 -1400"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.47451 0.003922 0.996078"/>
+    <Property name="position" value="100 200 2200"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.992157 0.117647 0.992157"/>
+    <Property name="position" value="2267.7 200 53.899"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.015686 0.933333"/>
+    <Property name="position" value="-2100 200 100"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.109804 0.666667 1"/>
+    <Property name="position" value="4400 1000 0"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.109804 0.352941 1"/>
+    <Property name="position" value="3055 1000 -2967"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕"/>
+    <Property name="position" value="-1900 400 4800"/>
+    <Property name="orientation" value="0.994764 0 -0.102201 0"/>
+    <Property name="scale" value="6.61752 7.11848 7.61944"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.419608 1 0.109804"/>
+    <Property name="position" value="-4200 1000 100"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="3179.25 975 3158.74"/>
+    <Property name="scale" value="4.13642 3.4713 2.80618"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="4434.69 1000 27.7615"/>
+    <Property name="scale" value="4.13642 3.4713 2.80618"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_光面"/>
+    <Property name="position" value="2572.1 107 -2477.98"/>
+    <Property name="orientation" value="-0.384709 0 -0.923038 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="3138.2 1000 -3039.91"/>
+    <Property name="scale" value="4.13642 3.4713 2.80618"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="83.5327 1000 -4359.03"/>
+    <Property name="scale" value="4.13642 3.4713 2.80618"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="-4376.29 1000 53.0668"/>
+    <Property name="scale" value="4.13642 3.4713 2.80618"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="-3049.88 981 3149.74"/>
+    <Property name="scale" value="4.13642 3.4713 2.80618"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.419608 1 0.109804"/>
+    <Property name="position" value="-3000 1000 3100"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.243137 0.85098"/>
+    <Property name="position" value="-3100 100 3200"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="jiuchongtian2.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-2807 -700 -1531.85"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-3053.27 -700 -945.657"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-759.66 -700 3169.67"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-1210.85 -700 2984.3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="1247.31 -700 3003.31"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="850.324 -700 3161.75"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="3156.69 -700 863.564"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="3001.65 -700 1291.59"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="2889.62 -700 -1476.23"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="3135.16 -700 -907.011"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="1372.48 -700 -2916.29"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="1790.24 -700 -2729.84"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-1554.15 -700 -2817.3"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-1037.55 -700 -3026.27"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="-3076.41 1000 -3060.37"/>
+    <Property name="scale" value="4.13642 3.4713 2.80618"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_灯光晕_蓝"/>
+    <Property name="position" value="100 1000 4400"/>
+    <Property name="scale" value="1.42097 1.90329 2.3856"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-3132 -500 762.787"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-2987.22 -500 1190.85"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="2900 -800 1900"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.113725 0.6 0.996078"/>
+    <Property name="position" value="100 1100 -4000"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.117647 0.447059 0.992157"/>
+    <Property name="position" value="-3000 1000 -3000"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.109804 0.666667 1"/>
+    <Property name="position" value="3100 1000 3200"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.109804 0.666667 1"/>
+    <Property name="position" value="100 1000 4400"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.176471 0.109804"/>
+    <Property name="position" value="-3100 300 3100"/>
+    <Property name="range" value="700"/>
+    <Property name="attenuation.constant" value="0.1"/>
+    <Property name="attenuation.linear" value="1e-005"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="云浮/JCT_taizi01_05.mesh"/>
+    <Property name="position" value="58.392 -46 38.426"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.611765 0.352941"/>
+    <Property name="position" value="100 400 4300"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="3610 176 -2273"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-717 176 4232"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="1633 176 -3814"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-3802 176 1603"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-4123 176 846"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="847 176 4224"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-1476 176 3919"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="877 176 -4121"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="3583 176 2398"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-3468 176 -2314"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-2375 176 -3457"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="4213 176 876"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="2398 176 -3497"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-2234 176 3612"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="1607 176 3906"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="3898 176 1639"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="2372 176 3598"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-4102 176 -797"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-3491 176 2364"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="4235 176 -748"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-865 176 -4097"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-1616 176 -3778"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="-3782 176 -1559"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="场景_火光晕02"/>
+    <Property name="position" value="3925 176 -1507"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_天"/>
+    <Property name="position" value="55.7365 148 -3691.75"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_JCT_人"/>
+    <Property name="position" value="2696.41 119 2672.31"/>
+    <Property name="orientation" value="0.384646 0 -0.923063 0"/>
+  </Object>
+
+</Scene>

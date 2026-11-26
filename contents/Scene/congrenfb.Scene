@@ -1,0 +1,1822 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="congrenfb">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="congrenfb.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.447059 0.584314 0.74902"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.486275 0.682353 0.858824"/>
+    <Property name="fog.linear start" value="16000"/>
+    <Property name="fog.linear end" value="40000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.894118 0.847059 0.784314"/>
+    <Property name="specular" value="0.301961 0.254902 0.203922"/>
+    <Property name="direction" value="0.177419 -0.383705 0.571659"/>
+    <Property name="intensity" value="1.3"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.309804 0.313726 0.337255"/>
+    <Property name="specular" value="0.0666667 0.101961 0.219608"/>
+    <Property name="direction" value="-0.1 -0.1 -0.2"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="congrenfb.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山05.mesh"/>
+    <Property name="position" value="-7268.28 -5494.55 -5093.44"/>
+    <Property name="orientation" value="0.858984 0 -0.511994 0"/>
+    <Property name="scale" value="2.66 2.04615 2.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-10101.1 -5212.55 133.975"/>
+    <Property name="orientation" value="0.997229 0 -0.0741711 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="-2746.28 -6162.91 -4372.45"/>
+    <Property name="orientation" value="0.278512 -0.00095986 0.9604 -0.00606027"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山03.mesh"/>
+    <Property name="position" value="-8081.38 -8453.95 -4386.13"/>
+    <Property name="orientation" value="0.611495 -0.0125803 -0.791159 0.000716195"/>
+    <Property name="scale" value="1.568 1.8816 1.568"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山03.mesh"/>
+    <Property name="position" value="-9135.08 477.653 -2334.49"/>
+    <Property name="orientation" value="0.513423 0 0.858129 0"/>
+    <Property name="scale" value="1.12 1.12 1.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="-10114 -3322.35 -5961.79"/>
+    <Property name="orientation" value="-0.944425 -0.0061024 0.328646 0.000639756"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="603.978 -4147.36 2449.74"/>
+    <Property name="orientation" value="0.0282907 0 -0.999599 0"/>
+    <Property name="scale" value="7.6 7.6 7.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="1000 -5076.33 2598.67"/>
+    <Property name="orientation" value="0.996321 0 0.0856907 0"/>
+    <Property name="scale" value="7.2 7.2 7.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-1100 -4039.95 2819"/>
+    <Property name="orientation" value="0.941687 0 -0.336487 0"/>
+    <Property name="scale" value="7.2 7.2 7.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="2039.78 -4166.92 1300"/>
+    <Property name="orientation" value="0.709036 0 -0.705172 0"/>
+    <Property name="scale" value="7.6 7.6 7.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="2579.51 -5153.91 -99.7612"/>
+    <Property name="orientation" value="0.491545 0 -0.870852 0"/>
+    <Property name="scale" value="9.12 9.12 9.12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="791.95 -2799.41 -2486.41"/>
+    <Property name="orientation" value="-0.0794193 0 -0.996844 0"/>
+    <Property name="scale" value="5 5 5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-788 -2763.61 -2023.15"/>
+    <Property name="orientation" value="0.998292 0 0.058548 0"/>
+    <Property name="scale" value="5 5 5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-2738.37 -2977.89 -2829.84"/>
+    <Property name="orientation" value="-0.386685 0 -0.922211 0"/>
+    <Property name="scale" value="6.33333 6.33333 6.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-3265.84 -1556.24 -2730.78"/>
+    <Property name="orientation" value="-0.69441 0 -0.719579 0"/>
+    <Property name="scale" value="4.33333 4.33333 4.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-3112.9 -1928.71 -1312.69"/>
+    <Property name="orientation" value="-0.858475 0 -0.512855 0"/>
+    <Property name="scale" value="4.33333 4.33333 4.33333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_小枫树01.mesh"/>
+    <Property name="position" value="3673.2 -1139.06 -533.776"/>
+    <Property name="orientation" value="-0.589655 -0.212118 -0.779292 -0.00289885"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="2611.31 -3319.52 -1464.68"/>
+    <Property name="orientation" value="-0.925787 0 0.378039 0"/>
+    <Property name="scale" value="5.928 5.928 5.928"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="2092.87 -2836.9 -2296.1"/>
+    <Property name="orientation" value="-0.538565 0 -0.842584 0"/>
+    <Property name="scale" value="5 5 5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="1511.53 -53.0757 1444.35"/>
+    <Property name="orientation" value="0.586291 0 0.8101 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-700 -31.8323 -900"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-1100 -38.2466 -700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-600 -26.5417 -1200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -23.1471 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 -10.7611 -1600"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1200 -8.53248 -1400"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1500 -34.705 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶03.mesh"/>
+    <Property name="position" value="-520.8 -25.3458 -1562.29"/>
+    <Property name="orientation" value="0.970942 0 0.239316 0"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1200 -30.066 -1000"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1600 -34.6601 -1000"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1900 -37.6397 -800"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-2300 -37.8331 -800"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-2100 -38.3848 -1200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-2200 -38.412 -1400"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1300 -30.3833 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -19.6641 -1600"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-500 -20.1709 -1600"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-200 -25.8613 -1600"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-200 -30.0835 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-400 -35.5373 -900"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-700 -36.7124 -700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 -29.0951 -1000"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1100 -42.4136 -600"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1500 -38.4136 -500"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1700 -38.381 -300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-100 -21.3354 -2000"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="100 -31.1333 -1700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="300 -34.0312 -1900"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="400 -35.0273 -1600"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="200 -37.8085 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-100 -38.9889 -1000"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="0 -34.3184 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-400 -27.6667 -1400"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="0 -28.2765 -1700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="400 -37.8491 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="300 -42.2953 -900"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="0 -42.5214 -800"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-300 -40.1376 -500"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-600 -38.4136 -300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-500 -39.7641 -700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-200 -37.3475 -900"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-400 -29.6149 -1200"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-600 -24.0185 -1400"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-800 -30.2035 -1000"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-800 -34.4136 -300"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1200 -38.4136 -300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-800 -37.4136 -400"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 -40.4136 -500"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1200 -39.4136 -700"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="300 -41.0545 -1100"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="600 -33.5932 -1400"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="600 -36.3565 -1700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="800 -25.5506 -1000"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="500 -36.2731 -900"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="300 -41.3431 -500"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="0 -37.6282 -300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-300 -38.3393 -200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-800 -37.4136 -100"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1300 -39.4136 100"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1400 -40.4136 -200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1500 -36.7978 -800"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -41.4136 -400"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 -42.4136 -100"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-600 -37.6693 -700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-200 -35.8808 -1100"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-500 -26.5618 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-800 -23.3148 -1300"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 -25.439 -1200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1200 -28.6731 -1100"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1500 -31.6563 -1200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -21.6021 -1500"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-600 -19.3144 -1600"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-400 -20.3629 -1700"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-400 -29.9721 -1200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -31.956 -800"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1400 -36.8782 -800"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="100 -29.8527 -2000"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="900 -29.5467 -1500"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="900 -21.9505 -1000"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="900 -14.1012 -600"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="600 -31.2348 -500"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="300 -28.9103 -100"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-100 -34.5434 100"/>
+    <Property name="scale" value="0.606061 0.606061 0.606061"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-600 -32.8265 200"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -31.3501 300"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1400 -42.7347 300"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1800 -46.1474 300"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="1111.58 -20.3603 -787.721"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="1200 -27.0695 -900"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="1100 -19.9776 -500"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="900 -21.4672 -300"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="800 -22.7474 -400"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="700 -27.1935 -200"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="600 -25.2788 0"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="400 -26.7524 100"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="300 -28.4098 300"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="100 -32.6262 200"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-200 -36.8458 300"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-600 -36.4764 400"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-800 -35.3783 600"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-800 -34.4604 800"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-1100 -34.9217 700"/>
+    <Property name="orientation" value="0.902893 0 -0.429866 0"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="-1300 -38.0499 600"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶03.mesh"/>
+    <Property name="position" value="1181.58 -30.322 -1223.22"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶03.mesh"/>
+    <Property name="position" value="800 -55.3902 -2200"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶03.mesh"/>
+    <Property name="position" value="330.461 -36.5295 -2327.6"/>
+    <Property name="orientation" value="0.999482 0.000498182 0.0170317 -0.0272871"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶03.mesh"/>
+    <Property name="position" value="-100 -21.8768 -2300"/>
+    <Property name="orientation" value="0.99409 -0.00558889 0.108256 0.00571398"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶03.mesh"/>
+    <Property name="position" value="1100 -78.0689 -2300"/>
+    <Property name="orientation" value="0.99757 -0.0617942 0.015298 -0.0282955"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="900 -51.3163 -2000"/>
+    <Property name="orientation" value="0.999586 -0.0253365 0.000383279 -0.0136236"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-400 -36.7865 300"/>
+    <Property name="scale" value="0.606061 0.606061 0.606061"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1900 -40.7161 0"/>
+    <Property name="scale" value="0.606061 0.606061 0.606061"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1100 -35.4872 500"/>
+    <Property name="scale" value="0.606061 0.606061 0.606061"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶02.mesh"/>
+    <Property name="position" value="900 -25.3926 1300"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="1100 -21.983 1500"/>
+    <Property name="orientation" value="0.999962 -0.00389763 3.03846e-005 0.00779538"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="1300 -22.0961 1500"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="1400 -21.8552 1300"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="1200 -17.7026 1300"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场地灯.mesh"/>
+    <Property name="position" value="-290.04 -23.7916 -2075.33"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_悬空建筑01.mesh"/>
+    <Property name="position" value="-5460.17 -527.3 2602.34"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-3666.37 781.339 -2955.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="-3284.66 136.761 1487.75"/>
+    <Property name="orientation" value="-0.699885 0.0187707 0.713957 0.00837223"/>
+    <Property name="scale" value="1.8 1.38462 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-1298.25 -984.79 3647.2"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山04.mesh"/>
+    <Property name="position" value="-4135.33 -5000 2838.14"/>
+    <Property name="orientation" value="-0.995519 0 -0.0944555 0"/>
+    <Property name="scale" value="0.47 0.47 0.47"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-5675.15 -3227.39 -44.2197"/>
+    <Property name="orientation" value="0.669585 0 0.742736 0"/>
+    <Property name="scale" value="7.47009 7.47009 7.47009"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-3000 -3781.59 2504.18"/>
+    <Property name="orientation" value="-0.332178 0 -0.943217 0"/>
+    <Property name="scale" value="7.6 7.6 7.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-5662.05 -3333.68 1412.35"/>
+    <Property name="orientation" value="0.985726 0 -0.168355 0"/>
+    <Property name="scale" value="7.6 7.6 7.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="-6025.16 -5168.21 519.316"/>
+    <Property name="orientation" value="0.278512 -0.00095986 0.9604 -0.00606027"/>
+    <Property name="scale" value="1 0.833333 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-5337.46 -1483.79 695.363"/>
+    <Property name="orientation" value="0.788612 0 -0.614892 0"/>
+    <Property name="scale" value="5.06667 5.06667 5.06667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_松树01.mesh"/>
+    <Property name="position" value="-6487.82 1701.35 364.512"/>
+    <Property name="orientation" value="0.707113 0.00167579 -0.707105 -0.00163851"/>
+    <Property name="scale" value="2.97143 2.97143 2.97143"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-1258.82 -46.0885 -1745.47"/>
+    <Property name="orientation" value="3.63216e-008 0 -1 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山04.mesh"/>
+    <Property name="position" value="3997.13 -12035.1 -14904.5"/>
+    <Property name="orientation" value="0.22136 0 0.975195 0"/>
+    <Property name="scale" value="0.566667 0.566667 0.566667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="4898.95 -9088.07 -15861.7"/>
+    <Property name="orientation" value="0.875962 -0.00574164 0.482242 0.0104293"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="8353.06 -6935.15 -15203.3"/>
+    <Property name="orientation" value="-0.850688 0 0.525667 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="5302.17 -9806.19 -11945.2"/>
+    <Property name="orientation" value="-0.27377 -0.00429405 -0.961793 0.00122229"/>
+    <Property name="scale" value="0.909091 1 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="4087.29 -9357.02 -15879.6"/>
+    <Property name="orientation" value="0.914052 0.0234552 0.404514 0.0170466"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="9482.07 -10624.6 -13370"/>
+    <Property name="orientation" value="-0.707144 1.10919e-005 -0.707107 7.46952e-007"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="5601.68 -5045.37 -15939.5"/>
+    <Property name="orientation" value="0.969203 0.0202426 0.244483 0.0207599"/>
+    <Property name="scale" value="0.595238 0.595238 0.595238"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山04.mesh"/>
+    <Property name="position" value="16146.1 -8283.45 -16057.9"/>
+    <Property name="orientation" value="-0.917532 0 0.397667 0"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_古旱柳05.mesh"/>
+    <Property name="position" value="3567.78 -5131.34 -15357.9"/>
+    <Property name="orientation" value="0.815583 0.298496 0.2738 0.413259"/>
+    <Property name="scale" value="1.25 1.25 1.25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="4456.05 -12270.7 -11366.4"/>
+    <Property name="orientation" value="-0.865091 0.00173529 0.501564 -0.00588534"/>
+    <Property name="scale" value="0.8 1 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山04.mesh"/>
+    <Property name="position" value="21274.9 -8663.51 -3122.51"/>
+    <Property name="orientation" value="0.713849 0 0.700307 0"/>
+    <Property name="scale" value="0.377778 0.377778 0.377778"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="19525.3 -8496.86 187.628"/>
+    <Property name="orientation" value="-0.534958 0.128128 0.834038 0.0429205"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="21856.5 -11615.9 -5167.75"/>
+    <Property name="orientation" value="-0.993033 -0.00395506 0.117632 0.00469107"/>
+    <Property name="scale" value="0.8 1 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山06.mesh"/>
+    <Property name="position" value="23496.2 -10593.1 -4177.9"/>
+    <Property name="orientation" value="-0.671924 0.00239931 -0.740621 0.00376514"/>
+    <Property name="scale" value="0.909091 1 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="21941.5 -6337.06 269.638"/>
+    <Property name="orientation" value="0.142383 0 0.989811 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山03.mesh"/>
+    <Property name="position" value="19672.9 -7311.22 2285.48"/>
+    <Property name="orientation" value="0.451345 0 0.892354 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山03.mesh"/>
+    <Property name="position" value="-11006.7 -7925.91 27181.5"/>
+    <Property name="orientation" value="0.755374 0 0.655297 0"/>
+    <Property name="scale" value="0.833333 0.555555 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山04.mesh"/>
+    <Property name="position" value="24589.8 -7335.96 -14698.8"/>
+    <Property name="orientation" value="0.274475 0 0.961593 0"/>
+    <Property name="scale" value="0.555556 0.328731 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="27189.8 -11343.8 -25834.8"/>
+    <Property name="orientation" value="0.862715 0 -0.505691 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山04.mesh"/>
+    <Property name="position" value="-605.065 -7808.63 33290.4"/>
+    <Property name="orientation" value="-0.15025 0 0.988647 0"/>
+    <Property name="scale" value="0.427351 0.328731 0.427351"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山05.mesh"/>
+    <Property name="position" value="7220.44 -8623.64 30270.4"/>
+    <Property name="orientation" value="-0.335048 0 0.942202 0"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山03.mesh"/>
+    <Property name="position" value="-13970.5 -7148.12 15403.8"/>
+    <Property name="orientation" value="0.945255 0 -0.326333 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-16836.7 -7148.12 13357.1"/>
+    <Property name="orientation" value="0.945255 0 -0.326333 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="-14032.6 -8512.83 12857.4"/>
+    <Property name="orientation" value="0.702376 0 -0.711807 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山04.mesh"/>
+    <Property name="position" value="16225.2 -7561.83 19854.4"/>
+    <Property name="orientation" value="0.917779 0 0.397092 0"/>
+    <Property name="scale" value="0.512821 0.394477 0.512821"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_广场石头.mesh"/>
+    <Property name="position" value="-2448.85 -68.1475 -1202.81"/>
+    <Property name="orientation" value="0.876268 0 0.481826 0"/>
+    <Property name="scale" value="0.384615 0.384615 0.384615"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_祈门.mesh"/>
+    <Property name="position" value="15439.5 -3264.75 -17486.3"/>
+    <Property name="orientation" value="0.988495 0 -0.151264 0"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英01.mesh"/>
+    <Property name="position" value="-3517.15 342.929 -535.689"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英01.mesh"/>
+    <Property name="position" value="-2046.59 -38.5158 1721.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-1980.09 -42.897 1809.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-1240.27 -38.8529 2179.73"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英03.mesh"/>
+    <Property name="position" value="-1126.67 -48.2757 2042.47"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英03.mesh"/>
+    <Property name="position" value="-2134.35 -32.2305 1815.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英03.mesh"/>
+    <Property name="position" value="-75.0159 -33.8309 1979"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_野外亭子.mesh"/>
+    <Property name="position" value="6041.85 201.14 -16141.4"/>
+    <Property name="orientation" value="0.319536 0 0.947576 0"/>
+    <Property name="scale" value="0.4329 0.4329 0.4329"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_枫树01.mesh"/>
+    <Property name="position" value="-7569.18 4482.45 -4115.98"/>
+    <Property name="orientation" value="-0.999964 0 -0.00918065 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_枫树01.mesh"/>
+    <Property name="position" value="-3096.82 2237.39 -3508.08"/>
+    <Property name="orientation" value="-0.999964 0 -0.00918065 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_枫树01.mesh"/>
+    <Property name="position" value="-3096.82 2237.39 -4033.59"/>
+    <Property name="orientation" value="-0.881982 -0.00432615 -0.00809746 0.471208"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_枫树01.mesh"/>
+    <Property name="position" value="-8510.46 1453.84 726.917"/>
+    <Property name="orientation" value="-0.838662 -0.544592 -0.00769971 -0.00499983"/>
+    <Property name="scale" value="1.02 1.02 1.02"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="10391.8 -2065.93 -13329.9"/>
+    <Property name="orientation" value="0.97883 0.168517 -0.0197099 0.114485"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="14883.4 -3796.94 -17486.3"/>
+    <Property name="orientation" value="0.919211 0.223812 0.0640204 0.317591"/>
+    <Property name="scale" value="3.24 2.31428 3.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树01.mesh"/>
+    <Property name="position" value="10171.4 -2654.43 -13329.9"/>
+    <Property name="orientation" value="0.669801 0.395883 0.609116 0.153717"/>
+    <Property name="scale" value="3.24 2.31428 3.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-6060.05 2612.31 -3607.67"/>
+    <Property name="orientation" value="-0.155818 0 0.987787 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="-5349.79 294.239 -600"/>
+    <Property name="orientation" value="-0.155818 0 0.987787 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树02.mesh"/>
+    <Property name="position" value="-1943.09 -44.5855 -1294.47"/>
+    <Property name="orientation" value="0.536739 0 -0.843748 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="-10633.3 -7093.57 -17430.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="-7264.04 -7093.57 -18239.2"/>
+    <Property name="orientation" value="-0.0176718 0 0.999844 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山03.mesh"/>
+    <Property name="position" value="-7931.54 -9195.49 -37218.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="4581.38 -9438.53 20918.3"/>
+    <Property name="orientation" value="0.543738 0 0.839256 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="6902.41 -9438.53 20109.9"/>
+    <Property name="orientation" value="-0.848733 0 0.528822 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山02.mesh"/>
+    <Property name="position" value="28142.2 -9881.38 25648.5"/>
+    <Property name="orientation" value="-0.803111 0 0.59583 0"/>
+    <Property name="scale" value="0.846154 0.846154 0.846154"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山01.mesh"/>
+    <Property name="position" value="-8944.64 -8330.73 29034.1"/>
+    <Property name="orientation" value="0.270015 0 -0.962858 0"/>
+    <Property name="scale" value="1 0.714286 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树05.mesh"/>
+    <Property name="position" value="6361.47 116.067 -16141.4"/>
+    <Property name="orientation" value="-0.155818 0 0.987787 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_01.mesh"/>
+    <Property name="position" value="-1517.05 -39.957 -1452.4"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_03_02.mesh"/>
+    <Property name="position" value="390.138 -127.784 -2322.76"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_04.mesh"/>
+    <Property name="position" value="-3331.65 445.872 -1670.77"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_05.mesh"/>
+    <Property name="position" value="-5023.35 403.273 -1091.41"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京红叶灌木.mesh"/>
+    <Property name="position" value="-1137.45 -38.3795 2249.21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_爬山草02.mesh"/>
+    <Property name="position" value="-2717.01 286.333 -1468.81"/>
+    <Property name="orientation" value="0.974698 0.0418297 -0.0973723 0.196792"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_爬山虎01.mesh"/>
+    <Property name="position" value="-4051.63 302.061 1005.7"/>
+    <Property name="orientation" value="0.44402 0 0.896016 0"/>
+    <Property name="scale" value="2.94 2.94 2.94"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_爬山虎01.mesh"/>
+    <Property name="position" value="-4194.61 306.291 735.306"/>
+    <Property name="orientation" value="0.594708 0 0.803941 0"/>
+    <Property name="scale" value="2.45 2.45 2.45"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_爬山虎01.mesh"/>
+    <Property name="position" value="-4300 318.987 500"/>
+    <Property name="orientation" value="0.604325 0 0.796737 0"/>
+    <Property name="scale" value="2.94 2.94 2.94"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_爬山虎01.mesh"/>
+    <Property name="position" value="-4427.07 791.969 900"/>
+    <Property name="orientation" value="0.633978 0 0.77335 0"/>
+    <Property name="scale" value="2.94 2.94 2.94"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_爬山虎01.mesh"/>
+    <Property name="position" value="-4400 774.501 1100"/>
+    <Property name="orientation" value="0.76788 0 0.640592 0"/>
+    <Property name="scale" value="2.94 2.94 2.94"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="-1327.56 -50.1226 2025.71"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="-1085.9 -45.0931 2161.71"/>
+    <Property name="orientation" value="0.708925 0 -0.705284 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="900 -13.331 1700"/>
+    <Property name="orientation" value="0.899795 0 -0.436313 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="700 -23.0777 1700"/>
+    <Property name="orientation" value="0.999523 0 0.0308955 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="1073.81 -20.1313 1600"/>
+    <Property name="orientation" value="0.983489 0 0.180969 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-2351.87 7.65737 1349"/>
+    <Property name="orientation" value="0.926324 0 0.376728 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英01.mesh"/>
+    <Property name="position" value="-2418.37 10.4713 1261.19"/>
+    <Property name="orientation" value="0.926324 0 0.376728 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英01.mesh"/>
+    <Property name="position" value="-2800 16.8502 1600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-2733.5 12.469 1687.81"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英01.mesh"/>
+    <Property name="position" value="-2900 42.5891 1500"/>
+    <Property name="orientation" value="0.819972 0 0.572405 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-2833.5 38.2079 1587.81"/>
+    <Property name="orientation" value="0.819972 0 0.572405 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-1914.29 -48.011 -1063.56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英01.mesh"/>
+    <Property name="position" value="-1980.79 -43.6298 -1151.37"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="-2787.29 69.2195 -354.02"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-2700 57.8409 -200"/>
+    <Property name="orientation" value="0.679273 0 -0.733886 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_蒲公英02.mesh"/>
+    <Property name="position" value="-3032.82 161.793 309.806"/>
+    <Property name="orientation" value="0.917003 0 0.39888 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木小花_04.mesh"/>
+    <Property name="position" value="-2429.74 -33.8789 -397.586"/>
+    <Property name="orientation" value="0.917003 0 0.39888 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="1300 -11.635 1200"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="1400 -5.91555 1100"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="1200 -10.5244 1000"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 -42.4348 2100"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1200 -32.9035 2000"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -38.7526 2300"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1300 -39.2228 1700"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1465.63 -34.2289 1903.56"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-900 -37.5435 1900"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-700 -36.7519 2000"/>
+    <Property name="orientation" value="0.986449 0 0.16406 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-700 -10.9835 -1900"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1000 0.638681 -2000"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-1300 -26.1186 -2000"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-800 -4.44113 -1925.18"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/至尊战场_枫树落叶01.mesh"/>
+    <Property name="position" value="-400 -10.0218 -1900"/>
+    <Property name="orientation" value="0.974818 0 -0.222999 0"/>
+    <Property name="scale" value="0.789474 0.789474 0.789474"/>
+    <Property name="cast shadows" value="false"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-1068.62 473.302 -1652.85"/>
+    <Property name="orientation" value="0.979925 -0.0666367 0.114442 -0.148972"/>
+    <Property name="scale" value="1.09091 1.09091 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树06.mesh"/>
+    <Property name="position" value="-380.145 971.989 -2378.91"/>
+    <Property name="orientation" value="0.726127 -0.201175 -0.653577 0.0713602"/>
+    <Property name="scale" value="0.699301 0.699301 0.699301"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="1894 -3374.96 -823"/>
+    <Property name="orientation" value="-0.931858 0.00577949 0.362078 0.022118"/>
+    <Property name="scale" value="6 6 6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_室内枫树.mesh"/>
+    <Property name="position" value="-7251.47 -1837.12 4494.51"/>
+    <Property name="orientation" value="0.699864 -0.000773123 0.714232 -0.00732231"/>
+    <Property name="scale" value="3.04 3.04 3.04"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_造景枫树04.mesh"/>
+    <Property name="position" value="-5031.38 33.1044 1042.68"/>
+    <Property name="orientation" value="-0.426148 -0.0493776 0.8973 0.10397"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-2555.43 -6.66761 1527.35"/>
+    <Property name="orientation" value="0.985277 0 0.170962 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-2948.8 -419.986 77.1322"/>
+    <Property name="orientation" value="0.350477 0 0.93657 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_路边石块03.mesh"/>
+    <Property name="position" value="-2767 58.5127 -45"/>
+    <Property name="orientation" value="0.971459 0.00882614 0.233281 -0.0420145"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-900.901 -4812.42 -2501.22"/>
+    <Property name="orientation" value="-0.00077035 0 -1 0"/>
+    <Property name="scale" value="6.5 7.8 6.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-892.136 -2905.69 -2059.79"/>
+    <Property name="orientation" value="-0.538565 0 -0.842584 0"/>
+    <Property name="scale" value="5 5 5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="400 -4616.4 -2962.3"/>
+    <Property name="orientation" value="-0.235323 0 -0.971918 0"/>
+    <Property name="scale" value="6 6 6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="1851.77 -5000 -2975.28"/>
+    <Property name="orientation" value="-0.538565 0 -0.842584 0"/>
+    <Property name="scale" value="5 5 5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="2614.83 -6237.08 -2000"/>
+    <Property name="orientation" value="0.769627 0 -0.638494 0"/>
+    <Property name="scale" value="7 7 7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="2897 -5807.53 2027.14"/>
+    <Property name="orientation" value="0.269768 0 -0.962926 0"/>
+    <Property name="scale" value="5 5 5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="-200 -7105.99 3455.12"/>
+    <Property name="orientation" value="-0.197553 0 -0.980292 0"/>
+    <Property name="scale" value="7.5 7.5 7.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/新山石_悬崖_01.mesh"/>
+    <Property name="position" value="1682.7 -8276.76 2455.18"/>
+    <Property name="orientation" value="-0.975442 0 -0.220261 0"/>
+    <Property name="scale" value="7.5 7.5 7.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山05.mesh"/>
+    <Property name="position" value="-6588.8 -8766.01 -7486.28"/>
+    <Property name="orientation" value="0.894935 0 -0.446184 0"/>
+    <Property name="scale" value="2.66 2.04615 2.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_中景山05.mesh"/>
+    <Property name="position" value="-1900 -10220.9 4309.81"/>
+    <Property name="orientation" value="0.0633822 0 -0.997985 0"/>
+    <Property name="scale" value="2.66 2.04615 2.66"/>
+  </Object>
+
+  <Object name="congrenfb_merge_0_0.mesh" type="StaticEntity">
+    <Property name="mesh name" value="congrenfb/congrenfb_merge_0_0.mesh"/>
+    <Property name="position" value="-4755.22 845.02 -3944.43"/>
+  </Object>
+
+  <Object name="congrenfb_merge_0_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="congrenfb/congrenfb_merge_0_1.mesh"/>
+    <Property name="position" value="-4213.85 226.382 -1594.88"/>
+  </Object>
+
+  <Object name="congrenfb_merge_1_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="congrenfb/congrenfb_merge_1_1.mesh"/>
+    <Property name="position" value="-1596.78 -126.914 -1200.6"/>
+  </Object>
+
+  <Object name="congrenfb_merge_2_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="congrenfb/congrenfb_merge_2_1.mesh"/>
+    <Property name="position" value="1197.8 -132.556 -1198.73"/>
+  </Object>
+
+  <Object name="congrenfb_merge_0_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="congrenfb/congrenfb_merge_0_2.mesh"/>
+    <Property name="position" value="-4044.63 127.877 851.632"/>
+  </Object>
+
+  <Object name="congrenfb_merge_1_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="congrenfb/congrenfb_merge_1_2.mesh"/>
+    <Property name="position" value="-1599.98 -93.9328 1263.53"/>
+  </Object>
+
+  <Object name="congrenfb_merge_2_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="congrenfb/congrenfb_merge_2_2.mesh"/>
+    <Property name="position" value="1190.9 -111.655 1028.73"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="chuansongdian"/>
+    <Property name="position" value="-3282.96 173.736 841.757"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="从刃/从刃_祈门02.mesh"/>
+    <Property name="position" value="-2746.13 64.6539 877.179"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.476191 0.476191 0.476191"/>
+  </Object>
+
+</Scene>

@@ -1,0 +1,43 @@
+<EnScene version="1.0">
+    <EnSky>
+        <SkyDome>
+            <texture>BS_dongho.jpg</texture>
+            <hight>-1298</hight>
+            <mieAmount>0.01</mieAmount>
+            <vertexHeightEffect>1</vertexHeightEffect>
+            <sunHeightEffect>1</sunHeightEffect>
+            <power>1</power>
+        </SkyDome>
+        <SkyClouds />
+        <SkyRingClouds>
+            <RingCloudsLayer>
+                <name>HJ_Ã÷½Ì_±³¾°É½</name>
+                <layer>1</layer>
+                <meshname>ringcloud01.mesh</meshname>
+                <turnoverMesh>false</turnoverMesh>
+                <texturename>xin_mieshihuoku.png</texturename>
+                <CloudHeight>-84</CloudHeight>
+                <CloudScale>1.5</CloudScale>
+                <TextureRepeat>3</TextureRepeat>
+                <CloudOffset>98</CloudOffset>
+                <parallax>0</parallax>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>1</scatteringPower>
+                <rimStrength>0.38</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fogblend="-0.1" ambientBlend="0.31" alpha="0.84" rollspeed="0" verticalSpeed="0" fadeRange="1" />
+                </TimeNodesInfo>
+            </RingCloudsLayer>
+        </SkyRingClouds>
+        <Star Enable="false" StarCount="2000" Radius="10000" Intensity="1" Size="10" FlickerSpeed="0.2" StartColour="0.5 0.5 0.5 0.5" EndColour="1 1 1 1" starfix="false" />
+        <Moon Enable="false" moon_tex_name="png_moon_03.dds" scale="5" moonOrient="0" moonAngle="30" moonUpTime="11.2108" moonDownTime="11.2108" moonfix="false" layer="25" />
+        <Sun Enable="false" sun_tex_name="sun.dds" useSunFlare="true" sunflare_tex_name="fx_flare_trees.dds" scale="10" sunOrient="0" sunAngle="50" sunUpTime="6" sunDownTime="18" intensityStep="0.1" sunfix="false" lensFlare_settings_name="LensFlare.lensflare" useLensFlare="false" layer="5" />
+        <Ocean Enable="false" OceanVisible="0" />
+        <LightAndFog>
+            <EnvKey time="0" ambient="0.247059 0.247059 0.427451" pbr_ambient="0.419608 0.419608 0.419608" shadow_strength="1" pbr_shadow_strength="1" fog="0.39 0.188933 0.078" fog_near_distance="6000" fog_far_distance="20000" light_one="0.34902 0.192157 0.192157" light_one_specular="0.556863 0.258824 0.74902" light_one_direction="0 0 0" light_one_intensity="1" light_two="0.156863 0.109804 0.266667" light_two_specular="0.619608 0.356863 0.784314" light_two_direction="0 0 0" light_two_intensity="1" fake_point_light_intensity="1" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" actor_light_one="0.4 0.219608 0.219608" actor_light_one_intensity="1" actor_light_two="0.156863 0.109804 0.266667" actor_light_two_intensity="1" actor_light_ambient="0.282353 0.282353 0.482353" selectactor_light="0.5 0.5 0.5" height_fog_enabled="false" height_fog_param="0.68 0.273813 0.2448 1|0.98 0.527729 0.2842 1|1|-2329|0.116|8.8|0.178|0.499|0|2" skyDomeAmbientColor="1 1 1" skyDomeAmbientColorStrength="1" />
+        </LightAndFog>
+    </EnSky>
+</EnScene>

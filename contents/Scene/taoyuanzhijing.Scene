@@ -1,0 +1,3713 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="taoyuanzhijing">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="taoyuanzhijing.Terrain"/>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.921569 0.901961 0.819608"/>
+    <Property name="direction" value="-1 -1 -1"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.211765 0.239216 0.34902"/>
+    <Property name="specular" value="0.0666667 0.101961 0.219608"/>
+    <Property name="direction" value="1 -1 -1"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="taoyuanzhijing.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/KVK野吊桥03.mesh"/>
+    <Property name="position" value="1210.45 -918.516 -2992.01"/>
+    <Property name="orientation" value="0.681089 0.0640584 -0.726403 0.065974"/>
+    <Property name="scale" value="1.07692 0.384615 0.578948"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="-3101 -2643.38 0"/>
+    <Property name="texture rotate" value="120"/>
+    <Property name="texture scale" value="0.3"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.062745 0.454902 0.537255 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="300"/>
+    <Property name="ShaderParams.uvScale" value="0.1 0.2"/>
+    <Property name="ShaderParams.Wave Speed" value="3"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.3"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.2"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.5"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.2"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="-3104 -1006.49 -3100"/>
+    <Property name="texture rotate" value="120"/>
+    <Property name="texture scale" value="0.3"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.062745 0.454902 0.537255 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="300"/>
+    <Property name="ShaderParams.uvScale" value="0.1 0.2"/>
+    <Property name="ShaderParams.Wave Speed" value="3"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.3"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.2"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.5"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松02.mesh"/>
+    <Property name="position" value="-4500 -978.289 -3000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共小亭子01.mesh"/>
+    <Property name="position" value="-2519.99 -994.747 -1365.46"/>
+    <Property name="orientation" value="0.949528 0 -0.313682 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树01.mesh"/>
+    <Property name="position" value="2372.95 -643.96 -4337.42"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="4150.79 -621.377 -3280.18"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="3983.77 -621.558 -3262.74"/>
+    <Property name="orientation" value="0.00919943 0 0.999958 0"/>
+    <Property name="scale" value="1.70667 1.70667 1.70667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树06.mesh"/>
+    <Property name="position" value="2697.72 -665.59 -1592.37"/>
+    <Property name="orientation" value="0.0495177 1.44954e-008 0.998773 -3.36002e-009"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-3990.19 -1436.85 -3011.88"/>
+    <Property name="orientation" value="0.759673 0 0.6503 0"/>
+    <Property name="scale" value="0.830753 0.829314 0.439343"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_4.mesh"/>
+    <Property name="position" value="-3936.55 -1469.45 -2970.79"/>
+    <Property name="orientation" value="0.747182 -0.00798345 0.664449 -0.0128208"/>
+    <Property name="scale" value="0.456537 0.831679 0.386324"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="4022.23 -1216.72 -4372.53"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-3900 -1200.3 -2500"/>
+    <Property name="orientation" value="-0.503955 0 -0.86373 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-4500 -1637.24 -4100"/>
+    <Property name="orientation" value="0.497169 0 -0.867654 0"/>
+    <Property name="scale" value="1.31944 1.31944 1.31944"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新登陆界面亭子02.mesh"/>
+    <Property name="position" value="-2943.93 -984.794 -4427.44"/>
+    <Property name="orientation" value="-0.999623 0 -0.0274338 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-3769.56 -857.331 -2036.69"/>
+    <Property name="orientation" value="0.803918 0 0.59474 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花01.mesh"/>
+    <Property name="position" value="-2423.06 -1042.4 -2655.66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花02.mesh"/>
+    <Property name="position" value="-2278 -1016.03 -3009.31"/>
+    <Property name="orientation" value="0.998795 0 0.0490675 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花03.mesh"/>
+    <Property name="position" value="-3112.1 -1050.73 -2348.95"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花01.mesh"/>
+    <Property name="position" value="-2252.36 -1057.94 -2241.04"/>
+    <Property name="orientation" value="0.381099 0 0.924534 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花02.mesh"/>
+    <Property name="position" value="-2641 -1014.4 -2791.85"/>
+    <Property name="orientation" value="0.717904 0 -0.696141 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花03.mesh"/>
+    <Property name="position" value="-2910.32 -1071.13 -2308.11"/>
+    <Property name="orientation" value="0.273774 0 0.961794 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新苏园灌木02.mesh"/>
+    <Property name="position" value="-1370.97 -1363.31 823.442"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新蕨菜.mesh"/>
+    <Property name="position" value="-1433.33 -958.474 -3478.58"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1079.78 -955.261 -3679.14"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="-1417.92 -955.26 -3655.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-1765.71 -1005.6 -2903.42"/>
+    <Property name="orientation" value="0.692313 0 0.721597 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-1607.71 -1395.24 420.448"/>
+    <Property name="orientation" value="0.507473 0.0095821 -0.861461 -0.0162661"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-1682.37 -1396.7 740.161"/>
+    <Property name="orientation" value="0.707343 0.0120202 0.706667 0.0120087"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-1652.98 -1381.77 1558.57"/>
+    <Property name="orientation" value="0.684189 -0.00775072 0.729217 -0.00826082"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-1629.45 -1354.14 1877.83"/>
+    <Property name="orientation" value="0.704103 0 0.710099 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-3700 -1752.71 2100"/>
+    <Property name="orientation" value="0.995825 0 0.0912835 0"/>
+    <Property name="scale" value="0.649351 0.649351 0.649351"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树02.mesh"/>
+    <Property name="position" value="2251.51 -1529.86 -1117.99"/>
+    <Property name="orientation" value="0.786002 0.0299288 -0.594274 0.167765"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="2125.59 -1378.87 -1275.35"/>
+    <Property name="orientation" value="0.411949 -0.223379 -0.874383 0.125912"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树03.mesh"/>
+    <Property name="position" value="-4100 -1687.37 -1400"/>
+    <Property name="orientation" value="0.393746 0 0.91922 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树03.mesh"/>
+    <Property name="position" value="-4234.96 -1332.47 3853.1"/>
+    <Property name="orientation" value="0.393746 0 0.91922 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-4400 -1776.25 2400"/>
+    <Property name="orientation" value="-0.730785 0 0.682608 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="4500 -3172.35 -700"/>
+    <Property name="orientation" value="-0.759572 -0.0231042 0.649239 -0.0317516"/>
+    <Property name="scale" value="1.86667 1.86667 1.86667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外木牌坊01.mesh"/>
+    <Property name="position" value="-900.307 -1154.94 -1506.84"/>
+    <Property name="orientation" value="-0.0577823 0 0.998329 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外木牌坊01.mesh"/>
+    <Property name="position" value="300 -1064.89 -3000"/>
+    <Property name="orientation" value="0.691346 0 -0.722524 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-3700 -692.004 -4600"/>
+    <Property name="orientation" value="0.850898 0.246484 0.46202 0.0418696"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新嵩山/新嵩山书院03.mesh"/>
+    <Property name="position" value="408.53 -1414.64 452.649"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新嵩山/新嵩山拼接墙01.mesh"/>
+    <Property name="position" value="929.825 -1424.64 506.544"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-2532.91 -1620.23 -803.98"/>
+    <Property name="orientation" value="0.545285 0.148866 -0.824652 -0.0213046"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/蝴蝶.model"/>
+    <Property name="position" value="-1631.58 -942.647 -3418.66"/>
+    <Property name="orientation" value="0.998629 0 -0.0523359 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树03.mesh"/>
+    <Property name="position" value="-4500 -2499.64 1200"/>
+    <Property name="orientation" value="0.393746 0 0.91922 0"/>
+    <Property name="scale" value="1.40659 1.40659 1.40659"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="1700 -1524.91 95.2305"/>
+    <Property name="orientation" value="-0.942854 0.0510273 0.316543 -0.0906983"/>
+    <Property name="scale" value="0.822652 0.822652 0.822652"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="2800 -1077.9 -4600"/>
+    <Property name="orientation" value="-0.999992 0 0.00398941 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃花大树.mesh"/>
+    <Property name="position" value="3600 -622.766 -4200"/>
+    <Property name="orientation" value="0.852837 0 0.522177 0"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-1200 -815.651 2700"/>
+    <Property name="orientation" value="0.354347 0 0.935114 0"/>
+    <Property name="scale" value="0.588697 0.588697 0.588697"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树03.mesh"/>
+    <Property name="position" value="-4000 -2169.14 -800"/>
+    <Property name="orientation" value="-0.476832 0 0.878995 0"/>
+    <Property name="scale" value="1.86666 1.86666 1.86666"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-3600 -2501.76 2800"/>
+    <Property name="orientation" value="0.287262 0 0.957848 0"/>
+    <Property name="scale" value="1.06916 0.711543 0.98007"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_4.mesh"/>
+    <Property name="position" value="-3545.08 -2566.53 2755.83"/>
+    <Property name="orientation" value="0.330777 -0.0132027 0.943587 -0.00733456"/>
+    <Property name="scale" value="0.587555 0.713572 0.861799"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="4400 -1678.12 1500"/>
+    <Property name="orientation" value="0.793304 0 -0.608826 0"/>
+    <Property name="scale" value="1.03227 1.03227 1.03227"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥01.mesh"/>
+    <Property name="position" value="-1958.61 -1006.36 -2367.13"/>
+    <Property name="orientation" value="0.440287 0 -0.897857 0"/>
+    <Property name="scale" value="0.328947 0.328947 0.328947"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥03.mesh"/>
+    <Property name="position" value="-2141.97 -1016.7 -2547.71"/>
+    <Property name="orientation" value="0.329043 0 -0.944315 0"/>
+    <Property name="scale" value="0.362319 0.942029 0.362319"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="-1096.37 -1393.69 661.518"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="2568.43 -1384.14 981.108"/>
+    <Property name="orientation" value="0.906284 0 0.422669 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石02.mesh"/>
+    <Property name="position" value="-3648.74 -1123.26 -2544.73"/>
+    <Property name="orientation" value="-0.907209 0.0382624 -0.418826 0.00971258"/>
+    <Property name="scale" value="0.539076 0.539076 0.539076"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树03.mesh"/>
+    <Property name="position" value="-4600 -1045.44 -4500"/>
+    <Property name="orientation" value="0.917513 0 0.397706 0"/>
+    <Property name="scale" value="1.53846 1.53846 1.53846"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥03.mesh"/>
+    <Property name="position" value="-2847.5 -1003.11 -3523.22"/>
+    <Property name="orientation" value="0.539774 0 0.84181 0"/>
+    <Property name="scale" value="0.434783 0.434783 0.434783"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥01.mesh"/>
+    <Property name="position" value="-2921.77 -999.012 -3929.51"/>
+    <Property name="orientation" value="0.726846 0 -0.6868 0"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="caihong"/>
+    <Property name="position" value="-3500 -403.11 -2700"/>
+    <Property name="orientation" value="0.811848 0 0.583872 0"/>
+    <Property name="scale" value="0.288889 0.288889 0.288889"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_夙阳镇瀑布_02"/>
+    <Property name="position" value="-3800 -998.18 -3000"/>
+    <Property name="orientation" value="0.233832 0 0.972278 0"/>
+    <Property name="scale" value="0.538462 0.538462 0.538462"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新小物件病床.mesh"/>
+    <Property name="position" value="3396.37 -647.56 -3859.58"/>
+    <Property name="orientation" value="0.99892 0 -0.0464504 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新小物件药灌01.mesh"/>
+    <Property name="position" value="3442.01 -640.521 -3765.55"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新小物件药灌02.mesh"/>
+    <Property name="position" value="3488.67 -636.261 -3813.67"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新峨眉平房01.mesh"/>
+    <Property name="position" value="3026.96 -683.593 -4316.55"/>
+    <Property name="orientation" value="0.997055 0 -0.0766967 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-3500 -1237 3500"/>
+    <Property name="orientation" value="-0.498632 0 -0.866814 0"/>
+    <Property name="scale" value="1 0.333333 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳大缸01.mesh"/>
+    <Property name="position" value="-1199.51 -1376.3 889.939"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳大缸02.mesh"/>
+    <Property name="position" value="-1076.59 -1391.75 1078.38"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳大缸03.mesh"/>
+    <Property name="position" value="-1060.48 -1391.49 966.863"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳晒药架子02.mesh"/>
+    <Property name="position" value="2450.91 -664.305 -4159"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳晒药架子03.mesh"/>
+    <Property name="position" value="2363.3 -681.34 -3798.29"/>
+    <Property name="orientation" value="0.91312 0 -0.40769 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳木头堆.mesh"/>
+    <Property name="position" value="3662.55 -636.323 -3576.9"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="-3100 -962.995 -1100"/>
+    <Property name="orientation" value="-0.0177569 0 0.999843 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="-315.556 -1622.26 -898.504"/>
+    <Property name="orientation" value="0.989658 0.105884 0.0877158 0.0409249"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆02.mesh"/>
+    <Property name="position" value="-1661.43 -963.072 -3507.76"/>
+    <Property name="orientation" value="0.676107 0 -0.736803 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-583.42 -1133.3 -1676.19"/>
+    <Property name="orientation" value="0.995444 0.0948075 0.000957738 -0.0100559"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外水井.mesh"/>
+    <Property name="position" value="3662.79 -631.976 -3761.04"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="-368.779 -1394.35 114.685"/>
+    <Property name="orientation" value="0.116523 0 -0.993188 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="-572.505 -1152.91 -1475.95"/>
+    <Property name="orientation" value="-0.2596 0 0.965717 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="150.646 -1025.77 -2637.79"/>
+    <Property name="orientation" value="0.35475 0 0.934961 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="2157.09 -788.04 -3120.49"/>
+    <Property name="orientation" value="0.784848 0 -0.619687 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外门01.mesh"/>
+    <Property name="position" value="-672.451 -1391.65 -59.2755"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外门01.mesh"/>
+    <Property name="position" value="2900 -1262.04 3300"/>
+    <Property name="orientation" value="0.998284 0 0.0585557 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外木桥.mesh"/>
+    <Property name="position" value="-2492.48 -1034.72 -2991.32"/>
+    <Property name="orientation" value="0.886609 0 -0.46252 0"/>
+    <Property name="scale" value="1 1 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石03.mesh"/>
+    <Property name="position" value="-3435.75 -1327 -1135.5"/>
+    <Property name="orientation" value="0.979379 0.19133 0.0573762 -0.0302997"/>
+    <Property name="scale" value="0.705128 0.705128 0.705128"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石04.mesh"/>
+    <Property name="position" value="-2954.69 -1207.61 -1142.43"/>
+    <Property name="orientation" value="0.903929 0.306095 -0.293691 -0.0544438"/>
+    <Property name="scale" value="0.541667 0.541667 0.541667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_4.mesh"/>
+    <Property name="position" value="-3092.43 -2550.14 -632.43"/>
+    <Property name="orientation" value="0.998015 0.00345954 -0.0611506 -0.0147017"/>
+    <Property name="scale" value="0.542358 0.685029 0.323174"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水瀑布/pubu_2.mesh"/>
+    <Property name="position" value="-3058.21 -2550.14 -700"/>
+    <Property name="orientation" value="0.998441 0 -0.0557744 0"/>
+    <Property name="scale" value="0.986917 0.683081 0.367526"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="-2500 -2350.43 1200"/>
+    <Property name="orientation" value="-0.0288328 -0.0167872 0.964672 0.261335"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石06.mesh"/>
+    <Property name="position" value="2300 -2659.01 -4900"/>
+    <Property name="orientation" value="0.033329 0 0.999445 0"/>
+    <Property name="scale" value="2.24 2.24 2.24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="1000 -4293.47 -4900"/>
+    <Property name="orientation" value="0.991123 0 0.132946 0"/>
+    <Property name="scale" value="1.995 1.995 1.995"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-800 -2419.51 -4700"/>
+    <Property name="orientation" value="-1 0 1.353e-005 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="4700 -2720.4 -3600"/>
+    <Property name="orientation" value="-0.582049 0 0.813152 0"/>
+    <Property name="scale" value="2.26417 2.26417 2.26417"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树02.mesh"/>
+    <Property name="position" value="-1297.78 -1519.74 -423.467"/>
+    <Property name="orientation" value="0.333911 0 -0.942605 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="-1372.51 -1636.48 -768.733"/>
+    <Property name="orientation" value="-0.0936966 0.174887 0.970427 0.1375"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="-100 -1428.56 -1500"/>
+    <Property name="orientation" value="0.258898 0.595854 0.706634 0.280356"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="7100 -2970.21 800"/>
+    <Property name="orientation" value="-0.806635 0 0.591049 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="2500 -1718.24 4400"/>
+    <Property name="orientation" value="0.0313128 0 -0.99951 0"/>
+    <Property name="scale" value="1.03227 1.03227 1.03227"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="4700 -1282.45 3400"/>
+    <Property name="orientation" value="0.76257 0 0.646907 0"/>
+    <Property name="scale" value="1.03227 1.03227 1.03227"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新苏园灌木02.mesh"/>
+    <Property name="position" value="-1195.32 -1460.92 441.38"/>
+    <Property name="orientation" value="-0.225333 0 0.974282 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新苏园灌木02.mesh"/>
+    <Property name="position" value="-884.82 -1305.9 2100"/>
+    <Property name="orientation" value="0.627094 0 0.778944 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树02.mesh"/>
+    <Property name="position" value="100 -1375.69 2900"/>
+    <Property name="orientation" value="0.823093 -0.00761435 0.566285 0.0421833"/>
+    <Property name="scale" value="0.782609 0.782609 0.782609"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="0 -1228.19 3900"/>
+    <Property name="orientation" value="0.958679 0.0329735 0.253593 -0.124653"/>
+    <Property name="scale" value="0.714287 0.714287 0.714287"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="5100 -919.288 -4000"/>
+    <Property name="orientation" value="-0.728145 0 -0.685424 0"/>
+    <Property name="scale" value="0.894737 0.894737 0.894737"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-2100 -2420.68 -5200"/>
+    <Property name="orientation" value="0.159925 0 0.987129 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-3200 -2212.53 -5253"/>
+    <Property name="orientation" value="0.282382 0 0.9593 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="2600 -1250.86 4300"/>
+    <Property name="orientation" value="0.970756 0 0.24007 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="3900 -1564.94 4567.83"/>
+    <Property name="orientation" value="-0.0826522 0.00678362 -0.992518 -0.0896223"/>
+    <Property name="scale" value="1.33715 1.33715 1.33715"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌06.mesh"/>
+    <Property name="position" value="3200 -1304.35 600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="1830.03 -1392.01 2345.25"/>
+    <Property name="orientation" value="0.820342 0 0.571873 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2031.57 -750.785 -3349.18"/>
+    <Property name="orientation" value="0.637309 -0.0249128 -0.769345 -0.0363719"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2067.43 -712.874 -3540.03"/>
+    <Property name="orientation" value="0.596888 -0.0205006 -0.801675 -0.0249269"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2205.91 -715.558 -3624.31"/>
+    <Property name="orientation" value="0.0549034 0.00057751 -0.998485 0.00344532"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="1737.64 -1196.88 -4000"/>
+    <Property name="orientation" value="0.79227 0.0500562 -0.0965091 0.600407"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子01.mesh"/>
+    <Property name="position" value="-2060.28 -1068.47 -3571.01"/>
+    <Property name="orientation" value="0.937446 0 -0.34813 0"/>
+    <Property name="scale" value="0.926467 0.926467 0.926467"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子04.mesh"/>
+    <Property name="position" value="-501.576 -1096.66 -2039.55"/>
+    <Property name="scale" value="0.51579 0.51579 0.51579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子06.mesh"/>
+    <Property name="position" value="-2040.6 -1024.79 -1483.41"/>
+    <Property name="orientation" value="0.983515 0 0.180828 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-1537.47 -986.194 -3608.08"/>
+    <Property name="orientation" value="0.924169 0 -0.381983 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子07.mesh"/>
+    <Property name="position" value="-2417.34 -955.963 -4245.85"/>
+    <Property name="orientation" value="0.58809 0 0.808795 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-3600 -865.923 -1500"/>
+    <Property name="orientation" value="0.94835 0.067213 -0.308734 -0.028272"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-4700 -3836.07 200"/>
+    <Property name="orientation" value="0.620779 0 0.783987 0"/>
+    <Property name="scale" value="1.68 1.68 1.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松03.mesh"/>
+    <Property name="position" value="-3900 -2512.72 100"/>
+    <Property name="orientation" value="-0.907668 -0.0989651 0.390275 0.118453"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新药铺桌子.mesh"/>
+    <Property name="position" value="442.545 -1426.59 2231.56"/>
+    <Property name="orientation" value="-0.0025254 0 0.999997 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新药摊.mesh"/>
+    <Property name="position" value="387.269 -1420.99 2378.36"/>
+    <Property name="orientation" value="-0.0126266 0 0.99992 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="144.397 -1393.29 2713.71"/>
+    <Property name="orientation" value="0.89215 0 -0.451739 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-66.9237 -1347.14 2845.06"/>
+    <Property name="orientation" value="0.864533 -0.030252 0.476302 -0.157493"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-285.667 -1324.26 2300"/>
+    <Property name="orientation" value="0.974986 -0.0141584 -0.212049 -0.0650992"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-600 -1307.52 2100"/>
+    <Property name="orientation" value="0.960831 0.00474263 -0.276665 -0.0154716"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="300 -1370.88 2700"/>
+    <Property name="orientation" value="0.474123 0 0.880459 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="88.3293 -1342.86 2763.02"/>
+    <Property name="orientation" value="-0.093807 0 0.995591 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树03.mesh"/>
+    <Property name="position" value="-1700 -1604.77 4246.78"/>
+    <Property name="orientation" value="-0.0910057 0 0.995851 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树07.mesh"/>
+    <Property name="position" value="-2500 -965.149 3500"/>
+    <Property name="orientation" value="0.714188 -0.0697242 -0.691065 0.0866201"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-2314.02 -1797.49 2123.88"/>
+    <Property name="orientation" value="0.556876 0.0885369 0.823691 -0.0598575"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="3789.4 -1902.98 -1359.32"/>
+    <Property name="orientation" value="-0.291673 0 0.956517 0"/>
+    <Property name="scale" value="1.58334 1.58334 1.58334"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="456.615 -1432.37 -2728.71"/>
+    <Property name="orientation" value="0.420087 0.633411 0.646121 -0.0696111"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-249.777 -777.6 -4289.02"/>
+    <Property name="orientation" value="0.846378 0 -0.532582 0"/>
+    <Property name="scale" value="0.549451 0.549451 0.549451"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒馆招牌.mesh"/>
+    <Property name="position" value="1200 -1416.38 2400"/>
+    <Property name="orientation" value="0.66562 0 0.746291 0"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="1000 -2716.69 -2100"/>
+    <Property name="texture rotate" value="120"/>
+    <Property name="texture scale" value="0.3"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.062745 0.454902 0.537255 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="300"/>
+    <Property name="ShaderParams.uvScale" value="0.1 0.2"/>
+    <Property name="ShaderParams.Wave Speed" value="3"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.2"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.3"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.2"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.5"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3900 -644.503 -2100"/>
+    <Property name="orientation" value="0.994886 -0.0132777 -0.100001 -0.00486721"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3700 -642.797 -2100"/>
+    <Property name="orientation" value="0.932032 -0.014041 0.362097 0.00168414"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3586.27 -649.185 -1967.31"/>
+    <Property name="orientation" value="0.883308 -0.0137478 0.468578 0.00331413"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3500 -655.168 -1800"/>
+    <Property name="orientation" value="0.915023 -0.0139523 0.403151 0.00230635"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="3800 -644.646 -2000"/>
+    <Property name="orientation" value="0.533528 0 0.845783 0"/>
+    <Property name="scale" value="1.70667 1.70667 1.70667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="3762.36 -660.041 -1653.79"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="2599.03 -648.156 -1707.94"/>
+    <Property name="scale" value="0.868421 0.868421 0.868421"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="2251.81 -665.857 -3943.31"/>
+    <Property name="scale" value="1.07143 1.07143 1.07143"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树02.mesh"/>
+    <Property name="position" value="2222.62 -710.224 -3415.92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="4800 -4045.8 -700"/>
+    <Property name="orientation" value="0.70675 0 -0.707464 0"/>
+    <Property name="scale" value="1.77333 1.77333 1.77333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树06.mesh"/>
+    <Property name="position" value="3645.89 -656.609 -1849.5"/>
+    <Property name="orientation" value="-0.297427 1.24519e-008 0.954744 -8.14588e-009"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树06.mesh"/>
+    <Property name="position" value="3653.91 -681.652 -3915.1"/>
+    <Property name="orientation" value="-0.973121 -6.68464e-010 0.230291 -1.48647e-008"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="-2700 -1562.72 500"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="3000 -1085.31 4000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="1950.33 -1418.93 200"/>
+    <Property name="orientation" value="0.999998 0 0.00195977 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="2300 -1431.72 200"/>
+    <Property name="orientation" value="0.999998 0 0.00195977 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="2600 -1449.8 248.582"/>
+    <Property name="orientation" value="0.998281 0 -0.0586161 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新唐门五谷摊01.mesh"/>
+    <Property name="position" value="2634.4 -1389.38 547.401"/>
+    <Property name="orientation" value="0.997557 0 -0.0698432 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳小箱子02.mesh"/>
+    <Property name="position" value="3200 -1330.76 2100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒坛01.mesh"/>
+    <Property name="position" value="1263.17 -1412.93 2556.51"/>
+    <Property name="orientation" value="0.998825 0 -0.0484686 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒坛01.mesh"/>
+    <Property name="position" value="1200 -1413.34 2500"/>
+    <Property name="orientation" value="0.998825 0 -0.0484686 0"/>
+    <Property name="scale" value="1.28788 1.28788 1.28788"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒坛01.mesh"/>
+    <Property name="position" value="1181.35 -1414.2 2600"/>
+    <Property name="orientation" value="0.998825 0 -0.0484686 0"/>
+    <Property name="scale" value="1.28788 1.28788 1.28788"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒坛01.mesh"/>
+    <Property name="position" value="1142.37 -1413.69 2549.95"/>
+    <Property name="orientation" value="0.998825 0 -0.0484686 0"/>
+    <Property name="scale" value="1.28788 1.28788 1.28788"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒坛01.mesh"/>
+    <Property name="position" value="500 -1401.87 2500"/>
+    <Property name="orientation" value="0.998825 0 -0.0484686 0"/>
+    <Property name="scale" value="1.28788 1.28788 1.28788"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒坛01.mesh"/>
+    <Property name="position" value="600 -1413.15 2400"/>
+    <Property name="orientation" value="0.998825 0 -0.0484686 0"/>
+    <Property name="scale" value="1.28788 1.28788 1.28788"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳酒坛01.mesh"/>
+    <Property name="position" value="600 -1407.35 2500"/>
+    <Property name="orientation" value="0.998825 0 -0.0484686 0"/>
+    <Property name="scale" value="1.93182 1.93182 1.93182"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌09.mesh"/>
+    <Property name="position" value="2000 -1390.68 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="2157.28 -1288.14 2865.46"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="400 -1387.38 2600"/>
+    <Property name="orientation" value="0.165905 0 0.986142 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外草堆01.mesh"/>
+    <Property name="position" value="2100 -1352.72 2700"/>
+    <Property name="orientation" value="0.834335 0 -0.551258 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="0 -1437.32 600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="-100 -1426.97 500"/>
+    <Property name="orientation" value="0.868206 0 0.496204 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="-1000 -1316.4 1900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="2900 -1391.22 400"/>
+    <Property name="orientation" value="0.943206 -0.0602644 -0.323592 0.0449403"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="2599.82 -1294.99 3409.05"/>
+    <Property name="orientation" value="0.828883 0.0252285 -0.558814 0.00670215"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="3236.46 -1252.83 3578.07"/>
+    <Property name="orientation" value="0.821818 0.000104971 0.568617 0.0359364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="3300.92 -1200.25 3269.48"/>
+    <Property name="orientation" value="0.70667 -0.0320597 0.706816 0.000648373"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="2700 -1275.58 3700"/>
+    <Property name="orientation" value="0.606686 0.0111703 0.79413 0.0341564"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-200 -1431.75 0"/>
+    <Property name="orientation" value="0.206892 0.050442 0.976846 0.0206086"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="99.7546 -1481.28 69.3285"/>
+    <Property name="orientation" value="-0.0405539 0.0304138 0.998532 0.0191424"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="705.856 -1476.38 46.3368"/>
+    <Property name="orientation" value="-0.165527 -0.00366961 0.986123 0.012243"/>
+    <Property name="scale" value="1 1.3 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="1000 -1469.31 0"/>
+    <Property name="orientation" value="0.0155209 -0.005823 0.999799 0.0113776"/>
+    <Property name="scale" value="1 1.3 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="3300 -1310.65 2304.51"/>
+    <Property name="orientation" value="-0.560143 0.00174677 0.828299 0.0126612"/>
+    <Property name="scale" value="1 1.3 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="3226.45 -1297.86 3919.57"/>
+    <Property name="orientation" value="-0.801982 -0.0288808 0.594536 0.0502023"/>
+    <Property name="scale" value="1 1.3 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-1200 -1415.95 0"/>
+    <Property name="orientation" value="-0.183919 0.0544885 0.981431 -0.000332257"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-1444.3 -1394.51 180.099"/>
+    <Property name="orientation" value="-0.410478 0.052869 0.910242 -0.0131901"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="50.7968 -1433.28 740.329"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="150.797 -1431.22 851.362"/>
+    <Property name="orientation" value="0.715273 0 0.698845 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌09.mesh"/>
+    <Property name="position" value="166.303 -1427.1 788.405"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="1598.73 -1417.56 927.762"/>
+    <Property name="orientation" value="-0.480612 0 0.876932 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="1791.18 -1414.65 943.224"/>
+    <Property name="orientation" value="-0.786032 0 0.618185 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj-shiqi01"/>
+    <Property name="position" value="-1600 -911.55 -2500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥01.mesh"/>
+    <Property name="position" value="-2061.44 -1019.63 -2452.75"/>
+    <Property name="orientation" value="0.36825 0 -0.929727 0"/>
+    <Property name="scale" value="0.438597 0.833334 0.438597"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3503.29 -658.529 -1644.68"/>
+    <Property name="orientation" value="0.481324 0 0.876544 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="3154.28 -703.25 -1418.46"/>
+    <Property name="orientation" value="-0.541863 0 0.840468 0"/>
+    <Property name="scale" value="1.55152 1.55152 1.55152"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3874.9 -637.088 -3209.07"/>
+    <Property name="orientation" value="0.749289 -0.00650263 -0.662184 -0.00577051"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3947.45 -639.817 -3064.74"/>
+    <Property name="orientation" value="0.940712 -0.00817266 -0.339091 -0.0029649"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="4100 -612.878 -3000"/>
+    <Property name="orientation" value="0.999703 -0.00869118 -0.022711 -0.000215292"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-509.983 -1097.86 -1840.03"/>
+    <Property name="orientation" value="0.911846 0.0680938 -0.404212 -0.0226435"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-344.99 -1082.29 -1943.91"/>
+    <Property name="orientation" value="0.804376 0.0510911 -0.590867 -0.0352969"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-174.332 -1085.34 -1905.06"/>
+    <Property name="orientation" value="0.273626 0.0804284 -0.95654 -0.0607561"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子01.mesh"/>
+    <Property name="position" value="-1266.31 -986.103 -3756.1"/>
+    <Property name="orientation" value="0.937446 0 -0.34813 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆02.mesh"/>
+    <Property name="position" value="-1300 -967.955 -3589.2"/>
+    <Property name="orientation" value="0.844219 0 -0.535997 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-1148.12 -955.262 -3775.02"/>
+    <Property name="orientation" value="0.138582 0.00403063 -0.990342 -0.000760184"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="221.45 -1013.52 -3583.76"/>
+    <Property name="orientation" value="0.102484 0.0040556 -0.994726 -0.000613137"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="152.584 -1007.31 -3763.36"/>
+    <Property name="orientation" value="0.269014 0.00389379 -0.963128 -0.00128929"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-82.3 -1000.02 -3521.83"/>
+    <Property name="orientation" value="0.672097 0.00290315 -0.740452 -0.00289751"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="118.223 -1014.71 -3491.17"/>
+    <Property name="orientation" value="-0.730184 0.00294117 -0.683239 0.00285891"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-300 -993.625 -3534.66"/>
+    <Property name="orientation" value="0.68704 0.00284352 -0.726607 -0.00295604"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-408.001 -969.714 -3630.02"/>
+    <Property name="orientation" value="-0.0358279 -0.0430543 -0.998257 -0.018508"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子07.mesh"/>
+    <Property name="position" value="0 -997.906 -3700"/>
+    <Property name="orientation" value="0.858005 0 0.513642 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子04.mesh"/>
+    <Property name="position" value="-300 -971.807 -3700"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3375.03 -664.18 -1500.63"/>
+    <Property name="orientation" value="0.742127 0 -0.670259 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3287.36 -656.398 -1639.56"/>
+    <Property name="orientation" value="0.962168 0 -0.272457 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3125.44 -662.091 -1683.48"/>
+    <Property name="orientation" value="0.999995 0 -0.00320296 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2979.82 -668.649 -1614.16"/>
+    <Property name="orientation" value="0.895399 0 0.445265 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2844.12 -683.56 -1570.52"/>
+    <Property name="orientation" value="0.812076 0 0.583552 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2800 -656.731 -1700"/>
+    <Property name="orientation" value="0.17901 0 0.983848 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2639.79 -655.973 -1764.84"/>
+    <Property name="orientation" value="0.17901 0 0.983848 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2508.71 -676.988 -1692.74"/>
+    <Property name="orientation" value="-0.480186 0 0.877167 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2218.03 -692.181 -3873.41"/>
+    <Property name="orientation" value="0.981968 0.000805937 -0.188923 0.00660415"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2338.53 -669.076 -3896.27"/>
+    <Property name="orientation" value="0.931175 -0.0332773 0.362689 -0.016212"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2421.34 -678.483 -4034.8"/>
+    <Property name="orientation" value="0.744627 -0.00724426 0.667275 0.0149489"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3853.03 -632.019 -3384.31"/>
+    <Property name="orientation" value="0.726109 -0.00630065 -0.687523 -0.0059904"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3934.12 -645.972 -3507.15"/>
+    <Property name="orientation" value="0.201161 -0.00173145 -0.979519 -0.00851969"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2201.42 -725.288 -2568.99"/>
+    <Property name="orientation" value="0.978359 0 -0.20691 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2300 -688.627 -2432.38"/>
+    <Property name="orientation" value="0.730405 0 -0.683013 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2258.72 -696.784 -2262.33"/>
+    <Property name="orientation" value="0.443424 0 -0.896311 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2134.82 -749.125 -3228.21"/>
+    <Property name="orientation" value="0.991632 -0.0156831 -0.126108 0.0227354"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="1500 -1425.34 2400"/>
+    <Property name="orientation" value="0.71386 0 -0.700289 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="2200 -1397.88 1000"/>
+    <Property name="orientation" value="0.71386 0 -0.700289 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="1893.99 -1403.5 805.76"/>
+    <Property name="orientation" value="-0.999991 0 0.00404077 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌09.mesh"/>
+    <Property name="position" value="894.485 -1423.62 671.976"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="611.438 -1419.86 831.504"/>
+    <Property name="orientation" value="0.715273 0 0.698845 0"/>
+    <Property name="scale" value="1 1 1.09091"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1700 -970.098 -3400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1600 -964.767 -3412.97"/>
+    <Property name="orientation" value="-0.0131318 0 0.999914 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="-483.067 -977.123 -3521.13"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="100 -1003.3 -3600"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="-476.332 -1119.94 -1731.59"/>
+    <Property name="orientation" value="0.829735 0.0874911 0.548219 0.0578068"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石02.mesh"/>
+    <Property name="position" value="-3351.95 -1140.53 -3100"/>
+    <Property name="orientation" value="0.240704 -0.0315117 0.969796 0.0237773"/>
+    <Property name="scale" value="0.539076 0.539076 0.539076"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-1693.61 -987.304 -1602.97"/>
+    <Property name="orientation" value="0.924169 0 -0.381983 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-1600 -1007.07 -1600"/>
+    <Property name="orientation" value="-0.0550672 -0.0584964 -0.996731 -0.00861466"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-1700 -1017.82 -1700"/>
+    <Property name="orientation" value="0.703861 -0.0230162 -0.709408 -0.028132"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-1900 -1002.85 -1667.57"/>
+    <Property name="orientation" value="0.819384 -0.0276763 -0.572092 -0.0235622"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆02.mesh"/>
+    <Property name="position" value="-2112.21 -992.739 -1515.94"/>
+    <Property name="orientation" value="0.925704 0 -0.378246 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="2400 -1297.16 -500"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="taohua"/>
+    <Property name="position" value="3886.23 -623.146 -3765.09"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="taohua"/>
+    <Property name="position" value="2354.9 -682.483 -3783.39"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="taohua"/>
+    <Property name="position" value="3639.57 -656.968 -1775.57"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="taohua"/>
+    <Property name="position" value="2640.98 -647.769 -1723.83"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="taohua"/>
+    <Property name="position" value="2229.71 -690.577 -2298.15"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="taohua"/>
+    <Property name="position" value="3640.7 -628.984 -3874.65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-1735.46 -1034.17 -3100"/>
+    <Property name="orientation" value="0.692313 0 0.721597 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-1800 -1025.89 -3200"/>
+    <Property name="orientation" value="-0.443609 0 0.89622 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-2700 -1065.8 -1800"/>
+    <Property name="orientation" value="-0.443609 0 0.89622 0"/>
+    <Property name="scale" value="0.637256 0.637256 0.637256"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-3200 -1120.79 -1600"/>
+    <Property name="orientation" value="-0.991389 0 0.130944 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-2500 -1068.49 -1900"/>
+    <Property name="orientation" value="-0.854875 0 0.518833 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-2341.11 -1078.59 -2194.09"/>
+    <Property name="orientation" value="-0.593491 0 0.80484 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-400 -1134.39 -1800"/>
+    <Property name="orientation" value="0.996051 0 0.0887772 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-1900 -972.266 -5000"/>
+    <Property name="orientation" value="0.924169 0 -0.381983 0"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城松树03.mesh"/>
+    <Property name="position" value="-4500 -2548.85 1900"/>
+    <Property name="orientation" value="-0.315127 0 0.94905 0"/>
+    <Property name="scale" value="2.10988 2.10988 2.10988"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="4400 -2044.24 -2200"/>
+    <Property name="orientation" value="-0.737485 0 0.675362 0"/>
+    <Property name="scale" value="1.74167 1.74167 1.74167"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="4010.75 -612.862 -2400.32"/>
+    <Property name="orientation" value="0.680561 0 0.732692 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3866.43 -644.685 -2326.28"/>
+    <Property name="orientation" value="0.66822 0.0581634 0.740382 0.0439573"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3900 -604.486 -2500"/>
+    <Property name="orientation" value="0.470485 0.0270966 -0.879154 -0.0706832"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="3992.86 -587.975 -2583.62"/>
+    <Property name="orientation" value="0.00183886 0.0297188 -0.999552 0.00250678"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-594.18 -972.815 -3527.66"/>
+    <Property name="orientation" value="0.833565 0.00210133 -0.552405 -0.00352253"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-793.992 -965.662 -3507.01"/>
+    <Property name="orientation" value="0.658522 0.00295535 -0.752549 -0.00284424"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-925.682 -954.841 -3602.61"/>
+    <Property name="orientation" value="0.112527 0.0040492 -0.993639 -0.000654068"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-484.362 -963.659 -3661.58"/>
+    <Property name="orientation" value="0.99894 -6.36642e-006 -0.0458117 -0.00410168"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-661.727 -959.102 -3658.14"/>
+    <Property name="orientation" value="0.846378 0 -0.532582 0"/>
+    <Property name="scale" value="0.736842 0.736842 0.736842"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-295.826 -1063.64 -2208.01"/>
+    <Property name="orientation" value="0.136869 0 0.990589 0"/>
+    <Property name="scale" value="0.512821 0.512821 0.512821"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-381.24 -1067.74 -2085.64"/>
+    <Property name="orientation" value="0.900012 0.0270747 0.429916 -0.0664564"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-417.896 -1055.82 -2256.5"/>
+    <Property name="orientation" value="0.985009 0.0065063 -0.138054 -0.103219"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-300 -1041.54 -2377.99"/>
+    <Property name="orientation" value="0.632279 -0.0293496 0.774069 0.0133471"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-51.8713 -1090.69 -2196.83"/>
+    <Property name="orientation" value="0.985645 0 0.168833 0"/>
+    <Property name="scale" value="0.8125 0.8125 0.8125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-3252.51 -1105.98 -2732.13"/>
+    <Property name="orientation" value="-0.649251 0 0.760574 0"/>
+    <Property name="scale" value="1.72941 1.72941 1.72941"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-2000 -1051.98 -3300"/>
+    <Property name="orientation" value="-0.593491 0 0.80484 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-2468.64 -997.167 -3752.7"/>
+    <Property name="orientation" value="-0.998046 0 0.0624612 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-3220.43 -1103.79 -2800"/>
+    <Property name="orientation" value="-0.946169 0 -0.323672 0"/>
+    <Property name="scale" value="1.72942 1.72942 1.72942"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花01.mesh"/>
+    <Property name="position" value="-2512.62 -1045.34 -3200"/>
+    <Property name="orientation" value="0.868811 0 0.495143 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-900 -958.086 -3587.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-800 -958.086 -3600"/>
+    <Property name="orientation" value="-0.0131318 0 0.999914 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-200 -995.46 -3700"/>
+    <Property name="orientation" value="-0.0131318 0 0.999914 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-300 -995.46 -3687.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-200 -1046.93 -2087.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-100 -1046.93 -2100"/>
+    <Property name="orientation" value="-0.0131318 0 0.999914 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-600 -1142.86 -1587.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-500 -1145.62 -1600"/>
+    <Property name="orientation" value="-0.0131318 0 0.999914 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1800 -989.499 -1500"/>
+    <Property name="orientation" value="-0.0131318 0 0.999914 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1900 -989.499 -1487.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1600 -1039.56 -1500"/>
+    <Property name="orientation" value="-0.628132 0 0.778107 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1700 -1039.56 -1487.03"/>
+    <Property name="orientation" value="0.786288 0 0.61786 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-2000 -990.29 -1700"/>
+    <Property name="orientation" value="-0.0131318 0 0.999914 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-2100 -990.29 -1687.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新蕨菜.mesh"/>
+    <Property name="position" value="-2500 -990.167 -1700"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新蕨菜.mesh"/>
+    <Property name="position" value="-2200 -992.142 -1540.46"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新蕨菜.mesh"/>
+    <Property name="position" value="-100 -1043.22 -2400"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/蝴蝶.model"/>
+    <Property name="position" value="-882.57 -960.207 -3600"/>
+    <Property name="orientation" value="0.983822 0 0.179146 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="3853.66 -659.535 -354.531"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="3677.86 -659.057 -1634.21"/>
+    <Property name="orientation" value="0.747257 0 -0.664534 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/鱼群03.model"/>
+    <Property name="position" value="-1978.62 -1086.87 -2998.4"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/小青蛙20110708.mesh"/>
+    <Property name="position" value="-1840.12 -1035.22 -3010.11"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/小青蛙20110708.mesh"/>
+    <Property name="position" value="-2347.97 -1061.05 -2216.52"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/蝴蝶c.mesh"/>
+    <Property name="position" value="-1282.62 -855.262 -3531.67"/>
+    <Property name="orientation" value="0.974868 0 0.222784 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj-shiqi01"/>
+    <Property name="position" value="300 -1329.7 1700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="7200 -1457.3 200"/>
+    <Property name="orientation" value="0.680561 0 0.732692 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="7100 -1553.45 900"/>
+    <Property name="orientation" value="-0.867396 -0.182346 -0.434073 -0.161103"/>
+    <Property name="scale" value="2.56001 2.56001 2.56001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="1800 -977.829 -2000"/>
+    <Property name="orientation" value="-0.867396 -0.182346 -0.434073 -0.161103"/>
+    <Property name="scale" value="1.34737 1.34737 1.34737"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="-966.741 -1398.64 93.0629"/>
+    <Property name="orientation" value="0.868206 0 0.496204 0"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="-400 -1323.87 2118.72"/>
+    <Property name="orientation" value="0.868206 0 0.496204 0"/>
+    <Property name="scale" value="1.14286 1.14286 1.14286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新苏园灌木02.mesh"/>
+    <Property name="position" value="-526.6 -1282.63 2400.84"/>
+    <Property name="orientation" value="0.0870867 0 0.996201 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌09.mesh"/>
+    <Property name="position" value="2600 -1379.74 400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌09.mesh"/>
+    <Property name="position" value="2246.21 -1388.29 399.714"/>
+    <Property name="orientation" value="0.910106 0 0.414376 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-792.46 -1365.09 1816.43"/>
+    <Property name="orientation" value="0.952687 0 0.303954 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-900 -1383.17 100"/>
+    <Property name="orientation" value="0.593491 0 0.804841 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-300 -1387.8 0"/>
+    <Property name="orientation" value="0.0552138 0 0.998475 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1200 -1116.93 -1500"/>
+    <Property name="orientation" value="-0.543978 0 0.839099 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-600 -1150.59 -1511.11"/>
+    <Property name="orientation" value="-0.262433 0 0.96495 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="2100 -734.379 -3300"/>
+    <Property name="orientation" value="-0.835949 0 0.548806 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="4037.4 -604.736 -2959.38"/>
+    <Property name="orientation" value="-0.909779 0 0.415092 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="3290.56 -635.403 -3961.96"/>
+    <Property name="orientation" value="-0.994871 0 0.101146 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="2400 -675.615 -3900"/>
+    <Property name="orientation" value="-0.373228 0 0.927739 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="4300 -544.412 -4000"/>
+    <Property name="orientation" value="-0.798581 0 0.601886 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="4200 -616.418 -3700"/>
+    <Property name="orientation" value="-0.9668 0 0.255532 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="4200 -597.211 -3900"/>
+    <Property name="orientation" value="-0.504303 0 -0.863526 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="3500 -663.471 -1500"/>
+    <Property name="orientation" value="-0.978742 0 -0.205092 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="4000 -574.266 -2625.96"/>
+    <Property name="orientation" value="-0.999176 0 0.0405698 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="4000 -624.905 -3600"/>
+    <Property name="orientation" value="-0.909779 0 0.415092 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="taohua"/>
+    <Property name="position" value="2100 -737.558 -3200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="500 -1433.01 -4100"/>
+    <Property name="orientation" value="0.546383 0.633908 0.543518 0.0649316"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="600 -1584.79 -3900"/>
+    <Property name="orientation" value="0.258898 0.595854 0.706634 0.280356"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="1638.44 -1537.02 -3090.57"/>
+    <Property name="orientation" value="0.449152 -0.192444 -0.592386 0.640549"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="1130.46 -2602.29 -320.809"/>
+    <Property name="orientation" value="-0.171053 0.270035 0.857206 -0.403757"/>
+    <Property name="scale" value="0.9625 0.9625 0.9625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="1400 -2491.66 -1600"/>
+    <Property name="orientation" value="-0.909702 -0.0969836 0.226577 -0.334213"/>
+    <Property name="scale" value="0.905882 0.905882 0.905882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新苏园灌木02.mesh"/>
+    <Property name="position" value="-451.26 -1030.22 3090.2"/>
+    <Property name="orientation" value="0.0854062 0.194762 0.976977 -0.0170258"/>
+    <Property name="scale" value="1.30769 1.30769 1.30769"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="1212.25 -1409.75 3561.02"/>
+    <Property name="orientation" value="0.493571 0 0.869706 0"/>
+    <Property name="scale" value="0.933333 0.933333 0.933333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树02.mesh"/>
+    <Property name="position" value="3300 -1249.59 2552.02"/>
+    <Property name="orientation" value="0.823093 -0.00761435 0.566285 0.0421833"/>
+    <Property name="scale" value="0.782609 0.782609 0.782609"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="2700 -1238.41 3400"/>
+    <Property name="orientation" value="0.899749 0 0.436407 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="3300 -1166.21 3400"/>
+    <Property name="orientation" value="0.000775405 -0.175023 0.984564 0.000137841"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="2600 -1241.39 3200"/>
+    <Property name="orientation" value="0.992976 0 0.118315 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树02.mesh"/>
+    <Property name="position" value="640.362 -2179.42 -2961.4"/>
+    <Property name="orientation" value="0.873016 -0.0156551 -0.48058 -0.0814852"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="-200 -2836.67 -6400"/>
+    <Property name="orientation" value="-1 0 1.353e-005 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-400 -750.249 -5800"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="2900 -1145.25 2800"/>
+    <Property name="orientation" value="-0.00429348 0.0993991 0.900799 0.422687"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳伞摊子01.mesh"/>
+    <Property name="position" value="2082.25 -1401.91 702.788"/>
+    <Property name="orientation" value="0.68646 0 0.727168 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="3756.5 -645.861 -3309.61"/>
+    <Property name="orientation" value="0.998939 0 -0.0460604 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="2664.11 -687.342 -3900"/>
+    <Property name="orientation" value="0.748725 0 0.662881 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="1875.43 -1410.76 2159.25"/>
+    <Property name="orientation" value="0.802818 0 0.596225 0"/>
+    <Property name="scale" value="0.823529 0.823529 0.823529"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1200 -955.262 -3500"/>
+    <Property name="orientation" value="0.732011 0 0.681292 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-5300 -1448.15 1200"/>
+    <Property name="orientation" value="0.99359 0 -0.113036 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/飞鸟.model"/>
+    <Property name="position" value="-2000 -1160.64 -700"/>
+    <Property name="orientation" value="0.627068 0 -0.778964 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="-1700 -1002.85 -3300"/>
+    <Property name="orientation" value="0.788347 0 0.615232 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="-1600 -1018.59 -1700"/>
+    <Property name="orientation" value="0.788347 0 0.615232 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="-1870.32 -1026.86 -3338.88"/>
+    <Property name="orientation" value="0.163517 0 0.986541 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新铁线莲.mesh"/>
+    <Property name="position" value="-1800 -1026.19 -3200"/>
+    <Property name="orientation" value="-0.396593 0 0.917995 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-968.59 -963.288 -3500.88"/>
+    <Property name="orientation" value="-0.797498 0 0.603322 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1100 -955.262 -3600"/>
+    <Property name="orientation" value="-0.797498 0 0.603322 0"/>
+    <Property name="scale" value="0.894737 0.894737 0.894737"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树02.mesh"/>
+    <Property name="position" value="16.0176 -1693.53 -166.188"/>
+    <Property name="orientation" value="0.180016 -0.499146 -0.835784 0.14111"/>
+    <Property name="scale" value="0.677083 0.677083 0.677083"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="3351.42 -1756.77 -900"/>
+    <Property name="orientation" value="0.173526 0.183791 0.952342 0.170747"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="3595.04 -1569.46 -1026.01"/>
+    <Property name="orientation" value="-0.588243 0.160756 0.789232 0.0723918"/>
+    <Property name="scale" value="1.17333 1.17333 1.17333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树06.mesh"/>
+    <Property name="position" value="2200 -630.609 -4200"/>
+    <Property name="orientation" value="-0.66864 7.91778e-009 0.743585 -1.25982e-008"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2224.42 -651.23 -1812.07"/>
+    <Property name="orientation" value="-0.913668 0 0.406462 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2183.45 -666.159 -2004.54"/>
+    <Property name="orientation" value="-0.63807 0.0729498 0.765608 -0.0372647"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2358.17 -648.424 -1689.53"/>
+    <Property name="orientation" value="-0.952039 0 0.305976 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-500 -1377.48 -6500"/>
+    <Property name="orientation" value="0.974662 0 -0.22368 0"/>
+    <Property name="scale" value="0.970588 0.970588 0.970588"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新巨松01.mesh"/>
+    <Property name="position" value="-3900 -427.72 -3591.54"/>
+    <Property name="orientation" value="0.91755 0.0850832 -0.278446 -0.270796"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="300 -1965.07 -4700"/>
+    <Property name="orientation" value="0.854277 0.113167 0.507274 -0.00891668"/>
+    <Property name="scale" value="1.38462 1.38462 1.38462"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树02.mesh"/>
+    <Property name="position" value="3100 -1299.94 400"/>
+    <Property name="orientation" value="0.823093 -0.00761435 0.566285 0.0421833"/>
+    <Property name="scale" value="0.652174 0.652174 0.652174"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="3900 -1175.33 700"/>
+    <Property name="orientation" value="-0.73653 -0.103971 0.654961 -0.133192"/>
+    <Property name="scale" value="0.798248 0.798248 0.798248"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="4000 -1240.41 1700"/>
+    <Property name="orientation" value="0.639674 -0.0326442 0.759778 -0.111762"/>
+    <Property name="scale" value="0.736844 0.736844 0.736844"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳大缸02.mesh"/>
+    <Property name="position" value="1801.26 -1434.85 1347.38"/>
+    <Property name="orientation" value="0.992934 0 0 -0.118662"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳大缸03.mesh"/>
+    <Property name="position" value="1862.86 -1420.3 1400"/>
+    <Property name="scale" value="0.434783 0.434783 0.434783"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="1744.1 -1421.19 1354.04"/>
+    <Property name="orientation" value="0.802818 0 0.596225 0"/>
+    <Property name="scale" value="0.823529 0.823529 0.823529"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/鱼群03.model"/>
+    <Property name="position" value="-2380.83 -1081.23 -2114.36"/>
+    <Property name="orientation" value="0.958569 0 -0.28486 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="300 -1024.43 -3300"/>
+    <Property name="orientation" value="-0.481909 0 0.87622 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="300 -1024.34 -2700"/>
+    <Property name="orientation" value="-0.559228 0 0.829012 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="238.176 -1026.47 -2723.54"/>
+    <Property name="orientation" value="-0.715511 0 0.698599 0"/>
+    <Property name="scale" value="0.427351 0.427351 0.427351"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-678.794 -1146.74 -1600"/>
+    <Property name="orientation" value="-0.98674 0 0.162306 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="-1145.66 -1127.71 -1447.95"/>
+    <Property name="orientation" value="-0.981641 0 -0.190736 0"/>
+    <Property name="scale" value="0.444445 0.444445 0.444445"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新野菊花.mesh"/>
+    <Property name="position" value="-1400 -1056.69 -1600"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_01"/>
+    <Property name="position" value="-3040.72 -1194.31 -1098.59"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pubushuihua_02"/>
+    <Property name="position" value="-3542.93 -799.949 -2978.66"/>
+    <Property name="orientation" value="0.844853 0 0.534998 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="shuimianlianyi"/>
+    <Property name="position" value="-2360.68 -926.957 -3082.66"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="-3400 -767.15 -2100"/>
+    <Property name="orientation" value="0.305835 -0.0520673 0.847303 0.431084"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-1900 -913.958 -4400"/>
+    <Property name="orientation" value="0.575808 0 0.817585 0"/>
+    <Property name="scale" value="0.725447 0.725447 0.725447"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-686.838 -791.642 -4385.48"/>
+    <Property name="orientation" value="0.00188773 0 0.999998 0"/>
+    <Property name="scale" value="0.659497 0.659497 0.659497"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="261.031 -1039.56 -3522.04"/>
+    <Property name="orientation" value="0.995476 0 0.0950131 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj-shiqi01"/>
+    <Property name="position" value="-1800 -768.224 -4001"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yinghuochong01"/>
+    <Property name="position" value="-1614.11 -967.563 -3433.44"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yinghuochong01"/>
+    <Property name="position" value="-928.529 -962.32 -3510.41"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yinghuochong01"/>
+    <Property name="position" value="-1565.73 -1007.86 -1520.96"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yinghuochong01"/>
+    <Property name="position" value="-2013.81 -990.146 -1676.2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="1200 -1968.5 -2300"/>
+    <Property name="orientation" value="0.945914 0 0.324417 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="1100 -2148.39 -3800"/>
+    <Property name="orientation" value="0.945914 0 0.324417 0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="-2200 -2122.15 -300"/>
+    <Property name="orientation" value="0.945914 0 0.324417 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃花大树.mesh"/>
+    <Property name="position" value="3200 -666.362 -1500"/>
+    <Property name="orientation" value="0.852837 0 0.522177 0"/>
+    <Property name="scale" value="0.649351 0.649351 0.649351"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun001"/>
+    <Property name="position" value="-2538.62 -991.405 -1252.89"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="-1849.36 -1004.95 -2479.39"/>
+    <Property name="orientation" value="-0.464882 0 0.885374 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="-2045.02 -990.176 -1707.72"/>
+    <Property name="orientation" value="-0.575664 0 -0.817689 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新石桌.mesh"/>
+    <Property name="position" value="-2521.4 -991.405 -1371.23"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-2611.6 -969.349 -3932.41"/>
+    <Property name="orientation" value="0.994998 0 -0.0998963 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新香炉02.mesh"/>
+    <Property name="position" value="-3097.79 -964.705 -3928.07"/>
+    <Property name="orientation" value="-0.997561 0 -0.069798 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新石桌.mesh"/>
+    <Property name="position" value="-2930.12 -962.064 -4424.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥01.mesh"/>
+    <Property name="position" value="-2621.9 -1004.07 -3955.5"/>
+    <Property name="orientation" value="-0.699387 0 -0.714743 0"/>
+    <Property name="scale" value="0.570176 1.08333 0.570176"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥01.mesh"/>
+    <Property name="position" value="-3100 -1006.94 -3892.91"/>
+    <Property name="orientation" value="-0.707438 0 -0.706775 0"/>
+    <Property name="scale" value="0.614036 1.16667 0.614036"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥03.mesh"/>
+    <Property name="position" value="-2600 -1054.14 -3700"/>
+    <Property name="orientation" value="0.0482987 0 -0.998833 0"/>
+    <Property name="scale" value="0.471015 1.22464 0.471015"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共石板桥03.mesh"/>
+    <Property name="position" value="-3100 -1089.08 -3600"/>
+    <Property name="orientation" value="0.0482987 0 -0.998833 0"/>
+    <Property name="scale" value="0.706523 1.83696 0.706523"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-3300 -990.442 -3600"/>
+    <Property name="orientation" value="-0.959692 0 -0.281047 0"/>
+    <Property name="scale" value="1.14706 1.14706 1.14706"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="xiangluyan"/>
+    <Property name="position" value="-3097 -775.216 -3923"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="3500 -637.635 -3800"/>
+    <Property name="orientation" value="0.0566083 0 -0.998396 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="0 -1005.51 -3400"/>
+    <Property name="orientation" value="0.454662 0 -0.890663 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="-800 -971.415 -3400"/>
+    <Property name="orientation" value="0.717704 0 -0.696346 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="-2049.45 -1000.4 -2215.31"/>
+    <Property name="orientation" value="-0.955229 0 -0.295871 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新药铺桌子.mesh"/>
+    <Property name="position" value="1406.91 -1410.29 2602.57"/>
+    <Property name="orientation" value="-0.0025254 0 0.999997 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="-746.26 -1423.57 1700"/>
+    <Property name="orientation" value="0.790264 0 0.612765 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="2000 -1381.14 2600"/>
+    <Property name="orientation" value="0.802818 0 0.596225 0"/>
+    <Property name="scale" value="0.823529 0.823529 0.823529"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="800 -1423.99 600"/>
+    <Property name="orientation" value="0.802818 0 0.596225 0"/>
+    <Property name="scale" value="0.823529 0.823529 0.823529"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="165.239 -1432.01 937.214"/>
+    <Property name="orientation" value="0.69274 0 -0.721187 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新包子摊03.mesh"/>
+    <Property name="position" value="652.325 -1427.84 966.407"/>
+    <Property name="orientation" value="0.998944 0 0.0459463 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳小箱子02.mesh"/>
+    <Property name="position" value="-38.3035 -1437.71 700"/>
+    <Property name="orientation" value="0.742218 0 0.670159 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆02.mesh"/>
+    <Property name="position" value="-1700 -995.266 -3100"/>
+    <Property name="orientation" value="0.999305 0 -0.0372592 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-1800 -1014.06 -2644.4"/>
+    <Property name="orientation" value="0.999881 -0.0138556 -0.00617828 0.00228851"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-2184.74 -1018.09 -2134.29"/>
+    <Property name="orientation" value="0.957242 -0.0139367 -0.288942 -0.0017269"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-2300 -1019.12 -1960.95"/>
+    <Property name="orientation" value="0.913909 -0.013614 -0.405672 -0.00344562"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="-2451.19 -996.699 -1800"/>
+    <Property name="orientation" value="0.92927 -0.0137398 -0.369128 -0.0029033"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-1100 -991.901 -4200"/>
+    <Property name="orientation" value="0.972246 0 0.23396 0"/>
+    <Property name="scale" value="0.631036 0.631036 0.631036"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-1895.69 -879.646 -3924.9"/>
+    <Property name="orientation" value="0.999408 0 -0.0344026 0"/>
+    <Property name="scale" value="0.349497 0.349497 0.349497"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-4800 -2702.82 -1800"/>
+    <Property name="orientation" value="0.468804 0 0.883302 0"/>
+    <Property name="scale" value="1.7038 1.7038 1.7038"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草.mesh"/>
+    <Property name="position" value="-2500 -1033.16 -3600"/>
+    <Property name="orientation" value="-0.213302 0 0.976986 0"/>
+    <Property name="scale" value="1.26177 1.26177 1.26177"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/小灌5.mesh"/>
+    <Property name="position" value="116.799 -1348.51 2480.59"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/小灌5.mesh"/>
+    <Property name="position" value="2105.93 -1366.78 2453.95"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/小灌5.mesh"/>
+    <Property name="position" value="2284.54 -1387.12 266.394"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/小灌5.mesh"/>
+    <Property name="position" value="244.711 -1427.46 807.826"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-5700 -2398.33 -3500"/>
+    <Property name="orientation" value="0.793304 0 -0.608826 0"/>
+    <Property name="scale" value="1.84722 1.84722 1.84722"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="3300 -651.901 -2000"/>
+    <Property name="orientation" value="-0.00429348 0.0993991 0.900799 0.422687"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="4700 -612.216 -2700"/>
+    <Property name="orientation" value="0.680561 0 0.732692 0"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外民居05.mesh"/>
+    <Property name="position" value="-1335.64 -833.078 3197.67"/>
+    <Property name="orientation" value="0.56027 0 0.82831 0"/>
+    <Property name="scale" value="0.641026 0.641026 0.641026"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外民居04.mesh"/>
+    <Property name="position" value="850.789 -1405.07 2987.1"/>
+    <Property name="orientation" value="-0.00943969 0 0.999955 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外牌坊01.mesh"/>
+    <Property name="position" value="1788.71 -1436.17 1875.88"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.909091 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外民居04.mesh"/>
+    <Property name="position" value="-1162.73 -1434.41 1459.22"/>
+    <Property name="orientation" value="0.630005 0 0.776591 0"/>
+    <Property name="scale" value="0.857143 0.857143 0.857143"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外民居01.mesh"/>
+    <Property name="position" value="3407.33 -1377.1 1607.6"/>
+    <Property name="orientation" value="-0.806568 0 0.59114 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外草堆01.mesh"/>
+    <Property name="position" value="3200 -1334.04 1000"/>
+    <Property name="orientation" value="0.832409 0.0374386 -0.549985 0.0566637"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="3200 -1383.95 700"/>
+    <Property name="orientation" value="-0.902253 0.00791301 0.431021 0.010037"/>
+    <Property name="scale" value="1 1.3 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外杂货堆01.mesh"/>
+    <Property name="position" value="2952.38 -1334.96 812.552"/>
+    <Property name="orientation" value="0.93701 0 -0.349303 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外杂货堆01.mesh"/>
+    <Property name="position" value="1600 -1400.42 2800"/>
+    <Property name="orientation" value="0.2957 0 -0.955281 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏.mesh"/>
+    <Property name="position" value="-1004.71 -833.499 2713.67"/>
+    <Property name="orientation" value="0.405241 0 0.91421 0"/>
+    <Property name="scale" value="1.30769 1.30769 1.30769"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏.mesh"/>
+    <Property name="position" value="-700 -906.452 3200"/>
+    <Property name="orientation" value="-0.153925 0.103044 0.98127 -0.0528874"/>
+    <Property name="scale" value="1.41667 1.41667 1.41667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏.mesh"/>
+    <Property name="position" value="-900 -839.734 3300"/>
+    <Property name="orientation" value="-0.187384 0.0581376 0.978794 -0.0589053"/>
+    <Property name="scale" value="1.30769 1.30769 1.30769"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新公共野外栅栏03.mesh"/>
+    <Property name="position" value="-1700 -1399.86 1100"/>
+    <Property name="orientation" value="0.73853 -0.0070887 0.674125 -0.00883544"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/新公共野外民居03.mesh"/>
+    <Property name="position" value="1469.23 -1440.54 532.425"/>
+    <Property name="scale" value="0.757085 0.757085 0.757085"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="2121.54 -1504.91 -1275"/>
+    <Property name="orientation" value="0.428141 0.133794 -0.878426 0.164801"/>
+    <Property name="scale" value="0.826087 0.826087 0.826087"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树01.mesh"/>
+    <Property name="position" value="5200 -1764.07 4200"/>
+    <Property name="orientation" value="0.642873 0.00397148 -0.765828 -0.0143003"/>
+    <Property name="scale" value="2.00572 2.00572 2.00572"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新少林寺古树02.mesh"/>
+    <Property name="position" value="6400 -1510.6 2400"/>
+    <Property name="orientation" value="0.823093 -0.00761435 0.566285 0.0421833"/>
+    <Property name="scale" value="1.17391 1.17391 1.17391"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="6500 -3052.29 2800"/>
+    <Property name="orientation" value="-0.9267 0 -0.3758 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="4900 -3305.74 4300"/>
+    <Property name="orientation" value="0.717784 0 -0.696265 0"/>
+    <Property name="scale" value="2.28 2.28 2.28"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun001"/>
+    <Property name="position" value="-2900 -855.39 -4000"/>
+    <Property name="orientation" value="-0.359895 0 0.932991 0"/>
+    <Property name="scale" value="0.4 0.598086 0.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/蝴蝶c.mesh"/>
+    <Property name="position" value="-1600 -896.622 -1500"/>
+    <Property name="orientation" value="0.985916 0 -0.16724 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城花草08.mesh"/>
+    <Property name="position" value="-4280.35 135.264 -2929.03"/>
+    <Property name="scale" value="3.2 3.2 3.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城花草08.mesh"/>
+    <Property name="position" value="-4200 -95.308 -3300"/>
+    <Property name="orientation" value="0.986556 -0.0133989 0.11979 -0.11035"/>
+    <Property name="scale" value="4.94545 4.94545 4.94545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城花草08.mesh"/>
+    <Property name="position" value="-3800 -1255.67 2900"/>
+    <Property name="orientation" value="0.590499 -0.0894098 0.799346 -0.0660495"/>
+    <Property name="scale" value="3.53246 3.53246 3.53246"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城花草08.mesh"/>
+    <Property name="position" value="-3500 -1208.95 3100"/>
+    <Property name="orientation" value="0.25007 -0.0943291 0.92467 -0.271201"/>
+    <Property name="scale" value="3.26073 3.26073 3.26073"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城花草08.mesh"/>
+    <Property name="position" value="-3200 -1269.49 -1100"/>
+    <Property name="orientation" value="0.955927 0.247036 -0.0612616 -0.146359"/>
+    <Property name="scale" value="3.5868 3.5868 3.5868"/>
+  </Object>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.337255 0.541176 0.631373"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.0901961 0.666667 0.729412"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="10000"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/鸭子20110708.mesh"/>
+    <Property name="position" value="557.843 -1423.88 706.184"/>
+    <Property name="orientation" value="0.9372 0 0.348793 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木龟背竹01.mesh"/>
+    <Property name="position" value="1108.16 -1422.69 864.826"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/鸭子20110708.mesh"/>
+    <Property name="position" value="600 -1423.85 700"/>
+    <Property name="orientation" value="0.9928 0 -0.119786 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新篱笆01.mesh"/>
+    <Property name="position" value="735.205 -1423.73 747.036"/>
+    <Property name="orientation" value="-0.00413084 0 0.99999 0"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/母鸡20110708.model"/>
+    <Property name="position" value="841.55 -1421.87 784.068"/>
+    <Property name="orientation" value="0.994767 0 -0.102179 0"/>
+    <Property name="scale" value="4.03 4.03 4.03"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/鹅20110708.mesh"/>
+    <Property name="position" value="687.447 -1423.71 696.629"/>
+    <Property name="orientation" value="0.910965 0 -0.412483 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/鸭子20110708.mesh"/>
+    <Property name="position" value="600 -1424.11 768.816"/>
+    <Property name="orientation" value="0.708498 0 0.705713 0"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/母鸡20110708.mesh"/>
+    <Property name="position" value="1848.93 -1407.88 788.323"/>
+    <Property name="scale" value="3.45 3.45 3.45"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/母鸡20110708.mesh"/>
+    <Property name="position" value="1800 -1410.97 900"/>
+    <Property name="orientation" value="0.618862 0 -0.7855 0"/>
+    <Property name="scale" value="3.45 3.45 3.45"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/母鸡20110708.mesh"/>
+    <Property name="position" value="1700 -1414.26 800"/>
+    <Property name="orientation" value="0.997628 0 -0.0688404 0"/>
+    <Property name="scale" value="3.45 3.45 3.45"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/母鸡20110708.mesh"/>
+    <Property name="position" value="1672.92 -1414.91 902.9"/>
+    <Property name="orientation" value="0.743671 0 -0.668546 0"/>
+    <Property name="scale" value="4.83 4.83 4.83"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/母鸡20110708.model"/>
+    <Property name="position" value="2000 -1410.67 1000"/>
+    <Property name="scale" value="3.66364 3.66364 3.66364"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌09.mesh"/>
+    <Property name="position" value="1183.28 -1422.09 903.847"/>
+    <Property name="orientation" value="0.59382 0 -0.804598 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="小动物/母鸡20110708.mesh"/>
+    <Property name="position" value="1777.59 -1412.12 800"/>
+    <Property name="orientation" value="0.953815 0 0.300392 0"/>
+    <Property name="scale" value="3.71538 3.71538 3.71538"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/母鸡20110708.model"/>
+    <Property name="position" value="969.056 -1423.45 844.252"/>
+    <Property name="orientation" value="0.893142 0 -0.449776 0"/>
+    <Property name="scale" value="3.35833 3.35833 3.35833"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="小动物/鸳鸯20110708.model"/>
+    <Property name="position" value="-2549.99 -1009.63 -2587.68"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花03.mesh"/>
+    <Property name="position" value="-2700 -1019.44 -2259.65"/>
+    <Property name="orientation" value="0.810403 0 -0.585873 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花03.mesh"/>
+    <Property name="position" value="-2714.6 -1025.43 -2965.58"/>
+    <Property name="orientation" value="0.810403 0 -0.585873 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/八皇争鼎/kvk八皇争鼎悬浮石05.mesh"/>
+    <Property name="position" value="7000 -2921.38 -3200"/>
+    <Property name="orientation" value="-0.806635 0 0.591049 0"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="7300 -1664.41 -3700"/>
+    <Property name="orientation" value="0.680561 0 0.732692 0"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子07.mesh"/>
+    <Property name="position" value="200 -1325.45 -6400"/>
+    <Property name="orientation" value="0.858005 0 0.513642 0"/>
+    <Property name="scale" value="0.735294 0.735294 0.735294"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="7000 -1435.75 -2800"/>
+    <Property name="orientation" value="0.00919943 0 0.999958 0"/>
+    <Property name="scale" value="1.70667 1.70667 1.70667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="1857.51 -823.685 -3210.15"/>
+    <Property name="orientation" value="0.590797 0.0403229 0.800397 0.0932445"/>
+    <Property name="scale" value="1.125 1.125 1.125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="2200 -712.38 -2300"/>
+    <Property name="orientation" value="-0.867396 -0.182346 -0.434073 -0.161103"/>
+    <Property name="scale" value="1.34737 1.34737 1.34737"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="2000 -763.4 -2400"/>
+    <Property name="orientation" value="-0.958017 -0.0897338 -0.171773 -0.211293"/>
+    <Property name="scale" value="0.752947 0.752947 0.752947"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树04.mesh"/>
+    <Property name="position" value="1800 -898.035 -2609.67"/>
+    <Property name="orientation" value="-0.907348 0.166179 0.132319 -0.36276"/>
+    <Property name="scale" value="0.978831 0.978831 0.978831"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树06.mesh"/>
+    <Property name="position" value="1800 -846.267 -3200"/>
+    <Property name="orientation" value="-0.86885 0.311875 -0.228028 -0.309569"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新野外路灯01.mesh"/>
+    <Property name="position" value="2159.56 -761.306 -2726.36"/>
+    <Property name="orientation" value="-0.7754 0 -0.631469 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳竹栅栏.mesh"/>
+    <Property name="position" value="2300 -741.246 -3232.7"/>
+    <Property name="orientation" value="0.993211 -0.00983518 0.112995 0.0258094"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新桃树03.mesh"/>
+    <Property name="position" value="1906.15 -835.437 -2581.17"/>
+    <Property name="orientation" value="0.667527 -0.00885218 -0.736982 0.105747"/>
+    <Property name="scale" value="1.35 1.35 1.35"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="1700 -2168.65 -208.964"/>
+    <Property name="orientation" value="0.707139 -0.0481874 0.701679 -0.0726247"/>
+    <Property name="scale" value="1.25125 1.25125 1.25125"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="3210.67 -2427.84 -200"/>
+    <Property name="orientation" value="0.707139 -0.0481874 0.701679 -0.0726247"/>
+    <Property name="scale" value="0.595833 0.595833 0.595833"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="396.369 -2619.47 -1453.31"/>
+    <Property name="orientation" value="0.965854 0.0373704 -0.243975 -0.0787389"/>
+    <Property name="scale" value="0.595833 0.595833 0.595833"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石04.mesh"/>
+    <Property name="position" value="1111.46 -2752.9 -334.473"/>
+    <Property name="orientation" value="0.450556 -0.476298 -0.574921 0.489495"/>
+    <Property name="scale" value="0.541667 0.595834 0.567461"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石04.mesh"/>
+    <Property name="position" value="907.246 -2831.3 -482.931"/>
+    <Property name="orientation" value="0.934086 -0.151664 0.323222 0.00280538"/>
+    <Property name="scale" value="0.361111 0.397223 0.378307"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石04.mesh"/>
+    <Property name="position" value="1302.76 -2774.01 -693.176"/>
+    <Property name="orientation" value="-0.138245 0.0912841 -0.983734 -0.0694234"/>
+    <Property name="scale" value="0.300926 0.331019 0.315256"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新老三环/新三才峡谷山石04.mesh"/>
+    <Property name="position" value="1451.31 -2749.52 -400"/>
+    <Property name="orientation" value="-0.680552 -0.0398168 -0.72131 -0.122361"/>
+    <Property name="scale" value="0.391204 0.430325 0.409833"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新悬崖树01.mesh"/>
+    <Property name="position" value="1315.96 -2395.39 -300"/>
+    <Property name="orientation" value="0.245468 0.287243 0.603379 -0.702259"/>
+    <Property name="scale" value="1.155 1.155 1.155"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-3328.83 -1076.41 -3702.28"/>
+    <Property name="orientation" value="0.988656 0.103031 0.0113275 -0.108695"/>
+    <Property name="scale" value="0.677083 0.677083 0.677083"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-3300 -991.601 -3999.86"/>
+    <Property name="orientation" value="0.965882 0.13023 0.223231 -0.0166092"/>
+    <Property name="scale" value="0.733507 0.733507 0.733507"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-3316.99 -913.828 -4300"/>
+    <Property name="orientation" value="0.990134 0.106523 0.0137513 -0.089975"/>
+    <Property name="scale" value="0.677083 0.677083 0.677083"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-2623.23 -1085.6 -5003.79"/>
+    <Property name="orientation" value="0.82202 0.0269501 0.54941 -0.147321"/>
+    <Property name="scale" value="0.733507 0.733507 0.733507"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-2915.82 -953.58 -5064.34"/>
+    <Property name="orientation" value="0.780912 0.029702 0.623654 -0.0186459"/>
+    <Property name="scale" value="0.733507 0.733507 0.733507"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-3366.72 -958.512 -4500"/>
+    <Property name="orientation" value="0.778755 -0.0339241 0.623438 0.0609276"/>
+    <Property name="scale" value="0.733507 0.733507 0.733507"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/新洛阳城竹子08.mesh"/>
+    <Property name="position" value="-3341.38 -970.655 -4864.31"/>
+    <Property name="orientation" value="0.549026 0.0224559 0.835068 -0.0269372"/>
+    <Property name="scale" value="0.733507 0.733507 0.733507"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="唐门/新唐门封边山石.mesh"/>
+    <Property name="position" value="-3432.66 -1233.08 -5043.34"/>
+    <Property name="orientation" value="0.997571 0 -0.0696469 0"/>
+    <Property name="scale" value="0.631036 0.631036 0.631036"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-1889.14 -1031.7 -2909.33"/>
+    <Property name="orientation" value="0.692313 0 0.721597 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-1858.89 -1034.17 -3105.91"/>
+    <Property name="orientation" value="0.692313 0 0.721597 0"/>
+    <Property name="scale" value="0.678733 0.678733 0.678733"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-1900 -1050.29 -3100"/>
+    <Property name="orientation" value="0.258656 0 0.965969 0"/>
+    <Property name="scale" value="0.678733 0.678733 0.678733"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2758.89 -1065.8 -1705.91"/>
+    <Property name="orientation" value="0.692313 0 0.721597 0"/>
+    <Property name="scale" value="0.551471 0.551471 0.551471"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2800 -1065.8 -1700"/>
+    <Property name="orientation" value="0.258656 0 0.965969 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3258.89 -1120.79 -1505.91"/>
+    <Property name="orientation" value="-0.213507 0 0.976941 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3300 -1120.79 -1500"/>
+    <Property name="orientation" value="-0.658047 0 0.752976 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2558.89 -1068.49 -1805.91"/>
+    <Property name="orientation" value="0.197691 0 0.980264 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2600 -1068.49 -1800"/>
+    <Property name="orientation" value="-0.299394 0 0.954129 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2319.01 -1057.93 -2383.14"/>
+    <Property name="orientation" value="0.0878445 0 0.996134 0"/>
+    <Property name="scale" value="0.661762 0.661762 0.661762"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2277.9 -1053.26 -2389.05"/>
+    <Property name="orientation" value="0.557207 0 0.830374 0"/>
+    <Property name="scale" value="0.661762 0.661762 0.661762"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3300 -1105.11 -2700"/>
+    <Property name="orientation" value="0.085758 0 0.996315 0"/>
+    <Property name="scale" value="1.32353 1.32353 1.32353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3258.89 -1105.11 -2705.91"/>
+    <Property name="orientation" value="0.555466 0 0.831539 0"/>
+    <Property name="scale" value="1.32353 1.32353 1.32353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2058.89 -1051.98 -3205.91"/>
+    <Property name="orientation" value="0.555466 0 0.831539 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2100 -1051.98 -3200"/>
+    <Property name="orientation" value="0.085758 0 0.996315 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2700 -1059.9 -3600"/>
+    <Property name="orientation" value="-0.406742 0 0.913542 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2658.89 -1059.9 -3605.91"/>
+    <Property name="orientation" value="0.0840748 0 0.996459 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-1982.44 -1037.47 -2748.3"/>
+    <Property name="orientation" value="-0.601262 0 0.799051 0"/>
+    <Property name="scale" value="0.882353 0.882353 0.882353"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-1982.8 -1043.88 -2753.03"/>
+    <Property name="orientation" value="-0.141543 0 0.989932 0"/>
+    <Property name="scale" value="0.630252 0.630252 0.630252"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3011.32 -1145.85 -3434.27"/>
+    <Property name="orientation" value="-0.444641 0 0.895709 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3166.15 -1080.08 -3426.47"/>
+    <Property name="orientation" value="-0.225732 0 0.97419 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3300 -1120.02 -3245.73"/>
+    <Property name="orientation" value="-0.792719 0 0.609587 0"/>
+    <Property name="scale" value="0.98319 0.98319 0.98319"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3258.89 -1120.02 -3251.64"/>
+    <Property name="orientation" value="-0.400623 0 0.916243 0"/>
+    <Property name="scale" value="0.98319 0.98319 0.98319"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3400 -1098.39 -2300"/>
+    <Property name="orientation" value="-0.874283 0 0.485414 0"/>
+    <Property name="scale" value="1.0181 1.0181 1.0181"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-3358.89 -1098.39 -2305.91"/>
+    <Property name="orientation" value="-0.531948 0 0.846777 0"/>
+    <Property name="scale" value="1.0181 1.0181 1.0181"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2800 -1041.3 -3900"/>
+    <Property name="orientation" value="-0.752092 0 0.659056 0"/>
+    <Property name="scale" value="0.52521 0.52521 0.52521"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2758.89 -1034.36 -3905.91"/>
+    <Property name="orientation" value="-0.34118 0 0.939997 0"/>
+    <Property name="scale" value="0.52521 0.52521 0.52521"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2995.42 -1074.46 -3813.57"/>
+    <Property name="orientation" value="-0.779455 0 0.626456 0"/>
+    <Property name="scale" value="1.02941 1.02941 1.02941"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="-2345.35 -1105.36 -3400"/>
+    <Property name="orientation" value="-0.854929 0 -0.518743 0"/>
+    <Property name="scale" value="1.02941 1.02941 1.02941"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花04.mesh"/>
+    <Property name="position" value="-2306.07 -1074.85 -2461.69"/>
+    <Property name="orientation" value="0.969107 0 0.246641 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花03.mesh"/>
+    <Property name="position" value="-2900 -1058.46 -2700"/>
+    <Property name="orientation" value="0.810403 0 -0.585873 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花01.mesh"/>
+    <Property name="position" value="-2373.66 -1081.76 -2100"/>
+    <Property name="orientation" value="0.999544 0 -0.030203 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花03.mesh"/>
+    <Property name="position" value="-3000 -1066.39 -2700"/>
+    <Property name="orientation" value="0.273774 0 0.961794 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新灌木荷花01.mesh"/>
+    <Property name="position" value="-2172.19 -1057.89 -2800"/>
+    <Property name="orientation" value="0.981907 0 0.189361 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="320.4 -2748.57 -792.4"/>
+    <Property name="orientation" value="-0.998361 0 0.0572158 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="300 -2748.57 -800"/>
+    <Property name="orientation" value="-0.743074 0 0.669208 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="700 -2764.87 -500"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="679.6 -2764.87 -507.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1779.6 -2734.62 -407.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1800 -2734.62 -400"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1179.6 -2729.45 -2007.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1200 -2729.45 -2000"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="879.6 -2772.6 -2007.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="900 -2772.6 -2000"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="900 -2692.69 -2700"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="879.6 -2692.69 -2707.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1179.6 -2763.66 -2507.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1200 -2763.66 -2500"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1179.6 -2759.55 -4107.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1200 -2759.55 -4100"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="979.6 -2783.46 -4807.6"/>
+    <Property name="orientation" value="-0.932091 0 0.362223 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/水草1.mesh"/>
+    <Property name="position" value="1000 -2783.46 -4800"/>
+    <Property name="orientation" value="-0.953773 0 -0.300526 0"/>
+    <Property name="scale" value="1.05882 1.05882 1.05882"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_0_0.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_0_0.mesh"/>
+    <Property name="position" value="-1984.29 -1039.64 -2473.46"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_1_0.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_1_0.mesh"/>
+    <Property name="position" value="-683.648 -1157.86 -2601.08"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_2_0.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_2_0.mesh"/>
+    <Property name="position" value="3099.05 -756.529 -2891.57"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_0_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_0_1.mesh"/>
+    <Property name="position" value="-2487.76 -998.235 -1449.3"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_1_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_1_1.mesh"/>
+    <Property name="position" value="-18.3555 -1463.02 -14.5157"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_2_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_2_1.mesh"/>
+    <Property name="position" value="2642.46 -1424.14 -10.1293"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_1_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_1_2.mesh"/>
+    <Property name="position" value="450.955 -1442.5 2268.33"/>
+  </Object>
+
+  <Object name="taoyuanzhijing_merge_2_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="taoyuanzhijing/taoyuanzhijing_merge_2_2.mesh"/>
+    <Property name="position" value="2510.91 -1425.8 2746.13"/>
+  </Object>
+
+</Scene>

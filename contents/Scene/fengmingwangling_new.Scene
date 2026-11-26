@@ -1,0 +1,2856 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="fengmingwangling_new">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="fengmingwangling_new.Terrain"/>
+
+  <SkySphere enabled="true" filename="fengmingwangling_new.skysphere" objectname="#FairySkySphere"/>
+
+  <Group name="qiang">
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="秦皇地宫/秦皇地宫三层墙门.mesh"/>
+      <Property name="position" value="-3012.73 0 4293.12"/>
+      <Property name="orientation" value="-2.23517e-008 0 1 0"/>
+      <Property name="scale" value="1.8 1.8 1.8"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.5"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="秦皇地宫/秦皇地宫三层装饰宫阙.mesh"/>
+      <Property name="position" value="1600 0 4200"/>
+      <Property name="orientation" value="-1.49012e-007 0 1 0"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.5"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="秦皇地宫/秦皇地宫三层墙门.mesh"/>
+      <Property name="position" value="2947.04 -19.2678 -4233.26"/>
+      <Property name="orientation" value="-6.79865e-008 0 1 0"/>
+      <Property name="scale" value="1.47692 1.47692 1.47692"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.5"/>
+    </Object>
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="秦皇地宫/秦皇地宫三层装饰宫阙.mesh"/>
+      <Property name="position" value="-1600 0 -4200"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.5"/>
+    </Object>
+  </Group>
+
+  <Group name="qiang1"/>
+
+  <Group name="qiang2">
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="秦皇地宫/秦皇地宫三层金龙柱.mesh"/>
+      <Property name="position" value="4400 -1 1200"/>
+      <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.5"/>
+    </Object>
+  </Group>
+
+  <Group name="qiang3">
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="秦皇地宫/秦皇地宫三层金龙柱.mesh"/>
+      <Property name="position" value="-1100 -3 4400"/>
+      <Property name="orientation" value="4.84288e-008 0 1 0"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.5"/>
+    </Object>
+  </Group>
+
+  <Group name="qiang4">
+    <Object type="StaticEntity">
+      <Property name="mesh name" value="秦皇地宫/秦皇地宫三层金龙柱.mesh"/>
+      <Property name="position" value="-4400 9 -1100"/>
+      <Property name="orientation" value="0.707107 0 0.707107 0"/>
+      <Property name="transparency switch" value="true"/>
+      <Property name="Final transparency" value="0.5"/>
+    </Object>
+  </Group>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.301961 0.301961 1"/>
+    <Property name="background" value="0.658824 0.584314 0.839216"/>
+    <Property name="fog.colour" value="0.658824 0.584314 0.839216"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="12000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.0705882 0.0705882 0.0705882"/>
+    <Property name="specular" value="0.203922 0.321569 0.611765"/>
+    <Property name="direction" value="0 -1 0.2"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.184314 0.403922 0.513726"/>
+    <Property name="direction" value="-0.7 -0.4 -0.5"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object name="#FairySkySphere" type="SkySphere">
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫陷阱斧.mesh"/>
+    <Property name="position" value="1465.68 425.62 -1389.52"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="animation level" value="100"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫陷阱钉球.mesh"/>
+    <Property name="position" value="-1251.25 989.731 -1699.36"/>
+    <Property name="scale" value="2.3 2.3 2.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫火盆.mesh"/>
+    <Property name="position" value="1133.25 201.987 3991.47"/>
+    <Property name="orientation" value="-7.45058e-008 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫火盆.mesh"/>
+    <Property name="position" value="2075.4 187.652 3989.68"/>
+    <Property name="orientation" value="4.47035e-008 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫钉板动单.mesh"/>
+    <Property name="position" value="-2470.45 311.085 960.507"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫柱子破1.mesh"/>
+    <Property name="position" value="3879.92 6.0592 -394.362"/>
+    <Property name="orientation" value="0.816847 0 -0.576851 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="-2727.78 123.847 2075.63"/>
+    <Property name="orientation" value="0.791246 0 0.611497 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="1400 157.452 2900"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="-1600 90 -2900"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yun"/>
+    <Property name="position" value="2800 156 -1700"/>
+    <Property name="orientation" value="0.791246 0 0.611497 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/铜佛像.mesh"/>
+    <Property name="position" value="4028.78 0 -1600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.43 1.43 1.43"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/铜佛像护法破损02.mesh"/>
+    <Property name="position" value="4012.1 0 -2085.8"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/铜佛像护法1.mesh"/>
+    <Property name="position" value="3673.37 0 -3900"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/铜佛像护法破损01.mesh"/>
+    <Property name="position" value="2174.52 0 -3850.38"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/铜佛像护法1.mesh"/>
+    <Property name="position" value="4000 0.000244141 300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫柱子.mesh"/>
+    <Property name="position" value="4100 0 -487.721"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/铜佛像护法1.mesh"/>
+    <Property name="position" value="4000 0 -1100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="0物品/火盆2.model"/>
+    <Property name="position" value="1600 1000 2800"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫陷阱钉球.mesh"/>
+    <Property name="position" value="1600 4500 2800"/>
+    <Property name="orientation" value="-1.78814e-007 0 0 -1"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="1426 1288 2595"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="1588 1251 2790"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="1426 1288 2958"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="1771 1277.15 2595"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="1762 1280 2973"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="2771 1400 -1605"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="2426 1400 -1242"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="2762 1400 -1227"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫陷阱钉球.mesh"/>
+    <Property name="position" value="2600 4581 -1400"/>
+    <Property name="orientation" value="-1.78814e-007 0 0 -1"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="0物品/火盆2.model"/>
+    <Property name="position" value="2600 1100 -1400"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="2584 1388 -1419"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="2426 1400 -1605"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-1974 1400 -3005"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-1629 1400 -3005"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="0物品/火盆2.model"/>
+    <Property name="position" value="-1800 1100 -2800"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-1974 1400 -2642"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-1812 1386 -2810"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-1638 1400 -2627"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫陷阱钉球.mesh"/>
+    <Property name="position" value="-1800 4600 -2800"/>
+    <Property name="orientation" value="-1.78814e-007 0 0 -1"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-2693 1187 1595"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫陷阱钉球.mesh"/>
+    <Property name="position" value="-2700 4301 1600"/>
+    <Property name="orientation" value="-1.78814e-007 0 0 -1"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-2874 1200 1758"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-2874 1200 1395"/>
+  </Object>
+
+  <Object type="Model">
+    <Property name="model name" value="0物品/火盆2.model"/>
+    <Property name="position" value="-2700 900 1600"/>
+    <Property name="scale" value="2.5 2.5 2.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-2529 1200 1395"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-2538 1200 1773"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫柱子破2.mesh"/>
+    <Property name="position" value="4068.29 0 -221.517"/>
+    <Property name="orientation" value="0.707106 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫钉板动单.mesh"/>
+    <Property name="position" value="-1683.78 773.937 1720.05"/>
+    <Property name="orientation" value="1 0 -1.49012e-008 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/兵马俑马2.mesh"/>
+    <Property name="position" value="3905.82 0 2470.79"/>
+    <Property name="orientation" value="-1.04308e-007 0 -1 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/兵马俑马1.mesh"/>
+    <Property name="position" value="3914.06 0 3458.09"/>
+    <Property name="orientation" value="-3.72529e-008 0 1 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/兵马俑1.mesh"/>
+    <Property name="position" value="3801.2 0 2300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/兵马俑2.mesh"/>
+    <Property name="position" value="3815.93 0 2746.43"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫兵俑破.mesh"/>
+    <Property name="position" value="3837.55 6.4322 3628.39"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝缸子.mesh"/>
+    <Property name="position" value="-1853.26 0 3796.06"/>
+    <Property name="orientation" value="0.496735 0 -0.867902 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子02.mesh"/>
+    <Property name="position" value="-3783.3 10.3347 -2841.5"/>
+    <Property name="orientation" value="0.920924 0 0.389743 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子01.mesh"/>
+    <Property name="position" value="-3845.24 0 -2963.7"/>
+    <Property name="orientation" value="0.389765 0 0.920915 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-3927.62 0 -3116.13"/>
+    <Property name="orientation" value="0.861674 0.00111954 -0.507458 0.00190101"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-3624.36 -11.5627 -2949.54"/>
+    <Property name="orientation" value="0.43446 0 -0.900691 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳推车.mesh"/>
+    <Property name="position" value="-3743.91 -0.00012207 -3362.76"/>
+    <Property name="orientation" value="0.37784 0 0.92587 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳小箱子02.mesh"/>
+    <Property name="position" value="-3894.33 0 -1854.52"/>
+    <Property name="orientation" value="0.373981 0 0.927438 0"/>
+    <Property name="scale" value="1.57143 1.57143 1.57143"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝缸子.mesh"/>
+    <Property name="position" value="-3900 0 -300"/>
+    <Property name="orientation" value="0.642788 0 -0.766044 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝缸子.mesh"/>
+    <Property name="position" value="-3949.06 0 3832.87"/>
+    <Property name="orientation" value="0.0727629 0 -0.997349 0"/>
+    <Property name="scale" value="2.7 2.7 2.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝缸子.mesh"/>
+    <Property name="position" value="-3568.27 0 3807.88"/>
+    <Property name="orientation" value="0.851885 0 -0.523728 0"/>
+    <Property name="scale" value="2.16 2.16 2.16"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-3982.1 0 3526.75"/>
+    <Property name="orientation" value="-0.507592 0 -0.861597 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-3723.88 10.9011 -247.833"/>
+    <Property name="orientation" value="-0.604084 0 -0.796921 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-3600 6.2616 -300"/>
+    <Property name="orientation" value="0.140726 0 -0.990049 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-3744.58 8.12794 3662.67"/>
+    <Property name="orientation" value="0.628405 0 -0.777886 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-3300 19.6185 3900"/>
+    <Property name="orientation" value="0.996301 0 0.0859345 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-4100 0 700"/>
+    <Property name="orientation" value="-2.38419e-007 0 -1 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-4005.4 0 972.786"/>
+    <Property name="orientation" value="-0.499363 0 -0.866393 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-4016.28 -0.00012207 2271.24"/>
+    <Property name="orientation" value="-2.38419e-007 0 -1 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-4074.01 0 2150.97"/>
+    <Property name="orientation" value="0.505086 0 -0.863069 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子1.mesh"/>
+    <Property name="position" value="-3700 0 -400"/>
+    <Property name="orientation" value="-0.890605 0 -0.454776 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子1.mesh"/>
+    <Property name="position" value="-3700 0 -100"/>
+    <Property name="orientation" value="-0.9421 0 -0.335331 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子1.mesh"/>
+    <Property name="position" value="-4045.68 0.00012207 1711.37"/>
+    <Property name="orientation" value="-0.55557 0 -0.831468 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子1.mesh"/>
+    <Property name="position" value="-2081.15 0 3824.35"/>
+    <Property name="orientation" value="-0.173407 0 -0.984849 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子1.mesh"/>
+    <Property name="position" value="-1802.61 0 3596.3"/>
+    <Property name="orientation" value="0.11666 0 -0.993171 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-4089.61 -4.06042 -185.028"/>
+    <Property name="orientation" value="-0.775106 0 -0.631832 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-4067.26 0 848.634"/>
+    <Property name="orientation" value="-0.472369 0 -0.881401 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-3885.29 0 638.416"/>
+    <Property name="orientation" value="-0.394879 0 -0.918733 0"/>
+    <Property name="scale" value="1.01538 1.01538 1.01538"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-3927.24 -0.00012207 2391.85"/>
+    <Property name="orientation" value="-2.98023e-008 0 -1 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-3367.74 -0.00012207 3986.34"/>
+    <Property name="orientation" value="-0.248861 0 -0.968539 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3600.78 10.521 -443.275"/>
+    <Property name="orientation" value="0.879804 0.119762 0.339656 -0.310216"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3815.65 0 2363.5"/>
+    <Property name="orientation" value="0.753776 0 -0.657131 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3906.91 0 3461.56"/>
+    <Property name="orientation" value="0.935872 0.0612138 0.280516 -0.204225"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3671.01 -6.12427 3572.92"/>
+    <Property name="orientation" value="0.93805 -0.287055 0.0934624 0.170076"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3548.74 0 3515.66"/>
+    <Property name="orientation" value="0.919602 0 0.392851 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3800 0 3600"/>
+    <Property name="orientation" value="0.982269 0.187475 2.04917e-007 3.91103e-008"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-1986.5 0 3704.95"/>
+    <Property name="orientation" value="0.413042 0 -0.910712 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-1910.34 0 3540.93"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-1957.24 0 3681.3"/>
+    <Property name="orientation" value="0.499363 0 0.866393 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3742.56 0 -20.3972"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3600 0 3500"/>
+    <Property name="orientation" value="0.900177 -0.0445655 -0.422718 -0.0949021"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-1959.14 0 3561.3"/>
+    <Property name="orientation" value="0.645413 0 -0.763834 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3943.64 0 756.04"/>
+    <Property name="orientation" value="0.450843 0 -0.892604 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3952.22 0 861.835"/>
+    <Property name="orientation" value="0.934474 0 -0.356033 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-4035.84 0 629.608"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-4100 0 1100"/>
+    <Property name="orientation" value="0.934623 -0.194622 -0.291414 0.0606828"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3908.46 0 910.579"/>
+    <Property name="orientation" value="0.510788 0 -0.859707 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-2157.62 9.0946 3737.64"/>
+    <Property name="orientation" value="0.956506 0.291712 1.99543e-007 6.08559e-008"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3765.3 0 2398.33"/>
+    <Property name="orientation" value="0.303977 0 0.95268 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3800 0 1900"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3901.28 0 832.266"/>
+    <Property name="orientation" value="0.892519 0.45101 1.86194e-007 9.40879e-008"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-4018.76 -0.00012207 1052.76"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3851.07 0 792.383"/>
+    <Property name="orientation" value="0.936809 0 -0.34984 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3911.76 0 791.318"/>
+    <Property name="orientation" value="0.681711 0 0.731621 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3614.31 0 -1.23201"/>
+    <Property name="orientation" value="0.962215 0 0.27229 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3845.41 0 2019.36"/>
+    <Property name="orientation" value="0.921337 0 0.388765 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3900 0 2000"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-4091.21 0 1053.68"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3837.01 0 730.182"/>
+    <Property name="orientation" value="0.737626 0 0.675209 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-4043.19 0 1095.61"/>
+    <Property name="orientation" value="0.901379 0 -0.433032 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3988.6 -4.69571 1114.97"/>
+    <Property name="orientation" value="0.616442 -0.019491 0.755305 -0.221666"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3254.59 0 3780.64"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-2254.59 0 3680.64"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-2200 0 3700"/>
+    <Property name="orientation" value="0.921337 0 0.388765 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-1749.3 -0.00012207 3387.46"/>
+    <Property name="orientation" value="0.980352 0 0.197254 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3800 0 800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3900 0 2100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3200 0 3900"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-2200 0 3800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子01.mesh"/>
+    <Property name="position" value="-3702.57 0 -3931.34"/>
+    <Property name="orientation" value="0.163204 0 0.986593 0"/>
+    <Property name="scale" value="2.0625 2.0625 2.0625"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子01.mesh"/>
+    <Property name="position" value="-3956.07 0 -3891.45"/>
+    <Property name="orientation" value="0.998265 0 -0.0588974 0"/>
+    <Property name="scale" value="2.34 2.34 2.34"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐.mesh"/>
+    <Property name="position" value="-2985.2 0.204634 -3905.41"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-2934.14 1.43946 -3856.45"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-2201.63 0 -3991.03"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋03.mesh"/>
+    <Property name="position" value="-3775 36.5926 -2795.52"/>
+    <Property name="orientation" value="0.938958 0.14518 0.296524 -0.0967006"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子01.mesh"/>
+    <Property name="position" value="-3949.73 0 -2761.34"/>
+    <Property name="orientation" value="0.463378 0 -0.886161 0"/>
+    <Property name="scale" value="1.95 1.95 1.95"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子01.mesh"/>
+    <Property name="position" value="217.809 0.000419231 -4046.56"/>
+    <Property name="orientation" value="0.381922 0 0.924196 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳小箱子02.mesh"/>
+    <Property name="position" value="477.521 -0.0448939 -4098.44"/>
+    <Property name="orientation" value="0.900439 0 -0.434983 0"/>
+    <Property name="scale" value="1.42857 1.42857 1.42857"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="395.743 2.31213 -3971.56"/>
+    <Property name="orientation" value="-0.951955 0.116259 -0.197673 0.202951"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮仓杂物02.mesh"/>
+    <Property name="position" value="503.835 12.6788 -3840.38"/>
+    <Property name="orientation" value="0.955613 0 -0.294626 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="371.363 6.24425 -3892.38"/>
+    <Property name="orientation" value="0.350367 0 -0.936612 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋02.mesh"/>
+    <Property name="position" value="297.323 0.878346 -3990.62"/>
+    <Property name="orientation" value="-0.310408 0.0607545 -0.948451 -0.0198836"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳小箱子03.mesh"/>
+    <Property name="position" value="-3751.43 0 -2588.95"/>
+    <Property name="orientation" value="0.450843 0 -0.892604 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子02.mesh"/>
+    <Property name="position" value="-3914.92 0 -3740.28"/>
+    <Property name="orientation" value="0.59076 0 -0.806848 0"/>
+    <Property name="scale" value="1.65 1.65 1.65"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋03.mesh"/>
+    <Property name="position" value="-3791.58 0 -3769.36"/>
+    <Property name="orientation" value="0.981989 0 0.188933 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-3992.37 0 -2616.79"/>
+    <Property name="orientation" value="-0.212976 0 -0.977057 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮食袋子01.mesh"/>
+    <Property name="position" value="-3800 0 -2100"/>
+    <Property name="orientation" value="0.921323 0 0.388801 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳小箱子03.mesh"/>
+    <Property name="position" value="-3900 0 -2500"/>
+    <Property name="orientation" value="0.733124 0 -0.680095 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐02.mesh"/>
+    <Property name="position" value="-2400 -33.844 -4000"/>
+    <Property name="orientation" value="0.978015 0 0 -0.208534"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐.mesh"/>
+    <Property name="position" value="-2500.62 0 -3951.62"/>
+    <Property name="orientation" value="0.95662 0 -0.29134 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐.mesh"/>
+    <Property name="position" value="-2479 0 -4042.1"/>
+    <Property name="orientation" value="0.971748 0 -0.236019 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-2536.9 0 -4011.38"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-3219.42 0 -3822.63"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-2628.95 -14.005 -4064.33"/>
+    <Property name="orientation" value="0.704452 0.287853 -0.392637 -0.516454"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-3143.75 0.00012207 -4045.27"/>
+    <Property name="scale" value="0.857143 0.857143 0.857143"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-3122 0.77572 -3892.98"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐02.mesh"/>
+    <Property name="position" value="-3118.24 10.4871 -3792.85"/>
+    <Property name="orientation" value="0.997351 0 -0.0727395 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐02.mesh"/>
+    <Property name="position" value="-3198 0 -3997.83"/>
+    <Property name="orientation" value="0.967432 0 -0.253132 0"/>
+    <Property name="scale" value="1.21429 1.21429 1.21429"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐02.mesh"/>
+    <Property name="position" value="-3343.04 0 -4032.5"/>
+    <Property name="orientation" value="0.974788 0 0.223135 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝缸子.mesh"/>
+    <Property name="position" value="-4071.1 0 1942.03"/>
+    <Property name="orientation" value="0.970991 0 0.239115 0"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-3950.48 0 2627.4"/>
+    <Property name="orientation" value="0.816017 0 0.578029 0"/>
+    <Property name="scale" value="1.43 1.43 1.43"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子2.mesh"/>
+    <Property name="position" value="-3922.96 0 2803.4"/>
+    <Property name="orientation" value="0.397846 0 0.917453 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子1.mesh"/>
+    <Property name="position" value="-3765.17 0 2728.61"/>
+    <Property name="orientation" value="0.682423 0 0.730956 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝箱子1.mesh"/>
+    <Property name="position" value="-4000 0 500"/>
+    <Property name="orientation" value="-0.78405 0 -0.620696 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-3600 0 3600"/>
+    <Property name="orientation" value="0.349839 0 -0.936809 0"/>
+    <Property name="scale" value="1.08333 1.08333 1.08333"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/藏宝洞宝箱.mesh"/>
+    <Property name="position" value="-2943.08 9.13453 3946.78"/>
+    <Property name="orientation" value="0.95662 0 0.29134 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-2000 0 3600"/>
+    <Property name="orientation" value="0.954012 0 -0.299771 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-1913.04 18.4058 3624.75"/>
+    <Property name="orientation" value="0.792134 -0.610333 0.00349527 -0.00269308"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-1700 0 3600"/>
+    <Property name="orientation" value="0.722846 -0.391333 -0.187224 0.537866"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-2000 11.6735 3500"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-2047.35 0.00012207 3765.77"/>
+    <Property name="orientation" value="0.77927 0 -0.626688 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-2082.99 0.00012207 3747.41"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-2146.44 -0.00012207 3892.54"/>
+    <Property name="orientation" value="0.518354 0 -0.855167 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3800 0 2600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3700 0 2800"/>
+    <Property name="orientation" value="0.0286762 0 -0.999589 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3827.1 6.29553 2487.64"/>
+    <Property name="orientation" value="0.607649 0.451794 0.503584 -0.415993"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3808.69 0 2421.13"/>
+    <Property name="orientation" value="0.900422 -0.435019 1.87842e-007 -9.0752e-008"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3852.12 0 2461.16"/>
+    <Property name="orientation" value="0.975762 0 0.218832 0"/>
+    <Property name="scale" value="1.28333 1.28333 1.28333"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3900 0 2500"/>
+    <Property name="orientation" value="0.881401 0 -0.472369 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-4000 0 2200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3210.22 0 3844.14"/>
+    <Property name="orientation" value="0.921337 0 0.388765 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3400 11.6645 3800"/>
+    <Property name="orientation" value="0.98044 -0.100191 -0.0146402 0.168781"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-2900 12.2671 4000"/>
+    <Property name="orientation" value="0.921337 0 0.388765 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-2700 0 3900"/>
+    <Property name="orientation" value="0.921337 0 0.388765 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-2838.71 0.00012207 3935.85"/>
+    <Property name="orientation" value="0.888578 0 -0.458726 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3300 11.9904 3800"/>
+    <Property name="orientation" value="0.987614 3.27331e-008 2.06032e-007 -0.156906"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3149.88 0 3810.25"/>
+    <Property name="orientation" value="0.837547 0 0.546365 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3158.52 0 3871"/>
+    <Property name="orientation" value="0.454776 0 0.890606 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3163.6 0 3919.3"/>
+    <Property name="orientation" value="0.99965 0 0.0264714 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-2854.82 0 3982.1"/>
+    <Property name="orientation" value="0.837547 0 0.546365 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-2800 0 3900"/>
+    <Property name="orientation" value="0.42905 0 0.903281 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-2953.92 0 3884.74"/>
+    <Property name="orientation" value="0.837547 0 0.546365 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3804.55 0 3518.99"/>
+    <Property name="orientation" value="0.837547 0 0.546365 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3948.36 0 3441.37"/>
+    <Property name="orientation" value="0.998479 0 -0.0551261 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3900 0 3500"/>
+    <Property name="orientation" value="0.837547 0 0.546365 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3539.7 0 3627.87"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3700 0 3600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3736.31 6.75312 3598.69"/>
+    <Property name="orientation" value="0.708224 -0.705106 -0.0250098 -0.0248997"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3900 0 3600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-4053.56 0 3443.31"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3900 0 2900"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3931.97 5.8381 2305.85"/>
+    <Property name="orientation" value="0.0206717 -0.358359 -0.694844 0.623175"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3821 0 2539.02"/>
+    <Property name="orientation" value="0.201577 0 -0.979473 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-4000 0 800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3900 0 500"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3915.75 0 557.606"/>
+    <Property name="orientation" value="0.0270369 -0.050856 -0.787031 0.61422"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3800 0 700"/>
+    <Property name="orientation" value="0.236044 0 0.971742 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-4000 0 400"/>
+    <Property name="orientation" value="0.737626 0 0.675209 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3915.02 -1.40054 -56.4927"/>
+    <Property name="orientation" value="0.518376 0 0.855152 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3925.03 -1.54335 4.10895"/>
+    <Property name="orientation" value="0.786322 -0.0894903 0.592279 -0.151312"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3958.86 -1.48786 -22.4022"/>
+    <Property name="orientation" value="0.184285 0 0.982872 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金砖.mesh"/>
+    <Property name="position" value="-3792.84 4.18168 -6.72305"/>
+    <Property name="orientation" value="0.929688 0 0.368346 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-4053.42 6.99469 -1.7149"/>
+    <Property name="orientation" value="0.959855 0.187848 -0.208214 0.00644135"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3997.75 0 -181.187"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3900 0 -100"/>
+    <Property name="orientation" value="0.860832 0 -0.508889 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3865.16 8.70109 24.4915"/>
+    <Property name="orientation" value="0.968539 0 -0.248861 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3538.25 11.0573 -358.765"/>
+    <Property name="orientation" value="0.919867 0.278369 -0.248889 0.12004"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3600 8.29773 -400"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3844.84 -0.00012207 -176.063"/>
+    <Property name="orientation" value="0.665568 -0.593281 -0.338015 -0.301303"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3870.63 0 -161.192"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金器.mesh"/>
+    <Property name="position" value="-3636.35 0 -229.257"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3600 0 -200"/>
+    <Property name="orientation" value="0.37656 0 -0.926392 0"/>
+    <Property name="scale" value="0.625 0.625 0.625"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-3644.05 0 -180.531"/>
+    <Property name="orientation" value="0.792906 0 -0.609345 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3577.06 0 -229.105"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3600 0 -100"/>
+    <Property name="orientation" value="0.84823 0 -0.529628 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3512.03 0 -19.5316"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3797.19 10.48 31.8927"/>
+    <Property name="orientation" value="0.97719 0 0.21237 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3618.89 0 -68.2481"/>
+    <Property name="orientation" value="0.887576 0 0.460661 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3964.71 5.13266 68.227"/>
+    <Property name="orientation" value="0.862143 0.0690252 0.486829 -0.122239"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝金元宝.mesh"/>
+    <Property name="position" value="-3748.58 0 60.3851"/>
+    <Property name="orientation" value="0.800902 0 -0.598796 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/兵马俑2.mesh"/>
+    <Property name="position" value="2500 0 3900"/>
+    <Property name="orientation" value="1.2598e-007 0 -1 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/兵马俑2.mesh"/>
+    <Property name="position" value="800 0 3900"/>
+    <Property name="orientation" value="2.10218e-008 0 -1 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/兵马俑2.mesh"/>
+    <Property name="position" value="3610.54 0.311911 3862"/>
+    <Property name="orientation" value="-0.330013 0.396788 -0.654608 -0.552396"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/铜佛像护法1.mesh"/>
+    <Property name="position" value="4000 0 -3500"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫火柱.mesh"/>
+    <Property name="position" value="3800 2.928 -1300"/>
+    <Property name="orientation" value="0.878255 0 0.478192 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫火柱.mesh"/>
+    <Property name="position" value="3800.11 0.0497372 -1892.81"/>
+    <Property name="orientation" value="0.878255 0 0.478192 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="3798 446.006 -1892"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="3800 441.928 -1300"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.811765 0.74902 0.196078"/>
+    <Property name="position" value="3731 500 -1573.08"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.235294 0.776471 0.572549"/>
+    <Property name="position" value="3668.49 500 3010.7"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.2 0.580392 0.67451"/>
+    <Property name="position" value="1586.64 1000 3863.46"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.047059 0.239216 0.811765"/>
+    <Property name="position" value="-3700 300 3600"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.203922 0.643137 0.662745"/>
+    <Property name="position" value="-3800 600 -200"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.619608 0.047059 0.811765"/>
+    <Property name="position" value="-1600 300 -3800"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.2 0.580392 0.67451"/>
+    <Property name="position" value="-500 400 3000"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.223529 0.65098 0.490196"/>
+    <Property name="position" value="3000 400 700"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.239216 0.662745 0.772549"/>
+    <Property name="position" value="-3400 100 -3600"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮仓杂物02.mesh"/>
+    <Property name="position" value="-149.127 -0.00012207 -4161.17"/>
+    <Property name="orientation" value="0.551914 0 -0.833902 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳粮仓杂物02.mesh"/>
+    <Property name="position" value="-185.4 -0.00012207 -4068.64"/>
+    <Property name="orientation" value="0.92833 0 0.37176 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="222.817 0.89504 -3873.24"/>
+    <Property name="orientation" value="0.43446 0 -0.900691 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-128.034 0 -3874.87"/>
+    <Property name="orientation" value="0.837117 0 -0.547024 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="390.284 0.522346 -3791.55"/>
+    <Property name="orientation" value="0.622667 0 -0.782487 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-3082.33 0.144854 -3939.69"/>
+    <Property name="orientation" value="0.991629 0.00177509 -0.129103 0.00131007"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-3424.81 -4.83234 -3963.75"/>
+    <Property name="orientation" value="0.995551 -0.063537 -0.0686901 -0.0110718"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐02.mesh"/>
+    <Property name="position" value="-3700 0 -1900"/>
+    <Property name="orientation" value="0.997351 0 -0.0727395 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-3700 0 -2000"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐02.mesh"/>
+    <Property name="position" value="-3815.96 0 -3057.74"/>
+    <Property name="orientation" value="0.997351 0 -0.0727395 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐02.mesh"/>
+    <Property name="position" value="-272.733 -0.00012207 -4036.44"/>
+    <Property name="orientation" value="0.997351 0 -0.0727395 0"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-897.317 17.8739 -4194.14"/>
+    <Property name="orientation" value="0.875677 0.0835551 -0.314628 -0.35668"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳米袋01.mesh"/>
+    <Property name="position" value="-862.276 0 -4027.28"/>
+    <Property name="orientation" value="0.428882 0 -0.90336 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/珠宝银元宝.mesh"/>
+    <Property name="position" value="-4000 16.6409 1800"/>
+    <Property name="orientation" value="0.313855 0.148772 -0.936417 0.0498633"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="1137 518.419 3972"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="2078 536.121 3969"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="藏宝洞/陶罐01.mesh"/>
+    <Property name="position" value="-3300 -12.4751 -3900"/>
+    <Property name="orientation" value="0.76358 0.235597 0.404342 0.444913"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫陷阱钉球.mesh"/>
+    <Property name="position" value="900 1018.36 1700"/>
+    <Property name="scale" value="2.3 2.3 2.3"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-1133.98 431.937 -3971.45"/>
+    <Property name="orientation" value="1.00583e-007 0 1 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="凤凰战场_小火"/>
+    <Property name="position" value="-2074.98 432.401 -3968.45"/>
+    <Property name="orientation" value="1.00583e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫火盆.mesh"/>
+    <Property name="position" value="-1130.23 124.831 -3990.92"/>
+    <Property name="orientation" value="-1 0 3.72529e-009 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫火盆.mesh"/>
+    <Property name="position" value="-2072.38 130.937 -3989.13"/>
+    <Property name="orientation" value="-1 0 0 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="-1345.74 904.896 1449.93"/>
+    <Property name="range" value="1200"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.960784 0.047059 0.666667"/>
+    <Property name="position" value="-3900 100 2000"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.466667 0.145098 0.854902"/>
+    <Property name="position" value="-1800 224.607 3500"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="-4060.97 0 -3002.66"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="-2994.67 -9.17246 -4075.93"/>
+    <Property name="orientation" value="1 0 -1.63913e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="0 0 -4075.82"/>
+    <Property name="orientation" value="1 0 -1.63913e-007 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="0 0.465955 4200"/>
+    <Property name="orientation" value="-1.11759e-007 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="3009.17 0 4086.07"/>
+    <Property name="orientation" value="-1.11759e-007 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="4034.23 39.909 2992.67"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="-4042.99 4.42535 3021.52"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="-4073.02 -19.3919 -15.6636"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="-2999.6 -16.4853 4066.69"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="3014.26 0 -4065.32"/>
+    <Property name="orientation" value="1 0 -5.21541e-008 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="4049.9 -23.0578 -2989.7"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳白马寺幡旗.mesh"/>
+    <Property name="position" value="4083.15 0 5.29517"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫柱子.mesh"/>
+    <Property name="position" value="1900 6.7477 -4000"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫柱子.mesh"/>
+    <Property name="position" value="3949.39 0.445052 -4007.46"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫柱子.mesh"/>
+    <Property name="position" value="4000 15.4892 -2700"/>
+    <Property name="orientation" value="0.329955 0 0.943996 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦地宫/地宫柱子.mesh"/>
+    <Property name="position" value="4021.28 10.3491 -2500"/>
+    <Property name="orientation" value="0.870788 0 0.491656 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新公用小物件/新洛阳推车.mesh"/>
+    <Property name="position" value="-520.206 -0.782705 -3943.12"/>
+    <Property name="orientation" value="-0.859276 0 0.51151 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层金龙柱.mesh"/>
+    <Property name="position" value="1200 -6.94684 -4400"/>
+    <Property name="orientation" value="1 0 -7.45058e-008 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵02.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵03.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵03.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵03.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="orientation" value="2.98023e-008 0 1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵03.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵02.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵02.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="orientation" value="4.47035e-008 0 1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵02.mesh"/>
+    <Property name="position" value="52.6636 -13.2256 101.214"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="KVK大世界/kvk城王陵法阵01.mesh"/>
+    <Property name="position" value="52.6636 -0.225601 101.214"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="1600 701.982 1600"/>
+    <Property name="range" value="1200"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="1500 717.041 -1500"/>
+    <Property name="range" value="1200"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="-1584.44 641.736 -1257.19"/>
+    <Property name="range" value="1200"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="2100 936.231 3800"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="1085.27 720.954 3925.41"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="-2100 901.178 -3800"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.984314 0.043137 0.015686"/>
+    <Property name="position" value="-1100 900 -3800"/>
+    <Property name="range" value="1000"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.239216 0.662745 0.772549"/>
+    <Property name="position" value="31.2802 828.724 148.082"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.linear" value="0.001"/>
+    <Property name="attenuation.quadric" value="1e-006"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁外拐角.mesh"/>
+    <Property name="position" value="4400 0 -4400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁外拐角.mesh"/>
+    <Property name="position" value="-4400 0 -4400"/>
+    <Property name="orientation" value="-2.98023e-007 0 1 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁外拐角.mesh"/>
+    <Property name="position" value="-4400 0 4400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁外拐角.mesh"/>
+    <Property name="position" value="4400 0 4400"/>
+    <Property name="orientation" value="-1 0 0 0"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4400 0 0"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="1600 0 -4400"/>
+    <Property name="orientation" value="0 0 1 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4400 0 -1600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4400 0 1600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="0 0 -4400"/>
+    <Property name="orientation" value="0 0 1 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4400 0 1600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="0 0 4400"/>
+    <Property name="orientation" value="0 0 1 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4400 0 -1600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-1600 0 4400"/>
+    <Property name="orientation" value="0 0 1 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="1600 0 4400"/>
+    <Property name="orientation" value="0 0 1 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4400 0 0"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-1600 0 -4400"/>
+    <Property name="orientation" value="0 0 1 0"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4429.69 523.282 805.305"/>
+    <Property name="orientation" value="0.5 0.5 -0.5 0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4429.69 523.282 4005.3"/>
+    <Property name="orientation" value="0.5 0.5 -0.5 0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4429.69 523.282 2405.3"/>
+    <Property name="orientation" value="0.5 0.5 -0.5 0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4428.17 523.806 -2393.57"/>
+    <Property name="orientation" value="0.5 0.5 -0.5 0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4428.17 523.806 -793.569"/>
+    <Property name="orientation" value="0.5 0.5 -0.5 0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-4428.17 523.806 -3993.57"/>
+    <Property name="orientation" value="0.5 0.5 -0.5 0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-3965.76 492.111 4525.28"/>
+    <Property name="orientation" value="0.707107 0.707107 -1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-2365.76 492.11 4525.28"/>
+    <Property name="orientation" value="0.707107 0.707107 -1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="2433.11 492.109 4526.8"/>
+    <Property name="orientation" value="0.707107 0.707107 -1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="833.116 492.11 4526.8"/>
+    <Property name="orientation" value="0.707107 0.707107 -1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4033.11 492.109 4526.8"/>
+    <Property name="orientation" value="0.707107 0.707107 -1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-765.764 492.11 4525.28"/>
+    <Property name="orientation" value="0.707107 0.707107 -1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-3947.32 488.524 -4470.49"/>
+    <Property name="orientation" value="0.707107 -0.707107 1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-2347.32 488.524 -4470.49"/>
+    <Property name="orientation" value="0.707107 -0.707107 1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="2451.55 488.524 -4468.97"/>
+    <Property name="orientation" value="0.707107 -0.707107 1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="851.556 488.524 -4468.97"/>
+    <Property name="orientation" value="0.707107 -0.707107 1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="-747.324 488.524 -4470.49"/>
+    <Property name="orientation" value="0.707107 -0.707107 1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4051.55 488.524 -4468.97"/>
+    <Property name="orientation" value="0.707107 -0.707107 1.05367e-008 1.05367e-008"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4465.02 503.76 2383.58"/>
+    <Property name="orientation" value="0.500001 -0.5 -0.5 -0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4466.54 503.759 -2415.29"/>
+    <Property name="orientation" value="0.500001 -0.5 -0.5 -0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4465.02 503.76 3983.58"/>
+    <Property name="orientation" value="0.500001 -0.5 -0.5 -0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4466.54 503.758 -4015.3"/>
+    <Property name="orientation" value="0.500001 -0.5 -0.5 -0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4465.02 503.759 783.587"/>
+    <Property name="orientation" value="0.500001 -0.5 -0.5 -0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁.mesh"/>
+    <Property name="position" value="4466.54 503.759 -815.294"/>
+    <Property name="orientation" value="0.500001 -0.5 -0.5 -0.5"/>
+    <Property name="scale" value="0.8 1 1"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="4400 0 -3000"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="3000 0 4400"/>
+    <Property name="orientation" value="-1 0 1.19209e-007 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="-4400 0 -3000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="-4400 0 3000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="3000 0 -4400"/>
+    <Property name="orientation" value="-1 0 1.19209e-007 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="-3000 0 -4400"/>
+    <Property name="orientation" value="-1 0 1.19209e-007 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="-3000 0 4400"/>
+    <Property name="orientation" value="-1 0 1.19209e-007 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="秦皇地宫/秦皇地宫三层石壁柱.mesh"/>
+    <Property name="position" value="4400 0 3000"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+    <Property name="transparency switch" value="true"/>
+    <Property name="Final transparency" value="0.5"/>
+  </Object>
+
+</Scene>

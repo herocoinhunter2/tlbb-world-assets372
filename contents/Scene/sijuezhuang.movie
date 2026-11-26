@@ -1,0 +1,105 @@
+<MovieData>
+    <Scene name="sijuezhuang" />
+    <Segment name="sijuezhuang_1">
+        <Node name="Node_event" type="3">
+            <Track name="event" usagetype="20">
+                <Key time="0" event_name="MEvent_Game_CloneMainPlayer" event_params="Node_ÄÐÖ÷½Ç.obj" />
+                <Key time="1.04" event_name="MEvent_GlobalTimeRate" event_params="0.8" />
+                <Key time="4.12" event_name="MEvent_GlobalTimeRate" event_params="1" />
+                <Key time="7.08" event_name="MEvent_GlobalTimeRate" event_params="0.5" />
+                <Key time="8.44" event_name="MEvent_GlobalTimeRate" event_params="2.8" />
+                <Key time="12" event_name="MEvent_GlobalTimeRate" event_params="1" />
+            </Track>
+        </Node>
+        <Node name="Node_ÄÐÖ÷½Ç.obj" type="1" object_res_name="ÄÐÖ÷½Ç.obj" clone_mainplayer="true" clone_mounts="false">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="¿ÕÊÖÕ¾Á¢" loop="true" start_time="0" />
+                <Key time="12" anim_name="¿ÕÊÖ¾¯½ä" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" create_tweens="false" vector3="-3888.08 800 -2386.05" quat="-0.261979 0 -0.965074 0" />
+                <Key time="12" vector3="-3821.42 800 -2834.44" quat="-0.261979 0 -0.965074 0" />
+            </Track>
+        </Node>
+        <Node name="Node_ÉãÏñ»ú" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-3380.06 1300.69 -2984.37" quat="-0.83238 -0.016322 -0.553858 0.010856" />
+                <Key time="1" create_tweens="false" vector3="-3380.06 1300.69 -2984.37" quat="-0.83238 -0.016322 -0.553858 0.010856" />
+                <Key time="1.04" vector3="-5019.41 1134.84 -3663.52" quat="-0.663493 0.0414316 0.745583 0.0465579" />
+                <Key time="4.08" create_tweens="false" vector3="-4313.46 1053.82 -3229.63" quat="-0.807132 0.061017 0.585538 0.0442652" out_tangent_gen_type="0" />
+                <Key time="4.12" vector3="-3775.88 1024.09 -3102.08" quat="-0.920276 0.0589439 0.386008 0.0247267" />
+                <Key time="7.08" vector3="-3401.88 969.998 -3151.61" quat="-0.999689 0.0159647 0.0191818 0.000308786" in_tangent_gen_type="2" />
+                <Key time="8.44" vector3="-3399.41 960.263 -3256.64" quat="-0.999972 0.00287687 0.00691308 2.23461e-005" />
+                <Key time="9.16" vector3="-3399.41 997.492 -3256.64" quat="-0.999972 0.00287687 0.00691308 2.23461e-005" in_tangent_gen_type="2" />
+                <Key time="9.2" create_tweens="false" vector3="-2979 2033.57 -2872.32" quat="-0.825002 0.436286 -0.317488 -0.167883" />
+                <Key time="9.44" create_tweens="false" vector3="-2979 2033.57 -2872.32" quat="-0.825002 0.436286 -0.317488 -0.167883" />
+                <Key time="12" create_tweens="false" vector3="-3586.34 944.531 -3325.57" quat="-0.262635 0.00746125 -0.964446 -0.0273382" />
+                <Key time="16" vector3="-3586.34 944.531 -3325.57" quat="-0.262635 0.00746125 -0.964446 -0.0273382" />
+            </Track>
+        </Node>
+        <Node name="ÅËnpcËÄ¾ø×¯ÅËÝ¼Ý¼.obj_3" type="1" object_res_name="npcËÄ¾ø×¯ÅËÝ¼Ý¼.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="10" vector3="-3805.75 800 -2627.88" quat="0.122409 0 0.992469 0" />
+            </Track>
+        </Node>
+        <Node name="ÅÓÆó" type="1" object_res_name="bossËÄ¾ø×¯ÅÓÆó100121.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+                <Key time="3" anim_name="ÐÝÏÐ" speed="0.7" start_time="0" />
+                <Key time="4.8" anim_name="Õ¾Á¢" start_time="0" />
+                <Key time="5.2" anim_name="boss_ËÄ¾ø×¯ÅÓÆó_¹¥»÷2" loop="true" speed="0.2" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-3398.45 800 -3488.82" quat="1 0 0 0" />
+            </Track>
+        </Node>
+        <Node name="ÅÓÆóÕ¨boss_ËÄ¾ø×¯ÅÓÆó_¹¥»÷2_01_0" type="2" object_res_name="boss_ËÄ¾ø×¯ÅÓÆó_¹¥»÷2_01">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-3398.45 800 -3488.82" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="0" />
+                <Key time="9.48" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="ÇØÔÏbossËÄ¾ø×¯ÇÙÔÏ100121.obj_2" type="1" object_res_name="bossËÄ¾ø×¯ÇÙÔÏ100121.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+                <Key time="12.6" anim_name="¼¼ÄÜ" speed="0.8" start_time="0" />
+                <Key time="14.6" anim_name="Õ¾Á¢" loop="true" start_time="0" />               
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="10.36" vector3="-4359.08 800 -2631.32" quat="0.37117 -0.0059716 0.928423 0.014937" />
+            </Track>
+        </Node>
+        <Node name="ÌÕÇàbossËÄ¾ø×¯ÌÕÇà100125.obj_1" type="1" object_res_name="bossËÄ¾ø×¯ÌÕÇà100125.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+                <Key time="12.6" anim_name="Ô¶³Ì¹¥»÷" speed="0.8" start_time="0" />
+                <Key time="14.2" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="10" vector3="-4164.82 800 -2700.48" quat="-0.374791 0 -0.927112 0" />
+            </Track>
+        </Node>
+        <Node name="ãÉÄ«bossËÄ¾ø×¯ãÉÄ«20100127.obj_0" type="1" object_res_name="bossËÄ¾ø×¯ãÉÄ«20100127.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+                <Key time="12.6" anim_name="¹¥»÷2" speed="0.8" start_time="0" />
+                <Key time="14.2" anim_name="Õ¾Á¢" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="10" vector3="-4100.88 810.628 -2571.91" quat="-0.285466 0 -0.95839 0" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

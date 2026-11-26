@@ -1,0 +1,1630 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="DHXYxinzang">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="DHXYxinzang.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.286275 0.176471 0.192157"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.109804 0.0784314 0.0784314"/>
+    <Property name="fog.linear start" value="2500"/>
+    <Property name="fog.linear end" value="5000"/>
+    <Property name="uuid" value="1bc7a29f-5a4b-4413-b2f3-279ddaf3a495"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.509804 0.27451 0.258824"/>
+    <Property name="specular" value="0.266667 0.211765 0.329412"/>
+    <Property name="direction" value="0.0534351 -0.646302 0.345313"/>
+    <Property name="intensity" value="0.6"/>
+    <Property name="cast shadows" value="true"/>
+    <Property name="uuid" value="5b8b3afc-5b33-40b9-a178-eed60d17d3d4"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.27451 0.384314 0.356863"/>
+    <Property name="specular" value="0.184314 0.313726 0.486275"/>
+    <Property name="direction" value="-0.166848 -0.343955 -0.610937"/>
+    <Property name="uuid" value="cdf99bd0-260a-45e4-a094-45ed896f874c"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+    <Property name="uuid" value="f6cde26f-e518-4f35-9f18-fbdc053f6a46"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water_mirror"/>
+    <Property name="replaceMaterial" value="haihuwaterlan"/>
+    <Property name="showMirrorReflectWaterEnabled" value="true"/>
+    <Property name="position" value="-6500 -19.7 5500"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.02"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.454902 0.635294 0.760784 1"/>
+    <Property name="ShaderParams.uvScale" value="0.05 0.08"/>
+    <Property name="ShaderParams.Wave Speed" value="2"/>
+    <Property name="ShaderParams.Bump Scale X" value="0"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.04"/>
+    <Property name="ShaderParams.Big Waves Scale" value="1"/>
+    <Property name="ShaderParams.Small Waves Scale" value="1"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="800"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.6"/>
+    <Property name="ShaderParams.Fresnel Bias" value="0.8"/>
+    <Property name="uuid" value="665a1749-4588-4bb5-a8e1-1b6a09a09616"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.894118 0.796078 0.329412"/>
+    <Property name="position" value="-9168.49 297.233 8684.18"/>
+    <Property name="range" value="2500"/>
+    <Property name="uuid" value="d7f3d135-70e2-44b9-96ed-88b7f09ba223"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_水帘洞石柱02.mesh"/>
+    <Property name="position" value="-8600 -32.7 7700"/>
+    <Property name="orientation" value="0.672677 0 0.739937 0"/>
+    <Property name="scale" value="1.1 1.43 1.1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b35abb22-450a-430f-b221-a5b90c89167e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_水帘洞石柱03.mesh"/>
+    <Property name="position" value="-9405.09 -32.7 7710.35"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e393d465-9365-4cc6-9210-950efc8fb78f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_水帘洞石柱05.mesh"/>
+    <Property name="position" value="-9446.8 1867.3 7430.19"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="04c2f55b-f5d0-4a02-a9d1-3aa5097ab79c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_水帘洞石柱02.mesh"/>
+    <Property name="position" value="-10141.5 -32.7 7752"/>
+    <Property name="orientation" value="-0.773993 0 -0.633194 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="366f4d4b-4121-4cb3-88f3-39102eab3606"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_水帘洞石柱03.mesh"/>
+    <Property name="position" value="-8400 -32.7 9600"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="96daf6fe-fb42-4aff-825d-f5693f6ed722"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_水帘洞枯藤01.mesh"/>
+    <Property name="position" value="-10500 -32.7 8100"/>
+    <Property name="orientation" value="0.226388 -0.0751076 -0.669884 -0.703106"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ebbc2a45-1f3a-4313-81b4-1352d3e33b79"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-8543.24 161.41 9535.08"/>
+    <Property name="orientation" value="0.727922 0 0.685659 0"/>
+    <Property name="scale" value="10.0962 10.0962 10.0962"/>
+    <Property name="diffuse" value="0.96 0.9216 0.4992 1"/>
+    <Property name="size" value="1"/>
+    <Property name="end brightness" value="0.8"/>
+    <Property name="uuid" value="656b5cbf-0d05-47d7-bc6a-fafdbf3b008d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="昔日雁门/昔日雁门_地面碎石.mesh"/>
+    <Property name="position" value="-8800 -27.7 9500"/>
+    <Property name="orientation" value="0.403729 0.0698126 -0.911686 -0.0309157"/>
+    <Property name="scale" value="1 0.4 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="adc733b2-338f-449d-b452-53815993b4c0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="昔日雁门/昔日雁门_地面碎石.mesh"/>
+    <Property name="position" value="-9400 -27.7 8000"/>
+    <Property name="orientation" value="0.992356 0.00742283 -0.0969356 -0.07599"/>
+    <Property name="scale" value="1 0.4 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4d6abd14-f916-428a-a775-60f2680b983e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府月亮门02.mesh"/>
+    <Property name="position" value="-3255.08 -32.7 5299.45"/>
+    <Property name="orientation" value="0.527359 0 -0.849641 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2be2b520-1b09-48d9-80b6-4ec8ef15264b"/>
+    <Property name="transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙01.mesh"/>
+    <Property name="position" value="-1023 -32.7 5846.62"/>
+    <Property name="orientation" value="0.855974 0 0.517018 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="04a40a4f-5c73-4edc-9b88-a59f44e3be9b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙01.mesh"/>
+    <Property name="position" value="-1265 -32.7 6306.87"/>
+    <Property name="orientation" value="0.855974 0 0.517018 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e735e23c-71cd-4142-89c9-e6d8a58bc59c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙05.mesh"/>
+    <Property name="position" value="-1507 -32.7 6767.13"/>
+    <Property name="orientation" value="0.855974 0 0.517018 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ff106f2e-8cc7-4d1a-89e4-35af492f17a3"/>
+    <Property name="transparency" value="0.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙03.mesh"/>
+    <Property name="position" value="-781.001 -32.7 5386.36"/>
+    <Property name="orientation" value="0.517018 0 -0.855974 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dffc07b9-f10d-4525-916c-fb889660bd84"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙01.mesh"/>
+    <Property name="position" value="-1749 -32.7 7227.38"/>
+    <Property name="orientation" value="0.855974 0 0.517018 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="63c07cfa-8377-4eda-a2f7-68ed8e5a052b"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府院亭.mesh"/>
+    <Property name="position" value="-1700 -32.7 4900"/>
+    <Property name="orientation" value="0.970334 0 -0.241771 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b0a5772f-4d19-4bc7-937c-c7c5542c721f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用树_粉梅花树02.mesh"/>
+    <Property name="position" value="-1300 -32.7 5500"/>
+    <Property name="orientation" value="0.298957 0 0.954266 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3abb236f-27d9-4814-8773-2558f82a66d0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶红色花瓣01.mesh"/>
+    <Property name="position" value="-2300 -12.7 6200"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="83b720ee-9731-4a2f-ab18-a0926640fbae"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶红色花瓣.mesh"/>
+    <Property name="position" value="-2150.43 -12.7 5752.62"/>
+    <Property name="orientation" value="0.948573 0 0.316556 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="11fd9800-c016-461b-b54a-27e02a65c9b7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶红色花瓣.mesh"/>
+    <Property name="position" value="-1952.17 -12.7 5951.94"/>
+    <Property name="orientation" value="0.476017 0 -0.879434 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e60abd28-aa66-4359-a13a-fa1ffe915e00"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶粉色花瓣.mesh"/>
+    <Property name="position" value="-2315.29 -12.7 6042.86"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="98a0a53c-7d8a-46ab-9709-58288e9f00b3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="宋辽大战/树木荒野枯树01.mesh"/>
+    <Property name="position" value="-3157.11 -32.7 7354.81"/>
+    <Property name="orientation" value="-0.635641 0.013356 -0.748484 -0.188541"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2122561d-4155-432a-8934-110d4e0e9fbf"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_假山石02.mesh"/>
+    <Property name="position" value="-2957.11 -32.7 7354.81"/>
+    <Property name="orientation" value="0.623971 0 0.781447 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="855363cd-7b2c-4233-9acb-87a62f17f5d9"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶粉色花瓣.mesh"/>
+    <Property name="position" value="-2700 -19.7 5400"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="48718019-4e06-4cf1-b806-d0d22f0b27b9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="宋辽大战/树木荒野枯树02.mesh"/>
+    <Property name="position" value="-1300 -32.7 5800"/>
+    <Property name="orientation" value="-0.734074 -0.164276 -0.658793 -0.0119169"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="049b74a4-cc2d-449f-878b-d38338ba2d90"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-1600 161.41 5800"/>
+    <Property name="orientation" value="0.86639 0 0.499365 0"/>
+    <Property name="scale" value="10.0962 10.0962 10.0962"/>
+    <Property name="diffuse" value="0.956863 0.723922 0.180392 1"/>
+    <Property name="end brightness" value="0.8"/>
+    <Property name="uuid" value="f5f42025-cdc9-4342-97a9-f4ed1edaad9b"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="骑乘140428风筝_自身特效_泛光D01"/>
+    <Property name="position" value="-7077.69 322.33 2923.21"/>
+    <Property name="orientation" value="0.957311 0 -0.28906 0"/>
+    <Property name="scale" value="10.35 5 10.35"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="960abc8a-a545-40b8-9bfe-c5eb7dfc33b9"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huahuo"/>
+    <Property name="position" value="-3844.29 -32.7 61.4338"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a080d7f8-4030-46e8-8748-9ca260882c6f"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="DHXYxinzang.EnScene"/>
+    <Property name="enabled" value="true"/>
+    <Property name="uuid" value="f0df63fb-4a36-410d-8bc2-88b2f8df5a32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_野外封边石06.mesh"/>
+    <Property name="position" value="-6700 -536.7 2800"/>
+    <Property name="orientation" value="-0.422656 -0.0217002 0.906024 0.00251948"/>
+    <Property name="scale" value="3.8 3.8 3.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c5e86aa9-fec8-4aef-8c70-c9c7c157e35c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/昔日雁门_枯树灌木.mesh"/>
+    <Property name="position" value="-6733.68 -46.1906 2831.93"/>
+    <Property name="orientation" value="0.11768 0 -0.993054 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0de94003-321a-44fa-8887-29938173bcc5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0树木/wm_树木干燥枯树02.mesh"/>
+    <Property name="position" value="-6675.67 -3.2863 2884.5"/>
+    <Property name="orientation" value="0.0636128 -0.518759 0.713229 0.467066"/>
+    <Property name="scale" value="1 1.2 1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1f15d113-5102-407c-9889-17aa3cfb3a85"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_野外封边石02无行走面.mesh"/>
+    <Property name="position" value="-6567.07 -1013.39 3267.93"/>
+    <Property name="orientation" value="0.137738 -0.00733819 -0.989489 -0.0433553"/>
+    <Property name="scale" value="2.78182 2.78182 1.94533"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="411fab05-e592-4885-8c1b-20d92af808cb"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_悬崖02.mesh"/>
+    <Property name="position" value="-6564.57 -1351.17 2550.39"/>
+    <Property name="orientation" value="0.579786 0 -0.814767 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b2a83471-673f-49bf-bea7-c38138bfdf1b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_悬崖03.mesh"/>
+    <Property name="position" value="-6965.42 -1287.33 3216.83"/>
+    <Property name="orientation" value="0.234952 0 -0.972003 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7c29c572-a9c4-42bb-8945-d769798bd4b9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_碎裂浮石01.mesh"/>
+    <Property name="position" value="-5878.46 -120.614 2901.8"/>
+    <Property name="orientation" value="0.411731 0.0110209 -0.91042 0.0386209"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8501a109-1e57-4fe0-80ce-f7fd2ceabc97"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_明王秘境_方向雾紫"/>
+    <Property name="position" value="-2929.61 -732.7 120.097"/>
+    <Property name="orientation" value="0.901102 0 -0.433606 0"/>
+    <Property name="scale" value="2.9 2.9 2.9"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f94470a3-b895-41f5-8496-9a35368a3615"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_悬崖02.mesh"/>
+    <Property name="position" value="-7598.65 -1414.58 1222.5"/>
+    <Property name="orientation" value="0.307292 0 -0.951616 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6d9374d0-facb-4bd8-aa9a-289b914e92a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_野外封边石01无行走面.mesh"/>
+    <Property name="position" value="-6744.18 -329.839 3820.68"/>
+    <Property name="orientation" value="0.997388 0 0.0722219 0"/>
+    <Property name="scale" value="1 1 0.714286"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="82b2cb03-8a3c-4a6d-a795-b2f438b96add"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/昔日雁门_枯树灌木.mesh"/>
+    <Property name="position" value="-6105.26 -31.9988 2921.8"/>
+    <Property name="orientation" value="0.90664 0 0.421922 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="99e2acb5-5347-4803-8641-311bca046019"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="骑乘140428风筝_自身特效_泛光D01"/>
+    <Property name="position" value="-9268.58 253.121 8172.22"/>
+    <Property name="orientation" value="0.957311 0 -0.28906 0"/>
+    <Property name="scale" value="10.35 5 10.35"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e3415006-c234-454b-a35c-5021801204c7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_普通树07.mesh"/>
+    <Property name="position" value="-6959.94 -1633.51 1188.92"/>
+    <Property name="orientation" value="0.933963 0.147833 0.325368 -0.000812505"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="24581572-e253-4843-8dd2-80eeea93765d"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huangsha"/>
+    <Property name="position" value="-6643.4 70.0745 2671.61"/>
+    <Property name="orientation" value="-0.362548 0 -0.931965 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="726087e1-5796-42c8-b8da-7b398d2bb6eb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_悬崖02.mesh"/>
+    <Property name="position" value="-6831.04 -1659.13 931.13"/>
+    <Property name="orientation" value="-0.989546 0 -0.144229 0"/>
+    <Property name="scale" value="2.2 2.2 2.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f7046f3e-617c-44fa-b094-b67f58aa8de3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_碎裂浮石02.mesh"/>
+    <Property name="position" value="-8127.37 -1432.12 1502.47"/>
+    <Property name="orientation" value="0.722163 0 0.691725 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6458fadc-3425-4964-b5c4-a13fedcc19e3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新山石/昔日雁门_碎裂浮石02.mesh"/>
+    <Property name="position" value="-7069.87 -877.135 3734.97"/>
+    <Property name="orientation" value="0.996605 0 -0.0823398 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="60255593-5a67-4a77-b5ba-f2c17bf4f2f3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="宋辽大战/树木荒野枯树02.mesh"/>
+    <Property name="position" value="-930.859 -32.7 6240.84"/>
+    <Property name="orientation" value="0.616207 0.0347184 -0.785573 -0.0442609"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ab336047-1019-4612-89cb-f61c7235df85"/>
+    <Property name="transparency" value="0.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="水月山庄/水月山庄_石桌.mesh"/>
+    <Property name="position" value="-1858.19 10.2998 5160.95"/>
+    <Property name="orientation" value="0.924566 0 0.381016 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="eefa6cee-e7a7-401c-aeb0-52deb27dcde6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙01.mesh"/>
+    <Property name="position" value="-2915.09 -33.7794 4809.38"/>
+    <Property name="orientation" value="0.925606 0 0.378486 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b96ef686-5e23-4e14-a4fe-ab9dd44d83d9"/>
+    <Property name="transparency" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙03.mesh"/>
+    <Property name="position" value="-2618.68 -33.111 4412.67"/>
+    <Property name="orientation" value="0.970406 0 -0.24148 0"/>
+    <Property name="scale" value="1.3 1.1 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cbf430c8-2f2f-4e11-ac9a-e1072bdb2db9"/>
+    <Property name="transparency" value="0.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_牛府拼接墙04.mesh"/>
+    <Property name="position" value="-2130.75 -32.7001 7558.88"/>
+    <Property name="orientation" value="-0.168887 0 0.985636 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bbb2e503-8b6d-4370-9351-5b0c58d5433d"/>
+    <Property name="transparency" value="0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶红色花瓣02.mesh"/>
+    <Property name="position" value="-1681.02 18.2998 5572.17"/>
+    <Property name="orientation" value="0.97517 0 0.221449 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="fc945981-8a38-4b24-9fc2-9b678dec1cd2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶红色花瓣01.mesh"/>
+    <Property name="position" value="-1703.49 18.2998 5400.38"/>
+    <Property name="orientation" value="0.911116 0 0.412138 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="40755800-7de9-483c-bc99-0928f03fd58a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶暗红色花瓣.mesh"/>
+    <Property name="position" value="-1557.05 19.7886 5139.96"/>
+    <Property name="orientation" value="0.0879949 0 0.996118 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dadaa2fb-1786-436e-8a45-472a39802346"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶红色花瓣02.mesh"/>
+    <Property name="position" value="-2087.6 -10.7001 5454.77"/>
+    <Property name="orientation" value="0.217704 0 0.976012 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="02b20d9f-bb1e-4719-bbc8-9fb7b6f971f6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="曼陀山庄/曼陀山庄_山茶红色花瓣.mesh"/>
+    <Property name="position" value="-1825.11 18.8309 5218.6"/>
+    <Property name="orientation" value="0.953658 0 0.300877 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c5ce19ca-034c-4660-8c61-f1c2e0ac13e2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="新唐门补充树_落叶_02"/>
+    <Property name="position" value="-1665.35 -20.2995 5812.25"/>
+    <Property name="orientation" value="0.924052 0 -0.382259 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e9366457-9e9c-4428-9fb0-e8ef183b481e"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱_红_点_01"/>
+    <Property name="position" value="-1610.87 -20.1719 6037.06"/>
+    <Property name="orientation" value="0.993756 0 -0.111574 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d6f95026-a09b-46f9-9ec8-2d4be077f8c6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱_蓝_点_01"/>
+    <Property name="position" value="-2360.88 -14.4558 5437.86"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="11866dc0-fc3a-4df3-a294-cde7174b3fe5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_场景光点"/>
+    <Property name="position" value="-2276.37 -14.7266 6849.05"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="52fe645c-1528-4fbc-8bde-41e4ff7c098f"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="珍兽20140520美人鱼珍兽_自身特效_泛光LanZi"/>
+    <Property name="position" value="-1817.66 -3.43584 6312.75"/>
+    <Property name="scale" value="5.1 5.1 5.1"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e42a63cf-8b26-4e12-81eb-86fb5b6048f6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="珍兽20140520美人鱼珍兽_自身特效_泛光LanZi"/>
+    <Property name="position" value="-7533.19 84.151 3894.05"/>
+    <Property name="scale" value="15 15 15"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8eee510f-2feb-4634-acf8-e7aa9693a79d"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="珍兽20140520美人鱼珍兽_自身特效_泛光LanZi"/>
+    <Property name="position" value="-8097.58 25.0334 7850.53"/>
+    <Property name="scale" value="15 15 15"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dcb943ae-8ee4-4c7c-973c-2bc805c03c9a"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-10628.4 302.811 7081.14"/>
+    <Property name="orientation" value="0.86639 0 0.499365 0"/>
+    <Property name="scale" value="21.202 21.202 21.202"/>
+    <Property name="diffuse" value="0.0756 0.76356 0.84 1"/>
+    <Property name="end brightness" value="0.8"/>
+    <Property name="uuid" value="fa59e456-f347-457f-917f-15ae7bfc3580"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_场景光点"/>
+    <Property name="position" value="-10201.6 -14.7266 8471.49"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="20b46569-aecd-4bbb-950c-f48e69c742d0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_心脏.mesh"/>
+    <Property name="position" value="-455.954 -363.862 -6125.28"/>
+    <Property name="orientation" value="0.973147 0 -0.230164 0"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0bdee34e-8cac-4d80-9d74-b0040854a53d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_心脏血管组.mesh"/>
+    <Property name="position" value="-710.559 0.000244141 -3651.41"/>
+    <Property name="orientation" value="0.994595 0 -0.1037 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="60f4161e-df7a-4d2a-8caa-4de68165dae1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-1179.75 5 -1305.94"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c2ad0ac8-24ad-4c06-9cc3-1c3c30969da6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-1947.67 3.99976 -1321.27"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="8b0e6f0e-e92b-4860-baf5-26753c68c316"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-2667.55 4 -1016.22"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7f50d074-c080-4b57-bbd5-3cf8666de1ef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-4805.78 3.3 771.585"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bf3ff219-fa9d-48c3-9d13-46fdfcd7c075"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-5609.08 -3.8436 1126.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b541eac0-2334-403b-a49a-ba835fcaf35b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-5976.09 -21.6998 1858.95"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d99116e2-2c48-47d9-8ad1-a734f8176190"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-5925.72 -25.7717 4216.25"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7776eb82-78b4-4366-b9ca-a1e1d26043bd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-5048.46 -25.7 4486.62"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9227597a-f221-4749-9486-fd98a1325f04"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-4491.98 -25.7 5116.33"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="37e761b2-bba7-4d0f-8dd7-fb9b91396af2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-3675.56 -26 5080.45"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d8975d49-fc57-45c1-b3c8-7a911ef6a06a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-4200 -25.7 6900"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9ac65332-3d8a-4b59-8261-646ca0378c11"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-5322.34 -25.7 7496.14"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="31cce12c-5a83-4549-8cc0-fcad79dc357b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-6548.38 -25.7 7446.16"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cf9092cf-2e96-4414-97fd-c1bf48e2659d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-7519.77 -25.7 8347.67"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bd4ab3ac-8c53-4474-8ad1-143781c3269e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-9621.36 -24.6998 9722.98"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="33f6d948-7ff3-43b6-915a-5b9e382651ef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-10198.3 -24.7 10493.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="c850d276-c055-4a7d-92ea-d61ea9210e86"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-11136.1 -26.7 10801.9"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5f67d8b2-8e51-4aa8-8b05-3bcdb19d09e1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管01.mesh"/>
+    <Property name="position" value="1743.6 -541.338 -2656.92"/>
+    <Property name="orientation" value="0.852508 -0.486357 0.0770237 -0.175511"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="be6140e8-cbde-4e6f-9ea2-34be1a8305e5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管02.mesh"/>
+    <Property name="position" value="37.0259 -443.465 -2085.81"/>
+    <Property name="orientation" value="0.824659 0.215119 0.0786604 -0.517189"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1ef8be9d-cc23-443e-b56e-3c6f5384e025"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管03.mesh"/>
+    <Property name="position" value="-2742.06 -383.32 -2408.06"/>
+    <Property name="orientation" value="0.935967 0.211569 -0.236433 0.152714"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6925863b-3ac6-4073-9319-9d538f5949e2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管05.mesh"/>
+    <Property name="position" value="-961.709 -895.091 -6328.57"/>
+    <Property name="orientation" value="-0.568428 0.13088 0.810381 0.0558362"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="11019c36-16ec-45a3-827a-d17f45feb8c8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管02.mesh"/>
+    <Property name="position" value="-267.446 -880.487 -6863.09"/>
+    <Property name="orientation" value="-0.311942 -0.0289911 0.861436 0.3997"/>
+    <Property name="scale" value="1.88889 1.88889 1.88889"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ef40af9e-8289-482e-abcd-5467ce5b475e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管03.mesh"/>
+    <Property name="position" value="-1062.68 137.478 -4772.05"/>
+    <Property name="orientation" value="0.0546128 0.447076 -0.843794 0.2918"/>
+    <Property name="scale" value="2.5 1.66667 2.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ecb5d190-8503-4925-be33-5e6b5602d55c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管05.mesh"/>
+    <Property name="position" value="-886.141 -676.985 -1764.82"/>
+    <Property name="orientation" value="-0.167772 0.0953598 0.975424 0.106746"/>
+    <Property name="scale" value="1.16667 1.16667 1.16667"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f724c334-9a4c-4fc3-a8af-b44799e00901"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-11134.7 52.6464 10810.1"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="98836536-3669-49e5-90c0-955c3544a5f2"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-10196 54.6464 10498.8"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="54eb0d12-ed3a-4e57-8f00-56da8c72377f"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-9618.05 55.6464 9728.98"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f5e66d3b-1fda-436f-81a5-49cc9a138e36"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-7518.35 55.6464 8353.63"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7258f282-95ae-477d-bf4e-66be120a06cd"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-6546.74 54.6464 7452.58"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1151dbea-f991-4439-ac8d-069f3111f065"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-5320.01 54.6464 7502.33"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7cf1e903-ccba-4f73-9ef3-b90029c42e76"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-4197 53.6464 6906"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="63e60c30-fda9-4fbb-a3e5-53d55ab9902b"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-3672.56 58.4377 5086.45"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="558303db-f155-423e-8923-8f17ae060fc7"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-4489.98 56.2421 5122.33"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2a1fe44e-ff7a-4af9-a34e-3a5d9098d183"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-5046.46 62.4168 4492.62"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="45f98605-250f-428f-bb0e-c032e282928a"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-5923.61 55.6464 4220.38"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a9a09da5-2513-41d4-8fbd-473b0979d34b"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-5972.89 67.4793 1864.31"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="fc242f92-4cce-4eea-9b8f-373214c32229"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-5608.57 100.553 1130.87"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="eda14974-3a9c-4583-b86d-7e63122f6b3f"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-4799.66 105.346 777.388"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="4e810dd7-ff90-4f90-bcad-0b14ed575693"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-2665 93.3464 -1012.95"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6cf59831-382f-4e16-adc9-e192c8463d31"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-1944.1 93.3464 -1315.58"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9365e535-dd94-4e4b-90b0-91859b7a2358"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-1178.47 96.3464 -1298.87"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a150dbb2-8805-4d50-8fdd-024d7db2626f"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_明王秘境_方向雾紫"/>
+    <Property name="position" value="-400 -233.183 -5141"/>
+    <Property name="orientation" value="0.981552 0 -0.191185 0"/>
+    <Property name="scale" value="2.07143 2.07143 2.07143"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0276fd4a-d3b4-4ed4-8144-d509224d04c1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_血管01.mesh"/>
+    <Property name="position" value="-54.0928 -803.41 -4761.57"/>
+    <Property name="orientation" value="0.852508 -0.486357 0.0770237 -0.175511"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a58238be-cbc8-4ece-98e1-021ba617140f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_引路莲灯.mesh"/>
+    <Property name="position" value="-11620.7 -31.7 11624.1"/>
+    <Property name="orientation" value="0.121909 0 -0.992542 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f98653c7-23a6-405c-83ca-557d939feaed"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-11626 52.6464 11629.2"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="692868a4-bca1-485d-a9d3-02fd64e05f32"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.125 0 0.75"/>
+    <Property name="position" value="-600 524.639 -3188.98"/>
+    <Property name="range" value="3000"/>
+    <Property name="uuid" value="da8fc621-25b8-45ad-b9f5-75ed706b6ff2"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-492.115 -119.031 -6442.48"/>
+    <Property name="orientation" value="0.999961 5.24451e-008 0.00885282 -2.6077e-008"/>
+    <Property name="scale" value="26.5025 26.5025 26.5025"/>
+    <Property name="diffuse" value="0.751112 0 0.866667 1"/>
+    <Property name="intensity" value="2"/>
+    <Property name="end brightness" value="0.8"/>
+    <Property name="uuid" value="261bfddb-9c45-4b55-9fa3-602b55a31c64"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="珍兽20140520美人鱼珍兽_自身特效_泛光Lv"/>
+    <Property name="position" value="-1601.75 -630.275 -6019.12"/>
+    <Property name="scale" value="24 24 24"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="313e4e1b-bae3-425c-8f6b-0032bf7ade90"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-2437.39 608.012 -4576.87"/>
+    <Property name="orientation" value="0.832559 0 0.553932 0"/>
+    <Property name="scale" value="36.0434 21.202 21.202"/>
+    <Property name="diffuse" value="0.0324 0.81 0.49896 1"/>
+    <Property name="end brightness" value="0.8"/>
+    <Property name="uuid" value="387230ac-ef4e-4d50-8d25-7e17fc7b5411"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yanjiangwuqi"/>
+    <Property name="position" value="-1733.42 105.457 -2113.91"/>
+    <Property name="orientation" value="1 0 3.72529e-009 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6e9ebcfc-3f02-48d8-970f-d97367580c6a"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yanjiangwuqi"/>
+    <Property name="position" value="215.185 77.3893 -4676.86"/>
+    <Property name="orientation" value="1 0 -5.58794e-009 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d5b9533c-0316-4875-8a07-9f50c319d432"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_萤火光圈"/>
+    <Property name="position" value="-9211.81 -20.3349 8321.29"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="65cc07f0-222f-43c2-9813-74186591c17b"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_路线流光"/>
+    <Property name="position" value="-10950.6 -17.5196 11390.2"/>
+    <Property name="orientation" value="0.954995 0 -0.296615 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9f7f319d-8b2b-4752-bceb-e34d57a00c0a"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_路线流光"/>
+    <Property name="position" value="-6172.21 -10.7529 8097"/>
+    <Property name="orientation" value="0.880031 0 -0.474904 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="08972a25-3071-4ba9-87cb-a717c01ed36c"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_路线流光"/>
+    <Property name="position" value="-4331.64 -17.1569 4490.12"/>
+    <Property name="orientation" value="0.782691 0 0.622402 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="604758f3-f55a-4926-ab4d-89f26c24fdb4"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-682.061 5.96455 -3057.29"/>
+    <Property name="orientation" value="0.758504 0 0.651667 0"/>
+    <Property name="scale" value="27.04 0.704167 27.04"/>
+    <Property name="diffuse" value="0.162295 0.198181 0.88 1"/>
+    <Property name="intensity" value="0.6"/>
+    <Property name="end brightness" value="0.8"/>
+    <Property name="uuid" value="a96b7ce3-37e5-42f7-82ff-43f69ad766e0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_萤火光圈"/>
+    <Property name="position" value="-2164.03 -16.2755 6319.54"/>
+    <Property name="orientation" value="0.935442 0 -0.353483 0"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="671f030f-958d-4a6a-a567-98f37ef69fad"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_萤火光圈"/>
+    <Property name="position" value="-7118.6 -25.4526 2855.62"/>
+    <Property name="orientation" value="0.935442 0 -0.353483 0"/>
+    <Property name="scale" value="0.736842 0.736842 0.736842"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5e973403-84cc-4ef3-8bb0-a3c4af34fdfb"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_路线流光"/>
+    <Property name="position" value="-5400 -9.6804 1800"/>
+    <Property name="orientation" value="0.972145 0 -0.234381 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="b928c9ed-5e6b-4afa-adb7-4705379812bd"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_路线流光"/>
+    <Property name="position" value="-2200 0 -700"/>
+    <Property name="orientation" value="0.923151 0 -0.384436 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d131a547-c39c-4802-92b8-85c6c8ffc46f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新雁门关/新雁门关_长城石灯02.mesh"/>
+    <Property name="position" value="-2423.45 -32.7001 5165.92"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.800002 0.8 0.800002"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="3caacbf2-c449-4e00-983a-c1a1d1f861a9"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="场景_火光晕06"/>
+    <Property name="position" value="-2427.43 93.945 5168.87"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5dbe3745-ac11-4da8-9f43-62307b7635a5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="pbr_cj_园林_萤火虫01"/>
+    <Property name="position" value="-2420.29 -9.5143 5166.53"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cf545994-1dd7-42e0-916f-d5ea4fbb3f9b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_05.mesh"/>
+    <Property name="position" value="-6807.29 -40.2156 3695.37"/>
+    <Property name="orientation" value="0.820196 0.0758553 0.566945 -0.00950013"/>
+    <Property name="scale" value="0.615367 0.615385 0.615367"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="982fc006-97fd-4b9f-9237-3ed71d16f1ba"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_妖塔_方向雾_青"/>
+    <Property name="position" value="-3400 -32.7 -700"/>
+    <Property name="orientation" value="-0.230078 0 -0.97317 0"/>
+    <Property name="scale" value="2.68808 2.68808 2.68808"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ed6be537-d8d1-4fbe-815b-732e99fe51ce"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_妖塔_方向雾_青"/>
+    <Property name="position" value="-1000 0 -6000"/>
+    <Property name="orientation" value="0.442 0 -0.897013 0"/>
+    <Property name="scale" value="2.68808 2.68808 2.68808"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7a2925a0-dfa7-4605-acdb-e9dcf9757d22"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_妖塔_方向雾_青"/>
+    <Property name="position" value="-9400 -32.7 2500"/>
+    <Property name="orientation" value="-0.579502 0 -0.814968 0"/>
+    <Property name="scale" value="2.68808 2.68808 2.68808"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="ceb6d008-e9c8-48cd-bd1f-f88fe1b1f9af"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="289.178 53.1408 -1919.08"/>
+    <Property name="orientation" value="0.969286 1.53396e-007 0.245913 3.87171e-007"/>
+    <Property name="scale" value="0.857145 0.714287 0.785716"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="433e9c9f-e0dc-4894-a307-d00e4f68cb8b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="-410.074 46.0565 -1541.46"/>
+    <Property name="orientation" value="0.0494742 0.00732371 -0.998739 0.000362069"/>
+    <Property name="scale" value="0.829717 0.476191 0.675325"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e6c1baf9-9753-4720-88e5-a44ecb274b92"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="-1762.29 34.0829 -1957.69"/>
+    <Property name="orientation" value="0.937138 -1.23176e-006 -0.348966 -8.83279e-007"/>
+    <Property name="scale" value="0.916669 0.595239 0.654763"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="812a28f7-4931-4da2-9e98-d8273f0f1579"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="831.913 37.1353 -2397.89"/>
+    <Property name="orientation" value="0.88771 2.54539e-008 0.460398 -4.73144e-008"/>
+    <Property name="scale" value="1.1 0.714287 0.844157"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1403a739-d23e-425a-9ff6-d081aa67cc42"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="-2212.88 18.8068 -2803.06"/>
+    <Property name="orientation" value="0.746017 5.32734e-008 -0.66592 6.96174e-009"/>
+    <Property name="scale" value="1.1 0.714287 0.928573"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="80d7651a-396d-4791-846e-606f40c34fa4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="-2244.76 6.4693 -3807.19"/>
+    <Property name="orientation" value="0.451033 0.000118469 -0.892497 -4.65787e-005"/>
+    <Property name="scale" value="0.912689 0.571429 0.742858"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="f11018a5-18ed-4345-9b43-d41c5a0c63aa"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="913.156 47.6835 -3799.21"/>
+    <Property name="orientation" value="-0.551075 -0.0141388 -0.834042 0.0217018"/>
+    <Property name="scale" value="0.836631 0.476191 0.680953"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a0d4752c-ffac-4996-8e43-6cf481b33b4e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="-1210.66 27.7116 -1730.52"/>
+    <Property name="orientation" value="-0.992941 -0.000258916 0.118495 -0.00182063"/>
+    <Property name="scale" value="0.898861 0.476191 0.817144"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e74672e9-fab3-4a3b-904c-9d57315b2c72"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管01.mesh"/>
+    <Property name="position" value="639.042 -6.26859 -4539.51"/>
+    <Property name="orientation" value="0.964446 0.0415474 0.0318466 -0.258978"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="bacc5085-b747-4cbc-bac3-074930071932"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管02.mesh"/>
+    <Property name="position" value="330.012 -3.38651 -4568.87"/>
+    <Property name="orientation" value="0.876241 -0.130946 -0.463738 0.00434378"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="54b84ab9-98d3-4a12-8941-f716561ac558"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管01.mesh"/>
+    <Property name="position" value="163.308 14.5831 -4768.47"/>
+    <Property name="orientation" value="0.894043 0.0117221 -0.406832 -0.187258"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="35f861dc-6a31-4af5-ae6f-85e9e63c96e6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管01.mesh"/>
+    <Property name="position" value="-1634.21 -5.2635 -4882.01"/>
+    <Property name="orientation" value="0.907599 -0.127754 0.357968 0.178379"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="860f2bee-c8b1-4148-b5e2-ff2ab39eff3f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管01.mesh"/>
+    <Property name="position" value="-2113.67 -56.7598 -4388.77"/>
+    <Property name="orientation" value="0.977222 -0.202737 0.0544735 0.0316481"/>
+    <Property name="scale" value="1.8 1.8 1.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="191fa434-6f64-42b8-833b-7e1b4efed646"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管02.mesh"/>
+    <Property name="position" value="968.77 -40.6837 -4132.61"/>
+    <Property name="orientation" value="0.94019 -0.326409 0.0660703 -0.0716968"/>
+    <Property name="scale" value="2.4 2.4 2.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="1c31e726-24cf-4920-bee0-d1d65aabe02d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管01.mesh"/>
+    <Property name="position" value="-2430.19 -63.0272 -2990.6"/>
+    <Property name="orientation" value="0.527065 -0.158884 0.794868 0.255303"/>
+    <Property name="scale" value="3.6 3 3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="475de2be-56da-4e51-aab4-8d0093425a33"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管02.mesh"/>
+    <Property name="position" value="-2172.86 -58.2793 -2268.46"/>
+    <Property name="orientation" value="0.648389 -0.344358 0.659218 0.162681"/>
+    <Property name="scale" value="4 4 4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5aefcffe-413d-4eba-8862-d917ee0e5886"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管01.mesh"/>
+    <Property name="position" value="704.926 -4.05946 -2454.87"/>
+    <Property name="orientation" value="0.667747 -0.197748 -0.701444 -0.151645"/>
+    <Property name="scale" value="2.3 2.3 2.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d3605f27-863c-413d-8125-99e001e5d357"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管02.mesh"/>
+    <Property name="position" value="1179.19 -0.0144154 -2763.5"/>
+    <Property name="orientation" value="0.51833 -0.00307342 -0.841973 -0.149836"/>
+    <Property name="scale" value="2.28 2.28 2.28"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="11664aac-0832-448f-b371-ddbc4c237cc4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管01.mesh"/>
+    <Property name="position" value="-750.326 -109.885 -5169.12"/>
+    <Property name="orientation" value="0.751041 0.156486 0.264782 0.584273"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d8b2917a-9ad7-441c-b844-7c9760a7b6a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管02.mesh"/>
+    <Property name="position" value="-186.616 -162.281 -5268"/>
+    <Property name="orientation" value="0.753712 -0.0038435 0.433348 0.494104"/>
+    <Property name="scale" value="1.9 1.9 1.9"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2569398d-1e22-4b76-9078-decc56bd17bc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_毛细血管02.mesh"/>
+    <Property name="position" value="-1267.74 -50.528 -5060.24"/>
+    <Property name="orientation" value="0.916638 0.00983798 0.25712 0.305898"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="9fec1d8a-a591-4873-b28c-ccb2fc3b4396"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_水帘洞金箍石台.mesh"/>
+    <Property name="position" value="-9127.71 -32.7 8201.63"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2df93e23-9178-45ae-94f1-9abb81302b4e"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_梦境流光01"/>
+    <Property name="position" value="-9435.52 -32.5535 7053.86"/>
+    <Property name="orientation" value="0.999994 0 0.00358833 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="431c8569-82fc-4964-a039-231be3b363c7"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_梦境流光01"/>
+    <Property name="position" value="-1808.4 -32.7 6100"/>
+    <Property name="orientation" value="0.752466 0 -0.658632 0"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="70990d49-eb18-4839-99b3-97d9b35bfe8c"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-5048.84 -21.6523 4493.36"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="caf5150d-8f5d-4744-ac3e-3eabe91f3e27"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-11626 -23.7 11622"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a215b629-fcb8-43a5-ace3-93e5059e1ee6"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-11133 -23.7 10808"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="32d3aaa3-5867-485b-8e80-ad1e98630377"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-10197 -21.7 10499"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="cf88fef3-e5f3-4c19-8237-2b728517889b"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-9616 -23.7 9729"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="dc6e1241-5ecb-468a-ad8b-6d4e21ded426"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-7516 -23.7 8353"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="7fc17929-2302-442f-a125-a73ac178b8e1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-6545 -23.7 7451"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="daf29982-2a81-4012-a62b-df913f2feb33"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-5320 -23.7 7501"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="d82e6e6c-45b6-4837-a601-4beb8d856da4"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-4199 -23.7 6906"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e5a13898-86af-4b08-b65f-904a391dc1da"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-3674 -20.008 5088"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="5e34ff11-1443-4ab9-8308-a55b97feaa0e"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-4493 -22.5933 5121"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="6f17f841-55ee-4b83-8edc-59cd5bd2f565"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-5921 -23.7 4222"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="12007590-5c58-4303-89bb-749c58d39c5c"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-5975 -16.5611 1866"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="421908f5-a5b2-447d-86cb-02aa95505b7a"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-5604 1.79685 1133"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="920fa25f-acf1-4f8c-adac-29cf7eb67ba7"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-4801 9.00004 781"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="e10bac62-8d0b-4294-af8a-dfe52fce1ab0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-2666 9.00004 -1010"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="48d54b2d-bb7c-4de5-9940-c718d32c956f"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-1945 9.00004 -1320"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="16d7e586-cc28-44fb-8d94-49d193cc19b5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_引路莲灯涟漪"/>
+    <Property name="position" value="-1181.07 9.81917 -1296.8"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="0cbf6963-5c98-420c-ba41-145b257b7ff6"/>
+  </Object>
+
+  <Object type="FakeLight">
+    <Property name="position" value="-569.438 -55.7101 -4832.88"/>
+    <Property name="orientation" value="0.757697 -0.0349949 0.650973 -0.0300658"/>
+    <Property name="scale" value="15.7733 0.9802 12.2909"/>
+    <Property name="diffuse" value="1 0.4 0.987629 1"/>
+    <Property name="intensity" value="0.6"/>
+    <Property name="size" value="1.7"/>
+    <Property name="end brightness" value="0.8"/>
+    <Property name="uuid" value="248d7bdc-ac35-4ddc-9946-e37ebfdfa2d6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大话西游/大话西游_皮膜封边.mesh"/>
+    <Property name="position" value="1333.46 23.8229 -3080.47"/>
+    <Property name="orientation" value="-0.699637 -0.0325067 0.713636 -0.0137071"/>
+    <Property name="scale" value="0.911243 0.714287 0.602969"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="2669ce6b-9682-439e-9fd2-d6ff5e5e7a5f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/昔日雁门_枯树灌木.mesh"/>
+    <Property name="position" value="-7162.13 -677.204 3721.17"/>
+    <Property name="orientation" value="0.996986 0 -0.0777926 0"/>
+    <Property name="scale" value="3.2 3.2 3.2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="521dba08-6d9a-4307-910d-3208cc516e7c"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.1248 0.6708 0.78"/>
+    <Property name="position" value="-7211.76 582.068 4078.08"/>
+    <Property name="range" value="1500"/>
+    <Property name="uuid" value="94e5474d-59de-4510-83c3-087a7b89caf0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_明王秘境_方向雾紫"/>
+    <Property name="position" value="-2493.48 235.059 -3120.44"/>
+    <Property name="orientation" value="0.77905 0 -0.626956 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="97f64328-46d8-42fc-97bb-9f520d599357"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="yanjiangwuqi"/>
+    <Property name="position" value="-1118.46 40.4295 -4512.21"/>
+    <Property name="orientation" value="0.999758 0 0.0219792 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a3b78d66-77b0-417c-b360-218d143c94f3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="cj_明王秘境_方向雾紫"/>
+    <Property name="position" value="600 258.292 -2700"/>
+    <Property name="orientation" value="0.505203 0 -0.862993 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="88a99465-d265-41c1-a14f-c503ab81e15d"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_大话西游_心脏单人本金箍"/>
+    <Property name="position" value="-9121.82 -29 8209.18"/>
+    <Property name="orientation" value="0.999785 0.018215 0.000181 0.0099347"/>
+    <Property name="scale" value="0.95 0.95 0.95"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="uuid" value="a01c122e-d5f4-40b6-94ab-187039043c02"/>
+  </Object>
+
+  <Object name="Enviroment" type="HierarchyNode">
+    <Property name="uuid" value="a65ad93b-c220-4871-8208-c90508dd796e"/>
+    <Property name="attached objects" value="1bc7a29f-5a4b-4413-b2f3-279ddaf3a495;f0df63fb-4a36-410d-8bc2-88b2f8df5a32"/>
+  </Object>
+
+  <Object name="Light" type="HierarchyNode">
+    <Property name="uuid" value="423899fd-ddc0-404d-b5f8-60fbfb8a6024"/>
+    <Property name="attached objects" value="5b8b3afc-5b33-40b9-a178-eed60d17d3d4;cdf99bd0-260a-45e4-a094-45ed896f874c;d7f3d135-70e2-44b9-96ed-88b7f09ba223;da8fc621-25b8-45ad-b9f5-75ed706b6ff2;94e5474d-59de-4510-83c3-087a7b89caf0"/>
+  </Object>
+
+  <Object name="SceneConfig" type="HierarchyNode">
+    <Property name="uuid" value="b9cb3791-82f0-45a8-981d-ffa62e32c0e0"/>
+    <Property name="attached objects" value="f6cde26f-e518-4f35-9f18-fbdc053f6a46"/>
+  </Object>
+
+  <Object name="EffectObject" type="HierarchyNode">
+    <Property name="uuid" value="f83b79c0-1c3a-44a7-ad68-9481cf124d1a"/>
+    <Property name="attached objects" value="960abc8a-a545-40b8-9bfe-c5eb7dfc33b9;a080d7f8-4030-46e8-8748-9ca260882c6f;f94470a3-b895-41f5-8496-9a35368a3615;e3415006-c234-454b-a35c-5021801204c7;726087e1-5796-42c8-b8da-7b398d2bb6eb;e9366457-9e9c-4428-9fb0-e8ef183b481e;d6f95026-a09b-46f9-9ec8-2d4be077f8c6;11866dc0-fc3a-4df3-a294-cde7174b3fe5;52fe645c-1528-4fbc-8bde-41e4ff7c098f;e42a63cf-8b26-4e12-81eb-86fb5b6048f6;8eee510f-2feb-4634-acf8-e7aa9693a79d;dcb943ae-8ee4-4c7c-973c-2bc805c03c9a;20b46569-aecd-4bbb-950c-f48e69c742d0;98836536-3669-49e5-90c0-955c3544a5f2;54eb0d12-ed3a-4e57-8f00-56da8c72377f;f5e66d3b-1fda-436f-81a5-49cc9a138e36;7258f282-95ae-477d-bf4e-66be120a06cd;1151dbea-f991-4439-ac8d-069f3111f065;7cf1e903-ccba-4f73-9ef3-b90029c42e76;63e60c30-fda9-4fbb-a3e5-53d55ab9902b;558303db-f155-423e-8923-8f17ae060fc7;2a1fe44e-ff7a-4af9-a34e-3a5d9098d183;45f98605-250f-428f-bb0e-c032e282928a;a9a09da5-2513-41d4-8fbd-473b0979d34b;fc242f92-4cce-4eea-9b8f-373214c32229;eda14974-3a9c-4583-b86d-7e63122f6b3f;4e810dd7-ff90-4f90-bcad-0b14ed575693;6cf59831-382f-4e16-adc9-e192c8463d31;9365e535-dd94-4e4b-90b0-91859b7a2358;a150dbb2-8805-4d50-8fdd-024d7db2626f;0276fd4a-d3b4-4ed4-8144-d509224d04c1;692868a4-bca1-485d-a9d3-02fd64e05f32;313e4e1b-bae3-425c-8f6b-0032bf7ade90;6e9ebcfc-3f02-48d8-970f-d97367580c6a;d5b9533c-0316-4875-8a07-9f50c319d432;65cc07f0-222f-43c2-9813-74186591c17b;9f7f319d-8b2b-4752-bceb-e34d57a00c0a;08972a25-3071-4ba9-87cb-a717c01ed36c;604758f3-f55a-4926-ab4d-89f26c24fdb4;671f030f-958d-4a6a-a567-98f37ef69fad;5e973403-84cc-4ef3-8bb0-a3c4af34fdfb;b928c9ed-5e6b-4afa-adb7-4705379812bd;d131a547-c39c-4802-92b8-85c6c8ffc46f;5dbe3745-ac11-4da8-9f43-62307b7635a5;cf545994-1dd7-42e0-916f-d5ea4fbb3f9b;ed6be537-d8d1-4fbe-815b-732e99fe51ce;7a2925a0-dfa7-4605-acdb-e9dcf9757d22;ceb6d008-e9c8-48cd-bd1f-f88fe1b1f9af;431c8569-82fc-4964-a039-231be3b363c7;70990d49-eb18-4839-99b3-97d9b35bfe8c;caf5150d-8f5d-4744-ac3e-3eabe91f3e27;a215b629-fcb8-43a5-ace3-93e5059e1ee6;32d3aaa3-5867-485b-8e80-ad1e98630377;cf88fef3-e5f3-4c19-8237-2b728517889b;dc6e1241-5ecb-468a-ad8b-6d4e21ded426;7fc17929-2302-442f-a125-a73ac178b8e1;daf29982-2a81-4012-a62b-df913f2feb33;d82e6e6c-45b6-4837-a601-4beb8d856da4;e5a13898-86af-4b08-b65f-904a391dc1da;5e34ff11-1443-4ab9-8308-a55b97feaa0e;6f17f841-55ee-4b83-8edc-59cd5bd2f565;12007590-5c58-4303-89bb-749c58d39c5c;421908f5-a5b2-447d-86cb-02aa95505b7a;920fa25f-acf1-4f8c-adac-29cf7eb67ba7;e10bac62-8d0b-4294-af8a-dfe52fce1ab0;48d54b2d-bb7c-4de5-9940-c718d32c956f;16d7e586-cc28-44fb-8d94-49d193cc19b5;0cbf6963-5c98-420c-ba41-145b257b7ff6;97f64328-46d8-42fc-97bb-9f520d599357;a3b78d66-77b0-417c-b360-218d143c94f3;88a99465-d265-41c1-a14f-c503ab81e15d;a01c122e-d5f4-40b6-94ab-187039043c02"/>
+  </Object>
+
+  <Object name="StaticObject" type="HierarchyNode">
+    <Property name="uuid" value="23cd4f85-55e4-43be-ad26-870798896996"/>
+    <Property name="position" value="-100 0 -2300"/>
+    <Property name="attached objects" value="665a1749-4588-4bb5-a8e1-1b6a09a09616;b35abb22-450a-430f-b221-a5b90c89167e;e393d465-9365-4cc6-9210-950efc8fb78f;04c2f55b-f5d0-4a02-a9d1-3aa5097ab79c;366f4d4b-4121-4cb3-88f3-39102eab3606;96daf6fe-fb42-4aff-825d-f5693f6ed722;ebbc2a45-1f3a-4313-81b4-1352d3e33b79;adc733b2-338f-449d-b452-53815993b4c0;4d6abd14-f916-428a-a775-60f2680b983e;2be2b520-1b09-48d9-80b6-4ec8ef15264b;04a40a4f-5c73-4edc-9b88-a59f44e3be9b;e735e23c-71cd-4142-89c9-e6d8a58bc59c;ff106f2e-8cc7-4d1a-89e4-35af492f17a3;dffc07b9-f10d-4525-916c-fb889660bd84;63c07cfa-8377-4eda-a2f7-68ed8e5a052b;b0a5772f-4d19-4bc7-937c-c7c5542c721f;3abb236f-27d9-4814-8773-2558f82a66d0;83b720ee-9731-4a2f-ab18-a0926640fbae;11fd9800-c016-461b-b54a-27e02a65c9b7;e60abd28-aa66-4359-a13a-fa1ffe915e00;98a0a53c-7d8a-46ab-9709-58288e9f00b3;2122561d-4155-432a-8934-110d4e0e9fbf;855363cd-7b2c-4233-9acb-87a62f17f5d9;48718019-4e06-4cf1-b806-d0d22f0b27b9;049b74a4-cc2d-449f-878b-d38338ba2d90;0de94003-321a-44fa-8887-29938173bcc5;1f15d113-5102-407c-9889-17aa3cfb3a85;411fab05-e592-4885-8c1b-20d92af808cb;c5e86aa9-fec8-4aef-8c70-c9c7c157e35c;b2a83471-673f-49bf-bea7-c38138bfdf1b;7c29c572-a9c4-42bb-8945-d769798bd4b9;8501a109-1e57-4fe0-80ce-f7fd2ceabc97;6d9374d0-facb-4bd8-aa9a-289b914e92a4;82b2cb03-8a3c-4a6d-a795-b2f438b96add;99e2acb5-5347-4803-8641-311bca046019;24581572-e253-4843-8dd2-80eeea93765d;f7046f3e-617c-44fa-b094-b67f58aa8de3;6458fadc-3425-4964-b5c4-a13fedcc19e3;60255593-5a67-4a77-b5ba-f2c17bf4f2f3;ab336047-1019-4612-89cb-f61c7235df85;eefa6cee-e7a7-401c-aeb0-52deb27dcde6;b96ef686-5e23-4e14-a4fe-ab9dd44d83d9;cbf430c8-2f2f-4e11-ac9a-e1072bdb2db9;bbb2e503-8b6d-4370-9351-5b0c58d5433d;fc945981-8a38-4b24-9fc2-9b678dec1cd2;40755800-7de9-483c-bc99-0928f03fd58a;dadaa2fb-1786-436e-8a45-472a39802346;02b20d9f-bb1e-4719-bbc8-9fb7b6f971f6;c5ce19ca-034c-4660-8c61-f1c2e0ac13e2;0bdee34e-8cac-4d80-9d74-b0040854a53d;60f4161e-df7a-4d2a-8caa-4de68165dae1;c2ad0ac8-24ad-4c06-9cc3-1c3c30969da6;8b0e6f0e-e92b-4860-baf5-26753c68c316;7f50d074-c080-4b57-bbd5-3cf8666de1ef;bf3ff219-fa9d-48c3-9d13-46fdfcd7c075;b541eac0-2334-403b-a49a-ba835fcaf35b;d99116e2-2c48-47d9-8ad1-a734f8176190;7776eb82-78b4-4366-b9ca-a1e1d26043bd;9227597a-f221-4749-9486-fd98a1325f04;37e761b2-bba7-4d0f-8dd7-fb9b91396af2;d8975d49-fc57-45c1-b3c8-7a911ef6a06a;9ac65332-3d8a-4b59-8261-646ca0378c11;31cce12c-5a83-4549-8cc0-fcad79dc357b;cf9092cf-2e96-4414-97fd-c1bf48e2659d;bd4ab3ac-8c53-4474-8ad1-143781c3269e;33f6d948-7ff3-43b6-915a-5b9e382651ef;c850d276-c055-4a7d-92ea-d61ea9210e86;5f67d8b2-8e51-4aa8-8b05-3bcdb19d09e1;be6140e8-cbde-4e6f-9ea2-34be1a8305e5;1ef8be9d-cc23-443e-b56e-3c6f5384e025;6925863b-3ac6-4073-9319-9d538f5949e2;11019c36-16ec-45a3-827a-d17f45feb8c8;ef40af9e-8289-482e-abcd-5467ce5b475e;ecb5d190-8503-4925-be33-5e6b5602d55c;f724c334-9a4c-4fc3-a8af-b44799e00901;a58238be-cbc8-4ece-98e1-021ba617140f;f98653c7-23a6-405c-83ca-557d939feaed;3caacbf2-c449-4e00-983a-c1a1d1f861a9;982fc006-97fd-4b9f-9237-3ed71d16f1ba;433e9c9f-e0dc-4894-a307-d00e4f68cb8b;e6c1baf9-9753-4720-88e5-a44ecb274b92;812a28f7-4931-4da2-9e98-d8273f0f1579;1403a739-d23e-425a-9ff6-d081aa67cc42;80d7651a-396d-4791-846e-606f40c34fa4;f11018a5-18ed-4345-9b43-d41c5a0c63aa;a0d4752c-ffac-4996-8e43-6cf481b33b4e;e74672e9-fab3-4a3b-904c-9d57315b2c72;bacc5085-b747-4cbc-bac3-074930071932;54b84ab9-98d3-4a12-8941-f716561ac558;35f861dc-6a31-4af5-ae6f-85e9e63c96e6;860f2bee-c8b1-4148-b5e2-ff2ab39eff3f;191fa434-6f64-42b8-833b-7e1b4efed646;1c31e726-24cf-4920-bee0-d1d65aabe02d;475de2be-56da-4e51-aab4-8d0093425a33;5aefcffe-413d-4eba-8862-d917ee0e5886;d3605f27-863c-413d-8125-99e001e5d357;11664aac-0832-448f-b371-ddbc4c237cc4;d8b2917a-9ad7-441c-b844-7c9760a7b6a4;2569398d-1e22-4b76-9078-decc56bd17bc;9fec1d8a-a591-4873-b28c-ccb2fc3b4396;2df93e23-9178-45ae-94f1-9abb81302b4e;2669ce6b-9682-439e-9fd2-d6ff5e5e7a5f;521dba08-6d9a-4307-910d-3208cc516e7c"/>
+  </Object>
+
+  <Object name="FakeLight" type="HierarchyNode">
+    <Property name="uuid" value="aeb4de89-fe20-4740-b38c-a0c72c094fb4"/>
+    <Property name="attached objects" value="656b5cbf-0d05-47d7-bc6a-fafdbf3b008d;f5f42025-cdc9-4342-97a9-f4ed1edaad9b;fa59e456-f347-457f-917f-15ae7bfc3580;261bfddb-9c45-4b55-9fa3-602b55a31c64;387230ac-ef4e-4d50-8d25-7e17fc7b5411;a96b7ce3-37e5-42f7-82ff-43f69ad766e0;248d7bdc-ac35-4ddc-9946-e37ebfdfa2d6"/>
+  </Object>
+
+</Scene>

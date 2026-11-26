@@ -1,0 +1,2448 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="zijinkuafu_xiuxi">
+
+  <Terrain filename="zijinkuafu_xiuxi.Terrain"/>
+
+  <SkySphere enabled="true" filename="zijinkuafu_xiuxi.skysphere" objectname="#FairySkySphere"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.137255 0.0784314 0.00784314"/>
+    <Property name="background" value="0.324372 0.169749 0.014566"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.324372 0.169749 0.014566"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="6000"/>
+    <Property name="uuid" value="d6cbf489-1b2d-41be-9a07-e4038f1b8bb1"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.666667 0.286275 0.121569"/>
+    <Property name="specular" value="0.427451 0.411765 0.101961"/>
+    <Property name="position" value="0 0 3"/>
+    <Property name="direction" value="-0.215894 -0.49823 -0.353712"/>
+    <Property name="cast shadows" value="true"/>
+    <Property name="uuid" value="79fa52fc-f540-4d66-8834-fa532c724807"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.109804 0.192157 0.054902"/>
+    <Property name="direction" value="0.266225 -0.326473 0.510917"/>
+    <Property name="uuid" value="b9301059-dbcd-46b0-b7f7-a9b47badc822"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2480.88 0 1143.87"/>
+    <Property name="uuid" value="37e0ba09-0030-42c6-8a2c-921fd3e3a0c9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2480.88 0 843.87"/>
+    <Property name="uuid" value="6c6b2915-72ab-4f01-a727-98ea5eba8b52"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="800 600 1500"/>
+    <Property name="uuid" value="7dd716ec-0f55-4ed6-bc59-d5843df1958c"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="807 927 1495"/>
+    <Property name="uuid" value="4fac5193-ed62-428f-b7e1-ae3c11a19d0f"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="807 927 1495"/>
+    <Property name="uuid" value="cd1f783a-c6a7-400a-9946-f0156c7cef11"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="2093 473 2105"/>
+    <Property name="uuid" value="bc0df37d-4339-4b98-865c-ec92f656172d"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="2100 800 2100"/>
+    <Property name="uuid" value="43899c46-138f-4db1-85c9-0197d6d27cca"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="2100 800 2100"/>
+    <Property name="uuid" value="caa863d4-5e8c-4c4e-8edd-4ca747012d79"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="2300 1000 -1300"/>
+    <Property name="uuid" value="7ffd429d-375b-4706-bd0c-5eb6048a1ca0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="2300 1000 -1300"/>
+    <Property name="uuid" value="95cd1f0c-38e9-4040-9c6b-c7d674fe70e7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="2293 673 -1295"/>
+    <Property name="uuid" value="eecbf7d6-cb60-4add-97f3-771e11de1fff"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="793 573 -1395"/>
+    <Property name="uuid" value="14adfec5-ada5-4ace-833c-e090e963eea6"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="800 900 -1400"/>
+    <Property name="uuid" value="adc34aab-df6f-4f83-a8cb-2703bc8e18ed"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="800 900 -1400"/>
+    <Property name="uuid" value="e1872919-803a-4062-96e1-aabdeff2bde1"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-793 1027 -1338.69"/>
+    <Property name="uuid" value="9cf24960-8dac-4a91-9e99-abba2258ccd4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-800 700 -1333.69"/>
+    <Property name="uuid" value="b05cc4e3-5296-485e-b8e1-3ffb71406af5"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-793 1027 -1338.69"/>
+    <Property name="uuid" value="ceeb4ea6-d004-404d-9948-e53d35f52ad2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-2107 373 205"/>
+    <Property name="uuid" value="48b05d07-9522-43dd-8ce8-526ce0f0804d"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-2097 695 201"/>
+    <Property name="uuid" value="eb53bd98-6876-43cb-bd29-a8f56b8768ab"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-2097 695 201"/>
+    <Property name="uuid" value="9d5d4863-9032-4e25-b808-468986ae84ab"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-2093 727 1901"/>
+    <Property name="uuid" value="d913b3e5-c2c0-4d48-a118-ebc700ba0a09"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-2093 727 1901"/>
+    <Property name="uuid" value="067e170b-657f-4529-9077-14222dfb73b2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-2100 400 1906"/>
+    <Property name="uuid" value="2a201263-70a7-4f4a-879f-6bdf2fbaa5ae"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="900 1100 399"/>
+    <Property name="uuid" value="2bf4a44c-d5d1-4876-ad71-483112ed154b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="893 773 404"/>
+    <Property name="uuid" value="275fa406-92a8-4e22-9700-48cef746cb00"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="900 1100 399"/>
+    <Property name="uuid" value="c2bd61b8-f34f-48e9-9f0e-8bc82fbff491"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-951.118 1000 400"/>
+    <Property name="uuid" value="5c2bfe86-20db-47f2-804e-3447ab04efc8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-958.118 673 405"/>
+    <Property name="uuid" value="141a588d-51ae-4ed6-a397-25143a390f44"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-951.118 1000 400"/>
+    <Property name="uuid" value="1616568c-a70d-4ccc-8fb0-4337ef0bbaac"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-900 900 1500"/>
+    <Property name="uuid" value="0225cfde-255e-431d-aab8-d0cf2143f0e3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-907 573 1505"/>
+    <Property name="uuid" value="5dc5864f-acfe-4b2c-b6eb-2bdb8615a51c"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-900 900 1500"/>
+    <Property name="uuid" value="9f76c27d-cd84-4457-a383-995822d52e8f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/小台阶边2.mesh"/>
+    <Property name="position" value="-1004 0 -2200"/>
+    <Property name="orientation" value="-5.87298e-008 0 1 0"/>
+    <Property name="uuid" value="74c7731d-be2d-4e45-ae37-9c6a1c1d6cb2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/小台阶边2.mesh"/>
+    <Property name="position" value="1000 0 -2301.98"/>
+    <Property name="orientation" value="-1 0 -1.46281e-008 0"/>
+    <Property name="uuid" value="f6401eb2-2703-4525-9565-06f8ad318f62"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/小台阶边2.mesh"/>
+    <Property name="position" value="1000 0 -1797.65"/>
+    <Property name="orientation" value="-1 0 -1.46281e-008 0"/>
+    <Property name="uuid" value="db0b1f82-5bb1-4b68-aa84-d87e9b4ce798"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/桌子凳子.mesh"/>
+    <Property name="position" value="-2555.46 0 2485.29"/>
+    <Property name="uuid" value="3b52d2c5-6300-4a50-85a8-8c8dda91d0a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="2800 0 300"/>
+    <Property name="uuid" value="352beaa7-0b0d-456c-9c4c-f825c874759d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 0 -2200"/>
+    <Property name="uuid" value="ac758519-9197-48ff-a42a-d3399022f4a0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 0 -1500"/>
+    <Property name="uuid" value="d85c0815-1728-44ec-b8d5-ad56f07a369e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 0 -800"/>
+    <Property name="uuid" value="034478f2-557d-4643-8bc8-1c07b7603439"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 0 -100"/>
+    <Property name="uuid" value="4a08ef4a-5211-4082-8f06-3c408281ee01"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 0 600"/>
+    <Property name="uuid" value="bc6eb6df-0406-446a-8519-a07f8f0c9cb6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 3.33764 1300"/>
+    <Property name="uuid" value="6b6c2347-5ddd-4a06-ab04-4de29809247f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 0.231039 2000"/>
+    <Property name="uuid" value="385f2d88-c850-47a5-9f8e-b03923424641"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 -4.17233e-006 2000"/>
+    <Property name="uuid" value="7a93a36b-c2fb-459b-b10e-95045b065d3f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2900 0 2700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="a2d235e6-991a-477f-92e2-cf13265eb977"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 0 2700"/>
+    <Property name="uuid" value="88320401-43eb-446e-85d7-d7cdb71a6f57"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="800 0 2000"/>
+    <Property name="uuid" value="9f457b2b-e061-4170-ba17-7ba33311b26d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="800 0 2700"/>
+    <Property name="orientation" value="7.16527e-008 0 -1 0"/>
+    <Property name="uuid" value="f829ec40-1e77-4e64-bc72-dab2979c1433"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="800 0 2700"/>
+    <Property name="uuid" value="32110f55-de5c-4375-bca1-5f7e83ac4cd4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-800 0 2700"/>
+    <Property name="uuid" value="285d6893-c5d0-4557-8c8f-90bcd86822bc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-800 0 2700"/>
+    <Property name="orientation" value="7.16527e-008 0 -1 0"/>
+    <Property name="uuid" value="cbbf6789-27fb-41b8-9b90-908c2a5120b7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-800 0 2000"/>
+    <Property name="uuid" value="968439e3-9cf9-447e-a57a-136f9ba2ca29"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-1500 0 2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="9e6de119-e9a0-4256-8785-8f8e98d35b41"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 -1600"/>
+    <Property name="uuid" value="8b8ef4d2-aa74-4911-9596-713f6d6f8748"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="-2800 0 200"/>
+    <Property name="orientation" value="-9.63971e-008 0 1 0"/>
+    <Property name="uuid" value="b8d1a399-2c12-424c-8d3d-c4fac014c0f9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 -2300"/>
+    <Property name="uuid" value="26527aa0-7cf4-4185-910c-89216489c3b6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 -200"/>
+    <Property name="uuid" value="f8b43a0d-5e52-489d-ab89-41b09fd37c10"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 600"/>
+    <Property name="uuid" value="5a7d7535-08db-4611-9f7d-f778f2e18c4a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 3.73811 2000"/>
+    <Property name="uuid" value="482582ed-2155-48bb-b666-e764ab11a072"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2800 0.231039 2000"/>
+    <Property name="uuid" value="5dacd115-bc5f-41af-9ed5-c6f2bf919712"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2800 -1.19209e-007 600"/>
+    <Property name="uuid" value="fcaa92c8-c3a4-46f6-9a78-7225435320ff"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2200 0 2700"/>
+    <Property name="uuid" value="ac9e37d2-d31a-4299-982f-b65cefece625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2200 0 2700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="46593c4a-3391-4258-9382-03680cca153c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="1500 0 2700"/>
+    <Property name="uuid" value="ce24cd21-9812-4d43-b603-f2de7cf7c277"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-1500 0 2700"/>
+    <Property name="uuid" value="f281d2fd-d059-45c7-9e98-0d95150d1747"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="800 0 1600"/>
+    <Property name="uuid" value="7e73c11f-21e0-493f-a6b6-8de3f640dda9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="800 0 1600"/>
+    <Property name="uuid" value="d4e4c66c-3a21-4ba4-b833-66c38fe0c3b4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-800 0 1600"/>
+    <Property name="uuid" value="8645d4f4-645d-4041-aa64-eb20bdec626f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="400 -0.000488281 2700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="228d5145-442f-4c19-bd08-ecaa50393bef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="1500 0 2700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="a24c9cb5-3cd5-4060-b745-1cda4933d7a6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 0 -1500"/>
+    <Property name="uuid" value="9b33376d-a801-4d60-a938-467d69430424"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2800 0 -2300"/>
+    <Property name="uuid" value="42b37677-effc-440b-b1c9-8ff312a7bc8c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="-2800 0 -2700"/>
+    <Property name="uuid" value="7a3d48dd-79a4-4307-938e-a98a403e188d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 -2700"/>
+    <Property name="uuid" value="d48abfc0-babd-4c04-ad26-3c6b64576937"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2000 0 -2800"/>
+    <Property name="uuid" value="86a02808-d68b-4a86-8f93-39134e1f1f6d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 0 -2800"/>
+    <Property name="uuid" value="62e95099-c3e2-401c-81fa-aa24c3bc6ad0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2000 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="8734aaca-4008-4adc-b6b0-5840c1fd0703"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-1300 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="10465b32-238d-4709-9028-34ed3d762980"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-600 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="e098342c-d4ba-4b08-aff2-47dec775ee8e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="1300 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="ab8f11f5-1003-4c16-9ae7-af214ed7449f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="1300 0 -2800"/>
+    <Property name="uuid" value="2aa2afac-2b3f-415d-b868-d902ea3253c4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="100 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="ccdc2538-853c-4f4b-ab11-6cebdbec4eef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-1300 0 -2800"/>
+    <Property name="uuid" value="be7ec43d-33df-44b0-bc57-6b9633b2ec30"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="-2400 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="d62d6b2d-ac61-4180-a595-7fb155dd548a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="-2000 0 -2800"/>
+    <Property name="uuid" value="769361bf-82ef-4a83-8214-17752b29cde9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2000 0 -2400"/>
+    <Property name="uuid" value="464a46ec-6c5e-4467-b78e-a73723e347c7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="2400 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="56ec389e-3846-40c9-8e19-0841b813e9b1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 -900"/>
+    <Property name="uuid" value="5ccaf698-fbc5-40e9-8227-f9add920a64d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="-2800 0 -200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="c9c66256-7872-482f-81a5-1fe5a8b7b812"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2400 0 -200"/>
+    <Property name="uuid" value="b6d35d7b-9d88-47fe-8adb-0abf08627264"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2400 0 600"/>
+    <Property name="uuid" value="a17d6e93-1fdf-48f4-9c88-5c84065123f5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="-2800 0 600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="1d17b206-07d1-4903-af11-5e65d3af1630"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2800 0 1300"/>
+    <Property name="uuid" value="c9f182f5-c558-4ac6-886b-051950e9d27e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 1300"/>
+    <Property name="uuid" value="01150df9-85cb-4d64-8dd1-7ccc67aa21f8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2800 0 -1600"/>
+    <Property name="uuid" value="cefe9276-4f27-460e-a206-0a77b1585c6b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2800 0 -900"/>
+    <Property name="uuid" value="9ce4a3df-bd05-4a23-b993-3c72c478f7af"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 2.82011 1300"/>
+    <Property name="uuid" value="56133529-8755-43ca-bb7c-5dea80a508f8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 0 700"/>
+    <Property name="uuid" value="29634932-2d97-476f-894b-dc8ffdeb8ef9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 0 -800"/>
+    <Property name="uuid" value="7b6b5927-8235-423d-aa1c-48e8296b7d07"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 0 -2200"/>
+    <Property name="uuid" value="a3eb6bc0-9933-4166-ab7d-72d38e81b913"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 0 -2900"/>
+    <Property name="uuid" value="5b419ddb-910b-4ec3-add1-4b5fe238e7a1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2000 0 -2800"/>
+    <Property name="uuid" value="bdb9ab12-2602-47c7-a375-218927fb0650"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2000 0 -2500"/>
+    <Property name="uuid" value="cc7566ae-8814-4544-a224-26f0ce654858"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2400 0 -100"/>
+    <Property name="uuid" value="2bf2d06c-2e50-43a6-8a0a-af99c2aa2339"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="2400 0 -100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="df7f9b2d-35cc-4dca-8ea5-cbaf8e9e3422"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2400 0.0783292 700"/>
+    <Property name="uuid" value="284f2d0a-f896-4d68-8aa7-f5678cff2db3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="2400 0.0841389 700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="01a16981-d333-4bd2-a3e7-d97389e225c6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="2000 0 -2800"/>
+    <Property name="uuid" value="2858f8ca-60a6-4cf9-9a76-ebe69309d912"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/小台阶边2.mesh"/>
+    <Property name="position" value="-1000 1 -1701.18"/>
+    <Property name="orientation" value="-5.87298e-008 0 1 0"/>
+    <Property name="uuid" value="88a40c4b-6d92-4e02-b225-2d6148c5a767"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2400 0 -344.574"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="14f98b47-f193-4255-b513-0c3af5522543"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2400 0 -644.574"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="79d0ee40-d916-4f9e-bdef-5dba6bce1a00"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2400 0 -944.574"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="796ee904-954d-4f67-8ab1-a0fd26ca2bbf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2400 0 -1244.57"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="663302cd-cf9a-4877-b4fb-ed709bc2306c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2400 0 -1544.57"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="8a49f456-ccb0-4548-a7a9-80ba02f63b17"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2400.3 0 -1631.69"/>
+    <Property name="uuid" value="08d17637-aae1-4040-bc7e-018062962126"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2400.3 0 -1331.69"/>
+    <Property name="uuid" value="31453d69-cc5e-4dc4-916a-9f41c8bb3d65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2400.3 0 -1031.69"/>
+    <Property name="uuid" value="a756fdb2-e405-42ad-913f-4d21b824e927"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2400.3 0 -731.687"/>
+    <Property name="uuid" value="0587131e-2836-473e-9b68-5a8a37d39956"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2400.3 0 -431.687"/>
+    <Property name="uuid" value="f0c86aa1-2644-4970-96bd-42eacb71c650"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2486.14 0 1443.87"/>
+    <Property name="uuid" value="8f415a4d-d12b-4680-934e-324519b88ce0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2486.14 0 1743.87"/>
+    <Property name="uuid" value="ee84108b-3344-4fa6-896d-6a660593b37d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-800 0 2000"/>
+    <Property name="orientation" value="1 0 -9.3811e-008 0"/>
+    <Property name="uuid" value="0c411a7f-b30b-407d-b580-5794ff1df588"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-800 0 1700"/>
+    <Property name="orientation" value="1 0 -9.3811e-008 0"/>
+    <Property name="uuid" value="8aa63bab-440e-4187-ba2d-179ef0dcaaca"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2400 0 2000"/>
+    <Property name="uuid" value="16e7f6a1-eb10-480a-86fd-c63f9cbba7e2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="-2800 0 2000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="190be1fa-4a3c-4b90-89a4-dbebfdd1320d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2400 0 2000"/>
+    <Property name="uuid" value="5162a1c5-7996-48e4-86c2-153ebed780b3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="2400 0 2000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="d3c4f8bb-52b6-4297-bf7a-49ad3a392fcf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/栏杆2.mesh"/>
+    <Property name="position" value="-500 200 -1500"/>
+    <Property name="uuid" value="e65f12a4-e570-44d4-9abb-97dbdb8916a5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/栏杆2接.mesh"/>
+    <Property name="position" value="-700 200 -1700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="1cc1c21a-3d68-4658-acbd-9241dd75965c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/栏杆2接.mesh"/>
+    <Property name="position" value="700 200 -1700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="60d9d7ac-9962-4a2c-9ea6-d711a6b5d4f4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/其他/书架.mesh"/>
+    <Property name="position" value="1116.45 0 -2720.12"/>
+    <Property name="uuid" value="fbae6b81-10b6-46ba-ac2e-bbca86b4cc4e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2000 470.824 -3100"/>
+    <Property name="uuid" value="64089914-6909-4fd5-a923-c2a441b6d00e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-1300 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="616a6847-5b37-4a3e-bb1c-823b38a11c97"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-596 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="f71bcdf7-bb49-4f38-94ea-669528d51285"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="1300 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="404fcf86-dba2-41f7-9c6b-08a01f13a422"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2000 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="c22931c2-d808-4f90-a1ae-0f74fba1b532"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="1300 470.824 -3100"/>
+    <Property name="uuid" value="38f07215-6e25-4d5e-a05f-438df1fa5c1c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2000 470.824 -3100"/>
+    <Property name="uuid" value="505169ee-0024-4d37-9f24-a5c37b38a4be"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 470.824 -3100"/>
+    <Property name="uuid" value="aa77eca0-146d-4457-add5-cb7143d09763"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="2400 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="44e3c62d-a73a-46ae-be85-556a5d4fff5e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="-2400 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="d514e425-9ce7-4baa-8ab9-d6aed2a1b2cc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 470.824 -3100"/>
+    <Property name="uuid" value="35f6d061-6f84-4f9c-94c7-448241e4812a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-3100 470.824 -3100"/>
+    <Property name="uuid" value="a717dd39-a9b7-4b91-97eb-4a4b86172ec4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-3100 470.824 -3100"/>
+    <Property name="uuid" value="b811982f-4efd-49db-a87c-d9a775433341"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-600 0 -2800"/>
+    <Property name="uuid" value="955c37fb-dfb6-48d2-8c2c-e324f72e52fe"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="700 0 -2800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="ee8e0b3c-c088-453c-9c9d-2664d21da98c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2200 0 2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="b80f1ecb-6336-4ca8-8c87-8e7fc3977e9e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2200 0 2700"/>
+    <Property name="uuid" value="d3e13b20-81a1-4bd0-9f83-17ab4d5a801a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2900 0 2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="2410e8d6-0943-4617-b9eb-f0e1ebc1d17b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/屏风/山水屏风.mesh"/>
+    <Property name="position" value="2400.44 0 -2341.17"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="uuid" value="3ecf7da5-9962-41da-a4dc-c0440efb202d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/屏风/山水屏风.mesh"/>
+    <Property name="position" value="-2400 0 -2188.08"/>
+    <Property name="scale" value="1.3 1.3 1.3"/>
+    <Property name="uuid" value="543b2ea3-d505-4f20-95ec-6e3df2895073"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/屏风/素屏风.mesh"/>
+    <Property name="position" value="2300 0 300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.21429 1.21429 1.21429"/>
+    <Property name="uuid" value="c117e4d3-2f05-41c1-8c9e-54f14c00284e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/屏风/素屏风.mesh"/>
+    <Property name="position" value="-2400 0 200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.21429 1.21429 1.21429"/>
+    <Property name="uuid" value="cca4d4ef-9d4d-41e0-a1f0-c404a332e1c1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-3100 470.824 -2400"/>
+    <Property name="uuid" value="172e96d5-ce67-4a0b-9108-b0a4995ace4d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-3100 470.824 -2400"/>
+    <Property name="uuid" value="9d0b2fb5-0c30-4b56-a8c7-47280102f8d7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-3100 470.824 -1700"/>
+    <Property name="uuid" value="a94474f4-6986-451d-8b69-5967f56a7dee"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-1300 470.824 -3100"/>
+    <Property name="uuid" value="fc687ee2-1020-4adf-882a-c1c2af169908"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-600 470.824 -3100"/>
+    <Property name="uuid" value="164871aa-8514-4443-8d35-dba033fd2a1d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="100 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="e32d39d7-af01-4c90-aeb4-70d27a051720"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="-3200 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="b7942922-73b2-4220-8dee-496a5ec064ca"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="700 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="b808a57c-ed27-4d8c-86e4-663e38a704c6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="3201 470.824 -3101"/>
+    <Property name="uuid" value="558ee4cb-d1a0-404a-ab96-3f72fb011548"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="3201 470.824 -3101"/>
+    <Property name="uuid" value="6493ac07-78c0-48b2-8088-6ee0abd20652"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="3201 470.824 -2401"/>
+    <Property name="uuid" value="4190adb6-19ef-4078-bf18-0795eb3f8147"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="2800 470.824 -3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="baa79275-279a-4508-a4f9-367e6557658d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="3200 470.824 -2400"/>
+    <Property name="uuid" value="2702e2b5-bc5b-40df-aef1-7a103cef5904"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="3200 470.824 -1699"/>
+    <Property name="uuid" value="83ce8344-e676-44d3-be4c-b7eeb83d9faf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="-400 -0.000488281 2700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="3e9dafef-a203-4968-82ec-2ffbd783d234"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="-400 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="bff7fb81-a2fa-4414-93af-769cab08b74f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁门.mesh"/>
+    <Property name="position" value="400 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="bf5c923a-0ab0-4d89-a72b-4d2d33772ea2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="1500 470.824 3100"/>
+    <Property name="uuid" value="d06abf04-1369-487c-a3b7-93e31c40327a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-1500 470.824 3100"/>
+    <Property name="uuid" value="86a190f9-beac-4a18-99c1-a3472c32d3fa"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-800 470.824 3100"/>
+    <Property name="uuid" value="79fd95a0-4350-4928-88c4-e77242083011"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-1500 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="7cb934db-c549-4d82-8f52-9db7b6dca5fe"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2200 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="f15f1bc0-08e8-4cd2-befe-693645403e0f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-2900 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="d1b69f6c-51b0-41b1-a4ec-9d6f649770ff"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2200 470.824 3100"/>
+    <Property name="uuid" value="899829e5-5e29-404c-a482-cc2d9339b802"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2800 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="e533c485-8eb3-4136-a3f7-0946d12ee61a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="1500 470.824 3100"/>
+    <Property name="uuid" value="8b4d8a50-25d6-4dc9-ae72-f2d01f6cc046"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2200 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="550de3e8-76f4-43da-82bd-cc6e4337a045"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2200 470.824 3100"/>
+    <Property name="uuid" value="04c62666-9c8e-4610-98c1-9097152f0126"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="1500 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="c3e45df2-f99a-4b1f-ba3b-d9e841318b1a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="800 470.824 3100"/>
+    <Property name="uuid" value="187486a6-a183-4e12-829d-c28e3568517d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="2800 470.824 3100"/>
+    <Property name="uuid" value="97da9740-e340-4334-83cb-b9bf3eb2451c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="3500 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="3f782e4d-7814-4940-a07a-c3711d79427e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="3200 470.824 2400"/>
+    <Property name="uuid" value="db183d46-6bb8-4ee3-a8a7-8df088699daf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="3200 470.824 1700"/>
+    <Property name="uuid" value="b6fe8969-d5a6-4b40-8e0f-2c7d1f0f8b3e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="3202 470.824 1001"/>
+    <Property name="uuid" value="3ec19394-6ea9-49da-923c-541c0b374b54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="3200 470.824 2400"/>
+    <Property name="uuid" value="c31e60bc-98f3-4d5f-b0c9-03559021f4ef"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="3200 470.824 1700"/>
+    <Property name="uuid" value="f46bb84f-0b7a-482a-8ee4-040ef8b4f726"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="3200 470.824 1000"/>
+    <Property name="uuid" value="ca3b0c70-2887-4707-a3c2-21d26cbe873c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2900 470.824 3100"/>
+    <Property name="uuid" value="c6ce7bf1-d876-4f7d-b924-04b6ab24adfd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-3100 470.824 2400"/>
+    <Property name="uuid" value="dde41d59-fd84-4e1b-9efd-77b4a4ec8a45"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-3599 470.824 3100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="ff5e02fb-1cf2-426a-b89e-3efe4bb04791"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-2800 0 2700"/>
+    <Property name="uuid" value="30a77e2b-9234-41e8-bd89-5ba0835bc48c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-3100 470.824 2400"/>
+    <Property name="uuid" value="d82eb1c9-f809-4d87-823d-fccca3fdd909"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-3103 470.824 1699"/>
+    <Property name="uuid" value="ae551b92-d76c-47b1-9e0b-a94bfaa7ea44"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-3100 470.824 1700"/>
+    <Property name="uuid" value="a52b62e2-1718-4309-847d-3c755b3c457a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-3100 470.824 1000"/>
+    <Property name="uuid" value="9661bdcb-1a6a-40dd-a7c5-c85f696d747c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-3100 470.824 1000"/>
+    <Property name="uuid" value="48455228-0d04-48ff-8e24-f78747ebb459"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-2210 369 -1696"/>
+    <Property name="uuid" value="f43ff1ef-1056-477f-af15-dbc23dd6d0e0"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-2200 691 -1700"/>
+    <Property name="uuid" value="2c246bb1-ac7d-457e-a944-e316e5a03df3"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-2200 691 -1700"/>
+    <Property name="uuid" value="ad83baf5-1fcf-495a-86e9-331ed3bb4397"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-2189 644 -904"/>
+    <Property name="uuid" value="429435f9-4b9c-4171-b38a-c8df9f9fbfd0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-2199 322 -900"/>
+    <Property name="uuid" value="3c0024ee-a831-40fc-a9f9-41a8932bfcb8"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-2189 644 -904"/>
+    <Property name="uuid" value="b4a993fa-2e7d-4d55-8c06-e6a8a1c77086"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="2000 700 300"/>
+    <Property name="uuid" value="d7191155-ad4f-4976-9725-d5f028ca0442"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="2000 700 300"/>
+    <Property name="uuid" value="1a231562-e5e3-4820-a4cf-121262138167"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="1993 373 305"/>
+    <Property name="uuid" value="4b41772b-b61c-4fc2-9972-40b37db22a4c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="2500 -1000 -3900"/>
+    <Property name="uuid" value="6064e164-d09c-4112-b228-abf648e71fe1"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="2000 600 -2300"/>
+    <Property name="uuid" value="18380e74-95b8-431f-8b2b-2bc984107363"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="2000 600 -2300"/>
+    <Property name="uuid" value="a0dad407-8e83-4546-ab9e-3273e87543c2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="1993 273 -2295"/>
+    <Property name="uuid" value="eb7af499-2fec-42e1-aa95-5d62ef306cfe"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/其他/书架.mesh"/>
+    <Property name="position" value="-1424.72 0 -2692.64"/>
+    <Property name="uuid" value="84503a82-d480-4b00-bdc2-b62e6e019e66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架.mesh"/>
+    <Property name="position" value="2561.68 0 -2003.58"/>
+    <Property name="uuid" value="fd26260b-f80c-446a-ad2e-3aecb1d8bc52"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架.mesh"/>
+    <Property name="position" value="-2661 0 -1942.83"/>
+    <Property name="uuid" value="610ebacb-99c5-413f-8c9f-9f97799c86f4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架2.mesh"/>
+    <Property name="position" value="1961.86 0 2542.68"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="4a2b591c-c57d-417d-9852-d802f5ef93c0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架2.mesh"/>
+    <Property name="position" value="2627.59 1.57897 1100"/>
+    <Property name="orientation" value="1 0 7.84037e-008 0"/>
+    <Property name="uuid" value="206069c4-d2dd-4026-9766-b0254d457371"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架2.mesh"/>
+    <Property name="position" value="2621.8 3.73811 1600"/>
+    <Property name="orientation" value="1 0 1.98021e-008 0"/>
+    <Property name="uuid" value="badd5222-acf6-4685-a913-ee8cb30dc527"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙1.mesh"/>
+    <Property name="position" value="-800 0 1604.85"/>
+    <Property name="uuid" value="8cf13d6b-bb73-43ca-b1cd-57f6eaebd659"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="雁门关/雁门关牢笼.mesh"/>
+    <Property name="position" value="-1900 0 2500"/>
+    <Property name="uuid" value="0d30a9e6-0838-46a7-93bf-61f441821b66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="雁门关/雁门关牢笼.mesh"/>
+    <Property name="position" value="-1216.24 0 2491.51"/>
+    <Property name="uuid" value="516e1cfc-31d7-4857-9796-0aa583daa96d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="明教/明教石柱.mesh"/>
+    <Property name="position" value="2553.19 0 2368.6"/>
+    <Property name="scale" value="0.37037 0.37037 0.37037"/>
+    <Property name="uuid" value="2774e603-fe1d-4aeb-be4d-9d14b835bb04"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海南渔村/海盗柱子.mesh"/>
+    <Property name="position" value="2578.37 0 2394.67"/>
+    <Property name="orientation" value="0.813056 0 0.582185 0"/>
+    <Property name="uuid" value="1054b127-61c4-4fb6-99a1-b368b1202968"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大理/大理龙柱小右.mesh"/>
+    <Property name="position" value="1000 0 -2500"/>
+    <Property name="orientation" value="0.915408 0 0.402527 0"/>
+    <Property name="uuid" value="9d3d8670-a806-47ad-af8d-d92f0661e7f4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="大理/大理龙柱小左.mesh"/>
+    <Property name="position" value="-957.82 0.0178658 -2456.14"/>
+    <Property name="orientation" value="0.915408 0 -0.402527 0"/>
+    <Property name="uuid" value="f3c934cf-d23e-4029-90aa-c119f9da2ee7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="嵩山/嵩山石马01.mesh"/>
+    <Property name="position" value="-2600 0 -1400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="7efe0ae2-39d3-4d30-8163-74226767e73c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="嵩山/嵩山石马02.mesh"/>
+    <Property name="position" value="2600 0 -1200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="08933875-cb68-43fc-9597-cdf39269a320"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架2.mesh"/>
+    <Property name="position" value="1200 0 2556.69"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="8d2797b4-40c1-45da-b02e-d7a84e265023"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2520.71 0 -1695.28"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="4e5cb25b-ba76-4fd1-a6a2-9751ae3b4edb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-2500 0 -1776.28"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="3b9e8468-1461-4d2c-83e1-12be544bbe6b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="3201 470.824 -1701"/>
+    <Property name="uuid" value="40199091-622b-4c58-918c-e89a7247d9d4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="3200 470.824 -1000"/>
+    <Property name="uuid" value="65e5056e-e9c7-4136-92e6-bff66fa8b168"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁墙2.mesh"/>
+    <Property name="position" value="-3100 470.824 -1700"/>
+    <Property name="uuid" value="eba8bf69-7bc2-4a93-b078-87670bfa69bb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁柱子.mesh"/>
+    <Property name="position" value="-3100 470.824 -1000"/>
+    <Property name="uuid" value="bf965837-99ed-4c6a-b2dc-51e7a3169b07"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯1.mesh"/>
+    <Property name="position" value="0 0 -700"/>
+    <Property name="uuid" value="103b7c5e-ea6b-4d58-b11b-ecde79f6adf7"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯2.mesh"/>
+    <Property name="position" value="0 0 -300"/>
+    <Property name="uuid" value="c1e2b4c4-4314-461e-9e70-bdd4550b4f1c"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯2.mesh"/>
+    <Property name="position" value="0 0 100"/>
+    <Property name="uuid" value="18e6aac2-fd01-48aa-b175-220da7fa2d5f"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯2.mesh"/>
+    <Property name="position" value="0 0 500"/>
+    <Property name="uuid" value="346e85ff-5c67-4ed4-bdbc-3f8434fdc560"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯2.mesh"/>
+    <Property name="position" value="0 0 900"/>
+    <Property name="uuid" value="1d496cbe-75f8-4c76-bf9a-735ed6945864"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯2.mesh"/>
+    <Property name="position" value="0 0 1300"/>
+    <Property name="uuid" value="d6b6174d-ef9a-44c1-97c0-809ebf5efab3"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯2.mesh"/>
+    <Property name="position" value="0 0 1700"/>
+    <Property name="uuid" value="9f232291-d859-418f-b999-3725a5d97f3b"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯1.mesh"/>
+    <Property name="position" value="0 0 2100"/>
+    <Property name="orientation" value="-2.90266e-008 0 1 0"/>
+    <Property name="uuid" value="1ea9424c-610d-4182-a029-441db8cc1212"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门桌椅.mesh"/>
+    <Property name="position" value="0 200 -2240.63"/>
+    <Property name="uuid" value="01c4961b-2ff0-4627-b31c-b33b40e53376"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门铡刀.mesh"/>
+    <Property name="position" value="-623.685 0 -1100"/>
+    <Property name="orientation" value="1.09197e-007 0 1 0"/>
+    <Property name="uuid" value="3f1da390-c41d-4d13-95eb-5957e27227d3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门铡刀.mesh"/>
+    <Property name="position" value="600 0 -1100"/>
+    <Property name="orientation" value="1.09197e-007 0 1 0"/>
+    <Property name="uuid" value="aad2438a-a06e-40ab-9e35-b97c1e7da4cc"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.968628 0.301961 0.301961"/>
+    <Property name="position" value="800 502 -1600"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="97b7cdce-4bbf-4cf4-a959-2e2df0f990ed"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门墙.mesh"/>
+    <Property name="position" value="-1.28648 200 -2861.82"/>
+    <Property name="uuid" value="47e78207-6d58-4e6d-a282-6831fb2e2970"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/书桌/青云书桌.mesh"/>
+    <Property name="position" value="-1566.39 0 -2430.05"/>
+    <Property name="uuid" value="467cb817-02c1-4b19-bead-51a01891f629"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁烛台.mesh"/>
+    <Property name="position" value="-1787.68 0 -2500"/>
+    <Property name="uuid" value="c62a51a3-45d0-4f96-bbb1-7f5ae842756f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门扇.mesh"/>
+    <Property name="position" value="-396.283 200 -2400"/>
+    <Property name="uuid" value="174aafba-c605-4eed-9bb9-ba0228e8e4ba"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/书桌/紫气书桌.mesh"/>
+    <Property name="position" value="1457.56 0 -2403.01"/>
+    <Property name="uuid" value="32b9d5ea-1db0-4876-8481-53ba011220ad"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁烛台.mesh"/>
+    <Property name="position" value="1296.12 0 -2500"/>
+    <Property name="uuid" value="93d1a14d-1630-452b-a6c3-fa0762589991"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门扇.mesh"/>
+    <Property name="position" value="368.763 200 -2368.74"/>
+    <Property name="uuid" value="95e8a19c-6069-4d03-8157-6ff0509809de"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门堂鼓.mesh"/>
+    <Property name="position" value="-590.718 0 2464.4"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="33b31681-bd05-4181-8abb-367cff5afc2a"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门堂鼓.mesh"/>
+    <Property name="position" value="631.189 0 2500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="ffc8539b-1059-405b-be5b-90bec21a2226"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="430.301 0 2308.89"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="aa8e5c64-f65b-42de-95bf-fc83da8b86bf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="124.316 0 2308.89"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="d8d10d84-4e05-431b-8398-590909848916"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-177.249 0 2308.89"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="dfa10a47-e789-471b-8672-c3cfa2cacc25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-700 0 1500"/>
+    <Property name="orientation" value="-8.00779e-008 0 -1 0"/>
+    <Property name="uuid" value="bdf24eea-133a-4640-a5b4-5fdbe2d5b4bf"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-900 0 1500"/>
+    <Property name="uuid" value="ede95123-a8c0-4a62-a9d8-a4e5a082efb4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="887.53 0 1500"/>
+    <Property name="orientation" value="-8.00779e-008 0 -1 0"/>
+    <Property name="uuid" value="0fee0ade-4c92-4f96-a26d-1262d6b1daea"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="687.53 0 1500"/>
+    <Property name="uuid" value="53fcf1f9-802f-48e5-b583-e31a7a21415f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/栏杆2.mesh"/>
+    <Property name="position" value="-700 200 -2300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="a065c155-59dc-40e0-a63f-8c3004853056"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/小台阶边2.mesh"/>
+    <Property name="position" value="400.072 0 -1200"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="ab7bfb1b-feed-4968-b73f-08f9457a094b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/小台阶边2.mesh"/>
+    <Property name="position" value="-300.629 0.633955 -1200"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="4ce1bba9-b1d2-4e74-b174-749290ce1898"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/栏杆2.mesh"/>
+    <Property name="position" value="700 200 -1500"/>
+    <Property name="orientation" value="1 0 1.44791e-007 0"/>
+    <Property name="uuid" value="c48ccee8-d95e-4178-8f20-0bb4906285ac"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="公用小建筑/栏杆2.mesh"/>
+    <Property name="position" value="700 200 -2300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="37d745fe-c608-44f3-8351-e19a7c9bac00"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2474.87 0 1800"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="06e68e17-1405-4951-a4d6-3516ae08b063"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2474.87 0 1500"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="5f555a4d-5486-43c4-8864-c94f8e9c6222"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2474.87 0 1200"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="a9ff0b0a-536e-4832-8d86-721e858ee0a4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="2474.87 0.120729 900"/>
+    <Property name="orientation" value="3.66791e-008 0 1 0"/>
+    <Property name="uuid" value="e2ddd1af-5318-4c5e-9494-6129eff9a3db"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="2342.11 0 2200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="2c96b28d-7b7a-4fc7-b594-81338a6d865b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="2258.05 0 2323.96"/>
+    <Property name="uuid" value="3e89e230-dc75-4179-b3b9-0cab0cd9fd54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="2058.5 0 2323.96"/>
+    <Property name="uuid" value="e2bedf19-3ff7-42b6-94fa-78b00ff5a255"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1859.45 0 2324.36"/>
+    <Property name="uuid" value="8cf487cb-54ac-4d1e-be31-81a95955a3a8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1659.45 0 2324.36"/>
+    <Property name="uuid" value="3e47e2cb-0ddd-439a-aae1-a62265dec64c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1459.45 0 2324.36"/>
+    <Property name="uuid" value="5801aa50-d4eb-48d7-bc79-70b0dd21ddd0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1259.45 0 2324.36"/>
+    <Property name="uuid" value="0666e064-3a34-476d-b9e8-f52dcf0d42dd"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="1013.56 0 1600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="7903fbd8-1888-42f2-a449-13c321522ad0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1014.19 0 1800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="14782228-c2b9-4e22-bc51-9ff17b0169c1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1014.19 0 2000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="c222e9af-a1e1-4cda-baf6-7801edabd076"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1014.19 0 2200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="cb68ef05-199b-4481-af76-0c4d6ec9a174"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="1059.53 0 2324.72"/>
+    <Property name="uuid" value="f8916bc8-6b3d-4469-a74c-1e0e4bc7f3e0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="996.818 0 -2317.13"/>
+    <Property name="uuid" value="63ce5f1e-cf48-4ad5-83c6-626181a24921"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="1196.82 0 -2317.13"/>
+    <Property name="uuid" value="e014a2d0-eb29-4db7-b941-d039462c2457"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="1396.82 0 -2317.13"/>
+    <Property name="uuid" value="295984fe-f305-48a9-a76d-4af7aab1682b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="1596.82 0 -2317.13"/>
+    <Property name="uuid" value="78c12b7f-4163-4a80-b0e7-4dbc8da88783"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="1795.8 0 -2317.12"/>
+    <Property name="orientation" value="-1.28862e-007 0 1 0"/>
+    <Property name="uuid" value="69f5d3dd-e128-4f01-8d15-744150ecc9c5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="1995.8 0 -2317.12"/>
+    <Property name="orientation" value="-1.28862e-007 0 1 0"/>
+    <Property name="uuid" value="cec2fa74-4184-40e0-93dc-674ff5a1d7f7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/其他/书架.mesh"/>
+    <Property name="position" value="1807.52 0 -2607.74"/>
+    <Property name="orientation" value="1 0 3.7232e-009 0"/>
+    <Property name="uuid" value="5cee097a-e360-4cec-a347-582404da8c2d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/灯台/鹅鱼铜灯.mesh"/>
+    <Property name="position" value="-600 200 -1600"/>
+    <Property name="uuid" value="789b8e13-bba7-4b66-99d7-6a815738973c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/灯台/鹅鱼铜灯.mesh"/>
+    <Property name="position" value="659.955 200 -1600"/>
+    <Property name="uuid" value="0fb7f006-f3cc-4fae-a009-28c8dd7caed3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-1678.7 0 -2324.45"/>
+    <Property name="uuid" value="d9c5bec4-db4e-419e-85de-8c9d78046842"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-1478.7 0 -2324.45"/>
+    <Property name="uuid" value="31b0134c-cb52-4f91-81cb-d0a44037f58d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-1278.7 0 -2324.45"/>
+    <Property name="uuid" value="ca41220b-2033-4724-b2f4-1bbd04f53845"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-1078.96 0.0178658 -2324.45"/>
+    <Property name="orientation" value="-1.28862e-007 0 1 0"/>
+    <Property name="uuid" value="0970e7b0-1df3-4dc5-bec1-f10832beff73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="玩家之家/室内/其他/书架.mesh"/>
+    <Property name="position" value="-1925.38 0 -2500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="250fae76-1b6b-46b0-b812-3112856491e4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-1123.67 0 2325"/>
+    <Property name="orientation" value="-8.00779e-008 0 -1 0"/>
+    <Property name="uuid" value="240d2f6b-abe3-43a8-8c23-e68c20416713"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-1323.67 0 2325"/>
+    <Property name="orientation" value="-8.00779e-008 0 -1 0"/>
+    <Property name="uuid" value="5a52159c-fd8f-4fe1-9c5b-6924cee1070c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-1523.67 0 2325"/>
+    <Property name="orientation" value="-8.00779e-008 0 -1 0"/>
+    <Property name="uuid" value="39a06184-7c1e-4975-8d70-6b75b6874eac"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-1723.67 0 2325"/>
+    <Property name="uuid" value="4418759c-b185-443e-addb-b915100a9e15"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-1923.67 0 2325"/>
+    <Property name="uuid" value="06e28e30-aad9-4b25-a068-75fb43d1bc5c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-2123.67 0 2325"/>
+    <Property name="uuid" value="fa71a8aa-b7ee-4c1e-ae82-f236228b189c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-2323.67 0 2325"/>
+    <Property name="uuid" value="26ab1c55-91bc-4490-8e28-4a6a76f3443c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-1032.68 0 1592.92"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="e27175e1-ee5c-4c12-bddf-0d8a7ce64cab"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-1032.68 0 1792.92"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="a059af33-21ed-4c08-ab85-62aba4874721"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-1032.68 0 1992.92"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="004bf073-8f11-4691-96fc-841e3d221524"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆1.mesh"/>
+    <Property name="position" value="-1032.68 0 2192.92"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="be18753a-aea8-4e9f-95d8-d10613da1996"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-2400 0 2205.8"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="347ddf13-2380-4347-8f3c-36aca6574ec2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁书柜2.mesh"/>
+    <Property name="position" value="-1900 0 -2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="17e86fab-adcf-4fdd-9259-e92c9dc14d51"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁书柜2.mesh"/>
+    <Property name="position" value="1605.59 0 -2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="00607e4c-57da-4768-954a-5645c464fa41"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁书柜1.mesh"/>
+    <Property name="position" value="-1700 0 -2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="7f36c515-18a8-4c88-8d0e-afc66edc314c"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁书柜1.mesh"/>
+    <Property name="position" value="1398.83 0 -2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="69e43b11-1f90-44ee-ad9d-17bbbd357fdc"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁书柜1.mesh"/>
+    <Property name="position" value="-1224.18 0 -2700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+    <Property name="uuid" value="e1efbd02-918b-4569-881a-e6200e5106f0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="583.998 0 1634.27"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="3fca365c-f785-41af-b1e9-70e2f050ad62"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="583.998 0 1834.27"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="049b8a82-9638-41c2-bfc5-a36366804531"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="583.998 0 2034.27"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="95cfee4f-2f50-43f6-b781-d1b7a10db474"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="583.998 0 2234.27"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="3a4caf50-e153-4a3f-b458-42ba05e796eb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-564.893 0 2189.84"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="f0c586f3-7a01-4f2b-9e0e-76bf63d59621"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-564.893 0 1789.84"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="c4525756-ada5-4ef1-a486-846b3ffc4bd0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-564.893 0 1589.84"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="737d9352-96ff-4fe4-8f27-9ebe13309053"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门栏杆2.mesh"/>
+    <Property name="position" value="-564.893 0 1989.84"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="fc71f562-c152-485a-ad5f-e61eb608200e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="洛阳/洛阳衙门肃静.mesh"/>
+    <Property name="position" value="-476.891 0 2305.99"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="78d578a3-5314-49f7-a173-7fdbdc866b6e"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="海南渔村/海盗柱子.mesh"/>
+    <Property name="position" value="1628.1 0 2500"/>
+    <Property name="orientation" value="1.30669e-007 0 0.999999 0"/>
+    <Property name="uuid" value="093b5630-4702-4352-a88f-43c660bb3746"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架.mesh"/>
+    <Property name="position" value="-2600 0 1500"/>
+    <Property name="uuid" value="dcd550f1-0975-423e-9c2a-e606f7928636"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="shidenglong01"/>
+    <Property name="position" value="-646 374 -1571"/>
+    <Property name="uuid" value="befd6a47-ea68-4d9a-b465-f3b15cdd3d64"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="shidenglong01"/>
+    <Property name="position" value="611 374 -1567"/>
+    <Property name="uuid" value="5fee7293-f3da-4e07-8d8b-d3384717e06f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯1.mesh"/>
+    <Property name="position" value="-1969.94 0 -2000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="4d6b4482-7219-4df7-9c00-e65621e2ccf3"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯1.mesh"/>
+    <Property name="position" value="-1600 2.28405 -2000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="b1dba06b-4dc2-43d0-8db0-bf0d5562a142"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯1.mesh"/>
+    <Property name="position" value="1600 0 -2000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="dedae227-9615-42f6-b54e-9e6965d06ce6"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门地毯1.mesh"/>
+    <Property name="position" value="2000 0 -2000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="09373da6-0ea3-459e-b184-3037739a5c43"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="shidenglong01"/>
+    <Property name="position" value="-1788 216 -2508"/>
+    <Property name="uuid" value="2f5b7d5a-d636-4b00-80f6-d305385db059"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="shidenglong01"/>
+    <Property name="position" value="1298 215 -2512"/>
+    <Property name="uuid" value="c595caf8-7fa6-4acb-bb50-d12105904fba"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门铡刀.mesh"/>
+    <Property name="position" value="1100 0 -1600"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="f20ce05c-5894-433d-a175-c347ba680a66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门铡刀.mesh"/>
+    <Property name="position" value="-1100 0.720355 -1600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="f66eccaa-fb22-48a0-a1ed-01f81d49287f"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="嵩山/嵩山石像.mesh"/>
+    <Property name="position" value="2600 0 -600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="uuid" value="a34b7869-b903-4f1f-be45-444cbb48b249"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="嵩山/嵩山石像.mesh"/>
+    <Property name="position" value="-2600 0 -700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="uuid" value="3b77fd2f-819d-4eab-9db4-c5db467def07"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="700 0 1771.65"/>
+    <Property name="uuid" value="3b756c7d-8157-4436-9d03-48d23e74f35d"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="丐帮/丐帮兵器架.mesh"/>
+    <Property name="position" value="-2600 0 1000"/>
+    <Property name="uuid" value="b1c4c735-1e5a-4854-98dd-f235af6beaf1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="700 0 2200"/>
+    <Property name="uuid" value="bf0b7b90-cd90-4d8c-89fd-4ed2ee402bfb"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="-642.712 -4.26562 2104.69"/>
+    <Property name="uuid" value="1906d164-399f-4997-87c3-70a97d6ec340"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="-649.382 0 1742.45"/>
+    <Property name="uuid" value="59ef63a0-d52b-4604-a6ca-0fda6ebd05da"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="-952.509 0 2200"/>
+    <Property name="uuid" value="cc818661-f00b-43dd-b531-29ce194102a8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="-948.163 0 1760.21"/>
+    <Property name="uuid" value="9ad1b7c8-253c-47ee-8163-dfbd7176e905"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="900 0 1800"/>
+    <Property name="uuid" value="9178c216-82fc-466b-8d90-8a5598c7c92b"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="草原/蒙古长枪.mesh"/>
+    <Property name="position" value="900 0 2200"/>
+    <Property name="uuid" value="d827dd2d-b62b-47be-867c-c426629a5947"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门铡刀.mesh"/>
+    <Property name="position" value="1000 0 -1100"/>
+    <Property name="orientation" value="-0.323734 0 0.946148 0"/>
+    <Property name="uuid" value="2d709f24-7d2c-451c-bec6-1ad638bf8fe9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/衙门铡刀.mesh"/>
+    <Property name="position" value="-1025.58 0 -1155.64"/>
+    <Property name="orientation" value="0.356557 0 0.934273 0"/>
+    <Property name="uuid" value="362047e0-828b-418c-883a-b654b96c1c9a"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="907 1088.51 -605"/>
+    <Property name="uuid" value="95d91a3b-7871-48c7-b430-108b8dd4ba54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="900 761.511 -600"/>
+    <Property name="uuid" value="400eafb8-4c2a-497f-b595-51b965fef5cb"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="907 1088.51 -605"/>
+    <Property name="uuid" value="177b3154-b1ed-4156-84f5-1ddcb41e007f"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoba01"/>
+    <Property name="position" value="-1000 900 -500"/>
+    <Property name="uuid" value="a401b33e-0d21-428d-a4b9-63c1de54820b"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="huoxing"/>
+    <Property name="position" value="-1000 900 -500"/>
+    <Property name="uuid" value="627d0e0a-2b98-4c9b-8222-f48f0a331278"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="自建城市/书阁吊灯.mesh"/>
+    <Property name="position" value="-1007 573 -495"/>
+    <Property name="uuid" value="ccfd2fb1-0b04-4640-a39a-266dbda741a1"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.043137 0.043137"/>
+    <Property name="position" value="-2300 200 -1600"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="c137709e-66d6-481f-9122-2244147f3580"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.968628 0.301961 0.301961"/>
+    <Property name="position" value="1 600 -1899"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="585f6f0f-12f8-4e36-a8c6-430ff90d6dd3"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.968628 0.301961 0.301961"/>
+    <Property name="position" value="0 300 2400"/>
+    <Property name="direction" value="0.0780591 -0.509922 -0.481572"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="d656edb0-7917-4ac2-aa66-13ad25be6f0f"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.066667 0.066667"/>
+    <Property name="position" value="2400 401 -2100"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="044ae2b6-f314-4256-87fe-c36c5a678f33"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.968628 0.301961 0.301961"/>
+    <Property name="position" value="-1400 122 2000"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="c1cc0b87-5216-4bbe-95f1-decc35540a47"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.043137 0.043137"/>
+    <Property name="position" value="1999 300 501"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="08de41a3-9e1a-4096-9ead-89f697853ab0"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.043137 0.043137"/>
+    <Property name="position" value="2100 200 -600"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="d10c7a88-85f0-460f-ba99-c49fa8476bc6"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.043137 0.043137"/>
+    <Property name="position" value="100 200 900"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="ec4ca74e-a84a-474c-b1d4-f71bf1629f88"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.043137 0.043137"/>
+    <Property name="position" value="0 203 -400"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="06658654-3ebe-4880-b38d-102067a00b15"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.043137 0.043137"/>
+    <Property name="position" value="2000 300 2100"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="0ec440bc-04ca-478a-84ce-5e7e3017e2b2"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.956863 0.043137 0.043137"/>
+    <Property name="position" value="-1100 200 -800"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="ae4f441a-0b7d-4c91-b205-99d15a5014f5"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.968628 0.301961 0.301961"/>
+    <Property name="position" value="-1600 200 500"/>
+    <Property name="range" value="1000"/>
+    <Property name="uuid" value="8db79967-656e-4377-a793-1b5c3a66fd59"/>
+  </Object>
+
+  <Object name="#FairySkySphere" type="SkySphere">
+    <Property name="enabled" value="true"/>
+    <Property name="uuid" value="795e3fb0-fd4b-4a88-960c-d9a4fc2b217a"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+    <Property name="uuid" value="58eb5e38-8544-45ce-a58c-4c2061889af7"/>
+  </Object>
+
+  <Object name="Enviroment" type="HierarchyNode">
+    <Property name="uuid" value="618c99ee-1d45-49cc-9635-934c53a0d3ca"/>
+    <Property name="attached objects" value="d6cbf489-1b2d-41be-9a07-e4038f1b8bb1;795e3fb0-fd4b-4a88-960c-d9a4fc2b217a"/>
+  </Object>
+
+  <Object name="Light" type="HierarchyNode">
+    <Property name="uuid" value="c72b19d7-7b9e-433d-9493-5c41785975a2"/>
+    <Property name="attached objects" value="79fa52fc-f540-4d66-8834-fa532c724807;b9301059-dbcd-46b0-b7f7-a9b47badc822;97b7cdce-4bbf-4cf4-a959-2e2df0f990ed;c137709e-66d6-481f-9122-2244147f3580;585f6f0f-12f8-4e36-a8c6-430ff90d6dd3;d656edb0-7917-4ac2-aa66-13ad25be6f0f;044ae2b6-f314-4256-87fe-c36c5a678f33;c1cc0b87-5216-4bbe-95f1-decc35540a47;08de41a3-9e1a-4096-9ead-89f697853ab0;d10c7a88-85f0-460f-ba99-c49fa8476bc6;ec4ca74e-a84a-474c-b1d4-f71bf1629f88;06658654-3ebe-4880-b38d-102067a00b15;0ec440bc-04ca-478a-84ce-5e7e3017e2b2;ae4f441a-0b7d-4c91-b205-99d15a5014f5;8db79967-656e-4377-a793-1b5c3a66fd59"/>
+  </Object>
+
+  <Object name="StaticObject" type="HierarchyNode">
+    <Property name="uuid" value="55ae8eb2-289e-4bb4-844e-f2873e658b7c"/>
+    <Property name="attached objects" value="37e0ba09-0030-42c6-8a2c-921fd3e3a0c9;6c6b2915-72ab-4f01-a727-98ea5eba8b52;7dd716ec-0f55-4ed6-bc59-d5843df1958c;bc0df37d-4339-4b98-865c-ec92f656172d;eecbf7d6-cb60-4add-97f3-771e11de1fff;14adfec5-ada5-4ace-833c-e090e963eea6;b05cc4e3-5296-485e-b8e1-3ffb71406af5;48b05d07-9522-43dd-8ce8-526ce0f0804d;2a201263-70a7-4f4a-879f-6bdf2fbaa5ae;275fa406-92a8-4e22-9700-48cef746cb00;141a588d-51ae-4ed6-a397-25143a390f44;5dc5864f-acfe-4b2c-b6eb-2bdb8615a51c;74c7731d-be2d-4e45-ae37-9c6a1c1d6cb2;f6401eb2-2703-4525-9565-06f8ad318f62;db0b1f82-5bb1-4b68-aa84-d87e9b4ce798;3b52d2c5-6300-4a50-85a8-8c8dda91d0a4;352beaa7-0b0d-456c-9c4c-f825c874759d;ac758519-9197-48ff-a42a-d3399022f4a0;d85c0815-1728-44ec-b8d5-ad56f07a369e;034478f2-557d-4643-8bc8-1c07b7603439;4a08ef4a-5211-4082-8f06-3c408281ee01;bc6eb6df-0406-446a-8519-a07f8f0c9cb6;6b6c2347-5ddd-4a06-ab04-4de29809247f;385f2d88-c850-47a5-9f8e-b03923424641;7a93a36b-c2fb-459b-b10e-95045b065d3f;a2d235e6-991a-477f-92e2-cf13265eb977;88320401-43eb-446e-85d7-d7cdb71a6f57;9f457b2b-e061-4170-ba17-7ba33311b26d;f829ec40-1e77-4e64-bc72-dab2979c1433;32110f55-de5c-4375-bca1-5f7e83ac4cd4;285d6893-c5d0-4557-8c8f-90bcd86822bc;cbbf6789-27fb-41b8-9b90-908c2a5120b7;968439e3-9cf9-447e-a57a-136f9ba2ca29;9e6de119-e9a0-4256-8785-8f8e98d35b41;8b8ef4d2-aa74-4911-9596-713f6d6f8748;b8d1a399-2c12-424c-8d3d-c4fac014c0f9;26527aa0-7cf4-4185-910c-89216489c3b6;f8b43a0d-5e52-489d-ab89-41b09fd37c10;5a7d7535-08db-4611-9f7d-f778f2e18c4a;482582ed-2155-48bb-b666-e764ab11a072;5dacd115-bc5f-41af-9ed5-c6f2bf919712;fcaa92c8-c3a4-46f6-9a78-7225435320ff;ac9e37d2-d31a-4299-982f-b65cefece625;46593c4a-3391-4258-9382-03680cca153c;ce24cd21-9812-4d43-b603-f2de7cf7c277;f281d2fd-d059-45c7-9e98-0d95150d1747;7e73c11f-21e0-493f-a6b6-8de3f640dda9;d4e4c66c-3a21-4ba4-b833-66c38fe0c3b4;8645d4f4-645d-4041-aa64-eb20bdec626f;228d5145-442f-4c19-bd08-ecaa50393bef;a24c9cb5-3cd5-4060-b745-1cda4933d7a6;9b33376d-a801-4d60-a938-467d69430424;42b37677-effc-440b-b1c9-8ff312a7bc8c;7a3d48dd-79a4-4307-938e-a98a403e188d;d48abfc0-babd-4c04-ad26-3c6b64576937;86a02808-d68b-4a86-8f93-39134e1f1f6d;62e95099-c3e2-401c-81fa-aa24c3bc6ad0;8734aaca-4008-4adc-b6b0-5840c1fd0703;10465b32-238d-4709-9028-34ed3d762980;e098342c-d4ba-4b08-aff2-47dec775ee8e;ab8f11f5-1003-4c16-9ae7-af214ed7449f;2aa2afac-2b3f-415d-b868-d902ea3253c4;ccdc2538-853c-4f4b-ab11-6cebdbec4eef;be7ec43d-33df-44b0-bc57-6b9633b2ec30;d62d6b2d-ac61-4180-a595-7fb155dd548a;769361bf-82ef-4a83-8214-17752b29cde9;464a46ec-6c5e-4467-b78e-a73723e347c7;56ec389e-3846-40c9-8e19-0841b813e9b1;5ccaf698-fbc5-40e9-8227-f9add920a64d;c9c66256-7872-482f-81a5-1fe5a8b7b812;b6d35d7b-9d88-47fe-8adb-0abf08627264;a17d6e93-1fdf-48f4-9c88-5c84065123f5;1d17b206-07d1-4903-af11-5e65d3af1630;c9f182f5-c558-4ac6-886b-051950e9d27e;01150df9-85cb-4d64-8dd1-7ccc67aa21f8;cefe9276-4f27-460e-a206-0a77b1585c6b;9ce4a3df-bd05-4a23-b993-3c72c478f7af;56133529-8755-43ca-bb7c-5dea80a508f8;29634932-2d97-476f-894b-dc8ffdeb8ef9;7b6b5927-8235-423d-aa1c-48e8296b7d07;a3eb6bc0-9933-4166-ab7d-72d38e81b913;5b419ddb-910b-4ec3-add1-4b5fe238e7a1;bdb9ab12-2602-47c7-a375-218927fb0650;cc7566ae-8814-4544-a224-26f0ce654858;2bf2d06c-2e50-43a6-8a0a-af99c2aa2339;df7f9b2d-35cc-4dca-8ea5-cbaf8e9e3422;284f2d0a-f896-4d68-8aa7-f5678cff2db3;01a16981-d333-4bd2-a3e7-d97389e225c6;2858f8ca-60a6-4cf9-9a76-ebe69309d912;88a40c4b-6d92-4e02-b225-2d6148c5a767;14f98b47-f193-4255-b513-0c3af5522543;79d0ee40-d916-4f9e-bdef-5dba6bce1a00;796ee904-954d-4f67-8ab1-a0fd26ca2bbf;663302cd-cf9a-4877-b4fb-ed709bc2306c;8a49f456-ccb0-4548-a7a9-80ba02f63b17;08d17637-aae1-4040-bc7e-018062962126;31453d69-cc5e-4dc4-916a-9f41c8bb3d65;a756fdb2-e405-42ad-913f-4d21b824e927;0587131e-2836-473e-9b68-5a8a37d39956;f0c86aa1-2644-4970-96bd-42eacb71c650;8f415a4d-d12b-4680-934e-324519b88ce0;ee84108b-3344-4fa6-896d-6a660593b37d;0c411a7f-b30b-407d-b580-5794ff1df588;8aa63bab-440e-4187-ba2d-179ef0dcaaca;16e7f6a1-eb10-480a-86fd-c63f9cbba7e2;190be1fa-4a3c-4b90-89a4-dbebfdd1320d;5162a1c5-7996-48e4-86c2-153ebed780b3;d3c4f8bb-52b6-4297-bf7a-49ad3a392fcf;e65f12a4-e570-44d4-9abb-97dbdb8916a5;1cc1c21a-3d68-4658-acbd-9241dd75965c;60d9d7ac-9962-4a2c-9ea6-d711a6b5d4f4;fbae6b81-10b6-46ba-ac2e-bbca86b4cc4e;64089914-6909-4fd5-a923-c2a441b6d00e;616a6847-5b37-4a3e-bb1c-823b38a11c97;f71bcdf7-bb49-4f38-94ea-669528d51285;404fcf86-dba2-41f7-9c6b-08a01f13a422;c22931c2-d808-4f90-a1ae-0f74fba1b532;38f07215-6e25-4d5e-a05f-438df1fa5c1c;505169ee-0024-4d37-9f24-a5c37b38a4be;aa77eca0-146d-4457-add5-cb7143d09763;44e3c62d-a73a-46ae-be85-556a5d4fff5e;d514e425-9ce7-4baa-8ab9-d6aed2a1b2cc;35f6d061-6f84-4f9c-94c7-448241e4812a;a717dd39-a9b7-4b91-97eb-4a4b86172ec4;b811982f-4efd-49db-a87c-d9a775433341;955c37fb-dfb6-48d2-8c2c-e324f72e52fe;ee8e0b3c-c088-453c-9c9d-2664d21da98c;b80f1ecb-6336-4ca8-8c87-8e7fc3977e9e;d3e13b20-81a1-4bd0-9f83-17ab4d5a801a;2410e8d6-0943-4617-b9eb-f0e1ebc1d17b;3ecf7da5-9962-41da-a4dc-c0440efb202d;543b2ea3-d505-4f20-95ec-6e3df2895073;c117e4d3-2f05-41c1-8c9e-54f14c00284e;cca4d4ef-9d4d-41e0-a1f0-c404a332e1c1;172e96d5-ce67-4a0b-9108-b0a4995ace4d;9d0b2fb5-0c30-4b56-a8c7-47280102f8d7;a94474f4-6986-451d-8b69-5967f56a7dee;fc687ee2-1020-4adf-882a-c1c2af169908;164871aa-8514-4443-8d35-dba033fd2a1d;e32d39d7-af01-4c90-aeb4-70d27a051720;b7942922-73b2-4220-8dee-496a5ec064ca;b808a57c-ed27-4d8c-86e4-663e38a704c6;558ee4cb-d1a0-404a-ab96-3f72fb011548;6493ac07-78c0-48b2-8088-6ee0abd20652;4190adb6-19ef-4078-bf18-0795eb3f8147;baa79275-279a-4508-a4f9-367e6557658d;2702e2b5-bc5b-40df-aef1-7a103cef5904;83ce8344-e676-44d3-be4c-b7eeb83d9faf;3e9dafef-a203-4968-82ec-2ffbd783d234;bff7fb81-a2fa-4414-93af-769cab08b74f;bf5c923a-0ab0-4d89-a72b-4d2d33772ea2;d06abf04-1369-487c-a3b7-93e31c40327a;86a190f9-beac-4a18-99c1-a3472c32d3fa;79fd95a0-4350-4928-88c4-e77242083011;7cb934db-c549-4d82-8f52-9db7b6dca5fe;f15f1bc0-08e8-4cd2-befe-693645403e0f;d1b69f6c-51b0-41b1-a4ec-9d6f649770ff;899829e5-5e29-404c-a482-cc2d9339b802;e533c485-8eb3-4136-a3f7-0946d12ee61a;8b4d8a50-25d6-4dc9-ae72-f2d01f6cc046;550de3e8-76f4-43da-82bd-cc6e4337a045;04c62666-9c8e-4610-98c1-9097152f0126;c3e45df2-f99a-4b1f-ba3b-d9e841318b1a;187486a6-a183-4e12-829d-c28e3568517d;97da9740-e340-4334-83cb-b9bf3eb2451c;3f782e4d-7814-4940-a07a-c3711d79427e;db183d46-6bb8-4ee3-a8a7-8df088699daf;b6fe8969-d5a6-4b40-8e0f-2c7d1f0f8b3e;3ec19394-6ea9-49da-923c-541c0b374b54;c31e60bc-98f3-4d5f-b0c9-03559021f4ef;f46bb84f-0b7a-482a-8ee4-040ef8b4f726;ca3b0c70-2887-4707-a3c2-21d26cbe873c;c6ce7bf1-d876-4f7d-b924-04b6ab24adfd;dde41d59-fd84-4e1b-9efd-77b4a4ec8a45;ff5e02fb-1cf2-426a-b89e-3efe4bb04791;30a77e2b-9234-41e8-bd89-5ba0835bc48c;d82eb1c9-f809-4d87-823d-fccca3fdd909;ae551b92-d76c-47b1-9e0b-a94bfaa7ea44;a52b62e2-1718-4309-847d-3c755b3c457a;9661bdcb-1a6a-40dd-a7c5-c85f696d747c;48455228-0d04-48ff-8e24-f78747ebb459;f43ff1ef-1056-477f-af15-dbc23dd6d0e0;3c0024ee-a831-40fc-a9f9-41a8932bfcb8;4b41772b-b61c-4fc2-9972-40b37db22a4c;6064e164-d09c-4112-b228-abf648e71fe1;eb7af499-2fec-42e1-aa95-5d62ef306cfe;84503a82-d480-4b00-bdc2-b62e6e019e66;fd26260b-f80c-446a-ad2e-3aecb1d8bc52;610ebacb-99c5-413f-8c9f-9f97799c86f4;4a2b591c-c57d-417d-9852-d802f5ef93c0;206069c4-d2dd-4026-9766-b0254d457371;badd5222-acf6-4685-a913-ee8cb30dc527;8cf13d6b-bb73-43ca-b1cd-57f6eaebd659;0d30a9e6-0838-46a7-93bf-61f441821b66;516e1cfc-31d7-4857-9796-0aa583daa96d;2774e603-fe1d-4aeb-be4d-9d14b835bb04;1054b127-61c4-4fb6-99a1-b368b1202968;9d3d8670-a806-47ad-af8d-d92f0661e7f4;f3c934cf-d23e-4029-90aa-c119f9da2ee7;7efe0ae2-39d3-4d30-8163-74226767e73c;08933875-cb68-43fc-9597-cdf39269a320;8d2797b4-40c1-45da-b02e-d7a84e265023;4e5cb25b-ba76-4fd1-a6a2-9751ae3b4edb;3b9e8468-1461-4d2c-83e1-12be544bbe6b;40199091-622b-4c58-918c-e89a7247d9d4;65e5056e-e9c7-4136-92e6-bff66fa8b168;eba8bf69-7bc2-4a93-b078-87670bfa69bb;bf965837-99ed-4c6a-b2dc-51e7a3169b07;103b7c5e-ea6b-4d58-b11b-ecde79f6adf7;c1e2b4c4-4314-461e-9e70-bdd4550b4f1c;18e6aac2-fd01-48aa-b175-220da7fa2d5f;346e85ff-5c67-4ed4-bdbc-3f8434fdc560;1d496cbe-75f8-4c76-bf9a-735ed6945864;d6b6174d-ef9a-44c1-97c0-809ebf5efab3;9f232291-d859-418f-b999-3725a5d97f3b;1ea9424c-610d-4182-a029-441db8cc1212;01c4961b-2ff0-4627-b31c-b33b40e53376;3f1da390-c41d-4d13-95eb-5957e27227d3;aad2438a-a06e-40ab-9e35-b97c1e7da4cc;47e78207-6d58-4e6d-a282-6831fb2e2970;467cb817-02c1-4b19-bead-51a01891f629;c62a51a3-45d0-4f96-bbb1-7f5ae842756f;174aafba-c605-4eed-9bb9-ba0228e8e4ba;32b9d5ea-1db0-4876-8481-53ba011220ad;93d1a14d-1630-452b-a6c3-fa0762589991;95e8a19c-6069-4d03-8157-6ff0509809de;33b31681-bd05-4181-8abb-367cff5afc2a;ffc8539b-1059-405b-be5b-90bec21a2226;aa8e5c64-f65b-42de-95bf-fc83da8b86bf;d8d10d84-4e05-431b-8398-590909848916;dfa10a47-e789-471b-8672-c3cfa2cacc25;bdf24eea-133a-4640-a5b4-5fdbe2d5b4bf;ede95123-a8c0-4a62-a9d8-a4e5a082efb4;0fee0ade-4c92-4f96-a26d-1262d6b1daea;53fcf1f9-802f-48e5-b583-e31a7a21415f;a065c155-59dc-40e0-a63f-8c3004853056;ab7bfb1b-feed-4968-b73f-08f9457a094b;4ce1bba9-b1d2-4e74-b174-749290ce1898;c48ccee8-d95e-4178-8f20-0bb4906285ac;37d745fe-c608-44f3-8351-e19a7c9bac00;06e68e17-1405-4951-a4d6-3516ae08b063;5f555a4d-5486-43c4-8864-c94f8e9c6222;a9ff0b0a-536e-4832-8d86-721e858ee0a4;e2ddd1af-5318-4c5e-9494-6129eff9a3db;2c96b28d-7b7a-4fc7-b594-81338a6d865b;3e89e230-dc75-4179-b3b9-0cab0cd9fd54;e2bedf19-3ff7-42b6-94fa-78b00ff5a255;8cf487cb-54ac-4d1e-be31-81a95955a3a8;3e47e2cb-0ddd-439a-aae1-a62265dec64c;5801aa50-d4eb-48d7-bc79-70b0dd21ddd0;0666e064-3a34-476d-b9e8-f52dcf0d42dd;7903fbd8-1888-42f2-a449-13c321522ad0;14782228-c2b9-4e22-bc51-9ff17b0169c1;c222e9af-a1e1-4cda-baf6-7801edabd076;cb68ef05-199b-4481-af76-0c4d6ec9a174;f8916bc8-6b3d-4469-a74c-1e0e4bc7f3e0;63ce5f1e-cf48-4ad5-83c6-626181a24921;e014a2d0-eb29-4db7-b941-d039462c2457;295984fe-f305-48a9-a76d-4af7aab1682b;78c12b7f-4163-4a80-b0e7-4dbc8da88783;69f5d3dd-e128-4f01-8d15-744150ecc9c5;cec2fa74-4184-40e0-93dc-674ff5a1d7f7;5cee097a-e360-4cec-a347-582404da8c2d;789b8e13-bba7-4b66-99d7-6a815738973c;0fb7f006-f3cc-4fae-a009-28c8dd7caed3;d9c5bec4-db4e-419e-85de-8c9d78046842;31b0134c-cb52-4f91-81cb-d0a44037f58d;ca41220b-2033-4724-b2f4-1bbd04f53845;0970e7b0-1df3-4dc5-bec1-f10832beff73;250fae76-1b6b-46b0-b812-3112856491e4;240d2f6b-abe3-43a8-8c23-e68c20416713;5a52159c-fd8f-4fe1-9c5b-6924cee1070c;39a06184-7c1e-4975-8d70-6b75b6874eac;4418759c-b185-443e-addb-b915100a9e15;06e28e30-aad9-4b25-a068-75fb43d1bc5c;fa71a8aa-b7ee-4c1e-ae82-f236228b189c;26ab1c55-91bc-4490-8e28-4a6a76f3443c;e27175e1-ee5c-4c12-bddf-0d8a7ce64cab;a059af33-21ed-4c08-ab85-62aba4874721;004bf073-8f11-4691-96fc-841e3d221524;be18753a-aea8-4e9f-95d8-d10613da1996;347ddf13-2380-4347-8f3c-36aca6574ec2;17e86fab-adcf-4fdd-9259-e92c9dc14d51;00607e4c-57da-4768-954a-5645c464fa41;7f36c515-18a8-4c88-8d0e-afc66edc314c;69e43b11-1f90-44ee-ad9d-17bbbd357fdc;e1efbd02-918b-4569-881a-e6200e5106f0;3fca365c-f785-41af-b1e9-70e2f050ad62;049b8a82-9638-41c2-bfc5-a36366804531;95cfee4f-2f50-43f6-b781-d1b7a10db474;3a4caf50-e153-4a3f-b458-42ba05e796eb;f0c586f3-7a01-4f2b-9e0e-76bf63d59621;c4525756-ada5-4ef1-a486-846b3ffc4bd0;737d9352-96ff-4fe4-8f27-9ebe13309053;fc71f562-c152-485a-ad5f-e61eb608200e;78d578a3-5314-49f7-a173-7fdbdc866b6e;093b5630-4702-4352-a88f-43c660bb3746;dcd550f1-0975-423e-9c2a-e606f7928636;4d6b4482-7219-4df7-9c00-e65621e2ccf3;b1dba06b-4dc2-43d0-8db0-bf0d5562a142;dedae227-9615-42f6-b54e-9e6965d06ce6;09373da6-0ea3-459e-b184-3037739a5c43;f20ce05c-5894-433d-a175-c347ba680a66;f66eccaa-fb22-48a0-a1ed-01f81d49287f;a34b7869-b903-4f1f-be45-444cbb48b249;3b77fd2f-819d-4eab-9db4-c5db467def07;3b756c7d-8157-4436-9d03-48d23e74f35d;b1c4c735-1e5a-4854-98dd-f235af6beaf1;bf0b7b90-cd90-4d8c-89fd-4ed2ee402bfb;1906d164-399f-4997-87c3-70a97d6ec340;59ef63a0-d52b-4604-a6ca-0fda6ebd05da;cc818661-f00b-43dd-b531-29ce194102a8;9ad1b7c8-253c-47ee-8163-dfbd7176e905;9178c216-82fc-466b-8d90-8a5598c7c92b;d827dd2d-b62b-47be-867c-c426629a5947;2d709f24-7d2c-451c-bec6-1ad638bf8fe9;362047e0-828b-418c-883a-b654b96c1c9a;400eafb8-4c2a-497f-b595-51b965fef5cb;ccfd2fb1-0b04-4640-a39a-266dbda741a1"/>
+  </Object>
+
+  <Object name="EffectObject" type="HierarchyNode">
+    <Property name="uuid" value="7cffb0d5-efc6-4b08-bbd2-a4f3cb13e707"/>
+    <Property name="attached objects" value="4fac5193-ed62-428f-b7e1-ae3c11a19d0f;cd1f783a-c6a7-400a-9946-f0156c7cef11;43899c46-138f-4db1-85c9-0197d6d27cca;caa863d4-5e8c-4c4e-8edd-4ca747012d79;7ffd429d-375b-4706-bd0c-5eb6048a1ca0;95cd1f0c-38e9-4040-9c6b-c7d674fe70e7;adc34aab-df6f-4f83-a8cb-2703bc8e18ed;e1872919-803a-4062-96e1-aabdeff2bde1;9cf24960-8dac-4a91-9e99-abba2258ccd4;ceeb4ea6-d004-404d-9948-e53d35f52ad2;eb53bd98-6876-43cb-bd29-a8f56b8768ab;9d5d4863-9032-4e25-b808-468986ae84ab;d913b3e5-c2c0-4d48-a118-ebc700ba0a09;067e170b-657f-4529-9077-14222dfb73b2;2bf4a44c-d5d1-4876-ad71-483112ed154b;c2bd61b8-f34f-48e9-9f0e-8bc82fbff491;5c2bfe86-20db-47f2-804e-3447ab04efc8;1616568c-a70d-4ccc-8fb0-4337ef0bbaac;0225cfde-255e-431d-aab8-d0cf2143f0e3;9f76c27d-cd84-4457-a383-995822d52e8f;2c246bb1-ac7d-457e-a944-e316e5a03df3;ad83baf5-1fcf-495a-86e9-331ed3bb4397;429435f9-4b9c-4171-b38a-c8df9f9fbfd0;b4a993fa-2e7d-4d55-8c06-e6a8a1c77086;d7191155-ad4f-4976-9725-d5f028ca0442;1a231562-e5e3-4820-a4cf-121262138167;18380e74-95b8-431f-8b2b-2bc984107363;a0dad407-8e83-4546-ab9e-3273e87543c2;befd6a47-ea68-4d9a-b465-f3b15cdd3d64;5fee7293-f3da-4e07-8d8b-d3384717e06f;2f5b7d5a-d636-4b00-80f6-d305385db059;c595caf8-7fa6-4acb-bb50-d12105904fba;95d91a3b-7871-48c7-b430-108b8dd4ba54;177b3154-b1ed-4156-84f5-1ddcb41e007f;a401b33e-0d21-428d-a4b9-63c1de54820b;627d0e0a-2b98-4c9b-8222-f48f0a331278"/>
+  </Object>
+
+  <Object name="SceneConfig" type="HierarchyNode">
+    <Property name="uuid" value="2365e987-e9c8-41a3-8e9c-910371df49a5"/>
+    <Property name="attached objects" value="58eb5e38-8544-45ce-a58c-4c2061889af7"/>
+  </Object>
+
+</Scene>

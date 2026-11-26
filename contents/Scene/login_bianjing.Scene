@@ -1,0 +1,3266 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="login_bianjing">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="login_bianjing.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.666667 0.713726 0.776471"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.298039 0.592157 0.858824"/>
+    <Property name="fog.linear start" value="25000"/>
+    <Property name="fog.linear end" value="75000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.976471 0.964706 0.854902"/>
+    <Property name="specular" value="0.776471 0.776471 0.729412"/>
+    <Property name="direction" value="-0.328496 -0.348551 -0.355263"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.239216 0.266667 0.294118"/>
+    <Property name="specular" value="0.313726 0.337255 0.34902"/>
+    <Property name="direction" value="0.257256 -0.426876 0.381579"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="8000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0灌木/新洛阳城大灌04.mesh"/>
+    <Property name="position" value="21141 24.1645 -26400"/>
+    <Property name="orientation" value="0.850274 0 0.52634 0"/>
+    <Property name="scale" value="0.588235 0.588235 0.588235"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="-2160 -92.2627 -21760.4"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="1"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.192157 0.333333 0.282353 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="40"/>
+    <Property name="ShaderParams.uvScale" value="0.03 0.05"/>
+    <Property name="ShaderParams.Wave Speed" value="10"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.3"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.3"/>
+    <Property name="ShaderParams.Big Waves Scale" value="0.5"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.3"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="400"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门.mesh"/>
+    <Property name="position" value="0 1200 -32066"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_皇城城墙.mesh"/>
+    <Property name="position" value="12900 1200 -32500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_皇城城墙.mesh"/>
+    <Property name="position" value="10900 1200 -32500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_皇城城墙.mesh"/>
+    <Property name="position" value="-12704.8 1200 -32600"/>
+    <Property name="orientation" value="5.21541e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_皇城城墙.mesh"/>
+    <Property name="position" value="-10704.8 1200 -32600"/>
+    <Property name="orientation" value="5.21541e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门香炉.mesh"/>
+    <Property name="position" value="5400 800 -29100"/>
+    <Property name="orientation" value="0.999979 0 -0.00687815 0"/>
+    <Property name="scale" value="5.6 5.6 5.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺大门.mesh"/>
+    <Property name="position" value="2800.42 0 -2400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺塔楼.mesh"/>
+    <Property name="position" value="2911.87 150 -7200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺塔楼.mesh"/>
+    <Property name="position" value="2900 150 1700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺亭子.mesh"/>
+    <Property name="position" value="4000 150 -6000"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省门楼01.mesh"/>
+    <Property name="position" value="-2500 3.7835e-010 -4579"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省门楼02.mesh"/>
+    <Property name="position" value="-2500 -0.000122071 -2821"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙04.mesh"/>
+    <Property name="position" value="-2560 0 -5699"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙01.mesh"/>
+    <Property name="position" value="-2560 0 -4900"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙01.mesh"/>
+    <Property name="position" value="-2600 0 -2400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_开封府塔楼.mesh"/>
+    <Property name="position" value="-2560 0 -9300"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="9600.98 -1771.32 -26237.7"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="10257 -1770 -27700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="10257 -1770 -29200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="10257 -1770 -30751"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.6 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="6413 -1769.32 -27736"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="6413 -1769.32 -29541.5"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.16 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="5940 -2169.32 -29735"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="5940 -2169.32 -28236"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="5285.05 -2169.32 -26731.9"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="6579 -1765 -30500"/>
+    <Property name="orientation" value="1 0 2.6077e-008 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="3749 -785 -29701"/>
+    <Property name="scale" value="1.25 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="5500 -786 -30153"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="3008 -2169.32 -26051"/>
+    <Property name="orientation" value="1 0 1.11759e-008 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="1900 -786 -28349"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.35 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="1463 -785 -26500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖01.mesh"/>
+    <Property name="position" value="0 -2 -19800"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -2 -8600"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -1.99976 -11600"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -1.99976 -14600"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -1.99976 -17600"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_街道地砖02.mesh"/>
+    <Property name="position" value="2400 0 -8800"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_街道地砖02.mesh"/>
+    <Property name="position" value="4400 0 -8800"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="1303.08 0 -900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="1303.08 0 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="1303.08 0 -9500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="1303.08 0 -14200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="2415 -783.857 -29700"/>
+    <Property name="orientation" value="1 0 1.11759e-008 0"/>
+    <Property name="scale" value="1.25 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接地砖02.mesh"/>
+    <Property name="position" value="-3131 0 -3700"/>
+    <Property name="orientation" value="1 0 -1.3411e-007 0"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接地砖01.mesh"/>
+    <Property name="position" value="-3631 0.000244141 -3700"/>
+    <Property name="orientation" value="1 0 -1.3411e-007 0"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接地砖02.mesh"/>
+    <Property name="position" value="-2136 -1 -3700"/>
+    <Property name="orientation" value="1 0 -1.3411e-007 0"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接地砖01.mesh"/>
+    <Property name="position" value="-1638 -0.999756 -3700"/>
+    <Property name="orientation" value="1 0 -1.3411e-007 0"/>
+    <Property name="scale" value="1 0.384615 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_大竹子01.mesh"/>
+    <Property name="position" value="-3800 11.9838 -6700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_大竹子01.mesh"/>
+    <Property name="position" value="-3700 17.4822 -9100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_大竹子02.mesh"/>
+    <Property name="position" value="-3700 5.53633 -7400"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2452 -50.1058 1700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2649 -50.1058 1000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2649 -50.1058 400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2649 -50.1058 -200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2650 -50.1058 -4704"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2650 -50.1058 -5304"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2650 -50.1058 -5904"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2650 -50.1058 -6503"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2447 -50.1058 -7199"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.031 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2342 -104 -11286"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边03.mesh"/>
+    <Property name="position" value="3394 -101.949 -10240"/>
+    <Property name="scale" value="1.01 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边03.mesh"/>
+    <Property name="position" value="-3400 -101 -10248"/>
+    <Property name="orientation" value="-1 0 -1.49012e-007 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="-2353 -104 -15694"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="-2353 -104 -15095"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="-2349 -106 -11302"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="-2349 -106 -10703"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="5701 -1985 -21600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.1 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="4800 -1984 -20600"/>
+    <Property name="orientation" value="1.43889e-007 0 -1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="2800 -1984 -20600"/>
+    <Property name="orientation" value="1.43889e-007 0 -1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="800 -1984 -20600"/>
+    <Property name="orientation" value="1.43889e-007 0 -1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-1200 -1984 -20600"/>
+    <Property name="orientation" value="1.43889e-007 0 -1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-3200 -1984 -20600"/>
+    <Property name="orientation" value="1.43889e-007 0 -1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-4800 -1984 -20600"/>
+    <Property name="orientation" value="1.43889e-007 0 -1 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-5700 -1982 -23716"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.13 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-5700 -1985 -21600"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="-7100 -1769.32 -26236.9"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="-5257 -2170.32 -26706.9"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="4 -2169.32 -26050"/>
+    <Property name="orientation" value="1 0 1.11759e-008 0"/>
+    <Property name="scale" value="1.51 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-3004 -2169.32 -26050"/>
+    <Property name="orientation" value="1 0 1.11759e-008 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-52 -785 -26047"/>
+    <Property name="orientation" value="1 0 -7.45058e-008 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="-1407 -787 -26484"/>
+    <Property name="orientation" value="1 0 1.04308e-007 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-1860 -785 -28350"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.35 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-3000 -783 -29700"/>
+    <Property name="scale" value="1.25 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-4334 -780.857 -29701"/>
+    <Property name="orientation" value="1 0 1.11759e-008 0"/>
+    <Property name="scale" value="1.25 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="-5456 -781.857 -30139"/>
+    <Property name="orientation" value="1 0 -7.45058e-008 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-6552 -1762 -30500"/>
+    <Property name="orientation" value="1 0 2.6077e-008 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-5936 -2170 -28232"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-5936 -2170 -29731"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-6443 -1766 -27707"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-6443 -1766 -29490.6"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="2.1 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="-9568 -1769.32 -26210.9"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-8400 -1766 -25549"/>
+    <Property name="orientation" value="1 0 -1.49012e-008 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-10253 -1767 -28484"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="-10253 -1767 -30736"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="-11600 -1769 -31747.6"/>
+    <Property name="orientation" value="1 0 -2.23517e-008 0"/>
+    <Property name="scale" value="2.1 1.5 6.48"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门香炉.mesh"/>
+    <Property name="position" value="-5400 800 -29200"/>
+    <Property name="orientation" value="0.999979 0 -0.00687815 0"/>
+    <Property name="scale" value="5.6 5.6 5.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_松树01.mesh"/>
+    <Property name="position" value="6200 0 -23200"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.995476 0.995476 0.995476"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门大桥.mesh"/>
+    <Property name="position" value="0 -5 -22838"/>
+    <Property name="scale" value="1 1 1.1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门小桥.mesh"/>
+    <Property name="position" value="-3800 170 -23113"/>
+    <Property name="scale" value="1.15 1.04 1.15"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门小桥.mesh"/>
+    <Property name="position" value="3800 170 -23113"/>
+    <Property name="scale" value="1.15 1.04 1.15"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省楼梯.mesh"/>
+    <Property name="position" value="-2249.39 0 -3700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1.00909 1.14 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省楼梯.mesh"/>
+    <Property name="position" value="-2934.14 0 -3700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.00909 1.14 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_通用地砖01.mesh"/>
+    <Property name="position" value="-2591 113.97 -3700"/>
+    <Property name="scale" value="0.95 1.65 1.13636"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙02.mesh"/>
+    <Property name="position" value="4843 150 -7200"/>
+    <Property name="scale" value="1.1 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙02.mesh"/>
+    <Property name="position" value="3900 150 -7200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙01.mesh"/>
+    <Property name="position" value="3300 150 -7200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙02.mesh"/>
+    <Property name="position" value="2900 150 -6500"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙02.mesh"/>
+    <Property name="position" value="2900 150 -5600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙02.mesh"/>
+    <Property name="position" value="2900 150 -4700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙02.mesh"/>
+    <Property name="position" value="2900 150 100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接墙02.mesh"/>
+    <Property name="position" value="2900 150 1000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_麒麟02.mesh"/>
+    <Property name="position" value="2347.63 797 -28716.9"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_麒麟.mesh"/>
+    <Property name="position" value="-2337.9 797 -28852.6"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙04.mesh"/>
+    <Property name="position" value="-2560 0 -6898"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙04.mesh"/>
+    <Property name="position" value="-2560 -0.000244141 -8098"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙01.mesh"/>
+    <Property name="position" value="-2560 0 -8896"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙04.mesh"/>
+    <Property name="position" value="-2560 0 300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙04.mesh"/>
+    <Property name="position" value="-2560 -0.000244141 -2099"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省拼接墙04.mesh"/>
+    <Property name="position" value="-2560 0 -899"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1900 0 -2003"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1700 0 -1900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2100 0 -2000"/>
+    <Property name="orientation" value="-1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -1700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -1500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -1300"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -1100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -900"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -300"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1601 0 -100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1601 0 100"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1701 0 300"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1900 0 400"/>
+    <Property name="orientation" value="1 0 -2.08616e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-2100 0 400"/>
+    <Property name="orientation" value="1 0 -2.08616e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1700 0 -8700"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1900 0 -8802"/>
+    <Property name="orientation" value="1 0 2.08616e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2100 0 -5600"/>
+    <Property name="orientation" value="-1.19209e-007 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1700 0 -5700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -5900"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -6100"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -6300"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -6500"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -6700"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -6900"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -7100"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -7300"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -7500"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -7700"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -7900"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -8100"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1600 0 -8300"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1600 0 -8500"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1900 0 1200"/>
+    <Property name="orientation" value="-1.49012e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1700 0 1100"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2100 0 1200"/>
+    <Property name="orientation" value="-1.49012e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="2300 0 1200"/>
+    <Property name="orientation" value="-1.49012e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="2500 0 1200"/>
+    <Property name="orientation" value="-1.49012e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1600 0 900"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1600 0 700"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1600 0 500"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1600 0 300"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1600 0 100"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1600 0 -100"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1700 -3.05176e-005 -300"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1900 0 -400"/>
+    <Property name="orientation" value="-1.49012e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2100 0 -400"/>
+    <Property name="orientation" value="5.96046e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2300 0 -400"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1723 -6.10352e-005 -4500"/>
+    <Property name="orientation" value="0 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1923 -6.10352e-005 -4400"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2123 0 -4400"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2323 0 -4400"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -4700"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -4900"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -5100"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -5300"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -5500"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -5700"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -5900"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1623 0 -6100"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1623 0 -6300"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1723 0 -6500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1923 0 -6600"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2123 0 -6600"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2323 0 -6600"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="2523 0 -6600"/>
+    <Property name="orientation" value="-1.04308e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1747 0 -11200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1644 0 -11000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1644 0 -10800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1746 0 -10603"/>
+    <Property name="orientation" value="7.45058e-009 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1545.3 0 -15202"/>
+    <Property name="orientation" value="7.45058e-009 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="1543.3 0 -15800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1443.3 0 -15600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1745.3 0 -15099"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="1943.3 0 -15900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1443.3 0 -15400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1743.3 0 -15900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2400 0 -9700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2400 0 -9900"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-2400 0 -10100"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -2 400"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="2176.64 484.947 -25932.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -2 -2600"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -2 -5600"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="4500 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="4300 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="4100 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="3900 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="3700 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="3500 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="3300 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="3100 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2900 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="2700 0 -9400"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="2500 0 -9500"/>
+    <Property name="orientation" value="-1.49012e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2402 0.0507801 -9699"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="2402 0.0507801 -9899"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="2402 0.0507801 -10099"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1945.3 -0.0507801 -15099"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边04.mesh"/>
+    <Property name="position" value="2446.1 -50.1058 -7653.69"/>
+    <Property name="orientation" value="-4.47035e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边04.mesh"/>
+    <Property name="position" value="2446 -50.1058 -6745"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边04.mesh"/>
+    <Property name="position" value="2342.63 -104 -10241.7"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边04.mesh"/>
+    <Property name="position" value="2453 -52.1058 1240"/>
+    <Property name="orientation" value="0 0 -1 0"/>
+    <Property name="scale" value="1.1 1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边04.mesh"/>
+    <Property name="position" value="-2349 -102 -10249"/>
+    <Property name="orientation" value="1 0 -8.9407e-008 0"/>
+    <Property name="scale" value="1.1 1 1.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1454.87 0 -15499"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1454.87 0 -15700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1752.87 0 -16002"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1952.87 0 -16002"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1952.87 0 -15197"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1554.87 0 -15299"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1752.87 -0 -15197"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1552.87 0 -15898"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1947.35 0 -10400"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-1650.35 0 -10900"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1947.35 0 -11202"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1748.35 0 -11100"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1650.35 0 -10700"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-1749.35 0 -10502"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2342 -104 -10686"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-2200 476.68 -25919.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="5200 484.947 -25916.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-5200 484.947 -25920"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-1261.05 813.782 -25043"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="1268.94 816.854 -25035.3"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-1265.55 807.461 -23939.2"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="1264.44 810.531 -23931.5"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-1258 700 -22833"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="1271.99 703.07 -22825.3"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-1267 500 -21700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="1262.99 503.07 -21692.3"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-3056.01 466.07 -24830.3"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-4543 463 -24838"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-4556.99 430 -23699.7"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-3070 433.07 -23692"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-4551 345 -22542"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-3064.01 348.07 -22534.3"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-4546 100 -21400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="-3059.01 103.07 -21392.3"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="4528.99 438.07 -23675.3"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="3047.99 350 -22525.3"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="4542.98 471.07 -24813.6"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="3042 435 -23683"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="3052.99 105 -21383.3"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="3055.99 468 -24821.3"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="4534.98 353.07 -22517.6"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_吐水兽头.mesh"/>
+    <Property name="position" value="4539.98 108.07 -21375.6"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -24400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -24200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -24000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -23800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -23600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -23400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -23200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -23000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -22800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -22600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -22400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -22200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -22000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-5900 0 -20600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-6100 0 -20500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-6300 0 -20500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="-6500 0 -20600"/>
+    <Property name="orientation" value="-2.98023e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -24400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -24200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -24000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -23800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -23600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -23400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -23200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -23000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -22800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -22600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -22400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -22200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -22000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 -2.99072 -21800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -21600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -21400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -21200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-5800 0 -21000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-5800 0 -20800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/通用物件_大竹子01.mesh"/>
+    <Property name="position" value="-3100 20.1615 -5100"/>
+    <Property name="orientation" value="0.743406 0 -0.66884 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_旱柳01.mesh"/>
+    <Property name="position" value="4600 0 -7900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省塔楼01.mesh"/>
+    <Property name="position" value="-2389 0 1310"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.1 1.13 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门石灯.mesh"/>
+    <Property name="position" value="-1600 0 -19700"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门石灯.mesh"/>
+    <Property name="position" value="1600 0 -19700"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门石灯.mesh"/>
+    <Property name="position" value="-2900 800 -26400"/>
+    <Property name="scale" value="1.07692 1.07692 1.07692"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门石灯.mesh"/>
+    <Property name="position" value="-4700 800 -26400"/>
+    <Property name="scale" value="1.07692 1.07692 1.07692"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门石灯.mesh"/>
+    <Property name="position" value="4700 800 -26400"/>
+    <Property name="scale" value="1.07692 1.07692 1.07692"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门石灯.mesh"/>
+    <Property name="position" value="2900 800 -26400"/>
+    <Property name="scale" value="1.07692 1.07692 1.07692"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_州桥花纹地砖.mesh"/>
+    <Property name="position" value="-3800 0 -19696"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_州桥花纹地砖.mesh"/>
+    <Property name="position" value="0 1192 -28800"/>
+    <Property name="scale" value="1.33333 1.33333 1.33333"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省地灯.mesh"/>
+    <Property name="position" value="-1900 0 -4500"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省地灯.mesh"/>
+    <Property name="position" value="-1900 0 -2900"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_石狮子.mesh"/>
+    <Property name="position" value="1800 0 -3400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.04 2.04 2.04"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_石狮子.mesh"/>
+    <Property name="position" value="1800 0 -1400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="2.04 2.04 2.04"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门正门台阶.mesh"/>
+    <Property name="position" value="2445.02 800 -27298.2"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门正门台阶.mesh"/>
+    <Property name="position" value="-2382 800 -27298.2"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="-1305 0 -900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="-1303 0 -4900"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="-1305 0 -9500"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_神捕司塔楼.mesh"/>
+    <Property name="position" value="-7113.56 0.000488281 -23035.9"/>
+    <Property name="scale" value="0.84 0.84 0.84"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_神捕司塔楼.mesh"/>
+    <Property name="position" value="7296 0.000488281 -23448"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_松树01.mesh"/>
+    <Property name="position" value="6350.64 -0.000244141 -21405"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_松树01.mesh"/>
+    <Property name="position" value="-6200 0 -21000"/>
+    <Property name="orientation" value="-0.46672 0 0.884405 0"/>
+    <Property name="scale" value="0.995476 0.995476 0.995476"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_汴京_烟B"/>
+    <Property name="position" value="40642.2 67.0364 11824.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0物品/风车6.mesh"/>
+    <Property name="position" value="-1280.52 0.0538781 -3684.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0物品/风车6.mesh"/>
+    <Property name="position" value="-611.975 0 -3584.19"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="0物品/风车6.mesh"/>
+    <Property name="position" value="-430.433 0 -3925.76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_算命摊.mesh"/>
+    <Property name="position" value="2074.02 0 -7563.51"/>
+    <Property name="orientation" value="0.707106 0 -0.707107 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_汴京_苍蝇A"/>
+    <Property name="position" value="16773.8 198.456 18120.7"/>
+    <Property name="orientation" value="0.987302 0 -0.158858 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_通用灯笼01.mesh"/>
+    <Property name="position" value="2139.69 762.53 -610.502"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_通用灯笼01.mesh"/>
+    <Property name="position" value="2139.69 762.53 -4185.5"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_通用灯笼02.mesh"/>
+    <Property name="position" value="-1714 1508.23 2200"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_通用灯笼02.mesh"/>
+    <Property name="position" value="-3071 1508.23 2189"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_通用灯笼02.mesh"/>
+    <Property name="position" value="-1704 1508.23 443"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_通用灯笼02.mesh"/>
+    <Property name="position" value="-3061 1508.23 432"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="-2050.91 2342.48 -11520"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="-2044 2342.48 -14860"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="-1945 1006.57 -15022"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="-1936 640.579 -11378"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_景灵宫主殿.mesh"/>
+    <Property name="position" value="-4900 0 -13200"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="1953.76 1008.57 -15023.8"/>
+    <Property name="orientation" value="1.52737e-007 0 -1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="1962.77 1004.57 -11379.8"/>
+    <Property name="orientation" value="1.52737e-007 0 -1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="2040.77 2342.48 -11541.8"/>
+    <Property name="orientation" value="1.52737e-007 0 -1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级灯笼01.mesh"/>
+    <Property name="position" value="2023.67 2337.48 -14869.8"/>
+    <Property name="orientation" value="1.52737e-007 0 -1 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布2"/>
+    <Property name="position" value="-2180.47 -38.79 -25722.3"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布"/>
+    <Property name="position" value="-2199.87 -92.3485 -25779.8"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+    <Property name="scale" value="1 0.620513 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布2"/>
+    <Property name="position" value="2888.34 -38.79 -22504.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布"/>
+    <Property name="position" value="2911.14 -102.9 -22523.9"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 0.493097 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布2"/>
+    <Property name="position" value="2200 -38.79 -25741.1"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布"/>
+    <Property name="position" value="2180.6 -92.35 -25798.6"/>
+    <Property name="orientation" value="1 0 8.9407e-008 0"/>
+    <Property name="scale" value="1 0.620513 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1946 0 -10500"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="1947 0 -11303"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -8600"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1454 -207.847 1873"/>
+    <Property name="orientation" value="-1.19209e-007 0 -1 0"/>
+    <Property name="scale" value="0.541667 1 0.454545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1583 -208 -6200"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1953 -206.818 -11388.5"/>
+    <Property name="orientation" value="1.49012e-007 0 1 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -12200"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -6800"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -14000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1593 -207.277 -11132.5"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.87 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1992 -211.796 -9582"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.87 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -3200"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1583 -208 -800"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="2000 -208 -12200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -14000"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -1400"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -10400"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 400"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1384 -208 1600"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -10400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1583 -208 1000"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1729 -209 -14841"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="2000 -208 -14000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-2000 -208 -14000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="2005 -208 -10403.5"/>
+    <Property name="orientation" value="-1 0 0 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1992 -211.796 -10104"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.87 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1947 -211.266 -9288"/>
+    <Property name="orientation" value="9.68575e-008 0 1 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1593 -207.796 -10610.5"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.87 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1671 -209 -14841"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1583 -212 -8000"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1943 -206.872 -8900"/>
+    <Property name="orientation" value="-1.19209e-007 0 -1 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-2000 -208 -12200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1453 -207.847 1873"/>
+    <Property name="orientation" value="-1.19209e-007 0 -1 0"/>
+    <Property name="scale" value="0.541667 1 0.454545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -5000"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1384 -208 -5000"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1583 -208 -2600"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -1400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1582 -212 -8000"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1385 -208 1600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-2006 -207.512 -11300"/>
+    <Property name="orientation" value="-1.19209e-007 0 -1 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1582 -212 -2600"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1582 -212 -6200"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -3200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -8600"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1583 -212 -9075"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.87 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="1583 -208 -4400"/>
+    <Property name="orientation" value="-0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1594 -207.308 -11093"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.87 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1582 -212 -800"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1582 -212 1000"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1582 -212 -4400"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1954 -206.33 -10315"/>
+    <Property name="orientation" value="-1 0 -1.49012e-008 0"/>
+    <Property name="scale" value="1.3 1 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-2200 -208.257 -9800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1594 -206.789 -10571"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.87 1 0.555556"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -6800"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边03.mesh"/>
+    <Property name="position" value="-1385 -208 -12200"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-1900 0 -5600"/>
+    <Property name="orientation" value="-1.19209e-007 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2100 0 -8799"/>
+    <Property name="orientation" value="0 0 -1 0"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="-1722.89 -70.564 -13701"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3.5"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.137255 0.239216 0.2 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="800"/>
+    <Property name="ShaderParams.uvScale" value="0.07 0.1"/>
+    <Property name="ShaderParams.Wave Speed" value="8"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.1"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.1"/>
+    <Property name="ShaderParams.Big Waves Scale" value="1"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.9"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="400"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/天山_雪莲01.mesh"/>
+    <Property name="position" value="-1792.23 -64.2041 -14300"/>
+    <Property name="orientation" value="0.841219 0 -0.540698 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花04.mesh"/>
+    <Property name="position" value="-1667.98 -73.4101 -13600"/>
+    <Property name="orientation" value="-0.653899 0 -0.756588 0"/>
+    <Property name="scale" value="0.294736 0.294736 0.294736"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花01.mesh"/>
+    <Property name="position" value="-1736.01 -72.5119 -12281.3"/>
+    <Property name="orientation" value="0.853082 0 0.521779 0"/>
+    <Property name="scale" value="0.6 0.6 0.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯笼架03.mesh"/>
+    <Property name="position" value="-2148.33 510.505 -13957.8"/>
+    <Property name="orientation" value="-1.49012e-007 0 -0.999999 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯杆02.mesh"/>
+    <Property name="position" value="-1305 0 -14200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯笼架03.mesh"/>
+    <Property name="position" value="-2144 511.505 -12495"/>
+    <Property name="orientation" value="-1.49012e-007 0 -0.999999 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="-2073 98.8906 -12194"/>
+    <Property name="orientation" value="0.706991 0.0128104 0.706991 -0.0128104"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="-2053.94 98.8906 -13532.3"/>
+    <Property name="orientation" value="0.706991 0.0128104 0.706991 -0.0128104"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="-2067 98.8906 -12859"/>
+    <Property name="orientation" value="0.706991 0.0128104 0.706991 -0.0128104"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="-2069 98.8906 -14211"/>
+    <Property name="orientation" value="0.706991 0.0128104 0.706991 -0.0128104"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯笼架03.mesh"/>
+    <Property name="position" value="2145.24 511.505 -13909.6"/>
+    <Property name="orientation" value="-0.999999 1.7053e-013 -6.55651e-007 -2.5332e-007"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="2055.18 98.8906 -12872.3"/>
+    <Property name="orientation" value="0.706438 0.0307368 -0.706438 0.0307368"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="2068.24 98.8906 -13545.6"/>
+    <Property name="orientation" value="0.706438 0.0307368 -0.706438 0.0307368"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="2074.24 98.8906 -14210.6"/>
+    <Property name="orientation" value="0.706438 0.0307368 -0.706438 0.0307368"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯架.mesh"/>
+    <Property name="position" value="2070.24 98.8906 -12193.6"/>
+    <Property name="orientation" value="0.706438 0.0307368 -0.706438 0.0307368"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_矾楼灯笼架03.mesh"/>
+    <Property name="position" value="2149.57 510.505 -12446.8"/>
+    <Property name="orientation" value="-0.999999 1.7053e-013 -6.55651e-007 -2.5332e-007"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花04.mesh"/>
+    <Property name="position" value="1699.97 -66.5201 -14135.5"/>
+    <Property name="orientation" value="0.526515 0 0.850164 0"/>
+    <Property name="scale" value="0.348445 0.348445 0.348445"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花01.mesh"/>
+    <Property name="position" value="1705.94 -62.0971 -12991.7"/>
+    <Property name="orientation" value="0.538307 0 -0.842754 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花04.mesh"/>
+    <Property name="position" value="1731.18 -71.0561 -11860.8"/>
+    <Property name="orientation" value="0.992295 0 -0.123887 0"/>
+    <Property name="scale" value="0.210526 0.210526 0.210526"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/天山_雪莲01.mesh"/>
+    <Property name="position" value="1708 -70.039 -9861.63"/>
+    <Property name="orientation" value="0.813143 0 0.582065 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_相国寺拼接地砖01.mesh"/>
+    <Property name="position" value="1751 0 -2400"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="0.653846 0.846154 0.769231"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1498.33 -74.8007 -1762.08"/>
+    <Property name="orientation" value="1 0 2.98023e-008 0"/>
+    <Property name="scale" value="0.351732 0.381971 0.295159"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="1521 -79.42 -3036"/>
+    <Property name="orientation" value="-1.3411e-007 0 -1 0"/>
+    <Property name="scale" value="0.351732 0.381971 0.295159"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1500 -77.397 -4183"/>
+    <Property name="orientation" value="-1.3411e-007 0 -1 0"/>
+    <Property name="scale" value="0.351732 0.381971 0.295159"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_中级地基封边01.mesh"/>
+    <Property name="position" value="-1500 -78.397 -3219"/>
+    <Property name="orientation" value="-1 0 2.98023e-008 0"/>
+    <Property name="scale" value="0.351732 0.381971 0.295159"/>
+  </Object>
+
+  <Object type="TerrainLiquid">
+    <Property name="material" value="shader_water01"/>
+    <Property name="replaceMaterial" value="huwaterlv"/>
+    <Property name="position" value="1700 -70.564 -13500"/>
+    <Property name="subdivision" value="2"/>
+    <Property name="texture rotate" value="3.5"/>
+    <Property name="texture scale" value="0.1"/>
+    <Property name="depth texture layer.enable" value="true"/>
+    <Property name="depth texture layer.height scale" value="0.01"/>
+    <Property name="depth texture layer.height adjust" value="0.003"/>
+    <Property name="ShaderParams.Water Fog Color" value="0.137255 0.239216 0.2 1"/>
+    <Property name="ShaderParams.Water Fog Density" value="800"/>
+    <Property name="ShaderParams.uvScale" value="0.07 0.1"/>
+    <Property name="ShaderParams.Wave Speed" value="8"/>
+    <Property name="ShaderParams.Bump Scale X" value="0.1"/>
+    <Property name="ShaderParams.Bump Scale Z" value="0.1"/>
+    <Property name="ShaderParams.Big Waves Scale" value="1"/>
+    <Property name="ShaderParams.Small Waves Scale" value="0.9"/>
+    <Property name="ShaderParams.Reflection Amount" value="0.5"/>
+    <Property name="ShaderParams.Transparency Ratio" value="0.3"/>
+    <Property name="ShaderParams.SunShine Pow" value="400"/>
+    <Property name="ShaderParams.Sun Multiplier" value="0.3"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="5700 -1984 -23700"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省塔楼01.mesh"/>
+    <Property name="position" value="-6314.23 -700 -7110.91"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.1 1.13 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_主街高级地砖02.mesh"/>
+    <Property name="position" value="0 -2 3414"/>
+    <Property name="scale" value="1 1 1.01"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_景灵宫主殿.mesh"/>
+    <Property name="position" value="4900 0 -13200"/>
+    <Property name="orientation" value="-0.707107 0 -0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯笼串.mesh"/>
+    <Property name="position" value="177.159 835 -290.228"/>
+    <Property name="orientation" value="0.985542 0 -0.169425 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯笼串.mesh"/>
+    <Property name="position" value="-77.8979 914 -8770.31"/>
+    <Property name="orientation" value="0.920964 0.0049361 0.389476 -0.0101197"/>
+    <Property name="scale" value="1.96 1.96 1.96"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_灯笼串.mesh"/>
+    <Property name="position" value="172.859 906.85 -14801.8"/>
+    <Property name="orientation" value="0.974048 0 -0.226335 0"/>
+    <Property name="scale" value="1.6 1.6 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="2086.48 -117.986 500"/>
+    <Property name="orientation" value="0.862401 0 0.506225 0"/>
+    <Property name="scale" value="0.892857 0.714286 0.892857"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="-1977.67 0 -690.661"/>
+    <Property name="orientation" value="0.841042 0.0402857 0.538906 -0.0246415"/>
+    <Property name="scale" value="1 0.833333 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="2086.48 0.000244141 -5200"/>
+    <Property name="orientation" value="0.820054 0 0.572285 0"/>
+    <Property name="scale" value="0.825 0.625 0.825"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="-1877.67 -34.1462 -6922.57"/>
+    <Property name="orientation" value="0.400523 8.64703e-008 0.916287 -1.37071e-007"/>
+    <Property name="scale" value="0.71875 0.625 0.71875"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="1900 0 -10800"/>
+    <Property name="orientation" value="0.699895 0 0.714245 0"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="-1952.51 0 -10800"/>
+    <Property name="scale" value="0.694444 0.694444 0.694444"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="-1796.26 0 -15600"/>
+    <Property name="orientation" value="0.999995 0 -0.00315293 0"/>
+    <Property name="scale" value="1 0.7 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/新树木_汴京御街松树.mesh"/>
+    <Property name="position" value="1900 0 -15500"/>
+    <Property name="scale" value="0.916667 0.833333 0.916667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸03.mesh"/>
+    <Property name="position" value="11959.9 -1776 -31535.2"/>
+    <Property name="orientation" value="1 0 -2.23517e-008 0"/>
+    <Property name="scale" value="2.16 1.5 6.3"/>
+    <Property name="lockHeight" value="false"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_宣德门建筑.mesh"/>
+    <Property name="position" value="0 1200 -32066"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_汴京_树枝透光2"/>
+    <Property name="position" value="2575.35 -600 -8940.92"/>
+    <Property name="orientation" value="0.72848 -0.0952761 0.663815 -0.139967"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="login_bianjing.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_汴京_树枝透光"/>
+    <Property name="position" value="2176.73 -200 -9582.35"/>
+    <Property name="orientation" value="0.72848 -0.0952761 0.663815 -0.139967"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_汴京_树枝透光2_光斑大"/>
+    <Property name="position" value="2503 10.3214 -9092"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-2300 0 400"/>
+    <Property name="orientation" value="1 0 -2.08616e-007 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2300 0 -2000"/>
+    <Property name="orientation" value="-1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2300 0 -8800"/>
+    <Property name="orientation" value="0 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2300 0 -5600"/>
+    <Property name="orientation" value="-1.19209e-007 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省塔楼01.mesh"/>
+    <Property name="position" value="-6121.04 0 -9126.79"/>
+    <Property name="orientation" value="-4.47035e-008 0 -1 0"/>
+    <Property name="scale" value="1.1 1.13 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_古旱柳01.mesh"/>
+    <Property name="position" value="3788.39 -76.9487 -9754.92"/>
+    <Property name="orientation" value="0.9401 0.101266 -0.325449 -0.00635858"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="-2147 0 -10402"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_荷花04.mesh"/>
+    <Property name="position" value="-1731.3 -70.4348 -9618.73"/>
+    <Property name="orientation" value="-0.772544 0 0.634958 0"/>
+    <Property name="scale" value="0.320001 0.320001 0.320001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="2146 0 -10502"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="2145 0 -15102"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="-2153 0 -15200"/>
+    <Property name="orientation" value="1.19209e-007 0 1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2342 -104 -15110"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2342 -104 -15710"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新灌木/新灌木_汴京灌木02.mesh"/>
+    <Property name="position" value="-5934.3 0 -11766.2"/>
+    <Property name="scale" value="6.8 6.8 6.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -21800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -21600"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -21400"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -21200"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="5800 0 -21000"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="5800 0 -20800"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="6100 0 -20500"/>
+    <Property name="orientation" value="2.98023e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆03.mesh"/>
+    <Property name="position" value="5902 0 -20603"/>
+    <Property name="orientation" value="1.49012e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆01.mesh"/>
+    <Property name="position" value="6300 0 -20500"/>
+    <Property name="orientation" value="2.98023e-008 0 -1 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="6700 0 -20503"/>
+    <Property name="orientation" value="-1 0 -2.98023e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="6500 0 -20503"/>
+    <Property name="orientation" value="-1 0 -2.98023e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_尚书省石栏杆02.mesh"/>
+    <Property name="position" value="6900 0 -20503"/>
+    <Property name="orientation" value="-1 0 -2.98023e-008 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="新树木/汴京_松树01.mesh"/>
+    <Property name="position" value="-6183.87 0 -22737.3"/>
+    <Property name="orientation" value="0.352377 0 0.935858 0"/>
+    <Property name="scale" value="0.92437 0.92437 0.92437"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_州桥花纹地砖.mesh"/>
+    <Property name="position" value="3800 0 -19700"/>
+    <Property name="scale" value="0.909091 0.909091 0.909091"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边01.mesh"/>
+    <Property name="position" value="2900 -50.1058 -7653"/>
+    <Property name="orientation" value="1.49012e-007 0 -1 0"/>
+    <Property name="scale" value="1.031 1 1"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级地基封边04.mesh"/>
+    <Property name="position" value="2452 -51.1058 2156"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1.1 1 1.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布2"/>
+    <Property name="position" value="2878 -38.79 -23667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布"/>
+    <Property name="position" value="2900.8 -18.9 -23686.4"/>
+    <Property name="orientation" value="0.707107 0 -0.707107 0"/>
+    <Property name="scale" value="1 0.493097 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布2"/>
+    <Property name="position" value="-2900 -38.79 -22555"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布"/>
+    <Property name="position" value="-2922.8 -102.9 -22535.6"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 0.493097 1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布2"/>
+    <Property name="position" value="-2904 -38.79 -23708"/>
+    <Property name="orientation" value="-2.98023e-008 0 1 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_瀑布"/>
+    <Property name="position" value="-2922.8 -27.9 -23693.6"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="1 0.493097 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸02.mesh"/>
+    <Property name="position" value="8525 -1769.32 -25555"/>
+    <Property name="orientation" value="1 0 -1.49012e-008 0"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="汴京/汴京_高级封边堤岸01.mesh"/>
+    <Property name="position" value="7090.85 -1769.32 -26210.9"/>
+    <Property name="scale" value="1.5 1.5 1.5"/>
+    <Property name="receive decals" value="true"/>
+  </Object>
+
+</Scene>

@@ -1,0 +1,1744 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="tianlonghuanjing">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="tianlonghuanjing.Terrain"/>
+
+  <SkySphere enabled="true" filename="tianlonghuanjing.skysphere" objectname="#FairySkySphere"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.266667 0.239216 0.647059"/>
+    <Property name="background" value="0.34902 0.258824 0.713726"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.34902 0.258824 0.713726"/>
+    <Property name="fog.linear start" value="5000"/>
+    <Property name="fog.linear end" value="13000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.909804 0.839216 0.192157"/>
+    <Property name="specular" value="0.121569 0.184314 0.286275"/>
+    <Property name="direction" value="-1 -1 -1"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.254902 0.101961 0.603922"/>
+    <Property name="direction" value="0.794944 0 0.506726"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境.mesh"/>
+    <Property name="position" value="0 0 -0.00012207"/>
+    <Property name="receive shadows" value="true"/>
+    <Property name="receive decals" value="true"/>
+    <Property name="index" value="5"/>
+  </Object>
+
+  <Object name="#FairySkySphere" type="SkySphere">
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境天神殿雕塑.mesh"/>
+    <Property name="position" value="-68.2429 -200 -8095.6"/>
+    <Property name="index" value="7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境龙神殿雕塑.mesh"/>
+    <Property name="position" value="5693.27 -200 -5706.32"/>
+    <Property name="orientation" value="0.950112 0 -0.311908 0"/>
+    <Property name="scale" value="0.96 0.96 0.96"/>
+    <Property name="index" value="8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境夜叉殿雕塑.mesh"/>
+    <Property name="position" value="8064.72 -300 15.0503"/>
+    <Property name="orientation" value="0.729028 0 -0.684484 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+    <Property name="index" value="9"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境阿修罗雕塑.mesh"/>
+    <Property name="position" value="5747.44 -300 5707.11"/>
+    <Property name="orientation" value="0.332475 0 -0.943112 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="index" value="10"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境乾达婆殿雕塑.mesh"/>
+    <Property name="position" value="20.2346 -300 8063.49"/>
+    <Property name="orientation" value="2.98023e-008 0 -1 0"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+    <Property name="index" value="11"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻迦楼罗殿雕塑.mesh"/>
+    <Property name="position" value="-5602.69 -200 5584.72"/>
+    <Property name="orientation" value="0.375143 0 0.926967 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="index" value="12"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境紧那罗殿雕塑.mesh"/>
+    <Property name="position" value="-8151.82 -273 1.428"/>
+    <Property name="orientation" value="0.695491 0 0.718534 0"/>
+    <Property name="scale" value="0.9 0.9 0.9"/>
+    <Property name="index" value="13"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境摩呼罗迦雕塑.mesh"/>
+    <Property name="position" value="-5775.26 -300 -5728.35"/>
+    <Property name="orientation" value="0.906154 0 0.422946 0"/>
+    <Property name="index" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境水晶复活石.mesh"/>
+    <Property name="position" value="0 397 0"/>
+    <Property name="scale" value="0.7 0.7 0.7"/>
+    <Property name="index" value="15"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶05.mesh"/>
+    <Property name="position" value="-3266.33 102.73 -1230.39"/>
+    <Property name="orientation" value="-0.52065 -0.163991 0.826539 -0.137338"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+    <Property name="index" value="16"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶05.mesh"/>
+    <Property name="position" value="-4508.49 -67.0498 2207.85"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="index" value="17"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶04.mesh"/>
+    <Property name="position" value="2231.78 -1064 -4406.19"/>
+    <Property name="orientation" value="0.952788 0 0.30364 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="index" value="18"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-800 553 154"/>
+    <Property name="orientation" value="0.707107 0 0.707107 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="19"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="668 553 -457"/>
+    <Property name="orientation" value="0.91647 0 -0.400103 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="20"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="797.14 553 148.93"/>
+    <Property name="orientation" value="0.721648 0 -0.692261 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="21"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-472 553 -656"/>
+    <Property name="orientation" value="0.335843 0 -0.941919 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="22"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-798.925 553 -139.866"/>
+    <Property name="orientation" value="1 0 -7.45058e-009 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="23"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="149 553 -799"/>
+    <Property name="orientation" value="0.999821 0 -0.018929 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="24"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="148.854 553 795.48"/>
+    <Property name="orientation" value="0.999866 0 0.0163679 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-145.076 553 -794.91"/>
+    <Property name="orientation" value="0.999595 0 0.0284102 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="26"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="466 553 666"/>
+    <Property name="orientation" value="0.927415 0 0.374029 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="27"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="795.74 553 -142.702"/>
+    <Property name="orientation" value="0.736077 0 -0.676897 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="28"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-458 553 669"/>
+    <Property name="orientation" value="0.93049 0 -0.366319 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="29"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-145.999 553 797.52"/>
+    <Property name="orientation" value="0.999984 0 -0.00569313 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="30"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-664 553 -456"/>
+    <Property name="orientation" value="0.91647 0 -0.400103 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="31"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="460 553 -666"/>
+    <Property name="orientation" value="0.91647 0 -0.400103 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="32"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-665 553 462"/>
+    <Property name="orientation" value="0.93049 0 -0.366319 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="33"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="668.37 553 458.272"/>
+    <Property name="orientation" value="0.922182 0 0.386756 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="34"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="6729 84 -4789"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="35"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="4500 85 -5100"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="36"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="5200 85 -4400"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="37"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="6728.87 88 427.743"/>
+    <Property name="orientation" value="0.904987 0 -0.425441 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="38"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="8003.92 88 1356.95"/>
+    <Property name="orientation" value="0.904987 0 -0.425441 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="39"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="6821.3 88 -557.884"/>
+    <Property name="orientation" value="0.904987 0 -0.425441 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="40"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="8250.92 88 -1390.88"/>
+    <Property name="orientation" value="0.904987 0 -0.425441 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="41"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="6753.97 80 4790.74"/>
+    <Property name="orientation" value="0.688356 0 -0.725376 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="42"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="5138 80 4435"/>
+    <Property name="orientation" value="0.688356 0 -0.725376 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="43"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="4710.75 80 6644.76"/>
+    <Property name="orientation" value="0.688356 0 -0.725376 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="44"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="4402.3 80 5097.43"/>
+    <Property name="orientation" value="0.688356 0 -0.725376 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="45"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-543.62 86 6771.7"/>
+    <Property name="orientation" value="0.372294 0 -0.928116 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="46"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-1379.97 86 8109.52"/>
+    <Property name="orientation" value="0.372294 0 -0.928116 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="47"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="1378.51 86 8160.8"/>
+    <Property name="orientation" value="0.372294 0 -0.928116 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="48"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="446.098 86 6793.91"/>
+    <Property name="orientation" value="0.372294 0 -0.928116 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="49"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-4911.01 85 6835.51"/>
+    <Property name="orientation" value="-0.0448653 0 -0.998995 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="50"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-6687.32 85 4724.41"/>
+    <Property name="orientation" value="-0.0448653 0 -0.998995 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="51"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-4495.1 85 5233.98"/>
+    <Property name="orientation" value="-0.0448653 0 -0.998995 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="52"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-5129.56 85 4474.03"/>
+    <Property name="orientation" value="-0.0448653 0 -0.998995 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="53"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-6773.27 90 -592.239"/>
+    <Property name="orientation" value="0.379226 0 0.925306 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="54"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-8104.29 90 1370.65"/>
+    <Property name="orientation" value="0.379226 0 0.925306 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="55"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-6765.86 90 397.728"/>
+    <Property name="orientation" value="0.379226 0 0.925306 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="56"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-8135.56 90 -1388.21"/>
+    <Property name="orientation" value="0.379226 0 0.925306 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="57"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-6815.37 86 -4883.88"/>
+    <Property name="orientation" value="0.74813 0 0.663554 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="58"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-5227.03 86 -4420.27"/>
+    <Property name="orientation" value="0.74813 0 0.663554 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="59"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-4652.12 86 -6596.22"/>
+    <Property name="orientation" value="0.74813 0 0.663554 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="60"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-4448.45 86 -5031.7"/>
+    <Property name="orientation" value="0.74813 0 0.663554 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="61"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="563.802 94 -6741.61"/>
+    <Property name="orientation" value="0.926012 0 0.377495 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="62"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="1385.07 94 -8088.71"/>
+    <Property name="orientation" value="0.926012 0 0.377495 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="63"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-1373.76 94 -8109.04"/>
+    <Property name="orientation" value="0.926012 0 0.377495 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="64"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="-426.087 94 -6752.71"/>
+    <Property name="orientation" value="0.926012 0 0.377495 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="65"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶04.mesh"/>
+    <Property name="position" value="-1988.35 -80 4269.72"/>
+    <Property name="orientation" value="0.554905 0.149233 -0.818424 -9.24369e-005"/>
+    <Property name="index" value="66"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶04.mesh"/>
+    <Property name="position" value="-3421.6 100 -1422.06"/>
+    <Property name="orientation" value="-0.771439 0 -0.636309 0"/>
+    <Property name="index" value="67"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="460 554.172 -667"/>
+    <Property name="orientation" value="0.91647 0 -0.400103 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-472 554.172 -657"/>
+    <Property name="orientation" value="0.335843 0 -0.941919 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="69"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-664 554.172 -457"/>
+    <Property name="orientation" value="0.91647 0 -0.400103 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="70"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-145.999 554.172 796.523"/>
+    <Property name="orientation" value="0.999984 0 -0.00569313 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="71"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="148.854 554.172 794.479"/>
+    <Property name="orientation" value="0.999866 0 0.0163679 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="72"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="797.138 555.172 147.93"/>
+    <Property name="orientation" value="0.721648 0 -0.692261 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="149 554.172 -800"/>
+    <Property name="orientation" value="0.999821 0 -0.018929 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="74"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶02.mesh"/>
+    <Property name="position" value="3157.87 152.548 1507.22"/>
+    <Property name="orientation" value="-0.278447 -0.100523 -0.954058 -0.0461647"/>
+    <Property name="scale" value="0.649351 0.649351 0.649351"/>
+    <Property name="index" value="75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶05.mesh"/>
+    <Property name="position" value="-1054.76 403.639 -2434.86"/>
+    <Property name="orientation" value="-0.358485 0.0206402 0.933256 0.00906685"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+    <Property name="index" value="76"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境散落的水晶04.mesh"/>
+    <Property name="position" value="1836.29 -43 -4416.27"/>
+    <Property name="orientation" value="-0.0894114 -0.0621071 -0.993887 0.0181464"/>
+    <Property name="index" value="77"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔二层金属法器01.mesh"/>
+    <Property name="position" value="-458 554.172 668"/>
+    <Property name="orientation" value="0.93049 0 -0.366319 0"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="78"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.25098"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-500 969.172 0"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="8100 1850.95 0"/>
+    <Property name="index" value="80"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="8096.26 2122 -24.2021"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="8134.92 1800 -21.2686"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.25098"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="8100 1700 0"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="5596.26 2200 5575.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="5600 1900 5600"/>
+    <Property name="index" value="85"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="5634.92 1900 5578.73"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.25098"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="0 1700 8500"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="0 1800 8500"/>
+    <Property name="index" value="88"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="-3.74001 2100 8475.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="34.92 1800 8478.73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="-5900 1800 5700"/>
+    <Property name="index" value="91"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="-5903.74 2100 5675.8"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.247059"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-5900 1700 5700"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="-5865.08 1700 5678.73"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="-8200 1800 100"/>
+    <Property name="index" value="95"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="-8203.74 2100 75.7979"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="-8165.08 1700 78.7314"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.25098"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-8200 1700 100"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="0 1800 -8300"/>
+    <Property name="index" value="99"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="-65.0801 1700 -8521.27"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="-3.74023 2100 -8324.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="-5800 1800.08 -5700"/>
+    <Property name="index" value="102"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="-5765.08 1700.08 -5721.27"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="-5803.74 2100.08 -5724.2"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.25098"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-5800 1700.08 -5700"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="5688.26 2100 -5824.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="5692 1800 -5800"/>
+    <Property name="index" value="107"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.25098"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="5692 1900 -5800"/>
+    <Property name="range" value="500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯_02"/>
+    <Property name="position" value="5726.92 1900 -5821.27"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_01"/>
+    <Property name="position" value="8.49976 1130.17 -21.056"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-455.518 587.172 672.956"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-667 569.172 461"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-143 589.172 796"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="151 604.172 797"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="472 564.172 669"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="674 579.172 457"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="801 571.172 -145"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="799 579.172 145"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="460 569.172 -665"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="670 564.172 -461"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="145 569.172 -800"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-142 569.172 -800"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-471 591.172 -660"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-802 587.172 -141"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-665 569.172 -458"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_光柱_01"/>
+    <Property name="position" value="-806 569.172 154"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-1113.74 -1100 1343.28"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-800 -600 1500"/>
+    <Property name="orientation" value="0.355947 0 -0.934499 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="900 -100 1600"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="圣兵奇阵林boss台_cj_01"/>
+    <Property name="position" value="0 500 100"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫石台.mesh"/>
+    <Property name="position" value="4700 83 -6700"/>
+    <Property name="scale" value="0.2 0.2 0.2"/>
+    <Property name="index" value="131"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-1600 0 0"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="1400 0 -200"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="1000 0 -1200"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-1500 0 -900"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-400 0 -1700"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="-1200 0 1200"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.180392 0.796078 0.470588"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-5300 700 5300"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+    <Property name="end brightness" value="0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1500 -405 367"/>
+    <Property name="orientation" value="0.503731 -0.230093 0.826133 0.103964"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.137255 0.094118 0.921569"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="0 700 7800"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.309804 0.160784 0.647059"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="5500 800 5400"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.478431 0.945098 0.305882"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="7700 700 0"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.001"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.92549 0.607843 0.32549"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-100 1000 -7600"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.0027"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-336 -269 1400"/>
+    <Property name="orientation" value="-0.926295 0.240787 -0.279668 0.0759766"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-50 -110 1300"/>
+    <Property name="orientation" value="-0.926295 0.240787 -0.279668 0.0759766"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="273 -222 1400"/>
+    <Property name="orientation" value="-0.912711 0.243974 -0.321239 0.0650185"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1140 -208 800"/>
+    <Property name="orientation" value="-0.963786 0.195115 0.0857566 0.160253"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1055 -506 1134"/>
+    <Property name="orientation" value="-0.963786 0.195115 0.0857566 0.160253"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-800 -426 1300"/>
+    <Property name="orientation" value="-0.963326 0.212998 -0.0078479 0.162983"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1684 -754 301"/>
+    <Property name="orientation" value="-0.85418 0.117243 0.454547 0.223618"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1605 -610 0"/>
+    <Property name="orientation" value="-0.838399 0.109651 0.483036 0.227437"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1500 -443 -300"/>
+    <Property name="orientation" value="-0.838399 0.109651 0.483036 0.227437"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1200 -644 -1100"/>
+    <Property name="orientation" value="-0.639938 0.0311729 0.725752 0.250558"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1000 -700 -1327"/>
+    <Property name="orientation" value="-0.639938 0.0311729 0.725752 0.250558"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-1172 -190 -729"/>
+    <Property name="orientation" value="-0.639938 0.0311729 0.725752 0.250558"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="274 -800 -1700"/>
+    <Property name="orientation" value="-0.304685 -0.0694194 0.91837 0.242759"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="0 -400 -1500"/>
+    <Property name="orientation" value="-0.304685 -0.0694194 0.91837 0.242759"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="-317 -487 -1500"/>
+    <Property name="orientation" value="-0.304685 -0.0694194 0.91837 0.242759"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1000 -800 -1400"/>
+    <Property name="orientation" value="0.109688 -0.165054 0.961356 0.191071"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1134 -600 -1100"/>
+    <Property name="orientation" value="0.109688 -0.165054 0.961356 0.191071"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1365 -630 -900"/>
+    <Property name="orientation" value="0.109688 -0.165054 0.961356 0.191071"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1500 -422 55"/>
+    <Property name="orientation" value="0.471625 -0.22593 0.844873 0.112726"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1600 -600 -238"/>
+    <Property name="orientation" value="0.471625 -0.22593 0.844873 0.112726"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1228 -248 814"/>
+    <Property name="orientation" value="0.726322 -0.26499 0.632469 0.0470337"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="1000 -265 1014"/>
+    <Property name="orientation" value="0.75416 -0.266845 0.599002 0.0350115"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="老朴_光柱_蓝_01"/>
+    <Property name="position" value="800 -300 1236"/>
+    <Property name="orientation" value="0.75416 -0.266845 0.599002 0.0350115"/>
+    <Property name="scale" value="0.1 0.1 0.1"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="1 0.501961 0.25098"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-5600 900 -5500"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.0027"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.407843 0.14902 0.882353"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-7400 600 0"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.5"/>
+    <Property name="attenuation.linear" value="0.0027"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="kuangdui_lan"/>
+    <Property name="position" value="-3400 300 -1300"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="kuangdui_lan"/>
+    <Property name="position" value="-1000 600 -2400"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="kuangdui_lan"/>
+    <Property name="position" value="1900 0 -4400"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="kuangdui_lan"/>
+    <Property name="position" value="1800 -200 -4600"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="kuangdui_lan"/>
+    <Property name="position" value="3100 300 1600"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="kuangdui_lan"/>
+    <Property name="position" value="-4600 200 2100"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="kuangdui_lan"/>
+    <Property name="position" value="-1910 100 4300"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_地下光"/>
+    <Property name="position" value="1800 0 600"/>
+    <Property name="orientation" value="0.860183 0 -0.509985 0"/>
+    <Property name="scale" value="0.928571 0.928571 0.928571"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.470588 0.207843 0.909804"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="5000 600 -5100"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.180392 0.796078 0.470588"/>
+    <Property name="specular" value="1 1 1"/>
+    <Property name="position" value="-3200 -600 5500"/>
+    <Property name="range" value="1500"/>
+    <Property name="attenuation.constant" value="0.9"/>
+    <Property name="attenuation.linear" value="0.0001"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔地宫顶面.mesh"/>
+    <Property name="position" value="-2150.82 -4700 -692.511"/>
+    <Property name="index" value="179"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="通天塔/通天塔莲花吊灯.mesh"/>
+    <Property name="position" value="0 2257 0"/>
+    <Property name="scale" value="2 2 2"/>
+    <Property name="index" value="180"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_通天塔一层_吊灯"/>
+    <Property name="position" value="0 2857 0"/>
+    <Property name="scale" value="2 2 2"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_05"/>
+    <Property name="position" value="-3598.32 200 -3567.09"/>
+    <Property name="orientation" value="0.924654 0 0.380813 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_08"/>
+    <Property name="position" value="22.4298 253 -5044.5"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_03"/>
+    <Property name="position" value="3491.23 300 -3463.62"/>
+    <Property name="orientation" value="0.917562 0 -0.397594 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_05"/>
+    <Property name="position" value="5184.38 300 19.7428"/>
+    <Property name="orientation" value="0.707107 0 0.707108 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_06"/>
+    <Property name="position" value="3584.29 200 3618.48"/>
+    <Property name="orientation" value="0.919164 0 0.393876 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_01"/>
+    <Property name="position" value="0 219.299 5100"/>
+    <Property name="orientation" value="0.999416 0 0.0342006 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_04"/>
+    <Property name="position" value="-3544.11 200 3536.96"/>
+    <Property name="orientation" value="0.373515 0 0.927624 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_阻挡门光_02"/>
+    <Property name="position" value="-5096.51 200 -22.5214"/>
+    <Property name="orientation" value="0.698468 0 0.715645 0"/>
+    <Property name="scale" value="0.5 0.5 0.5"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块02.mesh"/>
+    <Property name="position" value="2494.58 -100 -4153.2"/>
+    <Property name="index" value="190"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块03.mesh"/>
+    <Property name="position" value="-4812.93 -49 1711.13"/>
+    <Property name="orientation" value="0.707108 0 -0.707108 0"/>
+    <Property name="scale" value="0.866667 0.866667 0.866667"/>
+    <Property name="index" value="191"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块03.mesh"/>
+    <Property name="position" value="1911.3 -42.0001 4628.86"/>
+    <Property name="orientation" value="0.935073 0 0.35446 0"/>
+    <Property name="index" value="192"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块01.mesh"/>
+    <Property name="position" value="4716.33 -52 1786.28"/>
+    <Property name="orientation" value="-0.300921 0 -0.953651 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="index" value="193"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块02.mesh"/>
+    <Property name="position" value="4576.28 -99.9998 2105.07"/>
+    <Property name="orientation" value="0.304779 0 0.952425 0"/>
+    <Property name="scale" value="0.769231 0.769231 0.769231"/>
+    <Property name="index" value="194"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块01.mesh"/>
+    <Property name="position" value="2127.72 415 -949.517"/>
+    <Property name="orientation" value="0.00607237 0 0.999981 0"/>
+    <Property name="scale" value="0.526316 0.526316 0.526316"/>
+    <Property name="index" value="195"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块02.mesh"/>
+    <Property name="position" value="4540.15 -99.9998 -2132.27"/>
+    <Property name="orientation" value="0.973955 0 0.226748 0"/>
+    <Property name="scale" value="1.1 1.1 1.1"/>
+    <Property name="index" value="196"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块03.mesh"/>
+    <Property name="position" value="-2105.99 -52 -4497.22"/>
+    <Property name="orientation" value="0.456154 0 0.889903 0"/>
+    <Property name="index" value="197"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块02.mesh"/>
+    <Property name="position" value="-1656.84 -77.9999 -4688.38"/>
+    <Property name="orientation" value="0.737885 0 -0.674927 0"/>
+    <Property name="scale" value="0.857143 0.857143 0.857143"/>
+    <Property name="index" value="198"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块01.mesh"/>
+    <Property name="position" value="-4542.83 -54 -1918.21"/>
+    <Property name="orientation" value="-0.497077 0 0.86771 0"/>
+    <Property name="scale" value="1.07692 1.07692 1.07692"/>
+    <Property name="index" value="199"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块03.mesh"/>
+    <Property name="position" value="-2100.68 -39.9995 4732.34"/>
+    <Property name="orientation" value="0.386421 0 0.922324 0"/>
+    <Property name="index" value="200"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块02.mesh"/>
+    <Property name="position" value="872.753 400 2212.74"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="index" value="201"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块03.mesh"/>
+    <Property name="position" value="1957.5 -63 -4789.26"/>
+    <Property name="orientation" value="0.169216 0 0.985579 0"/>
+    <Property name="scale" value="0.555556 0.555556 0.555556"/>
+    <Property name="index" value="202"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块02.mesh"/>
+    <Property name="position" value="-4787.52 -100 -1660.46"/>
+    <Property name="orientation" value="0.641409 0 -0.767201 0"/>
+    <Property name="index" value="203"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块03.mesh"/>
+    <Property name="position" value="-2410.4 423 934.742"/>
+    <Property name="orientation" value="0.670434 0 -0.741972 0"/>
+    <Property name="scale" value="0.36075 0.36075 0.36075"/>
+    <Property name="index" value="204"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块02.mesh"/>
+    <Property name="position" value="2246.55 400 -706.39"/>
+    <Property name="orientation" value="-0.0505842 0 -0.99872 0"/>
+    <Property name="scale" value="0.576923 0.576923 0.576923"/>
+    <Property name="index" value="205"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境碎石块03.mesh"/>
+    <Property name="position" value="4677.9 0 -1715.15"/>
+    <Property name="orientation" value="0.882398 0 0.470504 0"/>
+    <Property name="scale" value="0.649351 0.649351 0.649351"/>
+    <Property name="index" value="206"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="788.418 410 1910.82"/>
+    <Property name="orientation" value="-0.205008 0 0.978763 0"/>
+    <Property name="index" value="207"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="-791.365 421 1891.3"/>
+    <Property name="orientation" value="0.211429 0 0.977398 0"/>
+    <Property name="index" value="208"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="-1903.02 414 791.379"/>
+    <Property name="orientation" value="0.563959 0 0.825808 0"/>
+    <Property name="index" value="209"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="-1902.13 415 -781.99"/>
+    <Property name="orientation" value="0.814215 0 0.58058 0"/>
+    <Property name="index" value="210"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="-794.937 417 -1902.25"/>
+    <Property name="orientation" value="0.973963 0 0.226751 0"/>
+    <Property name="index" value="211"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="1908.62 413 783.69"/>
+    <Property name="orientation" value="-0.545438 0 0.838163 0"/>
+    <Property name="index" value="212"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="1879.79 426 -787.568"/>
+    <Property name="orientation" value="-0.839601 0 0.543222 0"/>
+    <Property name="index" value="213"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="天龙幻境副本/天龙幻境路标雕塑.mesh"/>
+    <Property name="position" value="797.728 415 -1896.91"/>
+    <Property name="orientation" value="0.974422 0 -0.224775 0"/>
+    <Property name="index" value="214"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_02"/>
+    <Property name="position" value="722.909 574 -1927.51"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_05"/>
+    <Property name="position" value="867.469 567 -1864.32"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_05"/>
+    <Property name="position" value="1847 584 -864"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_07"/>
+    <Property name="position" value="1909 584 -717"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_07"/>
+    <Property name="position" value="1956 570 712"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_08"/>
+    <Property name="position" value="1883 572 865"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_08"/>
+    <Property name="position" value="869 566 1889"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_03"/>
+    <Property name="position" value="717 572 1942"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_03"/>
+    <Property name="position" value="-721 579 1937"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_06"/>
+    <Property name="position" value="-865 577 1864"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_06"/>
+    <Property name="position" value="-1876 570 866"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_04"/>
+    <Property name="position" value="-1930 571 716"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_04"/>
+    <Property name="position" value="-1923 578 -699"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_07"/>
+    <Property name="position" value="-1880 573 -862"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_07"/>
+    <Property name="position" value="-875 571 -1874"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="Effect">
+    <Property name="effect name" value="cj_天龙幻境_水晶复活石_02"/>
+    <Property name="position" value="-726 578 -1953"/>
+    <Property name="scale" value="0.8 0.8 0.8"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-2700 277 -7900"/>
+    <Property name="orientation" value="-0.572416 0.40089 0.257116 -0.667476"/>
+    <Property name="scale" value="3.17982 3.17982 3.17982"/>
+    <Property name="index" value="231"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="3300 200 -9000"/>
+    <Property name="orientation" value="0.583106 -0.768923 -0.206746 -0.161262"/>
+    <Property name="scale" value="1.98739 1.98739 1.98739"/>
+    <Property name="index" value="232"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-2900 49.746 -7600"/>
+    <Property name="orientation" value="0.377451 -0.147817 -0.82644 -0.390744"/>
+    <Property name="scale" value="2.17105 2.17105 2.17105"/>
+    <Property name="index" value="233"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-5693.73 175 -2004.67"/>
+    <Property name="orientation" value="-0.250316 -0.355097 -0.425278 0.793973"/>
+    <Property name="scale" value="2.33004 2.33004 2.33004"/>
+    <Property name="index" value="234"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-4872.53 57.9998 1903.91"/>
+    <Property name="orientation" value="0.0121432 -0.12941 0.447411 0.884837"/>
+    <Property name="scale" value="0.666667 0.666667 0.666667"/>
+    <Property name="index" value="235"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-8700 283.379 -2900"/>
+    <Property name="orientation" value="-0.395562 0.156387 0.817926 0.387393"/>
+    <Property name="scale" value="3.7112 3.7112 3.7112"/>
+    <Property name="index" value="236"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-8208.59 166.914 -3010.61"/>
+    <Property name="orientation" value="-0.537875 0.665054 -0.150492 -0.495734"/>
+    <Property name="scale" value="2.41228 2.41228 2.41228"/>
+    <Property name="index" value="237"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-2079.57 6.10352e-005 -4760.08"/>
+    <Property name="orientation" value="0.360988 -0.191198 0.833761 0.371448"/>
+    <Property name="scale" value="1.09649 1.09649 1.09649"/>
+    <Property name="index" value="238"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="4807.64 100 -1846.3"/>
+    <Property name="orientation" value="-0.206801 0.122021 -0.884706 -0.399552"/>
+    <Property name="scale" value="1.09649 1.09649 1.09649"/>
+    <Property name="index" value="239"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="2556.39 200 5440.68"/>
+    <Property name="orientation" value="0.587918 -0.248481 -0.692693 -0.335839"/>
+    <Property name="scale" value="1.89777 1.89777 1.89777"/>
+    <Property name="index" value="240"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-4035.06 300 -8352.63"/>
+    <Property name="orientation" value="0.572624 0.445932 0.613485 0.311276"/>
+    <Property name="scale" value="3.17982 3.17982 3.17982"/>
+    <Property name="index" value="241"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-4361.58 300 -8074.08"/>
+    <Property name="orientation" value="-0.191554 -0.0477908 0.660734 -0.724197"/>
+    <Property name="scale" value="2.17105 2.17105 2.17105"/>
+    <Property name="index" value="242"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-8100 221.113 3100"/>
+    <Property name="orientation" value="0.508809 0.317117 0.0283457 0.799846"/>
+    <Property name="scale" value="2.17105 2.17105 2.17105"/>
+    <Property name="index" value="243"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="牢房/牢房蛛网1.mesh"/>
+    <Property name="position" value="-8400 352.943 2800"/>
+    <Property name="orientation" value="-0.598081 -0.146113 -0.189917 -0.764779"/>
+    <Property name="scale" value="3.17982 3.17982 3.17982"/>
+    <Property name="index" value="244"/>
+  </Object>
+
+</Scene>

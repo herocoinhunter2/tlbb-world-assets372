@@ -1,0 +1,11 @@
+<MovieData>
+    <Scene name="DHXYshuiliandong_FB" />
+    <Segment name="DHXYshuiliandong_FB_">
+        <Node name="Node_AutoGen_Cam_0_2" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="4646.05 1058.67 -4792.78" quat="-0.867576 -0.00599035 0.497254 -0.00343343" />
+                <Key time="6" vector3="4389.18 1857.99 -4654.38" quat="-0.761244 0.0871025 0.63842 0.0730481" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

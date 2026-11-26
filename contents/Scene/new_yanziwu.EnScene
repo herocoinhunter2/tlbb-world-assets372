@@ -1,0 +1,119 @@
+<EnScene version="1.0">
+    <EnSky>
+        <SkyDome>
+            <texture>Normal_qing001_color.tga</texture>
+            <hight>0</hight>
+            <mieAmount>0.01</mieAmount>
+            <vertexHeightEffect>1</vertexHeightEffect>
+            <sunHeightEffect>1</sunHeightEffect>
+            <power>1</power>
+        </SkyDome>
+        <SkyClouds>
+            <SkyCloudsLayer>
+                <name>001</name>
+                <layer>20</layer>
+                <turnoverMesh>false</turnoverMesh>
+                <skyCloudHeight>-122</skyCloudHeight>
+                <meshname>enskycloud.mesh</meshname>
+                <texturename>xuanhai01_top02.png</texturename>
+                <rotangle>1.69297</rotangle>
+                <textureTile>12 12 0 0</textureTile>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>12.95</scatteringPower>
+                <rimStrength>0.12</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fog="0.28" alpha="0.31" cloudspeed="0.1" ambientBlend="0.35" />
+                </TimeNodesInfo>
+            </SkyCloudsLayer>
+        </SkyClouds>
+        <SkyRingClouds>
+            <RingCloudsLayer>
+                <name>001</name>
+                <layer>0</layer>
+                <meshname>ringcloud.mesh</meshname>
+                <turnoverMesh>false</turnoverMesh>
+                <texturename>fengmingnew_side001.png</texturename>
+                <CloudHeight>-31</CloudHeight>
+                <CloudScale>1.8</CloudScale>
+                <TextureRepeat>4</TextureRepeat>
+                <CloudOffset>204</CloudOffset>
+                <parallax>0.005</parallax>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>1</scatteringPower>
+                <rimStrength>0.38</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="5" fogblend="-0.2" ambientBlend="0.15" alpha="0.21" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                    <TimeNode time="6" fogblend="-0.14" ambientBlend="0.15" alpha="0.7" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                    <TimeNode time="7" fogblend="-0.32" ambientBlend="0.15" alpha="1" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                    <TimeNode time="8" fogblend="-0.38" ambientBlend="0.15" alpha="1" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                    <TimeNode time="17" fogblend="-0.42" ambientBlend="0.15" alpha="0.84" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                    <TimeNode time="18" fogblend="0.02" ambientBlend="0.15" alpha="0.88" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                    <TimeNode time="19" fogblend="0.12" ambientBlend="0.15" alpha="0.82" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                    <TimeNode time="20" fogblend="0.08" ambientBlend="0.15" alpha="0.21" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                </TimeNodesInfo>
+            </RingCloudsLayer>
+            <RingCloudsLayer>
+                <name>002</name>
+                <layer>3</layer>
+                <meshname>ringcloud.mesh</meshname>
+                <turnoverMesh>false</turnoverMesh>
+                <texturename>xly_snow_bt_jinyun.png</texturename>
+                <CloudHeight>-55</CloudHeight>
+                <CloudScale>1.1</CloudScale>
+                <TextureRepeat>7</TextureRepeat>
+                <CloudOffset>0</CloudOffset>
+                <parallax>0.005</parallax>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>1</scatteringPower>
+                <rimStrength>0.38</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fogblend="-0.6" ambientBlend="0" alpha="0.65" rollspeed="-0.4" verticalSpeed="0" fadeRange="0" />
+                </TimeNodesInfo>
+            </RingCloudsLayer>
+            <RingCloudsLayer>
+                <name>003</name>
+                <layer>4</layer>
+                <meshname>ringcloud.mesh</meshname>
+                <turnoverMesh>false</turnoverMesh>
+                <texturename>FogJianbian.tga</texturename>
+                <CloudHeight>-59</CloudHeight>
+                <CloudScale>0.8</CloudScale>
+                <TextureRepeat>1</TextureRepeat>
+                <CloudOffset>0</CloudOffset>
+                <parallax>0.005</parallax>
+                <scatteringStrength>0.12</scatteringStrength>
+                <scatteringPower>1</scatteringPower>
+                <rimStrength>0.38</rimStrength>
+                <rimPower>4.57</rimPower>
+                <rimDetectPower>3</rimDetectPower>
+                <rimDetectWidth>0.12</rimDetectWidth>
+                <TimeNodesInfo>
+                    <TimeNode time="0" fogblend="0.18" ambientBlend="1" alpha="0.86" rollspeed="0" verticalSpeed="0" fadeRange="0" />
+                </TimeNodesInfo>
+            </RingCloudsLayer>
+        </SkyRingClouds>
+        <Star Enable="true" StarCount="3000" Radius="10000" Intensity="1" Size="13" FlickerSpeed="0.2" StartColour="0.5 0.5 0.5 0.5" EndColour="1 1 1 1" />
+        <Moon Enable="false" moon_tex_name="png_moon_01.dds" scale="5" moonOrient="0" moonAngle="30" moonUpTime="18" moonDownTime="6" />
+        <Sun Enable="true" sun_tex_name="sun.dds" useSunFlare="true" sunflare_tex_name="fx_flare_trees.dds" scale="10" sunOrient="0" sunAngle="50" sunUpTime="6" sunDownTime="18" intensityStep="0.1" />
+        <Ocean Enable="false" OceanVisible="0" />
+        <LightAndFog>
+            <EnvKey time="5" ambient="0.203922 0.239216 0.313726" fog="0.0784314 0.137255 0.384314" fog_near_distance="3000" fog_far_distance="14000" light_one="0 0.458824 0.4" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.321569 0.211765 0.168627" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+            <EnvKey time="6" ambient="0.203922 0.239216 0.313726" fog="0.0941177 0.372549 0.552941" fog_near_distance="3000" fog_far_distance="14000" light_one="0.172549 0.662745 0.988235" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.662745 0.439216 0.352941" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+            <EnvKey time="7" ambient="0.368627 0.513726 0.847059" fog="0.247059 0.643137 0.811765" fog_near_distance="3000" fog_far_distance="14000" light_one="0.941177 0.721569 0.623529" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.709804 0.54902 0.858824" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+            <EnvKey time="8" ambient="0.630065 0.572549 0.729412" fog="0.654902 0.708431 0.901961" fog_near_distance="3000" fog_far_distance="14000" light_one="0.933333 0.760784 0.741176" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.137255 0.247059 0.411765" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+            <EnvKey time="17" ambient="0.905882 0.619608 0.819608" fog="0.321569 0.321569 0.505882" fog_near_distance="3000" fog_far_distance="14000" light_one="0.921569 0.384314 0.152941" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.607843 0.556863 0.12549" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+            <EnvKey time="18" ambient="0.211765 0.345098 0.886275" fog="0.2 0.2 0.541176" fog_near_distance="3000" fog_far_distance="14000" light_one="0.376471 0.443137 0.709804" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.129412 0.203922 0.439216" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+            <EnvKey time="19" ambient="0.207843 0.137255 0.211765" fog="0.027451 0.156863 0.47451" fog_near_distance="3000" fog_far_distance="14000" light_one="0.156863 0.192157 0.243137" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.164706 0.356863 0.713726" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+            <EnvKey time="20" ambient="0.203922 0.239216 0.313726" fog="0.0784314 0.137255 0.384314" fog_near_distance="3000" fog_far_distance="14000" light_one="0 0.458824 0.4" light_one_specular="0 0 0" light_one_direction="0 0 0" light_two="0.321569 0.211765 0.168627" light_two_specular="0 0 0" light_two_direction="0 0 0" warm_color="0 0 0" cold_color="0 0 0" enhance_constrast="0 0 0" overlay_image="0 0 0" radial_blur="0 0" light_specular_intensity="0" />
+        </LightAndFog>
+    </EnSky>
+</EnScene>

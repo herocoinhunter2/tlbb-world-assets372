@@ -1,0 +1,32 @@
+<MovieData>
+    <Scene name="DHXYcuiyunshan_StoryLine1" />
+    <Segment name="DHXYcuiyunshan_StoryLine1_">
+        <Node name="Node_AutoGen_Cam_0_0" type="0" object_res_name="AutoGen_Cam_0">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="-49.526 822.012 -1538.78" quat="0.967962 0.11367 -0.222435 0.0256402" />
+                <Key time="3.44" create_tweens="false" vector3="-49.526 822.012 -1538.78" quat="0.967962 0.11367 -0.222435 0.0256402" />
+                <Key time="3.48" vector3="329.487 1045.86 -1438.48" quat="0.878168 -0.213244 0.416131 0.101034" />
+                <Key time="7" create_tweens="false" vector3="329.487 1045.86 -1438.48" quat="0.878168 -0.213244 0.416131 0.101034" />
+                <Key time="7.04" vector3="208.973 1472.48 -2990.72" quat="0.0679353 -0.0170042 0.967747 0.242071" />
+                <Key time="15" vector3="346.84 1909.61 -4099.84" quat="0.0504957 -0.00578876 0.992256 0.113522" />
+            </Track>
+        </Node>
+        <Node name="Node_大话剧情救治紫霞_2" type="2" object_res_name="大话剧情救治紫霞">
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="27.1736 773.023 -1689.63" quat="1 0 0 0" />
+            </Track>
+            <Track name="visible" usagetype="5">
+                <Key time="0" bool_value="true" />
+            </Track>
+        </Node>
+        <Node name="Node_大话一阶段动画2孙悟空紫霞.obj_1" type="1" object_res_name="大话一阶段动画2孙悟空紫霞.obj">
+            <Track name="animation" usagetype="4">
+                <Key time="0" anim_name="站立" loop="true" start_time="0" />
+            </Track>
+            <Track name="scale" usagetype="2" />
+            <Track name="transform" usagetype="3">
+                <Key time="0" vector3="36.0797 767.661 -1717.64" quat="1 0 0 0" />
+            </Track>
+        </Node>
+    </Segment>
+</MovieData>

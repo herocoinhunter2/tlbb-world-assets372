@@ -1,0 +1,440 @@
+<SkySphere>
+    <SkyHeight enable_fixed_height="false" fixed_height="0" />
+    <EffectLOD min_distance="1750" max_distance="5000" />
+    <ParticleLOD min_distance="500" max_distance="1350" />
+    <SkySunshine distance="1000" texture_sunrise="sunshine.tga" texture_sunset="sunset.tga" rotate_axis="0 -0.707107 0.707107" rotate_angle="180" start_time="0.25" duration="0.65" />
+    <SkyMoon distance="13000" direction="-0.901749 0.0849866 -0.423822">
+        <DateConfig date="0" texture="moon_01.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="1" texture="moon_01.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="2" texture="moon_01.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="3" texture="moon_01.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="4" texture="moon_01.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="5" texture="moon_01.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="6" texture="moon_02.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="7" texture="moon_02.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="8" texture="moon_02.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="9" texture="moon_03.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="10" texture="moon_03.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="11" texture="moon_03.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="12" texture="moon_04.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="13" texture="moon_04.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="14" texture="moon_04.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="15" texture="moon_05.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="16" texture="moon_05.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="17" texture="moon_05.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="18" texture="moon_05.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="19" texture="moon_05.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="20" texture="moon_05.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="21" texture="moon_04.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="22" texture="moon_04.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="23" texture="moon_04.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="24" texture="moon_03.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="25" texture="moon_03.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="26" texture="moon_03.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="27" texture="moon_03.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="28" texture="moon_02.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="29" texture="moon_02.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+        <DateConfig date="30" texture="moon_02.png">
+            <AlphaKeyList>
+                <KeyAlpha time="0.125" alpha="1" />
+                <KeyAlpha time="0.14583" alpha="0.5" />
+                <KeyAlpha time="0.1875" alpha="0.5" />
+                <KeyAlpha time="0.2083" alpha="0" />
+                <KeyAlpha time="0.89583" alpha="0" />
+                <KeyAlpha time="0.9167" alpha="0" />
+                <KeyAlpha time="0.9583" alpha="0" />
+                <KeyAlpha time="0.97917" alpha="1" />
+            </AlphaKeyList>
+        </DateConfig>
+    </SkyMoon>
+    <SkyStar star_count="2000" radius="10000" intensity="1" star_size="8" flicker_speed="0.2" start_colour="0.1 0.1 0.1 0.1" end_colour="1 1 1 1" />
+    <SkyWeathers current_weather="default">
+        <Weather name="default">
+            <SkyEnviromentList>
+                <EnvKey time="0.125" ambient="0.00784314 0.176471 0.266667" fog="0.0156863 0.203922 0.4" fog_near_distance="3000" fog_far_distance="12000" sky_fog="0.0156863 0.203922 0.4" light_one="0.211765 0.419608 0.513726" light_one_specular="0.266667 0.282353 0.592157" light_one_intensity="1" light_two="0.164706 0.356863 0.713726" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+                <EnvKey time="0.14583" ambient="0.0666667 0.129412 0.27451" fog="0.0509804 0.356863 0.666667" fog_near_distance="3000" fog_far_distance="13000" sky_fog="0 0.392157 0.921569" light_one="0.956863 0.686275 0.313726" light_one_specular="0.14902 0.266667 0.929412" light_one_intensity="1" light_two="0.239216 0.211765 0.466667" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+                <EnvKey time="0.1875" ambient="0.0666667 0.129412 0.27451" fog="0.0431373 0.403922 0.666667" fog_near_distance="3000" fog_far_distance="14000" sky_fog="0 0.403922 0.94902" light_one="0.956863 0.686275 0.313726" light_one_specular="0.321569 0.411765 0.937255" light_one_intensity="1" light_two="0.211765 0.192157 0.427451" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+                <EnvKey time="0.2083" ambient="0.729412 0.8 0.839216" fog="0.439216 0.8 0.929412" fog_near_distance="4000" fog_far_distance="15000" sky_fog="0.509804 0.94902 0.929412" light_one="1 0.980392 0.807843" light_one_specular="0.203922 0.321569 0.611765" light_one_intensity="1" light_two="0.184314 0.403922 0.513726" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+                <EnvKey time="0.89583" ambient="0.745098 0.835294 0.886275" fog="0.439216 0.8 0.929412" fog_near_distance="4000" fog_far_distance="15000" sky_fog="0.509804 0.94902 0.929412" light_one="0.988235 0.964706 0.741176" light_one_specular="0.203922 0.321569 0.611765" light_one_intensity="1" light_two="0.184314 0.403922 0.513726" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+                <EnvKey time="0.9167" ambient="0.141176 0.0431373 0.109804" fog="0.54902 0.329412 0.521569" fog_near_distance="4000" fog_far_distance="14000" sky_fog="0.54902 0.329412 0.521569" light_one="1 0.658824 0.384314" light_one_specular="0.392157 0.337255 0.839216" light_one_intensity="1" light_two="0.129412 0.203922 0.439216" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+                <EnvKey time="0.9583" ambient="0.141176 0.0431373 0.109804" fog="0.54902 0.329412 0.521569" fog_near_distance="3000" fog_far_distance="13000" sky_fog="0.54902 0.329412 0.521569" light_one="1 0.658824 0.384314" light_one_specular="0.392157 0.337255 0.839216" light_one_intensity="1" light_two="0.109804 0.176471 0.376471" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+                <EnvKey time="0.97917" ambient="0.00784314 0.176471 0.266667" fog="0.0156863 0.203922 0.4" fog_near_distance="3000" fog_far_distance="12000" sky_fog="0.0156863 0.203922 0.4" light_one="0.211765 0.419608 0.513726" light_one_specular="0.266667 0.282353 0.592157" light_one_intensity="1" light_two="0.164706 0.356863 0.713726" light_two_specular="0 0 0" light_two_intensity="1" actor_light_one="0.498039 0.498039 0.498039" actor_light_one_intensity="1" actor_light_two="0.498039 0.498039 0.498039" actor_light_Two_intensity="1" actor_light_ambient="0.498039 0.498039 0.498039" />
+            </SkyEnviromentList>
+            <SkySphereTextureGroups>
+                <TextureGroup background_texture="x1_yw_beijing.jpg" background_wrap="2" far_cloud_texture="x1_yw_yuanyun.png" far_cloud_wrap="3" mountain_texture="x1_yw_shan.png" mountain_wrap="4" near_cloud_texture="x1_yw_jinyun.png" near_cloud_wrap="3" fog_texture="FogJianbian.tga" fog_wrap="1">
+                    <AlphaKeyList>
+                        <KeyAlpha time="0.125" alpha="1" />
+                        <KeyAlpha time="0.145833" alpha="0.5" />
+                        <KeyAlpha time="0.1875" alpha="0.5" />
+                        <KeyAlpha time="0.208333" alpha="0" />
+                        <KeyAlpha time="0.89583" alpha="0" />
+                        <KeyAlpha time="0.91667" alpha="0" />
+                        <KeyAlpha time="0.958333" alpha="0" />
+                        <KeyAlpha time="0.979167" alpha="1" />
+                    </AlphaKeyList>
+                </TextureGroup>
+                <TextureGroup background_texture="x1_xy_beijing.jpg" background_wrap="2" far_cloud_texture="x1_xy_yuanyun.png" far_cloud_wrap="3" mountain_texture="x1_xy_shan.png" mountain_wrap="4" near_cloud_texture="x1_xy_jinyun.png" near_cloud_wrap="3" fog_texture="FogJianbian.tga" fog_wrap="1">
+                    <AlphaKeyList>
+                        <KeyAlpha time="0.125" alpha="0" />
+                        <KeyAlpha time="0.145833" alpha="0" />
+                        <KeyAlpha time="0.1875" alpha="0" />
+                        <KeyAlpha time="0.208333" alpha="0" />
+                        <KeyAlpha time="0.89583" alpha="0" />
+                        <KeyAlpha time="0.91667" alpha="1" />
+                        <KeyAlpha time="0.958333" alpha="1" />
+                        <KeyAlpha time="0.979167" alpha="0" />
+                    </AlphaKeyList>
+                </TextureGroup>
+                <TextureGroup background_texture="x1_bt_beijing.jpg" background_wrap="2" far_cloud_texture="x1_bt_yuanyun.png" far_cloud_wrap="3" mountain_texture="x1_bt_shan.png" mountain_wrap="4" near_cloud_texture="x1_bt_jinyun.png" near_cloud_wrap="3" fog_texture="FogJianbian.tga" fog_wrap="1">
+                    <AlphaKeyList>
+                        <KeyAlpha time="0.125" alpha="0" />
+                        <KeyAlpha time="0.145833" alpha="0.5" />
+                        <KeyAlpha time="0.1875" alpha="0.5" />
+                        <KeyAlpha time="0.208333" alpha="1" />
+                        <KeyAlpha time="0.89583" alpha="1" />
+                        <KeyAlpha time="0.91667" alpha="0" />
+                        <KeyAlpha time="0.958333" alpha="0" />
+                        <KeyAlpha time="0.979167" alpha="0" />
+                    </AlphaKeyList>
+                </TextureGroup>
+            </SkySphereTextureGroups>
+        </Weather>
+    </SkyWeathers>
+    <SkySphereLayers>
+        <SkyLayer name="background" pitch_start="0" pitch_end="1.5708" distance="3000" rotate_speed="0" texture_count="3" />
+        <SkyLayer name="far_cloud" pitch_start="1.15296" pitch_end="1.5708" distance="5000" rotate_speed="0.005" texture_count="3" />
+        <SkyLayer name="fog" pitch_start="1.3069" pitch_end="1.83155" distance="2400" rotate_speed="0" texture_count="3" />
+        <SkyLayer name="mountain" pitch_start="1.29119" pitch_end="1.5708" distance="5000" rotate_speed="0" texture_count="3" />
+        <SkyLayer name="near_cloud" pitch_start="1.15296" pitch_end="1.5708" distance="5000" rotate_speed="0.01" texture_count="3" />
+    </SkySphereLayers>
+</SkySphere>

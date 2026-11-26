@@ -1,0 +1,107 @@
+<EnScene version="1.0">
+    <EnRegionComposite>
+        <EnRegion name="backgroud" maxAffectDistance="2740">
+            <RegionGroups />
+            <EnSky>
+                <SkyDome>
+                    <texture>SYDT_color.tga</texture>
+                    <hight>0</hight>
+                    <mieAmount>0.01</mieAmount>
+                    <vertexHeightEffect>1</vertexHeightEffect>
+                    <sunHeightEffect>1</sunHeightEffect>
+                    <power>1</power>
+                </SkyDome>
+                <SkyClouds />
+                <SkyRingClouds>
+                    <RingCloudsLayer>
+                        <name>shuiyuedongtian_side001</name>
+                        <layer>0</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <texturename>shuiyuedongtian_side001.png</texturename>
+                        <CloudHeight>-12</CloudHeight>
+                        <CloudScale>0.5</CloudScale>
+                        <TextureRepeat>8</TextureRepeat>
+                        <CloudOffset>0</CloudOffset>
+                        <parallax>0.005</parallax>
+                        <scatteringStrength>1.97</scatteringStrength>
+                        <scatteringPower>1</scatteringPower>
+                        <rimStrength>0.38</rimStrength>
+                        <rimPower>4.57</rimPower>
+                        <rimDetectPower>3</rimDetectPower>
+                        <rimDetectWidth>0.12</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="0" fogblend="-1" ambientBlend="0" alpha="1" rollspeed="-0.2" />
+                            <TimeNode time="5" fogblend="1" ambientBlend="1" alpha="1" rollspeed="0" />
+                            <TimeNode time="20" fogblend="1" ambientBlend="1" alpha="1" rollspeed="0" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                </SkyRingClouds>
+                <Star Enable="false" StarCount="2000" Radius="10000" Intensity="1" Size="10" FlickerSpeed="0.2" StartColour="0.5 0.5 0.5 0.5" EndColour="1 1 1 1" />
+                <Moon Enable="false" moon_tex_name="png_moon_03.dds" scale="5" moonOrient="0" moonAngle="30" moonUpTime="18" moonDownTime="6" />
+                <Sun Enable="false" sun_tex_name="sun.dds" useSunFlare="true" sunflare_tex_name="fx_flare_trees.dds" scale="10" sunOrient="0" sunAngle="50" sunUpTime="6" sunDownTime="18" intensityStep="0.1" />
+                <Ocean Enable="false" OceanVisible="0" />
+                <LightAndFog>
+                    <EnvKey time="5" ambient="0.647059 0.713726 0.686275" fog="0.301961 0.494118 0.94902" fog_near_distance="2000" fog_far_distance="13000" light_one="0.301961 0.501961 0.521569" light_one_specular="0.592157 0.729412 0.713726" light_one_direction="0 0 0" light_two="0.356863 0.611765 0.611765" light_two_specular="0.341176 0.529412 0.968627" light_two_direction="0 0 0" warm_color="0.494118 0.494118 0.494118" cold_color="0.494118 0.494118 0.494118" enhance_constrast="1 1 1" overlay_image="0.5 0.5 0.5" radial_blur="0 0" light_specular_intensity="0" />
+                </LightAndFog>
+            </EnSky>
+        </EnRegion>
+        <EnRegion name="qvyu001" maxAffectDistance="2740">
+            <RegionGroups>
+                <polygon>
+                    <Point>-445.422 3227.64</Point>
+                    <Point>-2423.49 3855.8</Point>
+                    <Point>-6544.32 3170.4</Point>
+                    <Point>-6288.31 -6337.53</Point>
+                    <Point>6263.19 -6409.63</Point>
+                    <Point>6242.45 2947.66</Point>
+                    <Point>5224.85 1972.52</Point>
+                    <Point>4373.26 2351.32</Point>
+                    <Point>4031.19 2827.09</Point>
+                    <Point>3784.19 3955.66</Point>
+                    <Point>1617.99 3752.1</Point>
+                </polygon>
+            </RegionGroups>
+            <EnSky>
+                <SkyDome>
+                    <texture>SYDT_color.tga</texture>
+                    <hight>-152</hight>
+                    <mieAmount>0.01</mieAmount>
+                    <vertexHeightEffect>1</vertexHeightEffect>
+                    <sunHeightEffect>1</sunHeightEffect>
+                    <power>1</power>
+                </SkyDome>
+                <SkyClouds />
+                <SkyRingClouds>
+                    <RingCloudsLayer>
+                        <name>shuiyuedongtian_side001</name>
+                        <layer>0</layer>
+                        <meshname>ringcloud.mesh</meshname>
+                        <texturename>shuiyuedongtian_side001.png</texturename>
+                        <CloudHeight>-12</CloudHeight>
+                        <CloudScale>0.5</CloudScale>
+                        <TextureRepeat>8</TextureRepeat>
+                        <CloudOffset>0</CloudOffset>
+                        <parallax>0.1</parallax>
+                        <scatteringStrength>0</scatteringStrength>
+                        <scatteringPower>2.53</scatteringPower>
+                        <rimStrength>0</rimStrength>
+                        <rimPower>18.24</rimPower>
+                        <rimDetectPower>0</rimDetectPower>
+                        <rimDetectWidth>1</rimDetectWidth>
+                        <TimeNodesInfo>
+                            <TimeNode time="5" fogblend="-1" ambientBlend="0" alpha="1" rollspeed="-0.2" />
+                            <TimeNode time="20" fogblend="1" ambientBlend="1" alpha="1" rollspeed="0" />
+                        </TimeNodesInfo>
+                    </RingCloudsLayer>
+                </SkyRingClouds>
+                <Star Enable="false" StarCount="2000" Radius="10000" Intensity="1" Size="10" FlickerSpeed="0.2" StartColour="0.5 0.5 0.5 0.5" EndColour="1 1 1 1" />
+                <Moon Enable="false" moon_tex_name="png_moon_03.dds" scale="5" moonOrient="0" moonAngle="30" moonUpTime="18" moonDownTime="6" />
+                <Sun Enable="false" sun_tex_name="sun.dds" useSunFlare="true" sunflare_tex_name="fx_flare_trees.dds" scale="10" sunOrient="0" sunAngle="50" sunUpTime="6" sunDownTime="18" intensityStep="0.1" />
+                <Ocean Enable="false" OceanVisible="0" />
+                <LightAndFog>
+                    <EnvKey time="5" ambient="0.54902 0.776471 1" fog="0.72549 0.862745 1" fog_near_distance="5000" fog_far_distance="14000" light_one="0.886275 0.933333 0.980392" light_one_specular="0.756863 0.921569 0.992157" light_one_direction="0 0 0" light_two="0.529412 0.482353 0.462745" light_two_specular="0.0627451 0.192157 0.705882" light_two_direction="0 0 0" warm_color="0.494118 0.494118 0.494118" cold_color="0.494118 0.494118 0.494118" enhance_constrast="1 1 1" overlay_image="0.5 0.5 0.5" radial_blur="0 0" light_specular_intensity="0" />
+                </LightAndFog>
+            </EnSky>
+        </EnRegion>
+    </EnRegionComposite>
+</EnScene>

@@ -1,0 +1,4 @@
+INT	INT	INT	INT	INT	INT	INT	INT	INT	FLOAT	INT	INT	INT	INT	INT	INT	INT	INT	INT	STRING
+ID	声音ID	声音随机ID	声音随机ID	声音随机ID	区域类型(0圆形 1四边形)	声源位置X	声源位置Z	有效距离	音量系数	参数1	参数2	参数3	参数4	参数5	参数6	连播次数	间隔时间(ms)	下一次连播间隔时间(ms)	描述
+0	389				0	30	30	64	1										
+1	415				0	33	45	15	1										

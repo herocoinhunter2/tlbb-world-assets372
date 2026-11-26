@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Terrain name="tianxiahuiwu2023" tileSize="32" xsize="256" zsize="256">
+
+  <scale x="100" y="100" z="100"/>
+
+  <heightmap filename="tianxiahuiwu2023.Heightmap" type="standard"/>
+
+  <gridInfo filename="tianxiahuiwu2023.GridInfo" type="standard"/>
+
+  <textures>
+    <texture filename="选人/选人_草地01.tga" type="image"/>
+  </textures>
+
+  <pixmaps>
+    <pixmap bottom="0.0625" left="0" right="0.0625" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0" right="0.0625" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0" right="0.0625" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0" right="0.0625" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0" right="0.0625" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0" right="0.0625" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0" right="0.0625" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0" right="0.0625" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0" right="0.0625" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0" right="0.0625" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0" right="0.0625" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0" right="0.0625" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0" right="0.0625" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0" right="0.0625" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0" right="0.0625" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0" right="0.0625" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.0625" right="0.125" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.0625" right="0.125" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.0625" right="0.125" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.0625" right="0.125" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.0625" right="0.125" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.0625" right="0.125" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.0625" right="0.125" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.0625" right="0.125" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.0625" right="0.125" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.0625" right="0.125" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.0625" right="0.125" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.0625" right="0.125" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.0625" right="0.125" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.0625" right="0.125" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.0625" right="0.125" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.0625" right="0.125" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.125" right="0.1875" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.125" right="0.1875" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.125" right="0.1875" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.125" right="0.1875" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.125" right="0.1875" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.125" right="0.1875" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.125" right="0.1875" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.125" right="0.1875" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.125" right="0.1875" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.125" right="0.1875" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.125" right="0.1875" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.125" right="0.1875" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.125" right="0.1875" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.125" right="0.1875" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.125" right="0.1875" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.125" right="0.1875" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.1875" right="0.25" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.1875" right="0.25" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.1875" right="0.25" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.1875" right="0.25" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.1875" right="0.25" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.1875" right="0.25" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.1875" right="0.25" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.1875" right="0.25" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.1875" right="0.25" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.1875" right="0.25" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.1875" right="0.25" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.1875" right="0.25" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.1875" right="0.25" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.1875" right="0.25" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.1875" right="0.25" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.1875" right="0.25" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.25" right="0.3125" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.25" right="0.3125" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.25" right="0.3125" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.25" right="0.3125" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.25" right="0.3125" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.25" right="0.3125" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.25" right="0.3125" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.25" right="0.3125" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.25" right="0.3125" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.25" right="0.3125" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.25" right="0.3125" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.25" right="0.3125" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.25" right="0.3125" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.25" right="0.3125" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.25" right="0.3125" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.25" right="0.3125" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.3125" right="0.375" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.3125" right="0.375" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.3125" right="0.375" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.3125" right="0.375" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.3125" right="0.375" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.3125" right="0.375" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.3125" right="0.375" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.3125" right="0.375" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.3125" right="0.375" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.3125" right="0.375" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.3125" right="0.375" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.3125" right="0.375" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.3125" right="0.375" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.3125" right="0.375" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.3125" right="0.375" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.3125" right="0.375" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.375" right="0.4375" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.375" right="0.4375" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.375" right="0.4375" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.375" right="0.4375" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.375" right="0.4375" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.375" right="0.4375" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.375" right="0.4375" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.375" right="0.4375" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.375" right="0.4375" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.375" right="0.4375" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.375" right="0.4375" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.375" right="0.4375" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.375" right="0.4375" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.375" right="0.4375" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.375" right="0.4375" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.375" right="0.4375" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.4375" right="0.5" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.4375" right="0.5" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.4375" right="0.5" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.4375" right="0.5" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.4375" right="0.5" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.4375" right="0.5" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.4375" right="0.5" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.4375" right="0.5" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.4375" right="0.5" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.4375" right="0.5" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.4375" right="0.5" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.4375" right="0.5" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.4375" right="0.5" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.4375" right="0.5" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.4375" right="0.5" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.4375" right="0.5" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.5" right="0.5625" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.5" right="0.5625" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.5" right="0.5625" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.5" right="0.5625" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.5" right="0.5625" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.5" right="0.5625" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.5" right="0.5625" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.5" right="0.5625" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.5" right="0.5625" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.5" right="0.5625" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.5" right="0.5625" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.5" right="0.5625" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.5" right="0.5625" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.5" right="0.5625" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.5" right="0.5625" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.5" right="0.5625" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.5625" right="0.625" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.5625" right="0.625" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.5625" right="0.625" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.5625" right="0.625" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.5625" right="0.625" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.5625" right="0.625" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.5625" right="0.625" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.5625" right="0.625" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.5625" right="0.625" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.5625" right="0.625" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.5625" right="0.625" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.5625" right="0.625" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.5625" right="0.625" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.5625" right="0.625" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.5625" right="0.625" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.5625" right="0.625" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.625" right="0.68749994" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.625" right="0.68749994" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.625" right="0.68749994" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.625" right="0.68749994" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.625" right="0.68749994" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.625" right="0.68749994" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.625" right="0.68749994" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.625" right="0.68749994" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.625" right="0.68749994" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.625" right="0.68749994" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.625" right="0.68749994" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.625" right="0.68749994" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.625" right="0.68749994" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.625" right="0.68749994" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.625" right="0.68749994" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.625" right="0.68749994" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.68749994" right="0.75" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.68749994" right="0.75" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.68749994" right="0.75" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.68749994" right="0.75" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.68749994" right="0.75" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.68749994" right="0.75" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.68749994" right="0.75" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.68749994" right="0.75" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.68749994" right="0.75" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.68749994" right="0.75" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.68749994" right="0.75" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.68749994" right="0.75" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.68749994" right="0.75" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.68749994" right="0.75" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.68749994" right="0.75" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.68749994" right="0.75" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.75" right="0.8125" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.75" right="0.8125" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.75" right="0.8125" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.75" right="0.8125" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.75" right="0.8125" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.75" right="0.8125" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.75" right="0.8125" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.75" right="0.8125" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.75" right="0.8125" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.75" right="0.8125" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.75" right="0.8125" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.75" right="0.8125" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.75" right="0.8125" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.75" right="0.8125" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.75" right="0.8125" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.75" right="0.8125" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.8125" right="0.875" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.8125" right="0.875" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.8125" right="0.875" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.8125" right="0.875" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.8125" right="0.875" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.8125" right="0.875" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.8125" right="0.875" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.8125" right="0.875" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.8125" right="0.875" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.8125" right="0.875" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.8125" right="0.875" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.8125" right="0.875" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.8125" right="0.875" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.8125" right="0.875" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.8125" right="0.875" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.8125" right="0.875" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.875" right="0.93749994" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.875" right="0.93749994" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.875" right="0.93749994" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.875" right="0.93749994" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.875" right="0.93749994" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.875" right="0.93749994" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.875" right="0.93749994" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.875" right="0.93749994" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.875" right="0.93749994" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.875" right="0.93749994" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.875" right="0.93749994" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.875" right="0.93749994" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.875" right="0.93749994" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.875" right="0.93749994" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.875" right="0.93749994" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.875" right="0.93749994" textureId="0" top="0.93749994"/>
+    <pixmap bottom="0.0625" left="0.93749994" right="1" textureId="0" top="0"/>
+    <pixmap bottom="0.125" left="0.93749994" right="1" textureId="0" top="0.0625"/>
+    <pixmap bottom="0.1875" left="0.93749994" right="1" textureId="0" top="0.125"/>
+    <pixmap bottom="0.25" left="0.93749994" right="1" textureId="0" top="0.1875"/>
+    <pixmap bottom="0.3125" left="0.93749994" right="1" textureId="0" top="0.25"/>
+    <pixmap bottom="0.375" left="0.93749994" right="1" textureId="0" top="0.3125"/>
+    <pixmap bottom="0.4375" left="0.93749994" right="1" textureId="0" top="0.375"/>
+    <pixmap bottom="0.5" left="0.93749994" right="1" textureId="0" top="0.4375"/>
+    <pixmap bottom="0.5625" left="0.93749994" right="1" textureId="0" top="0.5"/>
+    <pixmap bottom="0.625" left="0.93749994" right="1" textureId="0" top="0.5625"/>
+    <pixmap bottom="0.68749994" left="0.93749994" right="1" textureId="0" top="0.625"/>
+    <pixmap bottom="0.75" left="0.93749994" right="1" textureId="0" top="0.68749994"/>
+    <pixmap bottom="0.8125" left="0.93749994" right="1" textureId="0" top="0.75"/>
+    <pixmap bottom="0.875" left="0.93749994" right="1" textureId="0" top="0.8125"/>
+    <pixmap bottom="0.93749994" left="0.93749994" right="1" textureId="0" top="0.875"/>
+    <pixmap bottom="1" left="0.93749994" right="1" textureId="0" top="0.93749994"/>
+  </pixmaps>
+
+  <materials>
+    <template material="Terrain/OneLayer" name="OneLayer"/>
+    <template material="Terrain/OneLayerLightmap" name="OneLayerLightmap"/>
+    <template material="Terrain/TwoLayer" name="TwoLayer"/>
+    <template material="Terrain/TwoLayerLightmap" name="TwoLayerLightmap"/>
+    <fog_replacement exp="Terrain/OneLayer_ps%fog_exp" exp2="Terrain/OneLayer_ps%fog_exp2" linear="Terrain/OneLayer_ps%fog_linear" none="Terrain/OneLayer_ps"/>
+    <fog_replacement exp="Terrain/TwoLayer_ps%fog_exp" exp2="Terrain/TwoLayer_ps%fog_exp2" linear="Terrain/TwoLayer_ps%fog_linear" none="Terrain/TwoLayer_ps"/>
+    <fog_replacement exp="Terrain/OneLayerLightmap_ps%fog_exp" exp2="Terrain/OneLayerLightmap_ps%fog_exp2" linear="Terrain/OneLayerLightmap_ps%fog_linear" none="Terrain/OneLayerLightmap_ps"/>
+    <fog_replacement exp="Terrain/TwoLayerLightmap_ps%fog_exp" exp2="Terrain/TwoLayerLightmap_ps%fog_exp2" linear="Terrain/TwoLayerLightmap_ps%fog_linear" none="Terrain/TwoLayerLightmap_ps"/>
+  </materials>
+
+</Terrain>

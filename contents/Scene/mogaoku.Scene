@@ -1,0 +1,542 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Scene formatVersion="0.1.1" name="mogaoku">
+
+  <Author>Genva Xie</Author>
+
+  <Copyright>Sohu-inc</Copyright>
+
+  <Description>This is a template scene file for fairy editor</Description>
+
+  <Terrain filename="mogaoku.Terrain"/>
+
+  <Object name="#FairyEnviroment" type="Enviroment">
+    <Property name="ambient" value="0.478431 0.368627 0.321569"/>
+    <Property name="fog.mode" value="linear"/>
+    <Property name="fog.colour" value="0.39 0.262641 0.158437"/>
+    <Property name="fog.linear start" value="3000"/>
+    <Property name="fog.linear end" value="12000"/>
+  </Object>
+
+  <Object name="#FairyMainLightOne" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.937255 0.827451 0.737255"/>
+    <Property name="specular" value="0.309804 0.266667 0.67451"/>
+    <Property name="direction" value="0.232911 -0.455986 0.366812"/>
+    <Property name="cast shadows" value="true"/>
+  </Object>
+
+  <Object name="#FairyMainLightTwo" type="Light">
+    <Property name="type" value="directional"/>
+    <Property name="diffuse" value="0.243137 0.282353 0.45098"/>
+    <Property name="specular" value="0.211765 0.211765 0.211765"/>
+    <Property name="direction" value="-0.268505 -0.306828 0.563319"/>
+  </Object>
+
+  <Object name="#FairySceneConfig" type="SceneConfig">
+    <Property name="SetCamDisCullDepth" value="5000"/>
+    <Property name="SetCamDisCullParam" value="14"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟01.mesh"/>
+    <Property name="position" value="-3089.98 0.000244141 -1325.85"/>
+    <Property name="orientation" value="0.842721 0 0.538347 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟02.mesh"/>
+    <Property name="position" value="3128.58 -0.000488281 -1299.11"/>
+    <Property name="orientation" value="0.861939 0 -0.50701 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_立佛雕像.mesh"/>
+    <Property name="position" value="-3331.75 1706.31 2839"/>
+    <Property name="orientation" value="0.428397 0 0.903595 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟02.mesh"/>
+    <Property name="position" value="-3193.95 -0.00024414 1762.36"/>
+    <Property name="orientation" value="0.539193 0 0.842175 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头05.mesh"/>
+    <Property name="position" value="-117.552 -286.332 -3510.17"/>
+    <Property name="orientation" value="-0.165863 0 0.986147 0"/>
+    <Property name="scale" value="1.2 1.92 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟01.mesh"/>
+    <Property name="position" value="3590.74 0.000488281 866.37"/>
+    <Property name="orientation" value="-0.639848 0 0.768495 0"/>
+  </Object>
+
+  <Object name="#FairyEnScene" type="EnScene">
+    <Property name="config_file" value="mogaoku.EnScene"/>
+    <Property name="enabled" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头01.mesh"/>
+    <Property name="position" value="694.142 -22.0078 3184.95"/>
+    <Property name="orientation" value="-0.997781 0 -0.0665678 0"/>
+    <Property name="scale" value="0.595238 0.952379 0.595238"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头04.mesh"/>
+    <Property name="position" value="-303.326 -200 3521.25"/>
+    <Property name="orientation" value="0.0887959 0 0.99605 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟01.mesh"/>
+    <Property name="position" value="-3395.61 1200 -1865.94"/>
+    <Property name="orientation" value="-0.485869 0 0.874028 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟02.mesh"/>
+    <Property name="position" value="200 1754 -3900"/>
+    <Property name="orientation" value="-0.0141511 0 0.999894 0"/>
+    <Property name="scale" value="1.2 1.2 1.68"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟02.mesh"/>
+    <Property name="position" value="3639.44 919 -1821.58"/>
+    <Property name="orientation" value="0.501103 0 0.865388 0"/>
+    <Property name="scale" value="0.857143 0.857143 0.857143"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_壁画01.mesh"/>
+    <Property name="position" value="2440.77 107.929 2998.6"/>
+    <Property name="orientation" value="0.203236 0 -0.979129 0"/>
+    <Property name="scale" value="1 1 0.625"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="3127.1 -0.000236273 2590.32"/>
+    <Property name="orientation" value="-0.773684 0 -0.633572 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="1737.25 14.3854 3273.66"/>
+    <Property name="orientation" value="-0.526095 0 0.850424 0"/>
+    <Property name="scale" value="0.714286 0.714286 0.714286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头04.mesh"/>
+    <Property name="position" value="2833.05 943.74 3154.57"/>
+    <Property name="orientation" value="-0.299261 -0.0223622 0.9539 -0.00362065"/>
+    <Property name="scale" value="0.833333 0.833333 0.833333"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-3829.13 29.8595 -181.361"/>
+    <Property name="orientation" value="-0.375476 0 0.926834 0"/>
+    <Property name="scale" value="1.6 0.952381 1.6"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头01.mesh"/>
+    <Property name="position" value="2090.89 -51.8058 -130.685"/>
+    <Property name="orientation" value="0.994866 -0.0882147 -0.00979613 0.0486201"/>
+    <Property name="scale" value="0.607639 0.385802 0.36169"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头04.mesh"/>
+    <Property name="position" value="-1453.84 -55.9189 -1433.04"/>
+    <Property name="orientation" value="0.854426 -0.0180777 0.518456 -0.0288166"/>
+    <Property name="scale" value="0.416667 0.416667 0.416667"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头03.mesh"/>
+    <Property name="position" value="-1818.47 -81.8985 2317.4"/>
+    <Property name="orientation" value="0.131574 0.0869162 0.981582 0.107824"/>
+    <Property name="scale" value="0.75 0.75 0.75"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_壁画02.mesh"/>
+    <Property name="position" value="-291.61 113.501 3625.43"/>
+    <Property name="orientation" value="0.0348481 0 0.999392 0"/>
+    <Property name="scale" value="2.1 2.1 2.1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="1252.83 79.9747 3865.36"/>
+    <Property name="orientation" value="0.731842 -0.0346 0.680435 0.014322"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头02.mesh"/>
+    <Property name="position" value="1193.61 0 3035.6"/>
+    <Property name="orientation" value="0.423719 0 -0.905793 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头02.mesh"/>
+    <Property name="position" value="-974.126 -20.2873 1415.38"/>
+    <Property name="orientation" value="0.0683775 0.0739866 -0.990277 -0.0958983"/>
+    <Property name="scale" value="0.454545 0.454545 0.454545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头02.mesh"/>
+    <Property name="position" value="-73.7785 -36.4681 -2883.71"/>
+    <Property name="orientation" value="-0.280953 0.0887929 -0.955345 -0.0221435"/>
+    <Property name="scale" value="0.454545 0.454545 0.454545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-1965.47 398.442 3787.05"/>
+    <Property name="orientation" value="0.0635917 0.0571742 0.99444 -0.0613434"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头04.mesh"/>
+    <Property name="position" value="-370.846 2057.83 3834.77"/>
+    <Property name="orientation" value="-0.129346 0.0477065 0.99043 0.00623027"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟门.mesh"/>
+    <Property name="position" value="4719.97 1604.88 130.961"/>
+    <Property name="orientation" value="-0.700335 0 -0.71381 0"/>
+    <Property name="scale" value="1 1.4 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="1930.16 2620.69 -3813.49"/>
+    <Property name="orientation" value="0.196346 -0.0250877 0.980006 -0.0183953"/>
+    <Property name="scale" value="1.54285 1.54285 1.54285"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟门.mesh"/>
+    <Property name="position" value="-4384.96 1627 1385.47"/>
+    <Property name="orientation" value="-0.60798 0 -0.793963 0"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟02.mesh"/>
+    <Property name="position" value="2789.89 2197 -3468.48"/>
+    <Property name="orientation" value="-0.925572 0 0.378554 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟02.mesh"/>
+    <Property name="position" value="-3900 2845.67 -2500"/>
+    <Property name="orientation" value="0.927894 0 0.372828 0"/>
+    <Property name="scale" value="1.2 1.2 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟门.mesh"/>
+    <Property name="position" value="-469.417 1399.01 4977.64"/>
+    <Property name="orientation" value="-0.0772413 0 -0.99701 0"/>
+    <Property name="scale" value="1 1.4 1"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="-683.738 802.023 3637.27"/>
+    <Property name="orientation" value="-0.857059 0.510957 0.0648059 -0.0124903"/>
+    <Property name="scale" value="3.4 3.4 3.4"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="1700 832.631 2900"/>
+    <Property name="orientation" value="-0.751371 0.531123 0.381059 0.0901102"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="2486.4 1183.2 1823.45"/>
+    <Property name="orientation" value="-0.743357 0.556162 0.343483 0.141767"/>
+    <Property name="scale" value="1.7 1.7 1.7"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="2897.44 0.555825 -2952.32"/>
+    <Property name="orientation" value="-0.926101 0 0.377272 0"/>
+    <Property name="scale" value="1.14286 0.952381 1.14286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-3000 231 3480.18"/>
+    <Property name="orientation" value="0.983378 0.045147 0.174117 0.024522"/>
+    <Property name="scale" value="1.14286 1.33333 1.14286"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-4800 2038.1 -1500"/>
+    <Property name="orientation" value="-0.911722 -0.0379035 0.402141 -0.0748012"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-2326.59 2703.22 -3513.43"/>
+    <Property name="orientation" value="0.0635917 0.0571742 0.99444 -0.0613434"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="397.972 -190.325 -4100.09"/>
+    <Property name="orientation" value="0.28633 0.0695408 0.954447 -0.0468611"/>
+    <Property name="scale" value="2.05714 1.54285 2.31428"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.721569 0.203922"/>
+    <Property name="specular" value="0.807843 0.32549 0"/>
+    <Property name="position" value="155.576 967.343 1986.07"/>
+    <Property name="range" value="1800"/>
+    <Property name="intensity" value="1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-2886.53 53.04 -2560.48"/>
+    <Property name="orientation" value="-0.972038 -0.00357843 -0.232584 0.0321122"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头01.mesh"/>
+    <Property name="position" value="388.278 0 -3685.79"/>
+    <Property name="orientation" value="0.982635 0 0.185548 0"/>
+    <Property name="scale" value="1 1.6 1"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_壁画03.mesh"/>
+    <Property name="position" value="171.534 130.304 -3028.8"/>
+    <Property name="orientation" value="0.999957 0 0.00894875 0"/>
+    <Property name="scale" value="0.625 0.75 0.05"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_壁画04.mesh"/>
+    <Property name="position" value="-500.905 -26.0399 -2964.22"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_壁画05.mesh"/>
+    <Property name="position" value="852.891 -14.4571 -2961.95"/>
+    <Property name="transparency switch" value="true"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-1799.24 2223.37 -3230.55"/>
+    <Property name="orientation" value="-0.210547 -0.0303409 0.977057 -0.00687115"/>
+    <Property name="scale" value="1.54285 1.54285 1.54285"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="-3275.97 2397.75 4073.32"/>
+    <Property name="orientation" value="0.918384 0.0269858 -0.391989 0.0466168"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="4355.33 2202.74 -2173.95"/>
+    <Property name="orientation" value="0.731842 -0.0346 0.680435 0.014322"/>
+    <Property name="scale" value="1.28571 1.28571 1.28571"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="4067.46 47.3722 -831.25"/>
+    <Property name="orientation" value="-0.87461 0.0243909 0.483366 0.0284142"/>
+    <Property name="scale" value="0.918364 0.918364 0.918364"/>
+  </Object>
+
+  <Object type="ParticleSystem">
+    <Property name="particle system name" value="老朴_光柱03"/>
+    <Property name="position" value="-558 1152.7 2200"/>
+    <Property name="orientation" value="-0.857059 0.510957 0.0648059 -0.0124903"/>
+    <Property name="scale" value="3.4 3.4 3.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟01.mesh"/>
+    <Property name="position" value="3513.35 2493.43 3852.48"/>
+    <Property name="orientation" value="-0.325621 0 0.945494 0"/>
+    <Property name="scale" value="1.4 1.4 1.4"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟02.mesh"/>
+    <Property name="position" value="2996.78 999.63 3610.2"/>
+    <Property name="orientation" value="-0.946752 0.00170253 -0.32187 -0.00735741"/>
+    <Property name="scale" value="1.2 1.4 1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头02.mesh"/>
+    <Property name="position" value="2023.9 79.459 3047.26"/>
+    <Property name="orientation" value="0.536772 0.0293361 -0.835618 -0.112933"/>
+    <Property name="scale" value="0.454545 0.454545 0.454545"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟门.mesh"/>
+    <Property name="position" value="171.256 2.5034e-006 -2994.06"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石窟01.mesh"/>
+    <Property name="position" value="1300 -157.995 -3357.48"/>
+    <Property name="orientation" value="-0.0350123 0 0.999382 0"/>
+    <Property name="scale" value="1.6 1.6 0.258065"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石柱01.mesh"/>
+    <Property name="position" value="3456.55 362.874 2327.45"/>
+    <Property name="orientation" value="-0.525054 -0.0858136 0.846186 -0.0304827"/>
+    <Property name="scale" value="0.85 0.85 0.85"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.721569 0.203922"/>
+    <Property name="specular" value="0.807843 0.32549 0"/>
+    <Property name="position" value="28.8491 996.554 255.953"/>
+    <Property name="range" value="1800"/>
+    <Property name="intensity" value="1.2"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.721569 0.203922"/>
+    <Property name="specular" value="0.807843 0.32549 0"/>
+    <Property name="position" value="1104.85 995.791 -1082.44"/>
+    <Property name="range" value="1800"/>
+    <Property name="intensity" value="1.2"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.721569 0.203922"/>
+    <Property name="specular" value="0.807843 0.32549 0"/>
+    <Property name="position" value="1744.4 1019 871.054"/>
+    <Property name="range" value="1800"/>
+    <Property name="intensity" value="1.2"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.721569 0.203922"/>
+    <Property name="specular" value="0.807843 0.32549 0"/>
+    <Property name="position" value="-1763.15 977.982 1199.26"/>
+    <Property name="range" value="1800"/>
+    <Property name="intensity" value="1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_阻挡模型.mesh"/>
+    <Property name="position" value="200 -53.439 300"/>
+    <Property name="orientation" value="0.999906 0 0.0136785 0"/>
+    <Property name="scale" value="1.25 1.25 1.25"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头03.mesh"/>
+    <Property name="position" value="-228.376 4837.17 -3904.61"/>
+    <Property name="orientation" value="0.176976 -0.0962077 -0.977493 -0.0625619"/>
+    <Property name="scale" value="2.352 2.352 2.352"/>
+  </Object>
+
+  <Object type="Light">
+    <Property name="diffuse" value="0.996078 0.721569 0.203922"/>
+    <Property name="specular" value="0.807843 0.32549 0"/>
+    <Property name="position" value="-1423.12 1006.54 -913.219"/>
+    <Property name="range" value="1800"/>
+    <Property name="intensity" value="1.2"/>
+  </Object>
+
+  <Object type="StaticEntity">
+    <Property name="mesh name" value="敦煌莫高窟/敦煌_石头04.mesh"/>
+    <Property name="position" value="331.16 -29.4355 -3061.8"/>
+    <Property name="orientation" value="0.99793 -0.04026 0.0397219 -0.0302648"/>
+    <Property name="scale" value="0.416667 0.458334 0.416667"/>
+  </Object>
+
+  <Object name="mogaoku_merge_0_0.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_0_0.mesh"/>
+    <Property name="position" value="-2477.74 39.6446 -1717.09"/>
+  </Object>
+
+  <Object name="mogaoku_merge_1_0.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_1_0.mesh"/>
+    <Property name="position" value="-151.073 -3.11135 -2296.11"/>
+  </Object>
+
+  <Object name="mogaoku_merge_2_0.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_2_0.mesh"/>
+    <Property name="position" value="2218.39 -7.59182 -1714.12"/>
+  </Object>
+
+  <Object name="mogaoku_merge_0_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_0_1.mesh"/>
+    <Property name="position" value="-2343.84 -5.17568 11.1238"/>
+  </Object>
+
+  <Object name="mogaoku_merge_1_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_1_1.mesh"/>
+    <Property name="position" value="19.0032 4.12186 2.11237"/>
+  </Object>
+
+  <Object name="mogaoku_merge_2_1.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_2_1.mesh"/>
+    <Property name="position" value="2386.55 -2.38201 -0.192261"/>
+  </Object>
+
+  <Object name="mogaoku_merge_0_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_0_2.mesh"/>
+    <Property name="position" value="-2182.77 41.7931 1824.15"/>
+  </Object>
+
+  <Object name="mogaoku_merge_1_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_1_2.mesh"/>
+    <Property name="position" value="8.586 -1.77715 2363.63"/>
+  </Object>
+
+  <Object name="mogaoku_merge_2_2.mesh" type="StaticEntity">
+    <Property name="mesh name" value="mogaoku/mogaoku_merge_2_2.mesh"/>
+    <Property name="position" value="2318.87 -5.36075 2409.78"/>
+  </Object>
+
+</Scene>
